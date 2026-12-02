@@ -1,4 +1,4 @@
-# ニュース自動収集レポート (2026-12-01T03:28:40+00:00)
+# ニュース自動収集レポート (2026-12-02T11:33:50+00:00)
 
 対象チャンネル: すみれ&あおいの時事ニュース【すみあお時事】 (@sumiaojiji), プク太の世界時事ニュース (@pukujiji)
 
@@ -6,1413 +6,1409 @@
 
 ### すみれ&あおいの時事ニュース【すみあお時事】 (@sumiaojiji)
 
+#### 動画: [｢クレイフェイス｣が中国で大逆転! 1日で｢スーパーガール｣の中国興収を超えて黒字確定へ…DC史上最低になった｢スーパーガール｣との明暗...【すみあお時事】](https://www.youtube.com/watch?v=9VXppCaZFFc)
+- 公開日: 2026-12-02 / 再生数: 20 / 高評価: 6 / 視聴者関心度: x0.5
+- キーワード: スーパーガール, クレイフェイス, すみあお時事, 中国, DC, 大逆転, 黒字確定, 史上最低
+- 英訳キーワード: Supergirl, Clayface, China, DC, Trading Places
+- 視聴者コメントの頻出語: 本筋, 単体, 評価, 脚本, 一番大
+- 国内の関連ニュース:
+  - [『クレイフェイス』DC無名キャラでも“予想外”の高評価、アメコミ解説者が熱弁する3つの「絶賛ポイント」 - UQライフ](https://news.google.com/rss/articles/CBMigAFBVV95cUxPakpxcTV5MEFyMVdPaGwzd0lpM3ZqZGU0eVpUYVNrV2s5NXZVOHlmWS05eV9MRTZuNi00QWlaSEpXWVlGR0lDTl9PMFRCV0Z2U1ZSakxwd2hINzlaTXFudDI0MWw4MUVHcWZQRHRtSTByQjRvaFg4TFZvWWQ1bXlMTg?oc=5) - UQライフ (Wed, 18 Nov 2026) [score: 0.25]
+  - [クレイフェイス：映画作品情報・あらすじ・評価 - MOVIE WALKER PRESS](https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zZEdOOVA4ZlJ1QkNOMU1fdTRBRkJReFVYWWtfX1JydEZCRzhQYkszSkpfM09CeWJRZ0g1YUtQY2RRbFJ2SjlXdXFWZlp5UQ?oc=5) - MOVIE WALKER PRESS (Tue, 01 Dec 2026) [score: 0.125]
+  - [「どうしてスーパーマンも」 スーパーガール kenさんの映画レビュー（感想・評価） - 映画.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fN2hKcFlMYi1JZ2VXTkN2bFBib1g2NUMwbUxyWFRrZFJuZ2JJb3VGR1Q1Yy1tdmJHWTJ5bi16Z2NQSXpXeFQzR2RWMGNFWUFkWHJRa2hKS0hNUQ?oc=5) - 映画.com (Sun, 29 Nov 2026) [score: 0.125]
+  - [『クレイフェイス』日本発ビジュアルが入場者特典に 主演俳優も「持ち帰りたい」と絶賛 - 山陽新聞](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaSzdiWGY5clVFWHpJTjVnMEZzczh5S3cyUmlHOWNGeGs4T2oxVkVKMEwwSHlJNDJza2hpdE5EYnFXSVM0WGdrVmZzX1JlTGhuS3Bmc2w4bE5Qajg1?oc=5) - 山陽新聞 (Tue, 01 Dec 2026) [score: 0.125]
+  - [『スーパーガール』｜小堺一機のおうちで～CINEMA - JFN Pods](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvcTJYVUt0UjlVeDZlTWhYUFVDTE1OejFCVDhqcmplMlZyOVpVYzhCS0ZDSHU2Q25WWENJZFZsaGZ3VjdaNnh3Q0RpZ0MwWWFlb1ZyRno5ZTc0RlVLMDItQkZB?oc=5) - JFN Pods (Fri, 20 Nov 2026) [score: 0.125]
+  - [【映画ランキング】マイケル独走3週連続1位！『スーパーガール』『ケロロ軍曹』『アンパンマン』新作3本がトップ10入り(1/2) - ウォーカープラス](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KSHBSc2lMZ2ZldmEyMjVwMmU2eTdVZUNjbE1yLVBjM1V5RXJXWV8yb2dHRFdiNkFsdjNYMGNEb2hkNzdDMWQ2eXJzLWRVbEpBT2hIcDVB0gFbQVVfeXFMTzlEcVduSUhNRDJHaTVEa3VoS3JHejh0eEFSSkZBdDBxS0tybWFjQ2VzUkRDZlB2RnFubUVNVnNJMmU5ZlBTZ0o1Q1dwWDJTR2JueGJPTWozd3o0VQ?oc=5) - ウォーカープラス (Sat, 28 Nov 2026) [score: 0.125]
+  - [「幾つもの顔」 クレイフェイス MARさんの映画レビュー（感想・評価） - 映画.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE16NlVBaTR1UENMZ3M4Y3QtbERwYjRUc1EzNjhKVlJkd0gtVDcyaDB2TldYVUFZeFRtNk0yUTBnbHo0SFFBdXBHYWwyLW5BXzJYb0ZobmZVa09EQQ?oc=5) - 映画.com (Sat, 21 Nov 2026) [score: 0.125]
+  - [映画ランキング：『ママがもうこの世界にいなくても～』1位キープで興収34億円突破！ 新作は『RYUJI 竜二』『クレイフェイス』など - 佐賀新聞](https://news.google.com/rss/articles/CBMiZEFVX3lxTE10d1dUZnFHRkFzWVQ3M0F6OENUNzVaNHRjYmNvc0VOZHdsSkV3LVFBU1lKbGl2Q2ZRcDlEcXdzSE02VlJfR1VMUVM2UzZ5RXV3NWFSOGpGUGg2aVZfY1ZsdHhsYUc?oc=5) - 佐賀新聞 (Tue, 01 Dec 2026) [score: 0.125]
+  - [注目の映画新作 2026年11月Vol.4 - CGTN Japanese](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CSzRJOGtFZ2NfdEhMa1lDS2ZJZVZpdDJOcndDSkZRSFNGNUhQam84WTRkZFdRcU85dS05SzhiRkVKRkl4Tko3aTFRbEpycWlDaTNlckJSeWJkVkZFUWpLWU1qaEZIdw?oc=5) - CGTN Japanese (Sun, 22 Nov 2026) [score: 0.0]
+  - [ライムスター宇多丸が評論した映画リスト＜2026年版＞ - TBSラジオ](https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxR3ZFWU9mbTVPTEplNHFOV1Fwb2dmblNSbExmdXNKdWtXeHZHTEowQ1FlNTNEYk5vXzBiRG1HQkdzY3VTckgzZC12TnNXWXhXUHc?oc=5) - TBSラジオ (Thu, 19 Nov 2026) [score: 0.0]
+- 海外の関連ニュース:
+  - **[中国が宇宙配備型の新兵器を実験　米国防総省が発表](https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss)** - BBC News (2026-12-02T11:10) [score: 0.2]
+    - 原題: China tested a new space-based weapon, Pentagon says
+    - 要約: BBCは、米国防総省が中国による宇宙配備型の新兵器の実験を指摘したと報じている。米側は中国が国家安全保障上の利益を脅かす兵器を開発しているとし、米国自身も宇宙で兵器実験を行ってきたという。
+  - **[北朝鮮と中国、金正恩氏の初の国賓訪問で関係強化を確認](https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss)** - BBC News (2026-12-02T05:04) [score: 0.2]
+    - 原題: North Korea and China pledged closer ties in Kim's first state visit
+    - 要約: 金正恩朝鮮労働党総書記の初の国賓訪中で、中朝両国が関係強化を約束したと報じられた。トランプ米大統領は金氏との会談を望んでいるとされるが、金氏はこれまで働きかけに応じていない。
+  - **[共和党、NVIDIAフアンCEOの証言は回避的「意図的な無関心」と批判](https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss)** - BBC News (2026-12-02T10:51) [score: 0.2]
+    - 原題: Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal
+    - 要約: BBCによると、NVIDIAのジェンスン・フアンCEOが議員らから約12時間にわたり質問を受けた。一時的な会社離脱につながった対中スパイ疑惑をめぐり、共和党側は証言が回避的で「意図的な無関心」があったと批判しているという。
+  - **[金正恩を厚遇する中国、「世界の仲介者」の立場狙う](https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin)** - The Guardian (2026-12-02T06:28) [score: 0.2]
+    - 原題: By rolling out red carpet for Kim, China is positioning itself as world’s mediator
+    - 要約: ガーディアンは、北京の人民大会堂で金正恩氏が習近平氏に赤いじゅうたんで迎えられたと報じた。習氏にとってトランプ氏と金氏の会談を実現できれば大きな外交的成果になるとし、中国が仲介役の地位を狙っていると分析している。
+  - **[金正恩氏、初の国賓訪中で習近平氏と会談](https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china)** - The Guardian (2026-12-01T14:50) [score: 0.2]
+    - 原題: Kim Jong-un holds talks with Xi Jinping during first state visit to China
+    - 要約: 金正恩氏が専用の防弾列車で現地時間午後2時ごろ北京に到着し、同日中に習近平氏と会談したと報じられた。突然の国賓訪問で、両首脳は「共通の関心事」を協議したとされ、中朝関係の重要性が浮き彫りになったという。
+  - **[議員「フアン氏がNVIDIA製チップの中国流出を認めた」](https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates)** - The Guardian (2026-12-02T11:15) [score: 0.2]
+    - 原題: Lawmaker says Jensen Huang admitted Nvidia chips were diverted to China – US politics live
+    - 要約: ガーディアンのライブ記事によると、議員らはNVIDIAのフアンCEOが重要な質問に答えず「意図的な無関心」だったと批判。あるの議員は同氏がチップの一部が中国に流出したと認めたと述べた。
+  - **[金正恩氏、習近平氏との会談で「最も特別な」中朝関係を約束](https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi?traffic_source=rss)** - Al Jazeera (2026-12-02T06:22) [score: 0.2]
+    - 原題: N Korea’s Kim pledges ‘most special’ ties with China in talks with Xi
+    - 要約: アルジャジーラによると、初の訪中・国賓訪問で北京入りした北朝鮮の金正恩氏が、中国との関係発展が最重要の戦略的課題だと述べ、「最も特別な」関係を築くと表明したとしている。
+  - **[中朝が接近、習近平氏と金正恩氏が協力深化で一致](https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea)** - NPR (2026-12-02T05:22) [score: 0.2]
+    - 原題: China and North Korea draw closer as Xi and Kim agree to deepen cooperation
+    - 要約: NPRによると、金正恩氏の初の国賓訪中2日目となる水曜、中国と北朝鮮は協力の深化を称賛した。北京と平壌の距離が一段と縮まっていると伝えている。
+  - **[米国防総省、中国が宇宙配備型兵器を実験と非難](https://www.france24.com/en/americas/20261202-pentagon-accuses-china-of-testing-a-space-based-weapon)** - © Julia Demaree Nikhinson, AP (2026-12-02T10:48) [score: 0.2]
+    - 原題: Pentagon accuses China of testing a space-based weapon
+    - 要約: 米国防総省は火曜、中国が宇宙空間に配備する兵器システムを実験したと発表し、宇宙が「戦闘領域」と広く認識されていると主張したと報じられた。米軍自身も9月に地球周回軌道への兵器配備を認めている。
+  - **[米議員「NVIDIA CEOがチップの一部中国流出を認めた」](https://www.france24.com/en/video/20261202-us-lawmaker-says-nvidia-chief-acknowledged-some-chips-diverted-to-china)** - France 24 (2026-12-02T09:48) [score: 0.2]
+    - 原題: US lawmaker says Nvidia chief acknowledged some chips 'diverted' to China
+    - 要約: フランス24によると、民主党の有力議員がNVIDIAのジェンスン・フアンCEOが同社製チップの一部が中国に流出したと認めたと述べた。フアン氏は火曜、議会で非公開の長時間聴取に応じたという。
+
 #### 動画: [ちいかわクリスマスマーケット､初日で大炎上! ｢まさに地獄｣と中国SNSで話題に...中国ファンから｢ホラーなクリスマス｣､｢行かなくてよかった｣と悲鳴!【すみあお時事】](https://www.youtube.com/watch?v=jJYok_2o_1M)
-- 公開日: 2026-11-30 / 再生数: 318 / 高評価: 21 / 視聴者関心度: x0.5
+- 公開日: 2026-11-30 / 再生数: 414 / 高評価: 23 / 視聴者関心度: x0.5
 - キーワード: クリスマスマーケット, 中国, すみあお時事, SNS, 初日, 公式, ファン, ホラー
 - 英訳キーワード: Christmas market, China, SNS, Formula, Fan, Horror
 - 視聴者コメントの頻出語: ヤー, 中国人, 日本人, 地獄だった・・・, グッズが飛びように売れていた, ジャンプフェスタ, ジジイ, ファン, 転売, 大挙
 - 国内の関連ニュース:
-  - [中国企業家が習氏の退任求める実名書簡 SNS投稿、東京で執筆か - 朝日新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MY3dOMzdBM29OZ1B5U1huSEVYcURSeGtXTzRpSk9EOE1aTXRiTERsdlRjRVV2TkdfV3RrTHVLdVlFT1pLOC1lODFVd19WRnEzOFZmaFVSNzVKdUNYQVNqeHFuTVFaYjQ?oc=5) - 朝日新聞 (Sat, 28 Nov 2026) [score: 0.25]
-  - [あらかわ遊園クリスマスマーケット2026開催！ - 荒川区公式サイト](https://news.google.com/rss/articles/CBMicEFVX3lxTE1kdUo2aXZGaXQ1YnhjcDVHemsxQ1N3Ym9mT3hYbkRmTUxTemZ3RW41VUh0NTNtN3A0aFNaeFlSVXVTRWVzbEpMRi1UcThYdE9wRjZJdDFfYVFvMTd2OEtGU09ySzRseldNUEdyQktDMHk?oc=5) - 荒川区公式サイト (Fri, 27 Nov 2026) [score: 0.25]
-  - [「統一」は止められないと中国政府、台湾選挙の結果受け（ロイター） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1zZzVFTEN0S3M0OXNSN2t4d3piUXRHdUVYeWZUYUNwVjVpdlRIbHMzM1pGOGJCYmlNeHFJWXprejBNNjNDM1hQLUZfVlBTenRjQUxRYTNpckp6VTFKRnpWbkhOTEI5eVVlVlRveE1EbThKOXhHdTk4ZTIyTDEzQVE?oc=5) - Yahoo!ニュース (Sun, 29 Nov 2026) [score: 0.125]
-  - [中国宇宙ステーション（CSS）の加古川市上空通過予報（11月後半［11月20日～12月5日］） - 加古川市](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOWsyLWM1dWN1R0hWOEI0MmlBYlhhNmY3SEpPOWNueXotMTYwQkw1R3UzN21TMVRpNTdVbzl5YjJfMjExVU1EX2tyY09YRU1yZV94TlZIaGZYUUZXQ0xvM0dncjJWbU10SUR5bjYyNUt6WHB4bm9qekZvTWFFS256cVlJY3dpclpkRVkzSDJkSl91REIxSDlOSS1LZm5xZGhuUUNzMXRiZ2lFOXJEVWhQbGlhSWZFNXBWVm1pUjBPMkNrcFFNR1RIZEVZOUFobG5tRmI5a3hKbXZmSVRW?oc=5) - 加古川市 (Fri, 20 Nov 2026) [score: 0.125]
-  - [VIVANTの教訓、中国と対峙するための心得 日本の学びは十分か - 日本経済新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE50N3NCMHBfeEg4RTZUZWdSODBtVldEMFZxUnkzMUJBNHZ6SU1KbFBZMUlpWm1SdkNiQ1dLV2xGT0c1ck40TDZYZ2kwQmJMU01mZkZKTVdVcmp6MGVsZ2E5NXFDa042RktpMzlLVw?oc=5) - 日本経済新聞 (Fri, 27 Nov 2026) [score: 0.125]
-  - [東海道本線 藤枝駅1番線ホームでクリスマスマーケットを開催します！ - 藤枝市](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWkFGZkJVbWZhWkU2ZEF4Nm5BZVpiSjBBdkg1TklISVVaM01SMXg3am9vdm9NeE9GTWN4LTQ4Sk1USXdEZ1I2VkRWUUJTRW1TbXB5V2c2U3NfOUJTQ0VtRmZoUExkbFNHMjNkRlVqY3pkZDR1VnViQTFMSU5UVzNsUGc4LWJYY2xTeU81dlhiWFJ1MmJ4QTNv?oc=5) - 藤枝市 (Wed, 25 Nov 2026) [score: 0.125]
-  - [習近平が｢経済より権力｣を優先した皮肉な結果…中国最大のセール"独身の日"で若者が｢爆買い｣より選んだもの - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5EcDB2MXl2ZUVCYm1IRHB4a2xLVGxFaTdtOWNrMzNOXzRMSXB5bGZpYlYtQlY1R1JDbHhad2ZsLXliX1Y2WHlTZHhDRlRhcWtQbXQzWUdBcExrOWhDRnIzUjNfRGxoQXFYOUZBcnhBSzlfb3FtNmRBVEs5NjlzR1E?oc=5) - Yahoo!ニュース (Mon, 30 Nov 2026) [score: 0.125]
-  - [エヌビディア先端半導体、輸出禁止の中国のデータセンターに 米報道 - 朝日新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzZ0dHNk0xRjJGYWtsMDNCN0NPbjN2Q0dFNXNhZUtaT0txTkZTMFdDY1NIc2l1QnQ2QmRvd1FNRUZwempqcGQtc3RSWlBuRlpTT1dFdkw4TzBGVmtqTm00VjJGQ3hLaUU?oc=5) - 朝日新聞 (Sat, 28 Nov 2026) [score: 0.125]
+  - [《馬喰町駅突き落とし》中国籍の容疑者は「日本に来た途端に悪魔に…」中国SNSで“日本のせい”論も大半は「帰ってくるな」 - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5zNTJfcmZNMnVuM0ZiVjg3NnRpV3Q5NTJfaHZKOXM5cnpLZU05R3hrQ2JjcW9SVWlwZ1VKYTlMZk9wQXZsUG5LQjYyN0NDeTF6VTN3M2RVVVRRcl9PSlJOWnVOU2hOaUc3M08tOElfV2ZBQmxNbkxEWFo5eFI3Vm8?oc=5) - Yahoo!ニュース (Tue, 01 Dec 2026) [score: 0.25]
+  - [東海道本線 藤枝駅1番線ホームでクリスマスマーケットを開催します！ - 藤枝市ホームページ](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWkFGZkJVbWZhWkU2ZEF4Nm5BZVpiSjBBdkg1TklISVVaM01SMXg3am9vdm9NeE9GTWN4LTQ4Sk1USXdEZ1I2VkRWUUJTRW1TbXB5V2c2U3NfOUJTQ0VtRmZoUExkbFNHMjNkRlVqY3pkZDR1VnViQTFMSU5UVzNsUGc4LWJYY2xTeU81dlhiWFJ1MmJ4QTNv?oc=5) - 藤枝市ホームページ (Wed, 25 Nov 2026) [score: 0.125]
+  - [中国が日本人ビザ免除を2年延長 日中関係悪化で経済界が不安視の中 - 朝日新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zVml1SWdaMmtnVHVkeW5vX1l1SFdZT0NvOU5qRU1hcGc1czF2SEMxdU5wdHFRMkZ4VmhwZlNoeG9XbGtHdm5fTzFwcjdQVUZFTkdSRTRwRG9oeE52aFllVUlWSmVhSEU?oc=5) - 朝日新聞 (Tue, 01 Dec 2026) [score: 0.125]
+  - [【速報】中国 日本人の「ビザ免除措置」2年間延長を発表（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5Ld19JMVNNVVJscGVZMHBuczlMYThZQXdOajhVdjk3YTMtNm9sLVdJVEtrMlM4SXNDbGFTajlxQ0pkY2g2R2lidDBZNDlEeGtqQXBoTzNtMFM3QjY2dll5cGxTWUVONHFNNG02OGJTWDRzSkc0UDBHUGVWblA5YUU?oc=5) - Yahoo!ニュース (Tue, 01 Dec 2026) [score: 0.125]
+  - [中国人男性が日本人女性を線路に突き落とした疑い、殺人容疑で捜査 - BBC](https://news.google.com/rss/articles/CBMiYEFVX3lxTE53Rk0ycU01OWhFOTJBdU8wb1dWMElHeFNZSmtmN0V4aHRaNXNvV1M0SDBtQTFMcXlicW5HdGw2c1AwRnFSZFFNNkYtdmV4YzRfYVRhdGZFZ1dJeGFiMXdlQ9IBZkFVX3lxTE9HZVl4OURkanlzVmhKWmlPeFhpNzFVQzZWdWZvQ1pHb0dGMmFfbHREODFMbW5pWGozTTdldFpEMi02cUpTa2o0VmFiUk04STdNYzVGNGZvQ0RkUElFeW5HejdvcE1Fdw?oc=5) - BBC (Wed, 02 Dec 2026) [score: 0.125]
+  - [「統一」は止められないと中国政府、台湾選挙の結果受け | ロイター - Reuters](https://news.google.com/rss/articles/CBMihAFBVV95cUxQMnFaYUgteFRBMTZuUDMyUDdpYmZPcWRsV0ltUDE3WnNmR1A5aW04dkswLVRsOGxlQ2VHRUlCNW1DOWZuUWpmcmtwa2YyaG4tcUtFQjVGcDBxT1lacmJGYTNEenpycS04Y1FIQzJPUFVqVEs0QWl4MVZNZC1lTlNBWjhuT3k?oc=5) - Reuters (Sun, 29 Nov 2026) [score: 0.125]
   - [人気中国人YouTuber「在日中国人全体への印象が…」馬喰町突き落とし事件で苦悩（日刊スポーツ） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5BZU03TEdSWmZsWFd4NlNGVlBhSDBteFdvU2NNT2swUkdCV19icmdPbFB6dnYwajJGaDJyWG9iMW9vMWg5THRwdW5yeUhPZW9CVVRGX1N1c3FOQjQtNzY3Y2lUUTl3LU5Rb0xWR3JlYkJMYWpjU0FKVW5tLUhnY1k?oc=5) - Yahoo!ニュース (Tue, 01 Dec 2026) [score: 0.125]
-  - [中国で人気のぽっちゃりヒョウ、高齢で減量中止 健康優先 - Yahoo!ニュース](https://news.google.com/rss/articles/CBMiUEFVX3lxTE10b0lQcjR1Q2pyV3o3ZXpVOFdud2pLWVRCRzBUQ01RaHlNTXJnamJOTnpsaUh3VjU2OU8xcDZuWnZNbHdZbG5IZE1CQnNRanRC?oc=5) - Yahoo!ニュース (Sun, 29 Nov 2026) [score: 0.125]
+  - [中国が狙うのは「高市政権の孤立」 識者が見る「握手と冷遇」の意味 - 朝日新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qTGJSOEdJX2FaNzN3NG9ueGwyLWg0MVlSZWxRRTdndHAza0FBVHhja1dyaWhHVnp5WEdwYW5iTHhfbXRKdGtwbUE1TFFTejRkV1ladF90Vk9sQ1dwZHZoWE5xdTk0QTA?oc=5) - 朝日新聞 (Mon, 23 Nov 2026) [score: 0.125]
+  - [エヌビディアのフアンCEOが米議会で証言、中国のスパイとされる人物に機密情報を提供したとは思っていないと - BBC](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NQVNOT0pybjN4UEsxZi04bjVfMFd6UGcyTUJkSHQ4azlNUWRvdGs0S21QU2tGUG16Rjd6NjZWNjI0bEo0OXdUODNiOWFaSVh0d2lRaFdqV2dGQnFiWWNMNdIBZkFVX3lxTE43R2M3b2syc1ZXSURoOFNUWEc1dnN6OFdDYXFoVnJqRkw1d242VnhHZUZRZDk5SDkzZzczR01HdlRJUlhBWlNLbVVwZzdxLUFiTVBaejd5MzlUWlJ0Uk1PZEl2TlB4UQ?oc=5) - BBC (Wed, 02 Dec 2026) [score: 0.125]
+  - [中国「態度だけでなく、行動を」 台湾めぐる高市首相の立場表明に - 朝日新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kWDlZSXV5MUZxZnZPeFN4R0V1NkU5Y2x6M1JmSU1iRDNSVGtSLTVjcks1MFNOTGVtaU5jQWNNSFhndTJienpPN0piTzBZem8zVmZJeDVMTlNyRTZBM19BcFlVRXIyRG8?oc=5) - 朝日新聞 (Fri, 20 Nov 2026) [score: 0.125]
 - 海外の関連ニュース:
-  - **[金正恩氏、国賓訪問で中国へ](https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss)** - BBC News (2026-12-01T01:11) [score: 0.167]
-    - 原題: North Korea's Kim Jong Un heads to China for state visit
-    - 要約: BBCによると、金正恩氏の中国訪問は今年2度目となる習近平氏との会談で、6月の習氏の平壌訪問に続くものだとしている。
-  - **[金正恩氏の訪中、トランプ氏との会談につながるか](https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss)** - BBC News (2026-11-30T09:12) [score: 0.167]
-    - 原題: Will Kim Jong Un's visit to China set up Trump meeting?
-    - 要約: BBCの中国特派員ローラ・ビッカー氏が、北朝鮮の金正恩朝鮮労働党総書記の訪中を分析。米朝関係にどのような意味を持ちうるかを解説している。
-  - **[米政権、中国事業のリスクを自国企業に警告　エヌビディア問題受け](https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks)** - The Guardian (2026-11-30T21:23) [score: 0.167]
-    - 原題: Trump officials warn US companies of China risks amid Nvidia scandal
-    - 要約: 米政府は中国で事業を行う米企業に対し「リスクが高まっている」と警告したと報じられている。北京の最近の措置でビジネス環境が悪化し、米法令の順守が困難になりつつあるとしている。
-  - **[習近平氏、金正恩氏を国賓として招請](https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping)** - The Guardian (2026-11-30T15:10) [score: 0.167]
-    - 原題: Xi Jinping invites Kim Jong-un to China for state visit
-    - 要約: ガーディアンは、金正恩氏が習近平氏の招きで訪中すると両国の国営メディアが伝えたと報道。月曜にも列車で出発する可能性があり、トランプ氏との会談観測も再燃しているとしている。
-  - **[米、「中国の投資環境は著しく悪化」と警告](https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss)** - Al Jazeera (2026-11-30T22:10) [score: 0.167]
-    - 原題: US warns of ‘significant deterioration in China’s investment climate’
-    - 要約: 米政府は勧告を出し、中国で事業を行う企業のリスクが高まっていると警告したと報じられている。中国政府が最近出した命令を理由に挙げているという。
-  - **[金正恩氏、初の国賓として訪中](https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit)** - NPR (2026-11-30T20:47) [score: 0.167]
-    - 原題: North Korea's Kim Jong Un heads to China for first state visit
-    - 要約: NPRによると、金正恩氏の訪中は1カ月で2度目。専門家は、金氏の列車が火曜に北京に到着する見通しだとしている。
-  - **[習近平氏、金正恩氏を国賓として迎えへ](https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit)** - NPR (2026-11-30T03:40) [score: 0.167]
-    - 原題: China's Xi Jinping to host North Korea's Kim Jong Un in state visit
-    - 要約: 北朝鮮の金正恩氏が習近平国家主席の招請で中国を訪問すると、両国が月曜に発表したとNPRが報じた。協力関係のさらなる拡大が議題になるとみられる。
-  - **[金正恩氏、関係強化へ初の国賓訪中](https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-world-4025-rdf)** - DW (2026-11-30T09:54) [score: 0.167]
-    - 原題: Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties
-    - 要約: DWによると、金正恩氏の訪中はここ数カ月で2度目だが、国賓としての訪問は初めてとなる。中朝関係の強化が狙いとされる。
-  - **[EU、対中半導体販売規制の米法案に反発](https://www.france24.com/en/technology/20261201-eu-us-curbs-chip-sales-china)** - © Peter Dejong, AP (2026-12-01T00:18) [score: 0.167]
-    - 原題: EU pushes back on proposed US curbs on chip sales to China
-    - 要約: EUは、蘭ASMLに対中販売制限を課す米国の法案の再考をワシントンに求めたと報じられている。EU貿易相らはグリア米通商代表と協議し、シェフチョビッチ通商担当委員は先端技術の悪用への懸念は共有するとした。
-  - **[金正恩氏、初の国賓訪問で中国へ出発](https://abcnews.com/International/wireStory/north-koreas-kim-heads-china-state-visit-138547654)** - ABC News (US) (2026-11-30T21:21) [score: 0.167]
-    - 原題: North Korea's Kim heads to China for first state visit
-    - 要約: 北朝鮮は、金正恩氏が専用列車で中国に向けて出発したと発表したとABCニュースが報じている。
+  - **[中国が宇宙配備型の新兵器を実験　米国防総省が発表](https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss)** - BBC News (2026-12-02T11:10) [score: 0.167]
+    - 原題: China tested a new space-based weapon, Pentagon says
+    - 要約: BBCは、米国防総省が中国による宇宙配備型の新兵器の実験を指摘したと報じている。米側は中国が国家安全保障上の利益を脅かす兵器を開発しているとし、米国自身も宇宙で兵器実験を行ってきたという。
+  - **[北朝鮮と中国、金正恩氏の初の国賓訪問で関係強化を確認](https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss)** - BBC News (2026-12-02T05:04) [score: 0.167]
+    - 原題: North Korea and China pledged closer ties in Kim's first state visit
+    - 要約: 金正恩朝鮮労働党総書記の初の国賓訪中で、中朝両国が関係強化を約束したと報じられた。トランプ米大統領は金氏との会談を望んでいるとされるが、金氏はこれまで働きかけに応じていない。
+  - **[共和党、NVIDIAフアンCEOの証言は回避的「意図的な無関心」と批判](https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss)** - BBC News (2026-12-02T10:51) [score: 0.167]
+    - 原題: Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal
+    - 要約: BBCによると、NVIDIAのジェンスン・フアンCEOが議員らから約12時間にわたり質問を受けた。一時的な会社離脱につながった対中スパイ疑惑をめぐり、共和党側は証言が回避的で「意図的な無関心」があったと批判しているという。
+  - **[金正恩を厚遇する中国、「世界の仲介者」の立場狙う](https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin)** - The Guardian (2026-12-02T06:28) [score: 0.167]
+    - 原題: By rolling out red carpet for Kim, China is positioning itself as world’s mediator
+    - 要約: ガーディアンは、北京の人民大会堂で金正恩氏が習近平氏に赤いじゅうたんで迎えられたと報じた。習氏にとってトランプ氏と金氏の会談を実現できれば大きな外交的成果になるとし、中国が仲介役の地位を狙っていると分析している。
+  - **[金正恩氏、初の国賓訪中で習近平氏と会談](https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china)** - The Guardian (2026-12-01T14:50) [score: 0.167]
+    - 原題: Kim Jong-un holds talks with Xi Jinping during first state visit to China
+    - 要約: 金正恩氏が専用の防弾列車で現地時間午後2時ごろ北京に到着し、同日中に習近平氏と会談したと報じられた。突然の国賓訪問で、両首脳は「共通の関心事」を協議したとされ、中朝関係の重要性が浮き彫りになったという。
+  - **[議員「フアン氏がNVIDIA製チップの中国流出を認めた」](https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates)** - The Guardian (2026-12-02T11:15) [score: 0.167]
+    - 原題: Lawmaker says Jensen Huang admitted Nvidia chips were diverted to China – US politics live
+    - 要約: ガーディアンのライブ記事によると、議員らはNVIDIAのフアンCEOが重要な質問に答えず「意図的な無関心」だったと批判。あるの議員は同氏がチップの一部が中国に流出したと認めたと述べた。
+  - **[金正恩氏、習近平氏との会談で「最も特別な」中朝関係を約束](https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi?traffic_source=rss)** - Al Jazeera (2026-12-02T06:22) [score: 0.167]
+    - 原題: N Korea’s Kim pledges ‘most special’ ties with China in talks with Xi
+    - 要約: アルジャジーラによると、初の訪中・国賓訪問で北京入りした北朝鮮の金正恩氏が、中国との関係発展が最重要の戦略的課題だと述べ、「最も特別な」関係を築くと表明したとしている。
+  - **[中朝が接近、習近平氏と金正恩氏が協力深化で一致](https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea)** - NPR (2026-12-02T05:22) [score: 0.167]
+    - 原題: China and North Korea draw closer as Xi and Kim agree to deepen cooperation
+    - 要約: NPRによると、金正恩氏の初の国賓訪中2日目となる水曜、中国と北朝鮮は協力の深化を称賛した。北京と平壌の距離が一段と縮まっていると伝えている。
+  - **[米国防総省、中国が宇宙配備型兵器を実験と非難](https://www.france24.com/en/americas/20261202-pentagon-accuses-china-of-testing-a-space-based-weapon)** - © Julia Demaree Nikhinson, AP (2026-12-02T10:48) [score: 0.167]
+    - 原題: Pentagon accuses China of testing a space-based weapon
+    - 要約: 米国防総省は火曜、中国が宇宙空間に配備する兵器システムを実験したと発表し、宇宙が「戦闘領域」と広く認識されていると主張したと報じられた。米軍自身も9月に地球周回軌道への兵器配備を認めている。
+  - **[米議員「NVIDIA CEOがチップの一部中国流出を認めた」](https://www.france24.com/en/video/20261202-us-lawmaker-says-nvidia-chief-acknowledged-some-chips-diverted-to-china)** - France 24 (2026-12-02T09:48) [score: 0.167]
+    - 原題: US lawmaker says Nvidia chief acknowledged some chips 'diverted' to China
+    - 要約: フランス24によると、民主党の有力議員がNVIDIAのジェンスン・フアンCEOが同社製チップの一部が中国に流出したと認めたと述べた。フアン氏は火曜、議会で非公開の長時間聴取に応じたという。
 
 #### 動画: [アスモンゴールドが｢007 First Light｣のノミネートをめぐり､ジェフ･キーリーに反論!【すみあお時事】](https://www.youtube.com/watch?v=tgX5Lo6_6Xk)
-- 公開日: 2026-11-29 / 再生数: 1,124 / 高評価: 6 / 視聴者関心度: x1.04
+- 公開日: 2026-11-29 / 再生数: 1,132 / 高評価: 6 / 視聴者関心度: x1.09
 - キーワード: 時事, アスモンゴールド, ノミネート, ジェフ, キーリー, 反論, First, Light
 - 英訳キーワード: Nomination, Jeff, Rebuttal, First, Light
 - 視聴者コメントの頻出語: プラグマタ, ポジティブ, ノミネート, 場外, 意味, 話題作, 仕組, 異議
 - 国内の関連ニュース:
   - [「ワールドラグビーアワード2026」男子ノミネート発表。明大SO伊藤龍之介が最優秀新人賞の候補入り！ - ラグビーリパブリック](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NQ0xkbVpvc1Fsa0lRYVFMRE50X3g1VDhPeDUxTTFjMXA3VnhKMWRsUlhrWmtiSDE4LXpWalM4ZXh5Zm9ZMGFTVnoyMkRTd2hRc3VDbmJNVdIBXEFVX3lxTE40dlZlZmh2bEFhSkI0NXV6VVhnbXVtNnBTTWd1WFVmZzdyVW40bUZVblRsbUNTM1AwR0ZYZnNEYUVVUHgwbGpNV3E0c1g0OVVMU1YxcmJnWlhxb0xF?oc=5) - ラグビーリパブリック (Mon, 23 Nov 2026) [score: 0.125]
   - [練習球売却、社員を懲戒解雇 時事通信：時事ドットコム - 時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUbWdfZ0xTcmtDdEpuSWtIZTJub2FqcF9aS1pDc2NtNXdLLWY4Qm56a29SdldPaTV1SXp6RGVJM3BwaDY3UWctQXhBNGgwZ2lqVXE2cHZGOFIyWWVqaTNqNzBRRQ?oc=5) - 時事ドットコム (Tue, 24 Nov 2026) [score: 0.125]
-  - [鈴木誠也がパドレスと合意 5年175億円―米大リーグ（時事通信） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE10bWV1eXlfaU4xOXI5Y3VhQ0lFWEdHOENsVGJETFRiaTFZcUJkUUhCNTM5LUdlZHh0RUI3Yzk3RjgzRlphcG9RZXBRZUYwMHcyYlFJVkI3Q19MRTRYY3pmY3hMNFFaNXZ0YmJSRng4bnRBdUlzRHNWdVJRRmlQcUE?oc=5) - Yahoo!ニュース (Mon, 30 Nov 2026) [score: 0.125]
-  - [防衛費、大幅増の要求続出 自民「国守れるか」：時事ドットコム - 時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tdzI5Qm13U1Y3YWhHdTlmNHNQVU4wZVBCNXZfTGhTV3EzSUdMdDA1ekNXcmhDRlMwTTFncWQ1dHp5UHJQNVE2UG5waEktVHFVdm5wX1VHWFo0QlFtMDF6a3VSYw?oc=5) - 時事ドットコム (Wed, 25 Nov 2026) [score: 0.125]
-  - [日本生命、データHR買収へ（時事通信） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1TcGoxR2c0dlA3bDdTem1Hd3pDaE1zZ2FLdnZuaFVrZXdmaFFVQk40cGVaRXpNTDh1cnI5Nzd0ODItejVxRTNnbmswODdiYzk1RV9rb3dtajV2SEI5T3BVOEhNdXVoelNIWnNnOElKNFRHUkNOaS1EVVB2MWJBN3c?oc=5) - Yahoo!ニュース (Mon, 30 Nov 2026) [score: 0.125]
-  - [萩生田氏、第３子１０００万円に慎重：時事ドットコム - 時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhRFJGNmNOemJmbG1yV05DYjRyZFpRTWN1aHdvV1o3MWd6OVN3ZFMwOEVobDNWTFF6M2h1akhsRWFsTkowV0o1VldLejVPb0d3bVJxcUxjMFhaUUdoTzhDMi1OZw?oc=5) - 時事ドットコム (Mon, 30 Nov 2026) [score: 0.125]
-  - [定数削減、１日衆院通過（時事通信） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GTWU0eXIyR09ycjYyZExkZUlFdmpuckRVdlZfZTBFWWxWVG5QX3VsVnU5RVpBMko1bURLRzIxZzlGTUN3T1JKR1RMQ3Zab3NTYkZrUTJVZ3c4REpFSW5xNnJ4YzR0WGNsTEdOcUtwMkhTTmJWS09fOFQ3RFpNbUU?oc=5) - Yahoo!ニュース (Mon, 30 Nov 2026) [score: 0.125]
-  - [高橋洋子さん死去（時事通信） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5mNlQtZkE5bjRnVnhleWZsSHBQZVJiVm80OFdzYS1uNzhfWTl2aXdqUWQ2Uk51Smg5VlNQTV9wbERPRlFtamIzbDNybmxyaGJSNnlQX2dES0ViS3pwM1UwdUF6bkJrME1Wd1NJS1dhaUlxZWtwNVM5aFd6akMwTTA?oc=5) - Yahoo!ニュース (Mon, 30 Nov 2026) [score: 0.125]
-  - [全面営業再開へ道険しく 顧客離れ、業績圧迫―プルデンシャル生命 - 時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yOEY3bTU3OUZINGJFNTREWGJVZjBMTE55ZGZENVk1V2t4MnZoclphMl9ZZHZ3aWFlcXZIMmdVQU9NaXd2VkE5N3VrZnZHRXQ1aElOVXgwNWVveVBvQmdWQmsxSQ?oc=5) - 時事ドットコム (Mon, 30 Nov 2026) [score: 0.125]
-  - [中国大阪総領事が帰国（時事通信） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFB3dlJnVDZUdXFCSTBiVlZEaDRRcmFicEVGTE51N2taN19XRWg4VFBoVVNaWDhRQm1ST1NQVDZPZDdWQS1WdVgxME1SWVhGMS1QWTRVWU1YaVcyaTFlUTFHRUpBVmFfLXF2TFRySVFpMzRoTFpQUnBJRXkyYXZ0dGc?oc=5) - Yahoo!ニュース (Mon, 30 Nov 2026) [score: 0.125]
+  - [The Game Awards 2026《BEST RPG部門》「空の軌跡 the 2nd」がノミネート！ - Falcom](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UbDFERUNodjF2RGVxTTFIRVFZUnhYb2ZabDUzT0V5dFBnZnk1bnRXOFZEcUdxT1dBOEszNHVIdG4zUlJnanM4N2FvenRid2FYQkE?oc=5) - Falcom (Thu, 19 Nov 2026) [score: 0.125]
+  - [タラップ故障の可能性大 高市首相出迎え時 中国（時事通信） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9qT2RvRmtMLTJnRGluSERYb3F2SWsyNlpzVXVERUdXUlVXaWdKeEtLLWhiWlp5RnZqNDZwMVJpMmIzdnFyMUYxNkpINHRkc29WdlBnTGNWRi1lV3BQOVluM210ZFJZd2lHQVJaRGpUOUlGR0RoTUEzLXVoNWxvV2s?oc=5) - Yahoo!ニュース (Tue, 24 Nov 2026) [score: 0.125]
+  - [伊藤龍之介選手が「ワールドラグビーアワード2026」新人賞にノミネート――日本人初の快挙｜体育会ラグビー部 ｜明治大学 - Meiji NOW](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YUmpfWHpOLVl6Q2RsdGNfbl96V2xHZEphZXlZTjM0UjVvTkpZTnRGbl8tRDJnb1BqdEVCN0tYUWM1NGxzaWZQRUYzQ2Y3d3ZtektsTzFieHhJekU?oc=5) - Meiji NOW (Wed, 25 Nov 2026) [score: 0.125]
+  - [【26年合格】公務員試験の時事対策おすすめ参考書・問題集4選！ - アガルートアカデミー](https://news.google.com/rss/articles/CBMidkFVX3lxTE9HVW85bDVONk5pOUNuSjdndHd4dGxJczlqM0N2WERvNS1LeUdLUTFfWXNfM25CZzlxdnI2ekJNTHFJOV9MaHZ0MVRPTXlpd2JMRlhHZ1BNUXZsVG1IaXBVdDBUd29ralNrSXNVdU9LckdGR2Jqa3c?oc=5) - アガルートアカデミー (Wed, 25 Nov 2026) [score: 0.125]
+  - [SSFF & ASIA 2027ショートリスト（ノミネート候補）第2弾を発表！！ - ショートショート フィルム](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSX0NXQUVMYVJpX013d2NETlRzakZPRTg1YWdIRVk3NzdwZk51U1l1X0tzU2VCTnVYUDkyZzR3c0pyc2FzYW9CNTY3a1JROUtxeTZRbi1n?oc=5) - ショートショート フィルム (Mon, 30 Nov 2026) [score: 0.125]
+  - [2026年エミー賞®の受賞作・ノミネート作を紹介。ディズニープラスで配信中の全9作品の受賞部門をチェック - Disney Plus](https://news.google.com/rss/articles/CBMifEFVX3lxTE45MDJ6SGtxbU5IT1hpUVZKdlA4SlBhVDZscW4xTXdJVWpTaVNKTDJVMzB1b2RyTWlJQ2hRMVRmTUkxX1Yxc0E0c1VLSmRmdUozSWNLUzNqRTktekk1S3Y0dkJGZXd2UVdHR01vZDFKN285RXFCQWlzMlRqN0w?oc=5) - Disney Plus (Thu, 19 Nov 2026) [score: 0.125]
+  - [時事通信が社員を懲戒解雇 プロ野球キャンプで拾った練習球を売却 - 朝日新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaZkplNG5valNNMXhYMVNZWUItU2F4b19QV05UMzlueFZsOU9Ca19NWlhmME1CSmt0Y3B3UVpmRXlXVG52V2NTSTF1b3VreVNGTGpZWGgtQ2NNS1NMWV9RM2tVRkdkTlk?oc=5) - 朝日新聞 (Tue, 24 Nov 2026) [score: 0.125]
+  - [銀行預金、「１億円以上」３．６倍 富裕層に資産集まる構図に―日銀統計：時事ドットコム - 時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9VNFBjVzR5dm5vWXNRMm5Gb0hqMXdKUV9UamVVdHBLMWVkWFVEMzlsTGRBSmxGaTdEckg4ekgzVmREd2NZVFhZX3NtU3o1bHh2NDZyR2JibEVMV1Y4WncwV19sQQ?oc=5) - 時事ドットコム (Sat, 21 Nov 2026) [score: 0.125]
 - 海外の関連ニュース:
-  - **[ドミニカ労働党、指名日に候補差し替えで初議席確保か](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQnd4UFFiOEJQQi1Sb2tkUm5rLWc5WWhTZ21iMWlrSU9qdDFJRGtha0d4Si1BZmFtTTdaWFhCV29iek1qeVo4Rk5QNE1MRkJweHQ5QXJVSXk5aGhtMV9MR3VQVGpkZHU4ZnVua0NINVJOVmdtWVVSTzh4aXJtVGpFdDRaYlVpdnRHVllvNGNqbWpJNDhyeFU2cU1ZaEt4VmdneV9EOWFhSnhWS0ppSTNpMG9WSjNhSEpRMUxtdXNEOWc0Zi00WUliVUxvYkVuUUh0cE5j?oc=5)** - Caribbean National Weekly (2026-12-01T00:05) [score: 0.4]
-    - 原題: Dominica Labour Party reportedly secures first seat as candidate replaced on nomination day
-    - 要約: カリビアン・ナショナル・ウィークリーは、ドミニカ労働党が候補者指名日の差し替えを経て最初の議席を確保したと報じている。
-  - **[アーロン・ロジャーズに関心示す球団なし、スティーラーズとの決別で新情報](https://www.breitbart.com/sports/2026/11/29/report-no-teams-interested-aaron-rodgers-disturbing-details-steelers-divorce-come-light/)** - Breitbart (2026-11-30T03:36) [score: 0.3]
-    - 原題: REPORT: No Teams Interested in Aaron Rodgers as Disturbing Details from Steelers Divorce Come to Light
-    - 要約: 米報道によると、NFLのQBアーロン・ロジャーズに契約を求める球団がなく、リーグから退く可能性があるとされる。スティーラーズとの決別をめぐる詳細も明らかになったと伝えている。
-  - **[リアーナ、自宅への銃撃事件を初めて語る](https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss)** - BBC News (2026-11-30T20:25) [score: 0.2]
-    - 原題: Rihanna speaks about 'terrifying' drive-by shooting at her home for first time
-    - 要約: 歌手リアーナが、自宅前で起きた「恐ろしい」車上からの銃撃事件について初めて語った。3月の事件で36歳の女が殺人未遂罪で訴追されているという。
-  - **[スペイン極右、51年ぶりの政権入りをうかがう](https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss)** - BBC News (2026-11-30T06:03) [score: 0.2]
-    - 原題: Spain's far right eyeing role in power for first time in 51 years
-    - 要約: スペインの国民党と極右政党ボックスが連立で合意すれば議席の過半数を握る見通しだとBBCが報じている。実現すれば極右の政権関与は51年ぶりとなる。
-  - **[豪ビクトリア州、先住民条約撤廃でも経費削減にならずと前委員](https://www.theguardian.com/australia-news/2026/dec/01/victoria-election-jess-wilson-pledge-to-scrap-first-nations-treaty-ntwnfb)** - The Guardian (2026-11-30T23:00) [score: 0.2]
-    - 原題: Jess Wilson’s pledge to scrap First Nations treaty will not save costs, former commissioner says
-    - 要約: ビクトリア州の初代条約委員は、ジェス・ウィルソン新州首相が掲げる先住民との条約廃止方針はコスト削減にならないと指摘したと報じられている。新首相は就任100日以内の撤廃を表明している。
-  - **[新法下で初、パレスチナ人に死刑求刑へ](https://www.aljazeera.com/video/newsfeed/2026/12/1/first-palestinian-to-face-death-penalty-under-new-law?traffic_source=rss)** - Al Jazeera (2026-12-01T02:09) [score: 0.2]
-    - 原題: First Palestinian to face death penalty under new law
-    - 要約: イスラエル当局が、入植者殺害の罪に問われたパレスチナ人カドリ・サマラ被告に死刑を求める方針だと報じられている。新法の下で初の適用となる。
-  - **[9カ国が署名、世界初の「国際防衛銀行」設立へ](https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss)** - Al Jazeera (2026-11-30T21:07) [score: 0.2]
-    - 原題: Nine nations sign charter for world’s first global defence bank
-    - 要約: 9カ国が世界初の国際的な防衛銀行DSRBの設立憲章に署名したと報じられている。カナダが創設を主導し、加盟国の防衛事業向けに約40億ドルを確保したという。
-  - **[金正恩氏、初の国賓として訪中](https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit)** - NPR (2026-11-30T20:47) [score: 0.2]
-    - 原題: North Korea's Kim Jong Un heads to China for first state visit
-    - 要約: NPRによると、金正恩氏の訪中は1カ月で2度目。専門家は、金氏の列車が火曜に北京に到着する見通しだとしている。
-  - **[金正恩氏、関係強化へ初の国賓訪中](https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-world-4025-rdf)** - DW (2026-11-30T09:54) [score: 0.2]
-    - 原題: Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties
-    - 要約: DWによると、金正恩氏の訪中はここ数カ月で2度目だが、国賓としての訪問は初めてとなる。中朝関係の強化が狙いとされる。
-  - **[金正恩氏、初の国賓訪問で中国へ出発](https://abcnews.com/International/wireStory/north-koreas-kim-heads-china-state-visit-138547654)** - ABC News (US) (2026-11-30T21:21) [score: 0.2]
-    - 原題: North Korea's Kim heads to China for first state visit
-    - 要約: 北朝鮮は、金正恩氏が専用列車で中国に向けて出発したと発表したとABCニュースが報じている。
+  - **[「魂を癒やす」 ジェフ・フッド神父、初ミサで司祭叙階に感謝](https://news.google.com/rss/articles/CBMitAFBVV95cUxNNVJTUWQzY1BaWUpMWWhoOVRFYTNzdmRQYmVoUDhvMWFLa0xiaERNS1JVdlJLUWVkb1EwNWxKV1JGMWRpRnlMNXdWaXoxUUFJNGVKOU1ORHQydXNVUm9uU1FOSDNpbjhyYWZTVW9NY3lKQ2hjUDF5NkNFQlRtMWhETXdCZlVrVHR5SlhBa1BiQmhuQlBNMXdPcjhZWUpDSnI0Z1BfclBkV3AxX3I2a1NqcGRMdUM?oc=5)** - Catholic Outlook (2026-12-01T21:17) [score: 0.4]
+    - 原題: ‘A soul soother’: in his first Mass, Fr Jeff Hood gives thanks for the gift of priesthood
+    - 要約: カトリック・アウトルックは、ジェフ・フッド神父が初めてのミサで司祭職という賜物に感謝を捧げたと伝えている。
+  - **[Y-3とジェフ・ハミルトン、アントネッリのF1初王座を特注ジャケットで祝福](https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlA5ZW52NXNKNVVBZ0pkdFBLa1A2bjNRa0VlOEZtb1FnX1BKNjdqRDRFclNNUm1tVXBNbE1WUDZ1Z3pIUW1pMElRLXpxUUhHZEcwMDRnZmNkUE9YZG1BWm5sX3hrSncwNW5jLUw1VV82RVg0R3Q3aHBBXzYxS2RkZFc0dTNVckZXMjRJNUVzTDBicGc?oc=5)** - Hypebeast (2026-11-26T07:32) [score: 0.262]
+    - 原題: Y-3 and Jeff Hamilton Celebrate Kimi Antonelli’s First F1 Title With a Bespoke Jacket
+    - 要約: Hypebeastによると、Y-3とジェフ・ハミルトンが、キミ・アントネッリ選手のF1初タイトル獲得を記念した特注ジャケットを発表したという。
+  - **[レゴ「マーベル・ライバルズ」第1弾発表、ジェフが1月発売](https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ1o0Y05XY0VOb0RaRnAxMVhTX29VRmQzTGpUcEdVZmUtS3VsaHFIOGNQZjhDNnkyMERacEVFTzZOQWhFTzFXNi1hdVRvZVRhZkdqbTFzbUFQTjFQWjBUY1lKRFNOSWVXQUZRN21mXy1hOW1UWFdfRGt4Mm1GdTdiSFFCZw?oc=5)** - Brick Fanatics (2026-11-24T14:16) [score: 0.216]
+    - 原題: First LEGO Marvel Rivals set revealed as Jeff the Land Shark swims to January launch
+    - 要約: Brick Fanaticsによると、レゴの「マーベル・ライバルズ」シリーズ初のセットが公開され、キャラクターの「ランドシャークのジェフ」が1月に発売されると伝えている。
+  - **[北朝鮮と中国、金正恩氏の初の国賓訪問で関係強化を確認](https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss)** - BBC News (2026-12-02T05:04) [score: 0.2]
+    - 原題: North Korea and China pledged closer ties in Kim's first state visit
+    - 要約: 金正恩朝鮮労働党総書記の初の国賓訪中で、中朝両国が関係強化を約束したと報じられた。トランプ米大統領は金氏との会談を望んでいるとされるが、金氏はこれまで働きかけに応じていない。
+  - **[ミラノ・スカラ座、「オテロ」で史上初めて黒塗りをやめる](https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera)** - The Guardian (2026-12-02T07:00) [score: 0.2]
+    - 原題: Milan’s La Scala to drop blackface from Otello for first time in its history
+    - 要約: ガーディアンによると、ミラノのスカラ座が来週の開幕演目であるヴェルディの歌劇「オテロ」で、1887年の同劇場初演以来初めて主役の黒塗り(ブラックフェイス)をやめる。イタリア国内で議論が再燃しているという。
+  - **[金正恩氏、初の国賓訪中で習近平氏と会談](https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china)** - The Guardian (2026-12-01T14:50) [score: 0.2]
+    - 原題: Kim Jong-un holds talks with Xi Jinping during first state visit to China
+    - 要約: 金正恩氏が専用の防弾列車で現地時間午後2時ごろ北京に到着し、同日中に習近平氏と会談したと報じられた。突然の国賓訪問で、両首脳は「共通の関心事」を協議したとされ、中朝関係の重要性が浮き彫りになったという。
+  - **[EUでEVが通年でガソリン車の販売を初めて上回る](https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time)** - The Guardian (2026-12-02T07:00) [score: 0.2]
+    - 原題: EVs outsell petrol cars in EU over a full year for the first time
+    - 要約: ガーディアンによると、EUで電気自動車が通年ベースで初めてガソリン車の販売を上回った。2026年10月までの1年間でバッテリーEVの新車登録シェアは23%に達し、49カ国で過去最高のシェアになったとしている。
+  - **[フランス、新車の約2台に1台が電気自動車に](https://www.france24.com/en/tv-shows/business/20261201-nearly-one-in-two-new-cars-sold-in-france-is-electric)** - France 24 (2026-12-01T21:50) [score: 0.2]
+    - 原題: Nearly one in two new cars sold in France is electric
+    - 要約: フランス24によると、11月のフランスの新車販売でEVが47%を占め、プラグインハイブリッドと合わせると内燃機関車を上回った。仏メーカーは中国勢との競争圧力にさらされ、テスラも復調しているという。
+  - **[パラグアイ、銀行破綻捜査で元大統領夫人を逮捕](https://abcnews.com/International/wireStory/paraguay-bank-collapse-probe-widens-arrest-lady-leticia-138576333)** - ABC News (US) (2026-12-01T14:39) [score: 0.2]
+    - 原題: Paraguay arrests former first lady in probe of bank collapse that toppled her husband
+    - 要約: ABCニュースによると、パラグアイ警察が元大統領夫人レティシア・オカンポス氏を逮捕した。夫の失脚につながった大手銀行の破綻をめぐる捜査が拡大しているとされる。
+  - **[Okta株8%下落、第3四半期は増益も見通しが低調](https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html)** - CNBC (2026-12-01T21:33) [score: 0.2]
+    - 原題: Okta sinks 8% as Q3 earnings beat but guidance comes in light
+    - 要約: CNBCによると、Oktaの第3四半期決算は市場予想を上回ったものの、見通しが弱く株価が8%下落した。AIエージェントの安全確保需要を背景に、同社やサイバーセキュリティ株は今年急伸していた。
 
 #### 動画: [ワーナー･ブラザーズ(WB)が｢マルフォイド｣に著作権侵害訴訟起こす! ファン活動への大弾圧!?【すみあお時事】](https://www.youtube.com/watch?v=Qr8Uug1wyX4)
-- 公開日: 2026-11-28 / 再生数: 482 / 高評価: 6 / 視聴者関心度: x0.5
+- 公開日: 2026-11-28 / 再生数: 487 / 高評価: 6 / 視聴者関心度: x0.5
 - キーワード: 時事, ワーナー, マルフォイド, ブラザーズ, ファン, 著作権侵害訴訟起, 活動, 大弾圧
 - 英訳キーワード: Warner, Fan
 - 視聴者コメントの頻出語: ファン, パンク, コミケ, 共存共栄, 出来, 方向, 盛況, 会場, 東京都, 前向
 - 国内の関連ニュース:
   - [練習球売却、社員を懲戒解雇 時事通信：時事ドットコム - 時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUbWdfZ0xTcmtDdEpuSWtIZTJub2FqcF9aS1pDc2NtNXdLLWY4Qm56a29SdldPaTV1SXp6RGVJM3BwaDY3UWctQXhBNGgwZ2lqVXE2cHZGOFIyWWVqaTNqNzBRRQ?oc=5) - 時事ドットコム (Tue, 24 Nov 2026) [score: 0.125]
-  - [鈴木誠也がパドレスと合意 5年175億円―米大リーグ（時事通信） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE10bWV1eXlfaU4xOXI5Y3VhQ0lFWEdHOENsVGJETFRiaTFZcUJkUUhCNTM5LUdlZHh0RUI3Yzk3RjgzRlphcG9RZXBRZUYwMHcyYlFJVkI3Q19MRTRYY3pmY3hMNFFaNXZ0YmJSRng4bnRBdUlzRHNWdVJRRmlQcUE?oc=5) - Yahoo!ニュース (Mon, 30 Nov 2026) [score: 0.125]
+  - [タラップ故障の可能性大 高市首相出迎え時 中国（時事通信） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9qT2RvRmtMLTJnRGluSERYb3F2SWsyNlpzVXVERUdXUlVXaWdKeEtLLWhiWlp5RnZqNDZwMVJpMmIzdnFyMUYxNkpINHRkc29WdlBnTGNWRi1lV3BQOVluM210ZFJZd2lHQVJaRGpUOUlGR0RoTUEzLXVoNWxvV2s?oc=5) - Yahoo!ニュース (Tue, 24 Nov 2026) [score: 0.125]
+  - [【26年合格】公務員試験の時事対策おすすめ参考書・問題集4選！ - アガルートアカデミー](https://news.google.com/rss/articles/CBMidkFVX3lxTE9HVW85bDVONk5pOUNuSjdndHd4dGxJczlqM0N2WERvNS1LeUdLUTFfWXNfM25CZzlxdnI2ekJNTHFJOV9MaHZ0MVRPTXlpd2JMRlhHZ1BNUXZsVG1IaXBVdDBUd29ralNrSXNVdU9LckdGR2Jqa3c?oc=5) - アガルートアカデミー (Wed, 25 Nov 2026) [score: 0.125]
+  - [時事通信が社員を懲戒解雇 プロ野球キャンプで拾った練習球を売却 - 朝日新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaZkplNG5valNNMXhYMVNZWUItU2F4b19QV05UMzlueFZsOU9Ca19NWlhmME1CSmt0Y3B3UVpmRXlXVG52V2NTSTF1b3VreVNGTGpZWGgtQ2NNS1NMWV9RM2tVRkdkTlk?oc=5) - 朝日新聞 (Tue, 24 Nov 2026) [score: 0.125]
+  - [ワーナーとパラマウント、映画部門の新しいトップが決定 : 映画ニュース - 映画.com](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1COTBxRUpmSW5ySFQ5ZENQZTBEbVVBZFkwMm1pOGJUc280cjBzbjQ3bndXbkJ3cm92Vk5ISFNPcHZhZ2hwN29kbF9R?oc=5) - 映画.com (Fri, 20 Nov 2026) [score: 0.125]
+  - [銀行預金、「１億円以上」３．６倍 富裕層に資産集まる構図に―日銀統計：時事ドットコム - 時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9VNFBjVzR5dm5vWXNRMm5Gb0hqMXdKUV9UamVVdHBLMWVkWFVEMzlsTGRBSmxGaTdEckg4ekgzVmREd2NZVFhZX3NtU3o1bHh2NDZyR2JibEVMV1Y4WncwV19sQQ?oc=5) - 時事ドットコム (Sat, 21 Nov 2026) [score: 0.125]
+  - [政権交代ある二大勢力制目指す（時事通信） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9SWFRveFlEd2hJNXQ5RVlHWjkta2JSOERST0xoT2RRZTVHdDdHTndRNkxQSzhvTGs3NGRHSGxFMWd2UGI0OFlvMHFlRXhWMnVPMndUeGJ0ay1DM0dUZTJVT3J5QTVqNW9rZjd3X1ZFOFlqSmdrQmJqVjdNZUswNTg?oc=5) - Yahoo!ニュース (Mon, 23 Nov 2026) [score: 0.125]
   - [防衛費、大幅増の要求続出 自民「国守れるか」：時事ドットコム - 時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tdzI5Qm13U1Y3YWhHdTlmNHNQVU4wZVBCNXZfTGhTV3EzSUdMdDA1ekNXcmhDRlMwTTFncWQ1dHp5UHJQNVE2UG5waEktVHFVdm5wX1VHWFo0QlFtMDF6a3VSYw?oc=5) - 時事ドットコム (Wed, 25 Nov 2026) [score: 0.125]
-  - [日本生命、データHR買収へ（時事通信） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1TcGoxR2c0dlA3bDdTem1Hd3pDaE1zZ2FLdnZuaFVrZXdmaFFVQk40cGVaRXpNTDh1cnI5Nzd0ODItejVxRTNnbmswODdiYzk1RV9rb3dtajV2SEI5T3BVOEhNdXVoelNIWnNnOElKNFRHUkNOaS1EVVB2MWJBN3c?oc=5) - Yahoo!ニュース (Mon, 30 Nov 2026) [score: 0.125]
-  - [萩生田氏、第３子１０００万円に慎重：時事ドットコム - 時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhRFJGNmNOemJmbG1yV05DYjRyZFpRTWN1aHdvV1o3MWd6OVN3ZFMwOEVobDNWTFF6M2h1akhsRWFsTkowV0o1VldLejVPb0d3bVJxcUxjMFhaUUdoTzhDMi1OZw?oc=5) - 時事ドットコム (Mon, 30 Nov 2026) [score: 0.125]
-  - [定数削減、１日衆院通過（時事通信） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GTWU0eXIyR09ycjYyZExkZUlFdmpuckRVdlZfZTBFWWxWVG5QX3VsVnU5RVpBMko1bURLRzIxZzlGTUN3T1JKR1RMQ3Zab3NTYkZrUTJVZ3c4REpFSW5xNnJ4YzR0WGNsTEdOcUtwMkhTTmJWS09fOFQ3RFpNbUU?oc=5) - Yahoo!ニュース (Mon, 30 Nov 2026) [score: 0.125]
-  - [高橋洋子さん死去（時事通信） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5mNlQtZkE5bjRnVnhleWZsSHBQZVJiVm80OFdzYS1uNzhfWTl2aXdqUWQ2Uk51Smg5VlNQTV9wbERPRlFtamIzbDNybmxyaGJSNnlQX2dES0ViS3pwM1UwdUF6bkJrME1Wd1NJS1dhaUlxZWtwNVM5aFd6akMwTTA?oc=5) - Yahoo!ニュース (Mon, 30 Nov 2026) [score: 0.125]
-  - [全面営業再開へ道険しく 顧客離れ、業績圧迫―プルデンシャル生命 - 時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yOEY3bTU3OUZINGJFNTREWGJVZjBMTE55ZGZENVk1V2t4MnZoclphMl9ZZHZ3aWFlcXZIMmdVQU9NaXd2VkE5N3VrZnZHRXQ1aElOVXgwNWVveVBvQmdWQmsxSQ?oc=5) - 時事ドットコム (Mon, 30 Nov 2026) [score: 0.125]
-  - [中国大阪総領事が帰国（時事通信） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFB3dlJnVDZUdXFCSTBiVlZEaDRRcmFicEVGTE51N2taN19XRWg4VFBoVVNaWDhRQm1ST1NQVDZPZDdWQS1WdVgxME1SWVhGMS1QWTRVWU1YaVcyaTFlUTFHRUpBVmFfLXF2TFRySVFpMzRoTFpQUnBJRXkyYXZ0dGc?oc=5) - Yahoo!ニュース (Mon, 30 Nov 2026) [score: 0.125]
-  - [ＩＣＣ裁判官に山内氏当選 赤根氏後任、日本人４人目―締約国会議 - 時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTE0xbzBYTDBaRjhfOXhuMFZHU0FxUVFlQkNFUEFVTEg1VUlweHNEbE5vN3RfYTAyRWIyRWtzQ0F2Y1ozc2FnS3JIZTBtdUhDdE80U210aXA0NkpQMEVIQjdoMTkwWQ?oc=5) - 時事ドットコム (Mon, 30 Nov 2026) [score: 0.125]
+  - [西武の最年長中村剛は６０００万円（時事通信） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1VWFRpa1Z6TFpLNVRFSWVMRnZEWGp4dVBKa1ctcE1mR1lYT3pIelg1VmJPbGJtWVQ3c1hoaHhQU19YY1ZUdjZrWkVjZlJqaDVGb3JfNFJDN3MzOG1xTVNWbkUwaWZQYUtKWndZVWdUN0Y1ZHdLb3Jka0ptejAyZW8?oc=5) - Yahoo!ニュース (Wed, 02 Dec 2026) [score: 0.125]
+  - [高市首相の対中姿勢、４割弱評価せず 「重要な国」中国２番手―時事世論調査：時事ドットコム - 時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wa01GaDNLdFZ4OFhucGRHU2szVUN3bWw0c3ZHRmdSM3VPeHBGNEN4b1o2MTB3SzJHcTBHNWNKSmNZSVZlU3otTHBGVnhlaHhkZU1GNkJTdEQ2YkxadVZ4bndLNA?oc=5) - 時事ドットコム (Thu, 19 Nov 2026) [score: 0.125]
 - 海外の関連ニュース:
-  - **[トランプ氏「私はモディ氏の大ファン」　経済運営を称賛](https://www.cnbc.com/2026/11/30/trump-modi-india-growth-trade-deal.html)** - CNBC (2026-11-30T05:11) [score: 0.5]
-    - 原題: 'Big Modi fan': Trump praises Indian prime minister for economy after calling it ‘dead’ last year
-    - 要約: トランプ米大統領がインドのモディ首相の経済運営を称賛したと報じられている。昨年7月にはインド経済を「死んでいる」と投稿し、インド製品への関税を50%に引き上げていた。
-  - **[『ザ・フューリアス』谷垣健治監督、ジャッキー・チャンへの憧れから歩んだ道を語る](https://variety.com/2026/film/markets-festivals/the-furious-director-tanigaki-kenji-jackie-chan-donnie-yen-1236961535/)** - Variety (2026-12-01T01:22) [score: 0.5]
-    - 原題: ‘The Furious’ Director Tanigaki Kenji Traces His Path From Jackie Chan Fan to Donnie Yen’s Stunt Team at JAFF Market
-    - 要約: 香港拠点の日本人監督・谷垣健治氏が、インドネシア・ジョグジャカルタのJAFFマーケットに登壇。『るろうに剣心』のアクション監督などを務めた経歴と今後の計画を語ったと伝えている。
-  - **[「何が起きてるんだ?」マット・ウェストンの王室ファン](https://www.bbc.co.uk/sport/videos/cmqj5ej5729lo?at_medium=RSS&at_campaign=rss)** - BBC Sport (2026-11-30T09:13) [score: 0.5]
-    - 原題: 'What is going on?' - Matt Weston's royal fan
-    - 要約: 2026年の冬季五輪で2個の金メダルを獲得した英国のマット・ウェストン選手。新たなファンの一人が将来の国王だったと知り驚いたと伝えている。
-  - **[ハリー・スタイルズ公演でファンが転落、搬送](https://news.google.com/rss/articles/CBMimAFBVV95cUxQV0E1ZGY1aVk1dlkzWDBPeDFVU2FfMFpzelVLMVlDeFNSU29tLU1QNHhyWXQzcWNXbEtyTmRWTGJtZ29CS2VWdVJKbzBjR29yWnFyMHplT1JjV2xfY3lZaTg3X21IRktYbGxfTkJYRVdwRnZRNFBKb2FFSi01UENwdFZpdTZ4MWFrRmVwWjBKRTZjVWpKZGYtaw?oc=5)** - CNN (2026-11-30T11:19) [score: 0.5]
-    - 原題: Fan hospitalized after fall at Harry Styles show
-    - 要約: CNNは、ハリー・スタイルズのコンサート会場でファンが転落し、病院に搬送されたと報じている。
-  - **[ハリー・スタイルズ公演で観客がバルコニーから転落、搬送](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMlVpRktSV0JnYmZLUFF2VHZIZUlPZDdXTTg3cnB2a2dxVXBRRGZvSVlTcE1IanBHRXRtQ3cxbEs3dUFoRzhXVktRWWFINHh1Z0YzVGRyTU9YTktLdW1PNTBlbE5nVW9TMGlaYzBFQ1lRWENkSTk1dVh3SU14ZE8yb0lJMC13azFxZVQzQlpzekVHTmJhV2Nla1FxWUN2SG5xM1dwMTlCRWU?oc=5)** - Billboard (2026-11-30T06:38) [score: 0.5]
-    - 原題: Harry Styles Fan Hospitalized After Falling From Balcony While Taking Photos at Concert
-    - 要約: ハリー・スタイルズのコンサートで、写真を撮っていたファンがバルコニーから転落し病院に搬送されたと米ビルボードが報じている。
-  - **[アリゾナのスポーツファンはなぜこんなにつらいのか](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUHJ0Qk5tZHAzWURzZGJXZU5RZnJEMFUtQ0l4RUExNEcwTnktV1g3OGlaMzhBeGl3NlhfSmd6TXZkOFlRUGlRd3IydVBwMlF6YTNXNlVhV3ZxcG12UHBGaVNEOVZzdmY5X21YT2c2SzZJVmJEcFlvRXQxQlp0aTlvMGRfMkpYdkFaMi1mYkJmSXZGdnRlLTJGdA?oc=5)** - AZ Snake Pit (2026-11-30T20:00) [score: 0.5]
-    - 原題: Why is being an Arizona sports fan so terrible?
-    - 要約: 米スポーツ系サイトAZ Snake Pitが、アリゾナ州のチームを応援するファンの苦難をテーマにしたコラムを掲載している。
-  - **[ペイトリオッツがチャージャーズに勝利、ファンの観戦メモ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ21Zdmo3M1FVU2xWZjFUaEczby1BOHV1WjVfYTJQYTBYd3dXQ1JzeGZPcTdPeHQ5azJBLXZJNllaZTF1ZF9nLUxzUmV5VWlrLWVaUEpmcm15Ylp3a2w5bnpUX0FCaU9NdXpKUUNoU3MydDBoOE5vVVZOc0k1c1pSbEZzYXlWZ3RjaVlKeWsyVkRMbFFXbkJRRkN6NGI3TXQ2ZzZBbTNfQlFKdw?oc=5)** - Pats Pulpit (2026-11-30T17:00) [score: 0.5]
-    - 原題: Fan Notes from the Patriots’ win over the Chargers
-    - 要約: NFLのニューイングランド・ペイトリオッツがロサンゼルス・チャージャーズに勝利した試合について、ファンサイトPats Pulpitが観戦記を掲載している。
-  - **[ドンチッチ、突き飛ばしたスパーズファンに連絡し処分回避を要請](https://news.google.com/rss/articles/CBMinwFBVV95cUxNbHQ2b2JSdEFBV2pTb0VyWHJwOC1Ta2ViN1ZoS1daU3RaY0xyUDlvWGFLdkRGNUpSLTB6YlgyaVZyNXB2MGtVVi1JTWRWSE5BUnZpRF8yLWFMeFhNbkZGX18zTjM5b0ZuUFlWSG5vbnY3NnFiRVBTM1NCc1lXWHJzWUlFSjlaenk3UmlpVTlBRTFTREJVSmFpc1FRQVVuV0U?oc=5)** - ESPN (2026-12-01T02:32) [score: 0.5]
-    - 原題: Sources: Doncic contacted Spurs fan, urged NBA not to ban him for shove
-    - 要約: NBAのルカ・ドンチッチが、自身が突き飛ばしたとされるスパーズのファンに直接連絡を取り、リーグに対し出入り禁止処分にしないよう求めたと米ESPNが関係者の話として報じている。
-  - **[解任されたワーナー映画部門トップ2人、ネットフリックスへ](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcmpCMUtVczRyblZoVldpRkNzZjhqRnhFS1VoaFhEZ3o5bS1QWFFVa3BzZzhjQTF1c3NrSUZCZEM3WnplZklfRzFMcjI2Q0lMVXNhNjFmZEZrNG5oVk1hNHNKeUs2TVZ2X0NlcHZwNDE2aktBQzlTRnZlaVV2U2xFMk15TXZVTjdSR2lz?oc=5)** - The New York Times (2026-11-30T19:07) [score: 0.5]
-    - 原題: Fired Warner Bros. Film Chiefs Land at Netflix
-    - 要約: ワーナー・ブラザースの映画部門トップを解任された幹部がネットフリックスに移籍すると米紙ニューヨーク・タイムズが報じている。
-  - **[ミルウォーキー大、ディクソン氏をチケット販売担当補佐に任命](https://news.google.com/rss/articles/CBMivwFBVV95cUxNRlItdnVNUnpaU25HQ1JnaVV1WW1FNzJBWVNfdFdtQkxNZzdaVzV0aDZzOENIVnFoWGtSNmZVOFEyRWN0T3NoQmhnbFk0NW0tc3VkUTZER2NVTFEyY0Ixb1dPUzJfdUZJMVM4eVprY1pjanZaUkVDYzFKME5KWTJIQXJwNUIzcnJRY2hURzQ0cEViVXFPeC12aEdIbUpoQVlmRjh6TlB2TERsV0g2UlBMMWlySHRTTUNqR3M1aGtJUQ?oc=5)** - Milwaukee Athletics (2026-11-30T21:42) [score: 0.5]
-    - 原題: Keelah Dixon Named Assistant Director for Ticket Sales & Fan Engagement
-    - 要約: 米ミルウォーキー大の運動部が、キーラ・ディクソン氏をチケット販売・ファンエンゲージメント担当のアシスタントディレクターに任命したと発表した。
+  - **[『スター・ウォーズ／スターファイター』予告編に憶測噴出](https://kotaku.com/star-wars-starfighter-trailer-sparks-tons-of-questions-and-fan-theories-2001002175)** - Kotaku (2026-12-01T22:30) [score: 0.5]
+    - 原題: Star Wars: Starfighter Trailer Sparks Tons Of Questions And Fan Theories
+    - 要約: Kotakuは、新作『スター・ウォーズ：スターファイター』の予告編がファンの間で多くの疑問と考察を呼んでいると報じている。マット・スミス演じる人物はクローンか、マラ・ジェイドの復活か、ケイドはスカイウォーカーなのかといった説が飛び交っているという。
+  - **[ポケモンの人気コラボ、転売続く中 母が手描きで再現](https://kotaku.com/pokemon-van-gogh-card-pikachu-painting-grey-felt-hat-2001002075)** - Kotaku (2026-12-01T15:00) [score: 0.5]
+    - 原題: One Of Pokémon’s Best Collaborations Is Still Being Scalped Years Later, So A Fan’s Mother Hand-Painted Its Most Iconic Piece Instead
+    - 要約: Kotakuによると、ポケモンの名コラボ商品が何年も経った今も高額転売されているため、あるファンの母親が最も象徴的なアイテムを手描きで作ったという。本人は「鑑定会社がスラブ化することはないが、コレクションで一番のお気に入り」と語っている。
+  - **[ポップワーナー・スーパーボウル2026 日程・方式・開催地](https://news.google.com/rss/articles/CBMiogFBVV95cUxNUlR0bjJFNXFyLWE3RWVIdG1rcWdLZHpkUEFCekNWc21ob0huRDI4QmU1RGdzYmV5c0NoVzZEZDJJNE11RndsUWJ2SXVkQ2ZpRm56Q0wzVmNOWG9YaVpuazlvY0ZyWG5jbFpCcmJoYVIxZnJWUUNqSWJBcE9LWmZoSzFWWVlIZlNiczN6bXlBQ0VlRktST3VYTFd1NEk3aUs5ZlE?oc=5)** - FloFootball (2026-12-01T17:59) [score: 0.5]
+    - 原題: Pop Warner Super Bowl 2026 Schedule: Dates, Format And Location
+    - 要約: FloFootballが、米国の少年フットボール「ポップワーナー」の2026年スーパーボウルについて、日程や大会方式、開催地を紹介している。
+  - **[49ersウォーナー夫妻、休日にNICU看護師へ感謝](https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ1MwQzhDSHdUMUNWVzczR094T2s0V21iWWJNZnBwQzFULXBlNmZaSC1UbDNRWlRZaEFIT1JpSlYweFlKbmgxUkNEbm5uckNZaFBGWkV0MHBUS01RcDNqdWJqV1lvd3VUZFJKZEVWR1NzYWxONkJmNHdvWUxFVEpQeXY0REtzWHVreHNmMnM5UVNhcVQ0RWFYQ2EwUXRwbU0?oc=5)** - 49ers.com (2026-12-01T18:09) [score: 0.5]
+    - 原題: Fred and Sydney Warner Spend Day Off Thanking NICU Nurses | Off the Field
+    - 要約: 49ers公式サイトは、フレッド・ウォーナー選手と妻シドニーさんが休日を使い、新生児集中治療室（NICU）の看護師たちに感謝を伝えたと伝えている。
+  - **[2026年ポップワーナー・フットボール 組み合わせ発表番組](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qTGxJSW9PRDhKNUVxVUVYVG80Q2cxeUEtOTR5S0J4Uk5ndGhHS0FaWkctZE91QjRzUG5MbHJqUDBRb3B0MkFyMzRWVG94MjVwazJuSmROUktXMWhNeTNF?oc=5)** - FloFootball (2026-12-02T01:39) [score: 0.5]
+    - 原題: 2026 Pop Warner Football Bracket Reveal Show
+    - 要約: FloFootballが、2026年のポップワーナー・フットボールのトーナメント組み合わせ発表番組について報じている。
+  - **[バリー・サンダース、ギブスとロビンソンを称賛](https://news.google.com/rss/articles/CBMilgFBVV95cUxQMnNXMDhubEJEQThyVTNiVy01U0RJelV0TFZ3NDQxVlRXbUwwVUt6TTR5bll3cl9DUVotSHFwY2FfaW1aVTJqdnJFRm1ScTJhWXFuR2pxTnZqTEM3NlBaeUg0eUR1X1VtVU9BNnZubHRuSjlFR2VuSlgxR1FTaVlkcDFIWHhuSnVFSmdWenRFU0stNzNMYXc?oc=5)** - ESPN (2026-12-01T19:09) [score: 0.5]
+    - 原題: Barry Sanders a fan of Jahmyr Gibbs, Bijan Robinson
+    - 要約: ESPNによると、NFLのレジェンドであるバリー・サンダース氏が、ライオンズのジャミア・ギブス選手とファルコンズのバイジャン・ロビンソン選手を高く評価しているという。
+  - **[ドンチッチのファンとの一件、本性表した？ 記者が分析](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQanV1MGQ5SGI0LXcxZ2JjSWxSQkN5RVZ1djJPNUlUUjhRbTFma3hIeTdrUndwT2xqOWhtcW42TGViUi1hWXBqUk13a191T1E5Q3A1M1lSZmhuZmVKYVdXanBadjA1VzhCM2tjM2RsYVFPRkJPeWM2ZXFHbFlSU3pfYlltV0pLOVlwS3FLTmdWaHhDZzFlR0pGVGY5eW4zX1F4WWxWNDE4WU1uWGhhbWRtSkZrWmVfU3Jhdm9scVdBNmo0eVNiTERwWlFiZEgzd0V6eGZFWWgtSV95RU1IWDM1ZEg2RlQ5MEo0XzV3MWp4NDdHeklVMG9Ucmw3QQ?oc=5)** - BasketballNews.com (2026-12-01T20:06) [score: 0.5]
+    - 原題: “Part of His Brain Shuts Off”: Brian Windhorst Says Luka Doncic’s Fan Incident Revealed His True Nature
+    - 要約: BasketballNews.comは、ESPNのブライアン・ウィンドホースト記者が、ルカ・ドンチッチ選手とファンとの一件について「脳の一部がオフになる」と述べ、彼の本質が表れたと語ったと報じている。
+  - **[オーバーン体育局長、ファンの批判に「理解している」](https://news.google.com/rss/articles/CBMivwFBVV95cUxPOUZXR3g4WTlRYnVOS2k4YlotNC1mQzBiMFA1c2VwMTlUdG1UZTJTaTQyR0RNZDZKLVBkbW1DQ0dGWjlzdnd4MWZjQ0VCVDU1bFV2elA4N2VSMVVCeG5zOTBURHVZRHByWGpKVUxCR2NIUXRydnJBYkVMTHB6WjlyTldsSU5YMzF5NlFJZFIzd010QzM0RlFIdDdmaU9ZaVFZVFJwYkhfbnJDZEozZV9wUWc4bl9pdTFvU2RSLTdEaw?oc=5)** - AL.com (2026-12-01T19:48) [score: 0.5]
+    - 原題: Auburn athletics director John Cohen responds to fan criticism: ‘I understand’
+    - 要約: AL.comによると、オーバーン大学の運動部門責任者ジョン・コーエン氏が、ファンからの批判に対し「理解している」と応じたという。
+  - **[ドンチッチ、小競り合いのスパーズファン処分回避に動く](https://news.google.com/rss/articles/CBMiywFBVV95cUxNVjlCSi0wbFdic1BTcWhLMDlSY1Vqd0Zzc0otSGRqblkySm1qWC10QTdGY2xNTnJtendkNy14aE5fVEgwZDlMaThOcTlaTVZ3N0FKRmU4S0hDck53eURSVkk1WnBPUGJ4ZUxFUWlzYTBXQV9PQi0zcXF0LWk0bFpMU19pemRobEpuS09meXlvNV9mU2NVRHN0NzhtRW5WUUpESGNqVkVmR3N0TUFXdHBoRHpzNXlGSVJjVTlBYlhVVFl6dHRlMlZvbXRsUQ?oc=5)** - Fox News (2026-12-02T02:33) [score: 0.5]
+    - 原題: Lakers star Luka Doncic reportedly intervenes to spare Spurs fan from ban after courtside shoving incident
+    - 要約: Fox Newsは、レイカーズのルカ・ドンチッチ選手が、コートサイドでの小競り合いの後、相手のスパーズファンが出入り禁止処分を受けないよう取りなしたと報じている。
+  - **[ポートランド・ファイア ファンガイド 2026年12月](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBycXBPMmFtTjRCa1F4X1FTWHZjLWplQ1hwT2Fha3pqM3prWWJSdGx1bTFwUklvaTlKcmdybTBmZW0wbzlpMHdtTWt6TksyM3ZDYW05b2Nqa1IwUzEzOFM1WkVZbE53QQ?oc=5)** - Portland Fire (2026-12-01T21:02) [score: 0.5]
+    - 原題: Fire Fan Guide: December 2026
+    - 要約: ポートランド・ファイア公式が、2026年12月のファン向け情報をまとめたガイドを公開したとしている。
 
 #### 動画: [【ディズニー新作】｢Hexed｣は大コケする? 製作費2億ドル超なのに｢引用だらけのごちゃごちゃ映画｣と酷評…【すみあお時事】](https://www.youtube.com/watch?v=Mdy0sOU8fKE)
-- 公開日: 2026-11-27 / 再生数: 5,482 / 高評価: 61 / 視聴者関心度: x3.0
+- 公開日: 2026-11-27 / 再生数: 6,138 / 高評価: 71 / 視聴者関心度: x3.0
 - キーワード: 映画, すみあお時事, ディズニー, Hexed, Disney, ドル, 製作費, 引用
 - 英訳キーワード: Film, Disney, Hexed, Dollar, Quotation
-- 視聴者コメントの頻出語: ディズニー, Hex, 面白, ポリコレ, ダメージ, 魔法, 魔女, 作品, AI, curse
+- 視聴者コメントの頻出語: ディズニー, Hex, 魔法, 面白, ポリコレ, ダメージ, ビリー, 魔女, 映画, 作品
 - 国内の関連ニュース:
   - [今月のおすすめ動画ラインナップ｜Disney+（ディズニープラス）ナビ 公式サイト - Disney Plus](https://news.google.com/rss/articles/CBMiigFBVV95cUxOT1ZkY2pRS0V1UldEbk5DLWsyNXU5YWg4QlpSeXpmVk5MQ1k1VGRKb0NHS0FHdXBTcUtBZXRncnVJTVp4c2JJYTBwN1JtRkl0Vkl6VXV6V1pWZ0hHOUppUEF0b3M0Vy1zQzB6QzlRV2hzaW5ZaHp3dUVVOV9mZ3k1YktxcDY0UkljLXc?oc=5) - Disney Plus (Wed, 25 Nov 2026) [score: 0.25]
+  - [aespa 「KISS N TELL (English Ver.)」本日リリース！ディズニーの年末特番「The Wonderful World of Disney: Holiday Spectacular」への出演も決定！ - https://aespa-official.jp/](https://news.google.com/rss/articles/CBMiXkFVX3lxTE80cGVKYUJ4NlFPTE9QTWZ1X2lIOHNPTUZSRXpjU0RlMkhzSmVOU0hDeVlzNkE1SjV5Y0tWZnJrcG04ZGJFWVNRRUtYb1Vnak9sYUpkVEx1QklQLV9ra1E?oc=5) - https://aespa-official.jp/ (Fri, 27 Nov 2026) [score: 0.25]
   - [ステージショー「ダンス・ザ・グローブ！」の 華やかな衣装に身を包んだ ディズニーの仲間たちのグッズ - ディズニー](https://news.google.com/rss/articles/CBMid0FVX3lxTE9CeGpCNGk1SldsZ3Q2MlZsRktnZll2OVpqS2Fxa1VtNlIxMFFpM25sMHhhRV91WkZ5WmNsNi1PNjVmd1IxbzFleVlWVlJmeVo4NW0xRm15RTY2bGd1Qm9mN2hvaGxoQko0WHNTd3J5X1BwajVSdUtR?oc=5) - ディズニー (Wed, 25 Nov 2026) [score: 0.125]
   - [映画『スピノザの診察室』公式サイト｜2027年8月27日（金）全国公開 - 松竹株式会社](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIWEtXWXZUZ1FMR3U0TEVwX1lrQkRYTEV1R011VU15YnN6dm04VlFvRklqMXN1Q3JzX0FKekNvV2VJQlljSFN6bDlvX0tNUkh4UnJacnQwcw?oc=5) - 松竹株式会社 (Wed, 25 Nov 2026) [score: 0.125]
   - [ドキュメンタリー映画「OiBokkeShi 99歳の看板俳優」 - KSB瀬戸内海放送](https://news.google.com/rss/articles/CBMiUEFVX3lxTE05NnJ4YnM4MFd3eW0zUTdIdW9FWDFLTjdfNHR4dy1OUFhDbE1fQ1JWUTllU2pJUTN0Q3NCLVNkXzMwRG1MRFNWMEFIUnVacWZG?oc=5) - KSB瀬戸内海放送 (Fri, 27 Nov 2026) [score: 0.125]
-  - [12月1日「映画の日」、TOHOシネマズは1,000円据え置き イオンシネマ板橋・MOVIXさいたま・ユナイテッド・シネマ豊洲など5館も - 共同通信PRワイヤー](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvbnVWTkZWSzFWRm4zY2pQd3RwNTFUeXBUeUFLQldxUG9WSnJwV3U0Tjdycjd6blZJUFkyRmlxekFpNWg5blA5akRHeWlOdHdrWE1HWUNodw?oc=5) - 共同通信PRワイヤー (Mon, 30 Nov 2026) [score: 0.125]
+  - [映画『コナン』新作、来年4月16日公開 30周年作品で題名は「ふたりの名探偵（シャーロック）」（オリコン） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBLd0t0VERIelYtZUtLQXRaX3pWWHZJb3lKcTdXa091NUJwT0J3REs5RGFMWHctVGR0cFp0VDlGSFhQS2RuRXNEcTVMTGlsZTFLMFl2cFZXUWt3OTVvVk5va3BHWU9venMwd0NXdjhPUUZmc0pRazVBOWtPYnF4Sjg?oc=5) - Yahoo!ニュース (Tue, 01 Dec 2026) [score: 0.125]
   - [映画『ダーウィンズゲーム』 本予告映像＆本ポスタービジュアル＆新キャスト解禁！！ - 東映株式会社](https://news.google.com/rss/articles/CBMidEFVX3lxTE0xNEJvWnpYN1FITXFwWmVWNExlV09EenhQVWxnaUVQSjFQV0swSVQ1eEMwT04tUWxCcUVRUEphODMxb1lYb204QUowOWt2ZTJhUWQweWZtVEZQX1NwTEVqVEl3akR2aW1wOWZKdHFWWnBrcWZM?oc=5) - 東映株式会社 (Fri, 27 Nov 2026) [score: 0.125]
-  - [東京ディズニーシーに「新エントランス」が誕生！さらに効率的に楽しめる“ディズニーの周り方”を解説（ぴあ） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBaUXNkaHRoMFdUd3Y3RmZuNWJOMXNkYzhXQ2pUeUhjM3BrU1Nqd0NNSmZZUngxYy1mZTZMVkNGeDJpUFBiaGtmT01WNS1NWjNMUGlTLUZDNWdpNkxtY044SWpXamo2SXhUeEJXR3F3YkpzbFB6UkFXS2F0X1dnY2c?oc=5) - Yahoo!ニュース (Mon, 30 Nov 2026) [score: 0.125]
-  - [映画復刻上映 商品情報｜アニメ「文豪ストレイドッグス」第5シーズン公式サイト - bungosd.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE43ZkdOVjE1SWxBRkNTQUMtNGZWdGhXU0pfbjRhYU10Tm5uN05vRkd0YVU4WnREUFd0U0Z1azZ6WThYX01ZNTdQT2VydVNISlBOdS1wODdrb3g1cG8?oc=5) - bungosd.com (Sat, 21 Nov 2026) [score: 0.125]
-  - [「ドラシアター 藤子・Ｆ・不二雄 短編映画祭」 全国約100館の劇場にて上映決定！ - ドラえもん公式サイト｜ドラえもんチャンネル](https://news.google.com/rss/articles/CBMiTEFVX3lxTE82UHZLTHlnOVFkYzNfanZWNmZqSElJUWVxMWV3OXBleXcwbVFnemx2QjlidldROTVaUURlWmtadHBLRU90aXdJSjhFOTM?oc=5) - ドラえもん公式サイト｜ドラえもんチャンネル (Fri, 27 Nov 2026) [score: 0.125]
-  - [映画『スペシャルズ』Blu-ray＆DVD発売記念キャンペーン・イベント実施決定！ - 映画『スペシャルズ』](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJZ1NLQXZkWnVoY0ExenhvWDFrX0hQSVNBVUp4ZXNvQ1U3LWJ3TGFpc2FqNzFGRGZ1TEJfY2RrU3c3YmR1VVBCLW1rZV9yTjJWbEx0QTBqWlNmMEJURE5rZ2pB?oc=5) - 映画『スペシャルズ』 (Wed, 18 Nov 2026) [score: 0.125]
+  - [『映画ドラえもん のび太の蒸気時間車』 個性豊かな5名のキャラクターと豪華声優陣を一挙解禁！ - ドラえもん公式サイト｜ドラえもんチャンネル](https://news.google.com/rss/articles/CBMiTEFVX3lxTE8xRGp2NTJSOXN6cGxfUzdNNlZQYm5DWjUwS2tQN2xlSC1jUjFFWUxLUWdSTFJpaHFUOC12WUJlSjZsV1BNNXR5eWQtanU?oc=5) - ドラえもん公式サイト｜ドラえもんチャンネル (Fri, 20 Nov 2026) [score: 0.125]
+  - [東京ディズニーリゾート、初のカプセルトイ専門店をオープン “横断幕ショット”も解禁「自分だけの宝物をみつけてみては」 - オリコンニュース](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPeGM0Q2pMZ0hyZzhzTU5XenhBYWVnT3JRVVdHZ1Ewd29NM1FaaXNnekNOZm1SbVA1N1p6eXBwbU9HdVJLTjRkaFgwY2JzNWIzV3d2b2h3?oc=5) - オリコンニュース (Sun, 29 Nov 2026) [score: 0.125]
+  - [映画初主演【 希空 】「みんなを引っ張りたい」意気込み語るも「鬼ごっこをやりたい」無邪気すぎる座長っぷりに会場笑顔 - TBS NEWS DIG](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MZ0tZckNiUFlrRkNxX2UwRHJoZkxCSzdTdTNEaU5uS3VleEt4R1JLV1U0Sl8wZzBpWFFfUzYxQ0t2NHlic1ktVmQ3a2IyWG9lcUxmay1OSQ?oc=5) - TBS NEWS DIG (Sat, 28 Nov 2026) [score: 0.125]
 - 海外の関連ニュース:
-  - **[ディズニー新作『Hexed』も不振、オリジナルアニメ苦戦続く](https://news.google.com/rss/articles/CBMirgFBVV95cUxPbjk3enl6Y0dERlh6RHpxcFRwWGJIVXI0VGxmS084ZFM5TFBETklrNzhySzlGY292WGhCNE4zYWdtYTBFd0pyazNlOTJUOHMzS2s1VVcwYUdHTUZ4elVvTTJFd21FRXRobXhON1NpWnk0Y3RXdWlSbTVyV2d0UHVxUF8wWnpWNUdiU3J0S3FGR05VbFNISTZsNUZhem9EVkw0a0RpWTVvSUIyRWlweVE?oc=5)** - WSJ (2026-11-29T17:52) [score: 0.584]
+  - **[ディズニー新作『Hexed』も不振、オリジナルアニメ苦戦続く](https://news.google.com/rss/articles/CBMirgFBVV95cUxPbjk3enl6Y0dERlh6RHpxcFRwWGJIVXI0VGxmS084ZFM5TFBETklrNzhySzlGY292WGhCNE4zYWdtYTBFd0pyazNlOTJUOHMzS2s1VVcwYUdHTUZ4elVvTTJFd21FRXRobXhON1NpWnk0Y3RXdWlSbTVyV2d0UHVxUF8wWnpWNUdiU3J0S3FGR05VbFNISTZsNUZhem9EVkw0a0RpWTVvSUIyRWlweVE?oc=5)** - WSJ (2026-11-29T17:52) [score: 0.531]
     - 原題: Disney’s ‘Hexed’ Is Hollywood’s Latest Original Animated Film to Flop
     - 要約: 米WSJは、ディズニーのアニメ映画『Hexed』が興行的に振るわず、ハリウッドにおけるオリジナルアニメ映画の不振が続いていると報じている。
-  - **[ディズニー新作『Hexed』、感謝祭興行で3位に](https://boundingintocomics.com/movies/movie-news/disneys-hexed-opens-in-third-at-thanksgiving-box-office-tracking-close-to-wish)** - Bounding into comics (2026-11-30T22:32) [score: 0.4]
+  - **[『Hexed』興行不振、ディズニーアニメの課題浮き彫りに](https://news.google.com/rss/articles/CBMinwFBVV95cUxOM3FrYXBDcVo4UDJKZmQyT0RaellpaHk5elZsUHFOc2h2Z2YySHV2R1U3ZjItZHhKNExKYl9CMjNXcWNqLVJvTlhBRl9ZcjUzS1NJMTdjZVk0UWM1dEVuWXd3MmVSLVlvcTNpMXY0YWU5clU2NXBFSm4yZ3I2Q21XY0MzZVo0NzdXd2NaMFVFa3ZNb3NTY2tEbUhjclNlYmc?oc=5)** - SlashFilm (2026-12-01T12:45) [score: 0.4]
+    - 原題: Hexed's Box Office Failure Proves One Thing About Disney Animated Movies
+    - 要約: SlashFilmは、ディズニーのアニメ映画『Hexed』の興行的失敗が、同社のアニメ作品についてある一点を証明していると論じている。
+  - **[ディズニー新作『Hexed』、感謝祭興行で3位に](https://boundingintocomics.com/movies/movie-news/disneys-hexed-opens-in-third-at-thanksgiving-box-office-tracking-close-to-wish)** - Bounding into comics (2026-11-30T22:32) [score: 0.386]
     - 原題: Disney’s Hexed opens in third at Thanksgiving box office, tracking close to Wish
     - 要約: ディズニーのオリジナル長編アニメ『Hexed』が感謝祭の5日間興行で3位にとどまり、『ハンガー・ゲーム』前日譚の2週目や『ミート・ザ・ペアレンツ』新作に敗れたと伝えられている。
-  - **[『Hexed』3位に失速、感謝祭興行は『ハンガー・ゲーム』が席巻](https://thatparkplace.com/disneys-hexed-stumbles-to-third-place-at-thanksgiving-box-office-as-hunger-games-dominates/)** - That park place (2026-11-30T22:32) [score: 0.4]
-    - 原題: Disney’s Hexed Stumbles to Third Place at Thanksgiving Box Office as Hunger Games Dominates
-    - 要約: ディズニーの新作アニメ『Hexed』が感謝祭興行で3位に沈み、『ハンガー・ゲーム』前日譚などに後れを取ったと報じられている。かつての同社の感謝祭興行の強さに陰りが見えるとの指摘も出ている。
-  - **[中国興行：ディズニー『Hexed』が首位、DC『クレイフェイス』抑える](https://news.google.com/rss/articles/CBMijAFBVV95cUxQTU1zMWpfblI4ekZpZ2JybVI3QVdIbmt0dHBOajczRUI2RE03a2xZWFl6OXRIMmtZc2lOTWVxYkIwQ3hjZEpXbWUyVUdPWXRoUnFfZGd3alk3OFdNaTYxbGVKcV9wU3kzTU9mNVNrTTVlMlRiREZ0dFlQYUV1RmRENFlWLXc0eW90MGt1Ug?oc=5)** - Variety (2026-11-30T04:20) [score: 0.4]
+  - **[中国興行：ディズニー『Hexed』が首位、DC『クレイフェイス』抑える](https://news.google.com/rss/articles/CBMijAFBVV95cUxQTU1zMWpfblI4ekZpZ2JybVI3QVdIbmt0dHBOajczRUI2RE03a2xZWFl6OXRIMmtZc2lOTWVxYkIwQ3hjZEpXbWUyVUdPWXRoUnFfZGd3alk3OFdNaTYxbGVKcV9wU3kzTU9mNVNrTTVlMlRiREZ0dFlQYUV1RmRENFlWLXc0eW90MGt1Ug?oc=5)** - Variety (2026-11-30T04:20) [score: 0.365]
     - 原題: China Box Office: Disney’s ‘Hexed’ Conjures Top Spot Ahead of DC’s ‘Clayface’
     - 要約: 中国の週末興行収入で、ディズニーの『Hexed』がDCの『クレイフェイス』を上回り首位になったと米バラエティが報じている。
-  - **[韓国興行：ミステリー『White Blast』が首位維持](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdnBRNV9ncVJUNktBY0dQQXR6MjlnaFN1cnNNV3J6cXdmbTF4ZldJM2FJMXRSaU1jdl9mNldERk5uc3dreEpoTzNfYVBmbWN5SHV3Q29tUllIdFpvd19WcU9sZ0tQX1RyMTJtZXU5bm53QzVOZlozNHpzYVBHc0JVbVlEb0FUSE1keENfS0JNQW10RzRjS2lVWUdXOEJEYUhDMW5FSkRqYjg?oc=5)** - Variety (2026-11-30T03:24) [score: 0.4]
-    - 原題: Korea Box Office: Mystery Thriller ‘White Blast’ Holds Top Spot Ahead of Disney’s ‘Hexed’ and ‘Tristes Tropiques’
-    - 要約: 韓国の興行収入ランキングで、ミステリースリラー『White Blast』が『Hexed』や『Tristes Tropiques』を抑えて首位を守ったと米バラエティが伝えている。
-  - **[ディズニー『Hexed』、興行で「呪われた」出だし](https://news.google.com/rss/articles/CBMigAFBVV95cUxObVF4NW13VlhXRHY1ajN3eURhWnA2UVhic1hVMHg5QTlSZ3NCaHh1WmFFSU54dko4Sk1mRjBiSkV0SERXRXFWUjdnU183NkFpeXZXZGxucVdndU9hQkpEcWFzSHMzQ3R4bG0tcGJLaWFuWGVnR2RBZjBzOTdUWWxncQ?oc=5)** - A.V. Club (2026-11-30T18:54) [score: 0.4]
-    - 原題: Disney's Hexed is cursed at the box office
-    - 要約: ディズニーの新作『Hexed』が興行成績で苦戦していると米A.V. Clubが報じている。
-  - **[『Hexed』興行不振、5700万ドル発進の背景](https://news.google.com/rss/articles/CBMijgFBVV95cUxNRmRGYURoV000ZktyUTZ1UmRDX1RjaDEtQ0hPTHpVV0p6V1RIMG12ZWFfWnNwZkliVHNoUWNFa0xlYzlWMEd0RlZsTjhXY3VrYm45Y2U1V0pXQmVZMF9jRzRudTk2emFYWm9sbVE3akM1dS1GQlByRENvdGVMblBwczJmdHBaX2xoVHNHVUlB?oc=5)** - Everything Edinburgh (2026-12-01T01:15) [score: 0.4]
-    - 原題: Disney's Hexed Box Office Bomb: The $57M Opening Explained
-    - 要約: ディズニーの『Hexed』が5700万ドルのオープニングにとどまり興行的な失敗とされており、その要因を解説する記事が出ている。
-  - **[ディズニー『Hexed』、5700万ドルで興行失敗](https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ3ZINWJERXRQdnJqSkF5dEdCeGxFZW4tVTVlUUZlZWVFVnVjaTVfRl94czE4a3p1aF9kblVTem95ajY4RWRXcmdrMldxSkxIVFVfWmNaaXctV0R3SlRvemNYbXBxbnhfb3hncVcxdTE3M05fNjc0eUE2eHhPcFdqY1VyaXp6MV9xWVFiekhiTVdsM2RUbFZUaA?oc=5)** - IGN (2026-11-29T21:44) [score: 0.394]
+  - **[『Hexed』が示すディズニーの厳しい「新常態」](https://news.google.com/rss/articles/CBMinwFBVV95cUxNaXB5RG5vTFBlaHdMejhoZWdqazJNTEpIcW9PSlpnRFI1SmVISzlndnBlcnpGQURRMWo3WlBfb3k3VjVHQy12cVo5T0NKcTF3UGJQRngxcmlpRXBSRUpHS2hKMDkteGxZTlI5b1NwZjdub3E1OEY2eGNMb2VMVFdtTF85b3NaZTJieU1na0NhcVU1ZGJjXzdqaUg1SkJ4bGc?oc=5)** - The Outside Scoop | Scott Mendelson (2026-11-29T23:05) [score: 0.36]
+    - 原題: ‘Hexed’ Affirms Disney’s Grim New Normal
+    - 要約: 映画評論家スコット・メンデルソン氏は、『Hexed』の結果がディズニーにとっての厳しい新たな常態を裏付けるものだと論じている。
+  - **[ディズニー『Hexed』、5700万ドルで興行失敗](https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ3ZINWJERXRQdnJqSkF5dEdCeGxFZW4tVTVlUUZlZWVFVnVjaTVfRl94czE4a3p1aF9kblVTem95ajY4RWRXcmdrMldxSkxIVFVfWmNaaXctV0R3SlRvemNYbXBxbnhfb3hncVcxdTE3M05fNjc0eUE2eHhPcFdqY1VyaXp6MV9xWVFiekhiTVdsM2RUbFZUaA?oc=5)** - IGN (2026-11-29T21:44) [score: 0.358]
     - 原題: Disney's Hexed Bombs in Theaters With $57 Million Box Office Debut
     - 要約: ディズニーの新作『Hexed』が公開時興行収入5700万ドルにとどまり、興行的に振るわなかったとIGNが報じている。
-  - **[感謝祭興行は『ハンガー・ゲーム』が首位、『Hexed』は低調](https://news.google.com/rss/articles/CBMipAFBVV95cUxQRnVtVEZnUHhMWGp0bG14dlhOVTR1Q0JtSEJDcVhramJqc3EwTTc1YkFtVlhSSlNsc2ZkREtaNEU3SEptdktGZ1l1U0k2cElhLVRPUDVoOFZOanV3V21QQjBaUU1nd3V1dy1oVEZleFllWjFpQ0ZTNG5DMGIzYTItRk1KdGZIMmJQc04yMG55NDFadU03X2VtWklRYzNvVVdIWW9EVA?oc=5)** - AP News (2026-11-29T18:01) [score: 0.39]
-    - 原題: ‘The Hunger Games’ dominates Thanksgiving box office while Disney’s ‘Hexed’ starts slow
-    - 要約: APは、感謝祭週末の北米興行収入で『ハンガー・ゲーム』シリーズが首位を独占し、ディズニーの『Hexed』は出だしが鈍かったと報じている。
-  - **[『Hexed』、感謝祭興行で『ハンガー・ゲーム』に及ばず](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9EdnlLNm1tYkxDUmdfdk9CYjV6QWUxSF94cHAzaEFxUDFKakJOVHpvdkxnNTBSdVFwOUhOaWNpZWoxZnJGVVNXYjZ3dHVZREJZclhYSVVndWhEUWpkT3kxd1FYMUxRd0RD?oc=5)** - Polygon.com (2026-11-29T17:18) [score: 0.389]
-    - 原題: Disney's Hexed Couldn't Eliminate Hunger Games At The Thanksgiving Box Office
-    - 要約: Polygonは、ディズニーの『Hexed』が感謝祭の北米興行で『ハンガー・ゲーム』を抜けなかったと伝えている。
+  - **[『Hexed』3200万ドルで惨敗、ディズニーの苦戦続く](https://news.google.com/rss/articles/CBMiowFBVV95cUxNVEdza2h4ODRFOWdFcGhTV2UtSEl6Y1oyUi0yaWZTYmExYmJzcTRVMkY4NlJlYnpnNEtKOTFIOEZtMzAxbEhhRlBmek5pSkdQb2JzSTBzeENFeGdsUUV0MU5RS21kUkczcmkxeV9rV2N4TnA3NkwyTTg4SzRjSTFTUnhDZEdaSEZZMkxDYnMzc1lvdU9VRE1USk5EcHpiTUoxQmln?oc=5)** - IndieWire (2026-11-29T16:18) [score: 0.352]
+    - 原題: Box Office: ‘Hexed’ Bombs with $32 Million, Continuing Disney’s Original Animation Struggles
+    - 要約: IndieWireによると、ディズニーのアニメ『Hexed』は興収3200万ドルにとどまり不発に終わった。同社のオリジナルアニメの苦境が続いているとしている。
+  - **[映画「Hexed」評:ディズニーらしい魔法に届かず](https://news.google.com/rss/articles/CBMifkFVX3lxTE1wekRTY1JnLTNVTkl4RmF0bWdBYTNYS0hGWEo3aTJQekl1SWc3bi1yazhxa3hxNFBKTFZXVVpxZVFjcGY5dGRrNnNKTTVveHFFVkFzUmVrUExOYi0xLWZCaUJ0YktLRDNqWGVpSkRwWFFJMzRKSjhMZHV0U0JOdw?oc=5)** - Roger Ebert (2026-11-24T17:02) [score: 0.329]
+    - 原題: Hexed review: New animated film can't quite capture the Disney magic
+    - 要約: 映画批評サイトRoger Ebertは、新作アニメ「Hexed」について、ディズニー作品特有の魔法のような魅力を十分に捉えきれていないと評している。
+  - **[『Hexed』評：ディズニーの魔女冒険譚は終始期待外れ](https://news.google.com/rss/articles/CBMitAFBVV95cUxNUlRCXzU2blhvUTVFUDJwNExkUUtrOVVJd09OelFmVnpXYXNhRFdNZjdjaFJUM3U2TlBVaXNHZWtmcTZHdTVvNk9Bc2NWc09jeWNnbEItaEZ3SGRSREVEYkhfUFBmVXBaNUR5a3ZxQ1RWVnVxbjVnT1hPOWRzMDNhUUM0VVhZZTFnZDRfcURkbVVVUDZINEQ3enlmQTV3SE1WUWdEeG1KcE1pSEEyVWpETG5rVkY?oc=5)** - Movies We Texted About (2026-11-28T19:54) [score: 0.329]
+    - 原題: 'Hexed' Movie Review: Disney's Witchy Adventure is Disappointing From Start to Finish -
+    - 要約: 映画レビューサイトが、ディズニーの魔女をテーマにした冒険アニメ『Hexed』を始めから終わりまで期待外れだと酷評している。
+  - **[ディズニー『Hexed』の大どんでん返し、その意味は](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTC1sa1JvRnpaYmo2bDBURFFCbmNKdjVXXzVvdmZSX2E1TTktVlNSVllfaDFLNnBJalZoeHpTM09oYXBramRsVEQ5WlpPYnNYbzBVdkhNS09YZ3dpdURjbmlzd0pXR2ZsLTNuM3hYMlUtclRPaGphcDB0R19xUC15Q0ZYN0lfSnl5TVA3Wkh6bllMWUZZaWdWZjA5cjRRbmlnVktpSVhOVEM4NWZKU0ZJcVZtVDhTTlBSa21RcG05c3lUM1VpRUlNTnZwczVQVUo0Uzd5UFZn?oc=5)** - The National (2026-11-28T03:46) [score: 0.311]
+    - 原題: Disney’s Hexed has a twist that changes the whole story – here’s what it means
+    - 要約: The Nationalは、ディズニーの『Hexed』に物語全体を一変させるどんでん返しがあるとして、その意味を解説している。
 
 #### 動画: [007､次期ボンドガールは誰に? ハンター･シェイファー起用の噂でボイコット宣言が続出→ファクトチェックで｢虚偽｣判明…【すみあお時事】](https://www.youtube.com/watch?v=h0-Lovzi-d8)
-- 公開日: 2026-11-25 / 再生数: 1,103 / 高評価: 26 / 視聴者関心度: x1.02
+- 公開日: 2026-11-25 / 再生数: 1,131 / 高評価: 27 / 視聴者関心度: x1.09
 - キーワード: すみあお時事, ボンドガール, 次期, 起用, 映画, ハンター, シェイファー, ボイコット
 - 英訳キーワード: Bond girl, Film, Hunter, Schaefer, Boycott
 - 視聴者コメントの頻出語: ボンド, 目立たない事を最優先した人物, 007 ユア・アイズ・オンリー, カッコ, クレイグ, ハンター, ゼルダ, ファン, イメージ, ジェームズ
 - 国内の関連ニュース:
-  - [ロバート・パティンソン版『007』の“次のボンドガール”を予想！ 新時代のスパイ映画を彩る注目俳優18人 - ELLEgirl](https://news.google.com/rss/articles/CBMiggFBVV95cUxPWklsV2hBMThiSlROdGxpRlF0c01ETndEOE9OVHdmYVVNV0RnaGlLeUdEV3J2Q1Q1eG5rM2dnSzJhRmVvZnNlQ19rcTE2VlNfd3pVNUx5ZFp6S0xGQTJzalMwZVZ0WEJadHYtVmFLVGhUdXp1Mkx4VkV3QUd2T1pNampB?oc=5) - ELLEgirl (Tue, 17 Nov 2026) [score: 0.25]
-  - [【情報更新】ジェンダー、地域性、勢力争いが次期国連事務総長の選出に影響？（UN News 記事・日本語訳） - 国連広報センター](https://news.google.com/rss/articles/CBMicEFVX3lxTE43eWQ5a0RQY3lzdjBEdHRyX1JfUHh5aGo2QUNhSWVSVXRfNjZRMXBPdDFsTDAzVFd3c2s3eEl0azRqOUhCQW9EeVd5Z3RYTmxBTGdwQnV0WWg0REFOeFhVNFU2OEVSbi05SDNmb01Hbzg?oc=5) - 国連広報センター (Thu, 19 Nov 2026) [score: 0.125]
-  - [次期ジェームズ・ボンドがロバート・パティンソンに決定！ 歴代7人目の007誕生（ELLE） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBkdmV1RnBOcUEwcjlUVUN5YXNSb2J5RlRHNGc1MldwN0NHOTc5VDctQTJrS1E5M3FrYVBRdXZpX1pFMDlBNnRKd09COWhpY1RsM3dsNWxIcTBkUEtKZ3VvRUpDVTJDRDFLbENDRG1OdnBFbS1lMC04aUlIYnhkVmc?oc=5) - Yahoo!ニュース (Tue, 17 Nov 2026) [score: 0.125]
-  - [エヌビディアにまつわる疑惑の調査、アリス・フアン氏を焦点に 次期米下院情報委員長 - CNN.co.jp](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfX0ZpenhOazNuSGhkQ0QxX3VOQXRqOHBoZk5mYVZFSjFVMnZ6S3dfcUFJdzNaNzVPc3dnNHloUWIyaHdqWk94NlJBTzNlZTFV?oc=5) - CNN.co.jp (Mon, 30 Nov 2026) [score: 0.125]
+  - [ピアース・ブロスナン、「007」次期ボンドのロバート・パティンソンを歓迎 - 映画.com](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1aUXFHVF96Skp3ejZVS2U5dGtVSzFNLU9saGxzMFlndXNLQ29iXzR1U1p6d0V4TlhldnUtNVVIN1hSUGhSc05kdERB?oc=5) - 映画.com (Fri, 20 Nov 2026) [score: 0.25]
+  - [エヌビディアにまつわる疑惑の調査、アリス・フアン氏を焦点に 次期米下院情報委員長 - CNN](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfX0ZpenhOazNuSGhkQ0QxX3VOQXRqOHBoZk5mYVZFSjFVMnZ6S3dfcUFJdzNaNzVPc3dnNHloUWIyaHdqWk94NlJBTzNlZTFV?oc=5) - CNN (Mon, 30 Nov 2026) [score: 0.125]
   - [アンソロピック、次期AIモデル開発を延期 安全対策強化へ6週間先送り - 日本経済新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE8yMUZFa1FlMDNFOERaY3NRd2NVM1NjRFh2dWNRV2RWVThFUEl2NXhSclVwX2ZEVWgycXcyX1lublVLX0VzOEFLYVdHbHBQV0VlcmtRY1h0SGxQekhGaER2YjJ4YnIxNUxQbDFZaQ?oc=5) - 日本経済新聞 (Mon, 30 Nov 2026) [score: 0.125]
+  - [次期防衛費、ローンが圧迫 「６０兆円無責任」与党猛反発：時事ドットコム - 時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uMF9LMVljTHB2NWVFWllQbHp3WE5JQ3pNY2xVc0NGQi13bndUcUFHbk5iazd5Ml9mcS16ZUZBeWlKQUp1QzNEb1dqaXVCX1BsWGZDV3c0cDEtMkZoMUY4Z1pMQQ?oc=5) - 時事ドットコム (Sun, 22 Nov 2026) [score: 0.125]
+  - [世界経済フォーラム、ラガルド氏を次期会長に4日選出へ＝関係筋 - Reuters](https://news.google.com/rss/articles/CBMifkFVX3lxTE5ibkhuRDAyMFBrQVU2aTI2SXR6NENTcWdTdlZ1X1hFbGQyVFZTc0NIZlhveURYSjhRX3cxS1FIYk8xZkFmX0NIQXFDV3hPakFQMDR1cWhrazY1TnEzZnhEOVo4WVJHQTB6T3JvWXVvbTBTRmlSdDd3UVVtOVljZw?oc=5) - Reuters (Tue, 01 Dec 2026) [score: 0.125]
   - [＜独自＞次期戦闘機、日英伊分担金も減額か 防衛費圧縮で政府検討、主導権低下の懸念 - 産経ニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTE9KQm5XdktsWVcyMWE0QWU5bmdXTmRxbWpXNXIwdmU4Q3pOVkxQdmpZQk1PVms2X2xKNlFmajBQdWQwV293SDRIaWZtMy1FanNWY2oxTXBKMTVtVm9pdGhfNXZSbkVzV2JsSkZTUGZ6X0o1MFdnZlE?oc=5) - 産経ニュース (Sat, 28 Nov 2026) [score: 0.125]
-  - [次期防衛費、ローンが圧迫 「６０兆円無責任」与党猛反発 - 時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uMF9LMVljTHB2NWVFWllQbHp3WE5JQ3pNY2xVc0NGQi13bndUcUFHbk5iazd5Ml9mcS16ZUZBeWlKQUp1QzNEb1dqaXVCX1BsWGZDV3c0cDEtMkZoMUY4Z1pMQQ?oc=5) - 時事ドットコム (Sun, 22 Nov 2026) [score: 0.125]
-  - [次期駐パラグアイ日本国特命全権大使と知事の面談について（令和8年11月18日） - 千葉県公式ホームページ](https://news.google.com/rss/articles/CBMihwFBVV95cUxQSVlpTW05R2F4LTIzQWRuTWNxZWFNWUtTS0NISTlJQWNLZVZVekVBSmNFbXZwckVzNzRXZWZKdVVldnQ2bXNNM1FlMUVTTG1hc0d1ak9CcU90dzIxXzVMZk9pZkdycEcxbUZIZExpWWJkUUhyR3B5Sl96M2pYOTR1bHNic0tSLVk?oc=5) - 千葉県公式ホームページ (Thu, 19 Nov 2026) [score: 0.125]
-  - [中国「次期首相候補」も失脚、側近すら容赦なく粛清、習近平の権力闘争にかける執念に見る毛沢東時代との共通点 - JBpress](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wOWZKVmlZYzdKQk8xRWJlS2dLZEYwVndkTnRlYTljUUtsS0xaUnFXczZPbk8wclc1X2NPSlZLUTRFQTI3UWQyMml1QmczQ2R3bExOazV3?oc=5) - JBpress (Fri, 27 Nov 2026) [score: 0.125]
-  - [情報BOX：ＥＣＢ次期総裁候補デコス氏、危機対応に実績 - Reuters](https://news.google.com/rss/articles/CBMifkFVX3lxTE0yX3NsMHBtWkd2RlpqbzViV0xvOW9naWZrcHhfRGRVcW0zYU9mVUxQb2psYm5ISS0zNko3YVZITUs4Y3htd0oxMVRsQ1M5MXd5TXFmMDh5U2xISTRDTTRTd2tCbEJncl9EOEFnWkF5MlVEZ1IxOTZnMzR4OEE3dw?oc=5) - Reuters (Thu, 26 Nov 2026) [score: 0.125]
+  - [日英と進める次期戦闘機計画、イタリア首相もドイツ参加なら「歓迎」 - 朝日新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vamxhWFdwbGZqbjZjeWpwUzhmcE5iSVU1c2R3OWNjLWF4Y0tGczFwQU9xVEI2VkFXd1d6WjBjN3BFdXkyOHVxWUhXVlVYZTA0bUVrbEViQkNoaTlkWFpUUnROMXhiR2M?oc=5) - 朝日新聞 (Tue, 01 Dec 2026) [score: 0.125]
+  - [経団連による「次期バイオエコノミー戦略に向けた提言」の手交 - 内閣府ホームページ](https://news.google.com/rss/articles/CBMidEFVX3lxTE1WaXlwc2hXQlhlOGhXSDZzMkZtVU1yRjFtZHFYdXFLdjdydlBOQlRuTmRxLTNmLWRsUzFrUVBTZTRGTFRYR21CM3dtOHNSckRlRGhsa1FxdjlZblMwdUJmbW50Nng5OFhWWkFsZWN6WjF4SFNx?oc=5) - 内閣府ホームページ (Tue, 01 Dec 2026) [score: 0.125]
+  - [中国の次期首相候補が失脚、習近平の粛清ラッシュが止まらないわけ #エキスパートトピ（高口康太） - エキスパート - Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZDliVEhCV1JmWm5jSmItNTBfQ1QzOUNxemVNWHgxaXFJaTRCeDUwZ1NPNlVfU3ZMc1pPNmdhcEJiZWRiSVZkMTRlaUJ0Y3p3eWRtT2lHVjNOUEd4V2pnWnFUVndfNHJLVkR5MGZXbWJoYWM2UjdCQ2hsZnZjWFI2aTFpblRZRVdo?oc=5) - Yahoo!ニュース (Wed, 25 Nov 2026) [score: 0.125]
+  - [次期レヴォーグにハイブリッドも2.4Lターボも欲しい!! レイバックに期待する次の進化 - ベストカーWeb](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMXzlZMGx0TWFnWFdZNzhUUmx1TzZWakdhLXp5b0Y1Z3l5VzBwWE9VMDhEbFBqLThjSjFKRlhINmI0TVVYUzNINFJGdnoxYWpNV0RvTzZMWQ?oc=5) - ベストカーWeb (Mon, 30 Nov 2026) [score: 0.125]
 - 海外の関連ニュース:
-  - **[ネットフリックス、元WBD幹部2人を新映画レーベルに起用](https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html)** - CNBC (2026-11-30T20:58) [score: 0.2]
-    - 原題: Netflix taps seasoned WBD execs for new film label
-    - 要約: スカイダンスとの合併を経てワーナー・ブラザース・ディスカバリーを退社したパム・アブディ氏とマイク・デ・ルーカ氏が、1か月後にネットフリックスへ移ると米CNBCが報じている。
-  - **[ゴッサム賞、作品賞は『The Invite』　4部門で同点受賞](https://deadline.com/2026/11/gotham-awards-2026-winners-list-1237235527/)** - Deadline (2026-12-01T03:15) [score: 0.2]
-    - 原題: Gotham Film Awards: ‘The Invite’ Takes Best Picture; Four Ties Including Acting Prizes & Director – Full List
-    - 要約: 第36回ゴッサム映画賞がニューヨークで発表され、A24の『The Invite』が最優秀作品賞を受賞。監督賞や演技部門など4部門で同点受賞となったとデッドラインが伝えている。
-  - **[タランティーノ、「最後の作品」撤回示唆 「老人映画を撮ることになる」](https://deadline.com/2026/11/quentin-tarantino-last-film-admission-1237236331/)** - Deadline (2026-12-01T01:10) [score: 0.2]
-    - 原題: Quentin Tarantino Admits His Last Film Probably Won’t Be Be His Last Film: “I’m Officially Gonna Be Making Old Man Movies”
-    - 要約: 映画監督クエンティン・タランティーノが、次回作を最後にするとの公言について「自分で自分を追い込んだ」と認め、引退しない可能性を示唆したと報じられている。「公式に老人映画を撮ることになる」と語ったという。
-  - **[オスカー候補ヤンス・フォード、ドキュメンタリー『Buckskin』に参加](https://deadline.com/2026/11/buckskin-documentary-yance-ford-ep-1237236352/)** - Deadline (2026-12-01T01:02) [score: 0.2]
-    - 原題: Oscar Nominee Yance Ford Joins ‘Buckskin’ Team; Award-Winning Film Explores Pioneering Forester & Entomologist Carroll B. Williams Jr.
-    - 要約: 『ストロング・アイランド』のヤンス・フォード監督が、マーズ・ヴェローネ監督のドキュメンタリー『Buckskin』に製作総指揮として参加すると報じられた。同作はシカゴ国際映画祭の銀ヒューゴ賞など複数の賞を受賞している。
-  - **[アヌシー最高賞『The Violinist』 スペインが支えた制作の舞台裏](https://variety.com/2026/film/global/the-violinist-raul-garcia-ervin-han-paloma-mora-1236961548/)** - Variety (2026-12-01T01:37) [score: 0.2]
-    - 原題: ‘The Violinist’: What Spain Brought to the Table on an Animated Film Steeped in Singapore’s History
-    - 要約: シンガポールの歴史を背景にしたアニメ映画『The Violinist』が、2026年アヌシー国際アニメ映画祭の最高賞クリスタル賞と金馬奨2部門を受賞。約80年にわたる愛の物語で、トロントや釜山にも出品されたと伝えている。
-  - **[スペイン総選挙 映画業界、極右VOXの台頭を懸念](https://variety.com/2026/film/global/spain-election-results-pedro-sanchez-vox-almodovar-1236961462/)** - Variety (2026-12-01T00:53) [score: 0.2]
-    - 原題: Spain’s Election Results: Film Industry Fears Threat from Far Right Vox
-    - 要約: 1982年以来の高投票率となったスペイン総選挙で、サンチェス首相が保守・国民党のフェイホー氏に電話したと報じられた。アルモドバル監督が最終集会に登場するなど、映画業界は極右VOXの影響を懸念しているという。
-  - **[ゴッサム賞、『The Invite』が最優秀作品賞](https://www.hollywoodreporter.com/movies/movie-news/2026-gotham-film-awards-winners-list-1236765145/)** - The Hollywood Reporter (2026-12-01T00:08) [score: 0.2]
-    - 原題: Gotham Film Awards: ‘The Invite’ Wins Best Feature
-    - 要約: 米インディペンデント映画の祭典ゴッサム映画賞で『The Invite』が最優秀作品賞を受賞したと報じられた。今年は同作を含む5作品が各4部門でノミネートされていた。
-  - **[ヴィルヌーヴ監督、次期007は「伝統的」路線と明言](https://www.breitbart.com/entertainment/2026/11/30/director-denis-villeneuve-pledges-a-traditional-unapologetic-james-bond-film-not-here-to-change-the-dna/)** - Breitbart (2026-11-30T13:43) [score: 0.2]
-    - 原題: Director Denis Villeneuve Pledges a Traditional, 'Unapologetic' James Bond Film: 'Not Here to Change the DNA'
-    - 要約: 次回作「007」の監督に決まった『デューン』のドゥニ・ヴィルヌーヴ氏が、「DNAを変えるつもりはない」として、伝統的で妥協しないボンド像を目指すと語ったとブライトバートが報じた。
-  - **[2026年ゴッサム映画賞 受賞リスト(随時更新)](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNWUtaEFaRHk2cjFmQzJXU2xIVEZoZ2xaOGVpNE1rNTRrWktCSmdnbU1UelQySE10SDY1alZfMjFuNG9zbFpXWTF4LVZyb2d5LS15QWhWeWlHRWlEUnRFcUVaUVdtQkVKbm9Gem45YTc1MDhucWtkcTNSQ2pZNmdLUjNhQTVzZFNFc3lBa3JXSzFvRzhHb3o5UVNyRk1TRUpmeWc?oc=5)** - The Hollywood Reporter (2026-12-01T02:58) [score: 0.2]
-    - 原題: 2026 Gotham Film Awards: Winners List (Updating Live)
-    - 要約: 2026年ゴッサム映画賞の受賞結果が各メディアで随時更新されている。ナオミ・ワッツらスターがレッドカーペットに登場したと伝えられている。
-  - **[フォードのルマン復帰、スナイダーとデイモンが映像化](https://news.google.com/rss/articles/CBMioAFBVV95cUxPVmRmWTROdDM2QU04a08zSVpXT28yRjBZdW5COEk0cUNBdHJPdXlEWU5sODZIWWMwOVNQdzdkb2ZHeVUzUFdOMTVaZ1E0dmF4TVg4dWdIWE53cHZYMkF6cnZVTE54UThjX3pzdXl5TFNoNDZhdzJBZXBkbEF0QjA1NTVDUlo0cVJVQzQ2VWZqYXVMWlBrNzJ0SllSLTNLN1pW?oc=5)** - Ford From the Road (2026-11-30T14:14) [score: 0.2]
-    - 原題: Ford Racing's Return to Le Mans Brought to Life by Zack Snyder and Matt Damon in New Anthem Film
-    - 要約: フォードの広報メディアによると、フォード・レーシングのルマン復帰を描く新たなアンセム映像を、監督ザック・スナイダーと俳優マット・デイモンが手がけたと伝えている。
+  - **[ベルリン映画祭、AI題材の法廷劇『Zoma』で開幕へ](https://variety.com/2026/film/global/berlin-film-festival-zoma-leonie-benesch-barbara-sukowa-1236962433/)** - Variety (2026-12-02T10:15) [score: 0.2]
+    - 原題: Berlin Film Festival to Open With ‘Zoma,’ a Courtroom Drama With an AI Twist
+    - 要約: アリレザ・ゴラフシャン監督の法廷ドラマ『Zoma』が2月10日開幕の第77回ベルリン国際映画祭のオープニング作品に決まったと報じられた。レオニー・ベネシュとバルバラ・スコヴァが出演し、脚本はオスカー候補のモリッツ・ビンダーらが共同執筆。コンペ外のベルリナーレ特別ガラ上映となる。
+  - **[ベネシュ主演『Zoma』、2027年ベルリン映画祭の開幕作に](https://www.hollywoodreporter.com/movies/movie-news/zoma-with-leonie-benesch-to-open-2027-berlin-film-festival-1236764703/)** - The Hollywood Reporter (2026-12-02T10:15) [score: 0.2]
+    - 原題: ‘Zoma,’ Starring Leonie Benesch, to Open the 2027 Berlin Film Festival
+    - 要約: アリレザ・ゴラフシャン監督の法廷ドラマ『Zoma』が2月10日開幕の第77回ベルリナーレのオープニング作品になるとされる。レオニー・ベネシュが主演し、バルバラ・スコヴァが共演する。
+  - **[タランティーノ、「10本で引退」撤回示唆](https://boundingintocomics.com/movies/movie-news/quentin-tarantino-says-he-doesnt-know-when-therell-be-an-11th-film-loosening-his-10-movie-limit)** - Bounding into comics (2026-12-01T13:42) [score: 0.2]
+    - 原題: Quentin Tarantino says he doesn’t know ‘when there’ll be an 11th’ film, loosening his 10-movie limit
+    - 要約: 『パルプ・フィクション』のクエンティン・タランティーノ監督は長年、10作目で引退すると語ってきたが、「11作目がいつになるか分からない」と述べ、方針を緩めたと報じられている。9作目『ワンス・アポン・ア・タイム・イン・ハリウッド』から7年が経過している。
+  - **[タランティーノ、10本ルール見直し 11作目に含み](https://thatparkplace.com/quentin-tarantino-rethinks-his-10-movie-rule-opens-door-to-an-11th-film/)** - That park place (2026-12-01T13:42) [score: 0.2]
+    - 原題: Quentin Tarantino Rethinks His 10-Movie Rule, Opens Door to an 11th Film
+    - 要約: タランティーノ監督が、10作で引退するとしてきた自身のルールを再考し、11作目の可能性に扉を開いたと報じられた。9作目『ワンス・アポン・ア・タイム・イン・ハリウッド』から7年が経つ。
+  - **[ノーラン監督、『Digger』を擁護「永遠に語られる」](https://cosmicbook.news/nolan-digger)** - Cosmic Book News (2026-12-01T23:10) [score: 0.2]
+    - 原題: Christopher Nolan Defends Digger: ‘People Will Be Talking About This Film Forever’
+    - 要約: Cosmic Book Newsによると、クリストファー・ノーラン監督が全米監督協会でアレハンドロ・G・イニャリトゥ監督と対談し、映画『Digger』を擁護して「この映画は永遠に語り継がれる」と述べたという。
+  - **[ニューヨーク映画批評家協会、2026年ベスト投票進行中](https://news.google.com/rss/articles/CBMigwFBVV95cUxQeUNHb1lMdmVmWERYdGRfZm5CRmlPbDNXYUZlWHdIZHBPWnR6SlA5eVdRRjFxaS1wbFZuaVIyaWVqdld5LVUyY3huMlQzcjNRb2VvYWlRQmFmYjIxbzlXZmY2QVZCMG82ODh5XzdnQVotbnQ0cTlDbGxKd2ttLXR5aGpRcw?oc=5)** - Deadline (2026-12-01T19:13) [score: 0.2]
+    - 原題: New York Film Critics Circle Voting Underway For Best Of 2026 (Updating Live)
+    - 要約: Deadlineは、ニューヨーク映画批評家協会賞の2026年ベスト作品を決める投票が進行中だとして、結果を随時更新で伝えている。
+  - **[NY批評家協会賞、2026年最優秀作品に『You Can See Everything』](https://news.google.com/rss/articles/CBMirwFBVV95cUxOMUhkak9hX2h6WE8tb0I0WXVxMnJMMkFldnBlbTFGUFR5VzVyVDR6T1lSQVRPeV9URmp5bmJuNms3MnNqTUVVRTlmRDFEb3QzeWZJT0VuSDJZdWtWVFZPVW1OTmNabFE3RHduTjQ1NG90Y0ZSc3FOZVh5QkNTZEJLcXIxalp1T094YjB0NUZxWnZkaVJHV3h4QTMzRGZMVjUxdkRVRFplVzVyeWMwRGFR?oc=5)** - The Hollywood Reporter (2026-12-01T19:56) [score: 0.2]
+    - 原題: New York Film Critics Circle Picks ‘You Can See Everything’ as Best Film of 2026
+    - 要約: ニューヨーク映画批評家協会が2026年の最優秀作品に『You Can See Everything』を選出したと、ハリウッド・リポーターが報じている。
+  - **[鹿の追い出し猟中にハンター撃たれ、ヘリ搬送](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOemdGdVNsRVdXRkZyWEF2Z0F3VUlwZE9hWTMtRm1QaUhBTmtmZTJyYUZQLWZwRWxfb3NnOGhybEdobUhlak8yMWlzU2RudjJ4bzA5a0g0V1dvTHU1T0VCWFJvWGZURW5mMHhveEYwVmJWNUpfeEtJSW9mTkpmSmRyTUhOSHczVUFCR0x3cVdqMzFBTW9kTG5kcm5DN1pmd3pNOTRQakpES0RVcGl4d0twQ1RRcGtwSDdxRG5uRUFBOXdBc3M?oc=5)** - LehighValleyLive.com (2026-12-01T21:02) [score: 0.2]
+    - 原題: Hunter airlifted after he’s shot during deer drive, Game Commission says
+    - 要約: 米ペンシルベニア州の狩猟当局(Game Commission)によると、鹿を追い立てる「ディアドライブ」中にハンターが撃たれ、ヘリコプターで搬送されたと報じられている。
+  - **[『You Can See Everything』がNY批評家協会賞作品賞 受賞一覧](https://news.google.com/rss/articles/CBMisAFBVV95cUxOaFRfOUxvWTg1Zno3S3dmLXpUc0tCaVhubk0zZDk3OFJadnNoRkpqa0I3Y1ppeFVMQ1NabXFiOFl3ZlRUSUM4aEl6czM2OTFTSy05ZTA1cnF6MllJNUIzSWd4VEdNN0VUbjYtX2tLcnZIU0lILUNxVHFqU0pzR2FmMkZZUEd6aklyQXJQeE1QNXBhOWtiYy05MFQ3UXh2dTFaZHo3MGdKZy1ZYlhub2I2Zw?oc=5)** - IndieWire (2026-12-01T15:00) [score: 0.2]
+    - 原題: ‘You Can See Everything’ Wins Best Film at 2026 New York Film Critics Circle Awards — Full Winners List
+    - 要約: 2026年のニューヨーク映画批評家協会賞で『You Can See Everything』が作品賞を受賞。IndieWireが全受賞リストを伝えている。
+  - **[ハンター・シェイファー、「初のトランスのボンドガール」報道に反応](https://news.google.com/rss/articles/CBMiggFBVV95cUxQRW41R0FiTS02RmxXb2J2Tlh5VnNHRG81Nmx4cWg0N0NNTHVGMW5keTBQSlhYbGNiamJvZXRXUkxieEI2WHYzZmFsQlcxN2FEQjlEb0NnVlVpeWNCdEZVNm5nR1BsVjdFZFIxUFlNTUxXQ0d6M0ZMaXpyeVZ6YzlUOUpB?oc=5)** - PinkNews (2026-11-20T08:00) [score: 0.2]
+    - 原題: Hunter Schafer reacts to 'first trans Bond girl' buzz
+    - 要約: ピンクニュースは、ハンター・シェイファーが「初のトランスジェンダーのボンドガール」になるとの話題に反応したと報じている。
 
 #### 動画: [ロブ･ロウが激白｢あらゆる映画祭で落選した｣…保守派ベン･シャピロ脚本の映画｢Confession(告白)｣が干された理由とは...?【すみあお時事】](https://www.youtube.com/watch?v=26fxGs_B6B4)
-- 公開日: 2026-11-23 / 再生数: 1,079 / 高評価: 33 / 視聴者関心度: x1.0
+- 公開日: 2026-11-23 / 再生数: 1,085 / 高評価: 33 / 視聴者関心度: x1.04
 - キーワード: すみあお時事, ベン, 映画, 告白, ロブ, ロウ, シャピロ, 激白
 - 英訳キーワード: Ben, Film, Kokuhaku, Robb, Low
-- 視聴者コメントの頻出語: ヨシフ, パロディ, トランプ, 映画祭, 政治的側面, 制作会社, 業界, 影響力, 妄想, 排他的不寛容
+- 視聴者コメントの頻出語: ヨシフ, パロディ, トランプ, 映画祭, 政治的側面, 制作会社, 業界, 影響力, 妄想, 不正選挙騒動
 - 国内の関連ニュース:
-  - [映画『スペシャルズ』Blu-ray＆DVD発売記念キャンペーン・イベント実施決定！ - 映画『スペシャルズ』](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJZ1NLQXZkWnVoY0ExenhvWDFrX0hQSVNBVUp4ZXNvQ1U3LWJ3TGFpc2FqNzFGRGZ1TEJfY2RrU3c3YmR1VVBCLW1rZV9yTjJWbEx0QTBqWlNmMEJURE5rZ2pB?oc=5) - 映画『スペシャルズ』 (Wed, 18 Nov 2026) [score: 0.25]
+  - [映画会 - 郡山市](https://news.google.com/rss/articles/CBMieEFVX3lxTFBDUHFOam0xdzB2X1JkaHZXNTJhbXdhOXA5RkVxc0hmdXQ3cGZJWUhIb0xkRW5HZFZvQlBPMEFsV3Y5MzZSeU1EeG42bzNZc0MteE1fcXJycHgya1VZUndCMGNSVi1ZeE1kTHdST3V6RDJPaHdOX3hwUw?oc=5) - 郡山市 (Wed, 25 Nov 2026) [score: 0.125]
   - [映画『お姉ちゃんの翠くん』劇場グッズおよびパンフレット 発売決定！ - 松竹株式会社](https://news.google.com/rss/articles/CBMib0FVX3lxTE1USDFGSkxYMF91OE1fS0R4Yzdja3kwTHpnNWVqLVNsYUJld1hxVG1oS25LQUxHN1pQdGpkWS1iTXhwdXpuR2dMT3RqdTJtVG5scnVZLUl0cks4NS1ObldrXzhNRzZXZ3NlSDdyQ2ZtOA?oc=5) - 松竹株式会社 (Fri, 27 Nov 2026) [score: 0.125]
-  - [ドキュメンタリー映画「OiBokkeShi 99歳の看板俳優」 - KSB瀬戸内海放送](https://news.google.com/rss/articles/CBMiUEFVX3lxTE05NnJ4YnM4MFd3eW0zUTdIdW9FWDFLTjdfNHR4dy1OUFhDbE1fQ1JWUTllU2pJUTN0Q3NCLVNkXzMwRG1MRFNWMEFIUnVacWZG?oc=5) - KSB瀬戸内海放送 (Fri, 27 Nov 2026) [score: 0.125]
-  - [映画『ダーウィンズゲーム』 本予告映像＆本ポスタービジュアル＆新キャスト解禁！！ - 東映株式会社](https://news.google.com/rss/articles/CBMidEFVX3lxTE0xNEJvWnpYN1FITXFwWmVWNExlV09EenhQVWxnaUVQSjFQV0swSVQ1eEMwT04tUWxCcUVRUEphODMxb1lYb204QUowOWt2ZTJhUWQweWZtVEZQX1NwTEVqVEl3akR2aW1wOWZKdHFWWnBrcWZM?oc=5) - 東映株式会社 (Fri, 27 Nov 2026) [score: 0.125]
-  - [12月1日「映画の日」、TOHOシネマズは1,000円据え置き イオンシネマ板橋・MOVIXさいたま・ユナイテッド・シネマ豊洲など5館も - 共同通信PRワイヤー](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvbnVWTkZWSzFWRm4zY2pQd3RwNTFUeXBUeUFLQldxUG9WSnJwV3U0Tjdycjd6blZJUFkyRmlxekFpNWg5blA5akRHeWlOdHdrWE1HWUNodw?oc=5) - 共同通信PRワイヤー (Mon, 30 Nov 2026) [score: 0.125]
-  - [映画復刻上映 商品情報｜アニメ「文豪ストレイドッグス」第5シーズン公式サイト - bungosd.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE43ZkdOVjE1SWxBRkNTQUMtNGZWdGhXU0pfbjRhYU10Tm5uN05vRkd0YVU4WnREUFd0U0Z1azZ6WThYX01ZNTdQT2VydVNISlBOdS1wODdrb3g1cG8?oc=5) - bungosd.com (Sat, 21 Nov 2026) [score: 0.125]
-  - [映画マッシュル キャスト16人公開 - Yahoo!ニュース](https://news.google.com/rss/articles/CBMiUEFVX3lxTE55S2oyenhqUVh4WkpyVnVydTVxRmROWjlLbzMzOEVpRWpUeTVNUlBSOVhybndQaVJFcHk1VHNiV3hfMUtMYkd1QjI2cXg1eTI3?oc=5) - Yahoo!ニュース (Mon, 30 Nov 2026) [score: 0.125]
-  - [「ドラシアター 藤子・Ｆ・不二雄 短編映画祭」 全国約100館の劇場にて上映決定！ - ドラえもん公式サイト｜ドラえもんチャンネル](https://news.google.com/rss/articles/CBMiTEFVX3lxTE82UHZLTHlnOVFkYzNfanZWNmZqSElJUWVxMWV3OXBleXcwbVFnemx2QjlidldROTVaUURlWmtadHBLRU90aXdJSjhFOTM?oc=5) - ドラえもん公式サイト｜ドラえもんチャンネル (Fri, 27 Nov 2026) [score: 0.125]
-  - [映画初主演【 希空 】「みんなを引っ張りたい」意気込み語るも「鬼ごっこをやりたい」無邪気すぎる座長っぷりに会場笑顔 - TBS NEWS DIG](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MZ0tZckNiUFlrRkNxX2UwRHJoZkxCSzdTdTNEaU5uS3VleEt4R1JLV1U0Sl8wZzBpWFFfUzYxQ0t2NHlic1ktVmQ3a2IyWG9lcUxmay1OSQ?oc=5) - TBS NEWS DIG (Sat, 28 Nov 2026) [score: 0.125]
+  - [映画『コナン』新作、来年4月16日公開 30周年作品で題名は「ふたりの名探偵（シャーロック）」（オリコン） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBLd0t0VERIelYtZUtLQXRaX3pWWHZJb3lKcTdXa091NUJwT0J3REs5RGFMWHctVGR0cFp0VDlGSFhQS2RuRXNEcTVMTGlsZTFLMFl2cFZXUWt3OTVvVk5va3BHWU9venMwd0NXdjhPUUZmc0pRazVBOWtPYnF4Sjg?oc=5) - Yahoo!ニュース (Tue, 01 Dec 2026) [score: 0.125]
+  - [令和8年度人権週間行事「講演と映画の集い」（注釈）受付は終了しました - 練馬区公式ホームページ](https://news.google.com/rss/articles/CBMilAFBVV95cUxQVloxaGpDMGpOb0JsM3UxRzI4dDRrSTBqUGswSFVyZXppZjBfcE5WdGZoVTB6V21WQl9TVmlMU0ZIRGROVmp0M0FzME92c2NoRHFQYURiNkpDc2VneUl2WjEzODBtNU03SU1paldBTkNPVEEzanhtRDlYeUNwcDVhVFVRdWNSQ204dnB5TlZuRG5leWV1?oc=5) - 練馬区公式ホームページ (Fri, 20 Nov 2026) [score: 0.125]
   - [第12回 いい映画は誤解にも耐えうる | 一生、答えなんて出ない。だから、つくった。門脇監督と林プロデューサーと、 映画『我々は宇宙人』の話をしました。 | 門脇康平✕林健太郎 - ほぼ日](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WMWxrZEYySTJ6dmxwWXgyaFZqdnBDMXBILU04bUNUR2JVZ0MwTUZGeEdSTmJPeUgxS05qTzF5VGxCQ0pSNWpJTDFNTzlQQl96SmRaNlotdHQ0dXVkbzE4RHV3?oc=5) - ほぼ日 (Mon, 30 Nov 2026) [score: 0.125]
+  - [映画『VIVANT』はどこでみられる？U-NEXTやNetflixでの配信は？ - DAZN](https://news.google.com/rss/articles/CBMiowFBVV95cUxPcVkyNlFtZzFiUmFLVnRXcmFsNll0RDNIZDJOeUVaQi1HRURqQld6aFFpSVR1RGR6anJQTUhoNE1JY3NlUmRBNkkwdWs3UUZFa1o4UW5YZE9MVmxWR3F5UTQ4bzc0WUI1UXE3SXMwSmxWcHZxVTV1eEhERlQxdzdKWE1RZlE0WlRqNEZlRGwwSFI2VWo4cXkzZGFrSzNyLWZwN2Y4?oc=5) - DAZN (Wed, 02 Dec 2026) [score: 0.125]
+  - [アザー・マミー : 作品情報・キャスト・あらすじ・動画 - 映画.com](https://news.google.com/rss/articles/CBMiREFVX3lxTE9DSUtTVVZOSGVLdlZDSlJsT21LRTROU01saEdha0VhYjMzbXUyQzhBN3ZRMXREcWdCQVloYmpkSjRQdEZt?oc=5) - 映画.com (Fri, 20 Nov 2026) [score: 0.125]
+  - [人権尊重都市品川宣言33周年 人権週間講演と映画のつどい - www.city.shinagawa.tokyo.jp](https://news.google.com/rss/articles/CBMigAFBVV95cUxPY1JlX2p3NDVIU1NpbnFONWtONXpfT0pyYzhpM09UU3lpVlZOU210QzRCUlZ2MXFRSjQwaDRCRDRfQUhwbUZyRHlILVctM3BNSjdDcURaQkxuZFFrbUdfcDhsdjNMUWRpbk10TFJtTzdWdGpMSGR1akUtaXVWamlINA?oc=5) - www.city.shinagawa.tokyo.jp (Thu, 19 Nov 2026) [score: 0.125]
+  - [あなたが語りたくなる映画を教えてください。お題企画「#私の偏愛映画」で募集します。 - note](https://news.google.com/rss/articles/CBMiTkFVX3lxTE41Sm40YWhqbmt3RnhwX0xHY0d2RERYVThBa1g5X0lpb2JiaFg0YmN4a3dGS0dGbUlzMjVVOEFzZ0ctMW8zdEtZYkk5X2lvZw?oc=5) - note (Mon, 30 Nov 2026) [score: 0.125]
+  - [オフィシャルグッズ 発売決定！ | ニュース | 映画『君の話』公式サイト｜11月27日(金)公開 - 松竹株式会社](https://news.google.com/rss/articles/CBMia0FVX3lxTFBfcndXZTA5SWxlQ2s1azAzQzFXcFU3bnlCOThtV1ltNW1kcUJwQzRReURIaUFteUx3aHNvdk1KeUhrTFJPbXdzU2tzWVlKdF8zTUZBZmlWV2VHaDdNUGNqVnlDek9oekJmQkdB?oc=5) - 松竹株式会社 (Fri, 20 Nov 2026) [score: 0.125]
 - 海外の関連ニュース:
-  - **[ダニー・トレホ、ベン・シャピロ製作のICE擁護映画から降板試みたと主張](https://news.google.com/rss/articles/CBMimAFBVV95cUxOMUYyd19iSnhaT3hJc2hJNnlPa0diNU56N0I4azFaQzdVZnFGTnAyZ2d0Y2lBWEVja0xlOTRtY0pJNy1KTU1fUnFDTVgwdmZrOC1lQzUtNEpfLTItU2NNQzA5aTR0UGZDZVNjdE1CTndkQ0E5SEdtcEVPUFhGd1JmV0k1T1QxaTR5ZmRRNzk0Q3p5SlJlXy12Ng?oc=5)** - The Independent (2026-11-29T21:29) [score: 0.393]
-    - 原題: Danny Trejo claims he tried leaving pro-ICE Ben Shapiro-produced film
-    - 要約: 俳優ダニー・トレホが、保守派論客ベン・シャピロ製作の移民税関捜査局(ICE)を擁護する内容の映画から降りようとしたと主張していると報じられている。
-  - **[ネットフリックス、元WBD幹部2人を新映画レーベルに起用](https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html)** - CNBC (2026-11-30T20:58) [score: 0.2]
-    - 原題: Netflix taps seasoned WBD execs for new film label
-    - 要約: スカイダンスとの合併を経てワーナー・ブラザース・ディスカバリーを退社したパム・アブディ氏とマイク・デ・ルーカ氏が、1か月後にネットフリックスへ移ると米CNBCが報じている。
-  - **[ゴッサム賞、作品賞は『The Invite』　4部門で同点受賞](https://deadline.com/2026/11/gotham-awards-2026-winners-list-1237235527/)** - Deadline (2026-12-01T03:15) [score: 0.2]
-    - 原題: Gotham Film Awards: ‘The Invite’ Takes Best Picture; Four Ties Including Acting Prizes & Director – Full List
-    - 要約: 第36回ゴッサム映画賞がニューヨークで発表され、A24の『The Invite』が最優秀作品賞を受賞。監督賞や演技部門など4部門で同点受賞となったとデッドラインが伝えている。
-  - **[タランティーノ、「最後の作品」撤回示唆 「老人映画を撮ることになる」](https://deadline.com/2026/11/quentin-tarantino-last-film-admission-1237236331/)** - Deadline (2026-12-01T01:10) [score: 0.2]
-    - 原題: Quentin Tarantino Admits His Last Film Probably Won’t Be Be His Last Film: “I’m Officially Gonna Be Making Old Man Movies”
-    - 要約: 映画監督クエンティン・タランティーノが、次回作を最後にするとの公言について「自分で自分を追い込んだ」と認め、引退しない可能性を示唆したと報じられている。「公式に老人映画を撮ることになる」と語ったという。
-  - **[オスカー候補ヤンス・フォード、ドキュメンタリー『Buckskin』に参加](https://deadline.com/2026/11/buckskin-documentary-yance-ford-ep-1237236352/)** - Deadline (2026-12-01T01:02) [score: 0.2]
-    - 原題: Oscar Nominee Yance Ford Joins ‘Buckskin’ Team; Award-Winning Film Explores Pioneering Forester & Entomologist Carroll B. Williams Jr.
-    - 要約: 『ストロング・アイランド』のヤンス・フォード監督が、マーズ・ヴェローネ監督のドキュメンタリー『Buckskin』に製作総指揮として参加すると報じられた。同作はシカゴ国際映画祭の銀ヒューゴ賞など複数の賞を受賞している。
-  - **[アヌシー最高賞『The Violinist』 スペインが支えた制作の舞台裏](https://variety.com/2026/film/global/the-violinist-raul-garcia-ervin-han-paloma-mora-1236961548/)** - Variety (2026-12-01T01:37) [score: 0.2]
-    - 原題: ‘The Violinist’: What Spain Brought to the Table on an Animated Film Steeped in Singapore’s History
-    - 要約: シンガポールの歴史を背景にしたアニメ映画『The Violinist』が、2026年アヌシー国際アニメ映画祭の最高賞クリスタル賞と金馬奨2部門を受賞。約80年にわたる愛の物語で、トロントや釜山にも出品されたと伝えている。
-  - **[スペイン総選挙 映画業界、極右VOXの台頭を懸念](https://variety.com/2026/film/global/spain-election-results-pedro-sanchez-vox-almodovar-1236961462/)** - Variety (2026-12-01T00:53) [score: 0.2]
-    - 原題: Spain’s Election Results: Film Industry Fears Threat from Far Right Vox
-    - 要約: 1982年以来の高投票率となったスペイン総選挙で、サンチェス首相が保守・国民党のフェイホー氏に電話したと報じられた。アルモドバル監督が最終集会に登場するなど、映画業界は極右VOXの影響を懸念しているという。
-  - **[ゴッサム賞、『The Invite』が最優秀作品賞](https://www.hollywoodreporter.com/movies/movie-news/2026-gotham-film-awards-winners-list-1236765145/)** - The Hollywood Reporter (2026-12-01T00:08) [score: 0.2]
-    - 原題: Gotham Film Awards: ‘The Invite’ Wins Best Feature
-    - 要約: 米インディペンデント映画の祭典ゴッサム映画賞で『The Invite』が最優秀作品賞を受賞したと報じられた。今年は同作を含む5作品が各4部門でノミネートされていた。
-  - **[『力の指輪』S3視聴率がシリーズ最低に 更新決定も苦戦](https://thatparkplace.com/the-rings-of-power-season-3-ratings/)** - That park place (2026-11-30T22:42) [score: 0.2]
-    - 原題: The Rings of Power Season 3 Ratings Sink to New Series Low Despite Amazon Renewal
-    - 要約: アマゾンの『ロード・オブ・ザ・リング:力の指輪』シーズン3の初回ニールセン視聴数が過去最低を記録したと報じられた。シーズン4の更新は決まったが、2022年の配信開始以来、視聴者数の減少が続いているという。
-  - **[ヴィルヌーヴ監督、次期007は「伝統的」路線と明言](https://www.breitbart.com/entertainment/2026/11/30/director-denis-villeneuve-pledges-a-traditional-unapologetic-james-bond-film-not-here-to-change-the-dna/)** - Breitbart (2026-11-30T13:43) [score: 0.2]
-    - 原題: Director Denis Villeneuve Pledges a Traditional, 'Unapologetic' James Bond Film: 'Not Here to Change the DNA'
-    - 要約: 次回作「007」の監督に決まった『デューン』のドゥニ・ヴィルヌーヴ氏が、「DNAを変えるつもりはない」として、伝統的で妥協しないボンド像を目指すと語ったとブライトバートが報じた。
+  - **[アダム・ドライバー、ベン・ソロ版スター・ウォーズは「完全に頓挫」](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWVhQZG90SDZKT1ZmRDVtRTI5LV9IM2dHMURNM2trZ1NoYTZuYTA4VDM2el9COElpUnZwWUtZWDQ0NHlBeVVWMVhlRVlvSzU1WnFMYWo4Yk5rMGwxQlFYaUhlOVl1U3JESVFfOUVCLXl5RGdreFh5OFhoTzRvd19Rd29GbW1fWlN0Ujh1MW51S3Y1cE0?oc=5)** - Esquire (2026-12-02T08:13) [score: 0.4]
+    - 原題: Adam Driver Says His Ben Solo Star Wars Film Is Dead for Good
+    - 要約: 俳優アダム・ドライバーが、自身の演じたベン・ソロを主役とするスター・ウォーズ映画の企画は完全に実現しないと語ったと、エスクァイアが報じている。
+  - **[B・スティラー、アリアナの演技を絶賛 続編にも意欲](https://news.google.com/rss/articles/CBMivwFBVV95cUxNeHRFaURuUUtmSWgzbGw3RUNGbm1Ed1lRR0xQalZVSGFXXzlqRm0xbUt3NGl5Y2Npd00tYk9mbjlxR0FLcFdKS2RaclJQTm1RMlpJUkVkQUh5emRBOTdNOFNmRWJmRHpfZnhlYzNvaG51eUZKdzMxdm51WmNxRERMNDhOU2h2SUYxVFJmbWhYYUlDUmQ1cWdESTJacUt5aHV1TDRXYzluVi1XblhCS19PLXFNSTBGRHVnMTNHY2Rvbw?oc=5)** - The Hollywood Reporter (2026-11-27T20:27) [score: 0.303]
+    - 原題: Ben Stiller Says Ariana Grande Exceeded His Expectations in ‘Focker-in-Law,’ Would Do a Fifth ‘Meet the Parents’ Film
+    - 要約: ベン・スティラーが新作『Focker-in-Law』でのアリアナ・グランデの演技が期待以上だったと語り、『ミート・ザ・ペアレンツ』シリーズ5作目にも前向きな姿勢を示したと報じられている。
+  - **[オマル議員、トランプ氏の改修事業は「低品質で自壊する」](https://www.foxnews.com/politics/ilhan-omar-predicts-trumps-low-quality-renovation-projects-demolish-themselves)** - Fox News (2026-12-01T22:03) [score: 0.2]
+    - 原題: Ilhan Omar predicts Trump's 'low quality' renovation projects will 'demolish' themselves
+    - 要約: イルハン・オマル下院議員が、トランプ大統領の記念建造物は「低品質」で「自ら崩れる」と発言。民主党は税金の無駄遣いだと批判していると、FOXニュースが伝えた。
+  - **[豪GDP成長率1.9%に鈍化、1年超ぶり低水準](https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html)** - CNBC (2026-12-02T08:28) [score: 0.2]
+    - 原題: Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates
+    - 要約: オーストラリアの第3四半期の経済成長率が1.9%と1年超ぶりの低水準に鈍化し、市場予想を下回った。インフレ抑制のための中央銀行の金融引き締め継続判断を難しくすると報じられている。
+  - **[ムンドルッツォ監督、スターリン描く歴史大作を撮了](https://variety.com/2026/film/global/kornel-mundruczo-wraps-stalin-epic-revolution-according-to-kamo-1236962136/)** - Variety (2026-12-02T11:00) [score: 0.2]
+    - 原題: Kornél Mundruczó Wraps Stalin Epic ‘The Revolution According to Kamo,’ Written by Paweł Pawlikowski, as MK2 Films Unveils First-Look Still (EXCLUSIVE)
+    - 要約: ハンガリーのコルネル・ムンドルッツォ監督が、スターリンの権力掌握を幼なじみの視点で描く『The Revolution According to Kamo』をブダペストで撮り終えた。脚本はパヴェウ・パヴリコフスキらが担当とVarietyが報じた。
+  - **[ベルリン映画祭、AI題材の法廷劇『Zoma』で開幕へ](https://variety.com/2026/film/global/berlin-film-festival-zoma-leonie-benesch-barbara-sukowa-1236962433/)** - Variety (2026-12-02T10:15) [score: 0.2]
+    - 原題: Berlin Film Festival to Open With ‘Zoma,’ a Courtroom Drama With an AI Twist
+    - 要約: アリレザ・ゴラフシャン監督の法廷ドラマ『Zoma』が2月10日開幕の第77回ベルリン国際映画祭のオープニング作品に決まったと報じられた。レオニー・ベネシュとバルバラ・スコヴァが出演し、脚本はオスカー候補のモリッツ・ビンダーらが共同執筆。コンペ外のベルリナーレ特別ガラ上映となる。
+  - **[ベネシュ主演『Zoma』、2027年ベルリン映画祭の開幕作に](https://www.hollywoodreporter.com/movies/movie-news/zoma-with-leonie-benesch-to-open-2027-berlin-film-festival-1236764703/)** - The Hollywood Reporter (2026-12-02T10:15) [score: 0.2]
+    - 原題: ‘Zoma,’ Starring Leonie Benesch, to Open the 2027 Berlin Film Festival
+    - 要約: アリレザ・ゴラフシャン監督の法廷ドラマ『Zoma』が2月10日開幕の第77回ベルリナーレのオープニング作品になるとされる。レオニー・ベネシュが主演し、バルバラ・スコヴァが共演する。
+  - **[タランティーノ、「10本で引退」撤回示唆](https://boundingintocomics.com/movies/movie-news/quentin-tarantino-says-he-doesnt-know-when-therell-be-an-11th-film-loosening-his-10-movie-limit)** - Bounding into comics (2026-12-01T13:42) [score: 0.2]
+    - 原題: Quentin Tarantino says he doesn’t know ‘when there’ll be an 11th’ film, loosening his 10-movie limit
+    - 要約: 『パルプ・フィクション』のクエンティン・タランティーノ監督は長年、10作目で引退すると語ってきたが、「11作目がいつになるか分からない」と述べ、方針を緩めたと報じられている。9作目『ワンス・アポン・ア・タイム・イン・ハリウッド』から7年が経過している。
+  - **[タランティーノ、10本ルール見直し 11作目に含み](https://thatparkplace.com/quentin-tarantino-rethinks-his-10-movie-rule-opens-door-to-an-11th-film/)** - That park place (2026-12-01T13:42) [score: 0.2]
+    - 原題: Quentin Tarantino Rethinks His 10-Movie Rule, Opens Door to an 11th Film
+    - 要約: タランティーノ監督が、10作で引退するとしてきた自身のルールを再考し、11作目の可能性に扉を開いたと報じられた。9作目『ワンス・アポン・ア・タイム・イン・ハリウッド』から7年が経つ。
+  - **[ノーラン監督、『Digger』を擁護「永遠に語られる」](https://cosmicbook.news/nolan-digger)** - Cosmic Book News (2026-12-01T23:10) [score: 0.2]
+    - 原題: Christopher Nolan Defends Digger: ‘People Will Be Talking About This Film Forever’
+    - 要約: Cosmic Book Newsによると、クリストファー・ノーラン監督が全米監督協会でアレハンドロ・G・イニャリトゥ監督と対談し、映画『Digger』を擁護して「この映画は永遠に語り継がれる」と述べたという。
 
 #### 動画: [【大炎上】HBOドラマ版｢ハリポタ｣初予告編が｢的を外した｣と批判殺到!?【すみあお時事】](https://www.youtube.com/watch?v=9SDXm4Fhg4E)
-- 公開日: 2026-11-22 / 再生数: 1,041 / 高評価: 5 / 視聴者関心度: x0.96
+- 公開日: 2026-11-22 / 再生数: 1,042 / 高評価: 5 / 視聴者関心度: x1.0
 - キーワード: 大炎上, 時事, HBO, ドラマ, ハリポタ, 初予告編, 批判殺到, 映画
 - 英訳キーワード: HBO, Drama, Harry Potter, Film
 - 視聴者コメントの頻出語: だから云ったじゃないの, ヒットソング, ジジイ, メロブーム, 年日本, 歌謡界
 - 国内の関連ニュース:
+  - [ドラマ版『ハリー・ポッター』、クリスマスに2話同時配信！HBOが世界同時配信の時間を発表（The Hollywood Reporter Japan） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1vQUNuUV8xVDJ0U3Rnc1pOUVMwbTdBVEwtZW90TllYVE4yeGwtOWl4Q2RBMnR6WXc5V0lOUVh0ZGtpMHRTTmpyUjg3Tmx2VExSY3pxMnJQcHNyR1hDY0dhVkdqbEZMRjRUWEJ0NjB4QVJiOW1QTHhUWWxZdEZHdVk?oc=5) - Yahoo!ニュース (Tue, 01 Dec 2026) [score: 0.25]
   - [練習球売却、社員を懲戒解雇 時事通信：時事ドットコム - 時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUbWdfZ0xTcmtDdEpuSWtIZTJub2FqcF9aS1pDc2NtNXdLLWY4Qm56a29SdldPaTV1SXp6RGVJM3BwaDY3UWctQXhBNGgwZ2lqVXE2cHZGOFIyWWVqaTNqNzBRRQ?oc=5) - 時事ドットコム (Tue, 24 Nov 2026) [score: 0.125]
-  - [タラップ故障の可能性大 高市首相出迎え時 中国（時事通信） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9qT2RvRmtMLTJnRGluSERYb3F2SWsyNlpzVXVERUdXUlVXaWdKeEtLLWhiWlp5RnZqNDZwMVJpMmIzdnFyMUYxNkpINHRkc29WdlBnTGNWRi1lV3BQOVluM210ZFJZd2lHQVJaRGpUOUlGR0RoTUEzLXVoNWxvV2s?oc=5) - Yahoo!ニュース (Tue, 24 Nov 2026) [score: 0.125]
-  - [時事雑感(2026年12月号) | 嶌峰 義清 | 第一ライフ資産運用経済研究所 - 第一ライフ資産運用経済研究所](https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzbHhYZ2ZIcEl5SEZpSUlWWFZqbDZ2bFNBUjBUX1h3ZkFYcDNMZTMyQjhRLVFxa0FxRkxTZm1LUExpN1NnNVQtRWRQVXRaLU9JSE9kZlpuZzdmUQ?oc=5) - 第一ライフ資産運用経済研究所 (Wed, 18 Nov 2026) [score: 0.125]
+  - [【26年合格】公務員試験の時事対策おすすめ参考書・問題集4選！ - アガルートアカデミー](https://news.google.com/rss/articles/CBMidkFVX3lxTE9HVW85bDVONk5pOUNuSjdndHd4dGxJczlqM0N2WERvNS1LeUdLUTFfWXNfM25CZzlxdnI2ekJNTHFJOV9MaHZ0MVRPTXlpd2JMRlhHZ1BNUXZsVG1IaXBVdDBUd29ralNrSXNVdU9LckdGR2Jqa3c?oc=5) - アガルートアカデミー (Wed, 25 Nov 2026) [score: 0.125]
   - [時事通信が社員を懲戒解雇 プロ野球キャンプで拾った練習球を売却 - 朝日新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaZkplNG5valNNMXhYMVNZWUItU2F4b19QV05UMzlueFZsOU9Ca19NWlhmME1CSmt0Y3B3UVpmRXlXVG52V2NTSTF1b3VreVNGTGpZWGgtQ2NNS1NMWV9RM2tVRkdkTlk?oc=5) - 朝日新聞 (Tue, 24 Nov 2026) [score: 0.125]
   - [銀行預金、「１億円以上」３．６倍 富裕層に資産集まる構図に―日銀統計：時事ドットコム - 時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9VNFBjVzR5dm5vWXNRMm5Gb0hqMXdKUV9UamVVdHBLMWVkWFVEMzlsTGRBSmxGaTdEckg4ekgzVmREd2NZVFhZX3NtU3o1bHh2NDZyR2JibEVMV1Y4WncwV19sQQ?oc=5) - 時事ドットコム (Sat, 21 Nov 2026) [score: 0.125]
-  - [東京市場サマリー（17日）(時事通信) - Yahoo!ファイナンス](https://news.google.com/rss/articles/CBMihwFBVV95cUxPVGhYajhfaVB5elMxU0UxTkR6RGtlRjJqNzZwc1lSVGg0dzI5S0xrakZGZXpWRDBKTlFSX2VPYldtTk1Ma2NCSEd6cS1KVVBWdnRieHpha3F6SEFSLW1Ud293OWZUcWNCTWk2YnJCNVpKSVQ0MFJMV1hLZWpqMnV6VWdrMlVUUDA?oc=5) - Yahoo!ファイナンス (Tue, 17 Nov 2026) [score: 0.125]
+  - [タラップ故障の可能性大 高市首相出迎え時 中国（時事通信） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9qT2RvRmtMLTJnRGluSERYb3F2SWsyNlpzVXVERUdXUlVXaWdKeEtLLWhiWlp5RnZqNDZwMVJpMmIzdnFyMUYxNkpINHRkc29WdlBnTGNWRi1lV3BQOVluM210ZFJZd2lHQVJaRGpUOUlGR0RoTUEzLXVoNWxvV2s?oc=5) - Yahoo!ニュース (Tue, 24 Nov 2026) [score: 0.125]
   - [防衛費、大幅増の要求続出 自民「国守れるか」：時事ドットコム - 時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tdzI5Qm13U1Y3YWhHdTlmNHNQVU4wZVBCNXZfTGhTV3EzSUdMdDA1ekNXcmhDRlMwTTFncWQ1dHp5UHJQNVE2UG5waEktVHFVdm5wX1VHWFo0QlFtMDF6a3VSYw?oc=5) - 時事ドットコム (Wed, 25 Nov 2026) [score: 0.125]
-  - [おでんツンツンで大炎上 男性の今 - Yahoo!ニュース](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCX0VEMzBvMjZnUWhzMHlxQVdIZVVVY3YxSHV6UzZZcXhab1BHd0pXU01hdTFwNHlLaGE2OXJMcTRBVWdBRF9ZS0RFY01sOEVi?oc=5) - Yahoo!ニュース (Wed, 25 Nov 2026) [score: 0.125]
-  - [装備発注、最大８割減 防衛省、企業に通知：時事ドットコム - 時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2dHBYd0dJb0JPQVVvWTRaWHByckFZV1ZXMTJMb0ZMV2IyalY1Z2ltY1gwQ0xLZEJHSXBhQWk3VElsM05TamVsdm5rdlNmRDVSdE1iNnlYdkVkZE80cWhCWThxNA?oc=5) - 時事ドットコム (Tue, 24 Nov 2026) [score: 0.125]
   - [政権交代ある二大勢力制目指す（時事通信） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9SWFRveFlEd2hJNXQ5RVlHWjkta2JSOERST0xoT2RRZTVHdDdHTndRNkxQSzhvTGs3NGRHSGxFMWd2UGI0OFlvMHFlRXhWMnVPMndUeGJ0ay1DM0dUZTJVT3J5QTVqNW9rZjd3X1ZFOFlqSmdrQmJqVjdNZUswNTg?oc=5) - Yahoo!ニュース (Mon, 23 Nov 2026) [score: 0.125]
+  - [高市首相の対中姿勢、４割弱評価せず 「重要な国」中国２番手―時事世論調査：時事ドットコム - 時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wa01GaDNLdFZ4OFhucGRHU2szVUN3bWw0c3ZHRmdSM3VPeHBGNEN4b1o2MTB3SzJHcTBHNWNKSmNZSVZlU3otTHBGVnhlaHhkZU1GNkJTdEQ2YkxadVZ4bndLNA?oc=5) - 時事ドットコム (Thu, 19 Nov 2026) [score: 0.125]
+  - [西武の最年長中村剛は６０００万円（時事通信） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1VWFRpa1Z6TFpLNVRFSWVMRnZEWGp4dVBKa1ctcE1mR1lYT3pIelg1VmJPbGJtWVQ3c1hoaHhQU19YY1ZUdjZrWkVjZlJqaDVGb3JfNFJDN3MzOG1xTVNWbkUwaWZQYUtKWndZVWdUN0Y1ZHdLb3Jka0ptejAyZW8?oc=5) - Yahoo!ニュース (Wed, 02 Dec 2026) [score: 0.125]
 - 海外の関連ニュース:
-  - **[HBO版「ハリー・ポッター」、ホグワーツの公式映像を公開](https://news.google.com/rss/articles/CBMic0FVX3lxTE5SYWpjbkZIOUlEZ0dNZ3VLOXBSSGItcEJYVkJGWDhwM3pZVlg4U3QtTWNvaUVzTERxdkFpQURIZ0g5bzZWQTliMFR0Nnk4YldKVkFZVXU5ZThJYkZ3RlhJNnpfWDNhVlg3QVMxYmxGdW5LVGs?oc=5)** - ScreenRant (2026-11-30T10:09) [score: 0.5]
-    - 原題: HBO’s Harry Potter Unveils Magical Official Look At Hogwarts
-    - 要約: HBOが制作するドラマ版「ハリー・ポッター」で、ホグワーツ城の公式ビジュアルが初公開されたと報じられている。
-  - **[HBO版ハリポタ役を逃した子役、「JKローリングはNO」と発言](https://news.google.com/rss/articles/CBMikAFBVV95cUxNUWxMeHlDNHNMLVdoWFNKaFBqYTJxQy1RNFJDQnZ4VGNRTzc1VkVkN01hbDd0ZTNSdnM0TnFmRWhqa05UamxrZ1VFS3dyN2RhVTFfcVRrS0hfckFJQy1ZY2k1UG5mbkVIWE5hbWhlM2NmX0ZwM0VsZWFDLVpEMVNJNTNUalkzRDVOY1AwMnpKazE?oc=5)** - PinkNews (2026-11-30T10:42) [score: 0.5]
-    - 原題: Child actor who nearly landed HBO’s Harry Potter role says JK Rowling is ‘a no’
-    - 要約: HBOの「ハリー・ポッター」の役にあと一歩まで迫ったという子役が、原作者J・K・ローリングについて「ノーだ」と否定的な見解を示したと報じられている。
-  - **[HBO Max、ドラマ版『ハリー・ポッター』配信時間を発表](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tWFJ1ZVgxanlWSW9oVzZBbVYtdW9wOWdxSFhaUmhpWGxVdVlsdl92YURTX3ZCYkNNZ1BweXF0bm9oUHR0cHBZNlFPNmUtRzVFVHVaLTQwS2xJMWtUUXNCd2JmcWI?oc=5)** - Comic Book Resources (2026-11-29T20:36) [score: 0.491]
-    - 原題: HBO Max Confirms Harry Potter's Release Time 1 Month Away
-    - 要約: HBO Maxが、約1カ月後に迫ったドラマ版『ハリー・ポッター』の配信開始時間を正式に明らかにしたと報じられている。
-  - **[HBO版の新ダンブルドア、原作小説により近い存在に](https://news.google.com/rss/articles/CBMif0FVX3lxTE5RaHdFY0NNZ0dJU2dpN3B5RTJ4ak53NHR2UDd4eFV1TEZwd3BzVFZxc09GaGlYUnJpT2VmVG9NZXYxaWF2dld2MVRRWXcxV3luRVZNaFlwRHpkUTNRclozX0Z6c1h5SXB1U214S2VoWVFvVEhmSFpCTFQ0blNLejg?oc=5)** - Collider (2026-11-29T14:16) [score: 0.482]
-    - 原題: HBO’s New Dumbledore Replacement Is Officially Much Closer to the Harry Potter Book Series
-    - 要約: HBOの『ハリー・ポッター』ドラマで新たにダンブルドア役を担う人物が、原作小説の描写により近いとColliderが伝えている。
-  - **[ドラマ『ハリー・ポッター』第1シーズン、配信時刻が確定](https://news.google.com/rss/articles/CBMifEFVX3lxTFBGYUJxWGdUT1FwbVpSSU4xN3AzdHU3a1VxUkNEQ01saFZYVTRnenEtaGtRSlVzVGlwRzV3eGp6QzJzR01hMTNYYUpuZ3B4dVkyS0tGS3hNY25Sb3lLQ1REVy1sazBQM2ZtY3JJa0t3eWhwaHhMZm1TNEQ0Tzk?oc=5)** - ScreenRant (2026-11-29T12:47) [score: 0.48]
+  - **[ベルリン映画祭、AI題材の法廷劇『Zoma』で開幕へ](https://variety.com/2026/film/global/berlin-film-festival-zoma-leonie-benesch-barbara-sukowa-1236962433/)** - Variety (2026-12-02T10:15) [score: 0.5]
+    - 原題: Berlin Film Festival to Open With ‘Zoma,’ a Courtroom Drama With an AI Twist
+    - 要約: アリレザ・ゴラフシャン監督の法廷ドラマ『Zoma』が2月10日開幕の第77回ベルリン国際映画祭のオープニング作品に決まったと報じられた。レオニー・ベネシュとバルバラ・スコヴァが出演し、脚本はオスカー候補のモリッツ・ビンダーらが共同執筆。コンペ外のベルリナーレ特別ガラ上映となる。
+  - **[HBO、ハリポタ配信日程公開 クリスマスに2話同時解禁](https://cosmicbook.news/harry-potter-release-schedule)** - Cosmic Book News (2026-12-01T14:42) [score: 0.5]
+    - 原題: HBO Reveals Harry Potter Episode Schedule, Two-Episode Christmas Premiere
+    - 要約: HBOがドラマ版『ハリー・ポッターと賢者の石』全8話の配信日時を発表し、クリスマスに2話同時プレミアとなると報じられている。
+  - **[HBO『ハリー・ポッター』全話の配信日を発表](https://news.google.com/rss/articles/CBMijwFBVV95cUxQS080MzljX3Z2WVRoRGpyUlJaYWxTUW43VmFuZU1zWnQwQkFOSC1hZkxVekxVNEJ1X2lpRk9LdUkwNThNcXpKeS1ZTjlqWllpcTI0Vk1pU0NBeXlnalc0bzB2SnBWMEtwYjF2bHpyeXJhWmdYMi14TkNmY3pvU2V0NEtsVFBqLWh5a3J0QTJocw?oc=5)** - Variety (2026-12-01T14:30) [score: 0.5]
+    - 原題: ‘Harry Potter’: HBO Sets Release Dates for All Episodes, Including Two-Episode Premiere
+    - 要約: HBOがドラマ『ハリー・ポッター』の全エピソード配信日を公表し、初回は2話同時配信になるとVarietyが伝えている。
+  - **[HBO版『ハリー・ポッター』は2話同時スタート、配信時刻も判明](https://news.google.com/rss/articles/CBMikAFBVV95cUxQQjBCSTNWbElSYWt1UDRyaHZYZFNSZVZsOWpJaHc3dW1WTFQ4MDFxU2tBRUk2dC1faUFHUkc3YkE1MFp5R2dGNWFiYXM1eGZGVlhvSWx5cEhUNW1EajJjRnBCWC1GclpkdFh4NDJkaUxUbVdfcTFNUFVaVUtsakpDYnVmY3FuRTZULUY4OER2VjM?oc=5)** - The Hollywood Reporter (2026-12-01T14:30) [score: 0.5]
+    - 原題: HBO’s ‘Harry Potter’ to Debut With Two Episodes, Exact Premiere Timing Revealed
+    - 要約: HBOのドラマ『ハリー・ポッター』が2話同時で幕を開け、正確なプレミア時刻も明らかになったとハリウッド・リポーターが報じた。
+  - **[ドラマ『ハリー・ポッター』第1シーズン、配信時刻が確定](https://news.google.com/rss/articles/CBMifEFVX3lxTFBGYUJxWGdUT1FwbVpSSU4xN3AzdHU3a1VxUkNEQ01saFZYVTRnenEtaGtRSlVzVGlwRzV3eGp6QzJzR01hMTNYYUpuZ3B4dVkyS0tGS3hNY25Sb3lLQ1REVy1sazBQM2ZtY3JJa0t3eWhwaHhMZm1TNEQ0Tzk?oc=5)** - ScreenRant (2026-12-01T16:07) [score: 0.5]
     - 原題: Harry Potter Season 1's Release Time On HBO Max Officially Confirmed
     - 要約: ScreenRantは、HBO Maxで配信されるドラマ版『ハリー・ポッター』シーズン1の配信開始時刻が公式に確定したと伝えている。
-  - **[ハリー・ポッター、新刊3冊で公式に拡大　HBO版リブート後](https://news.google.com/rss/articles/CBMicEFVX3lxTE12Q1hEc2RVUlREUmNjaXlGQk90aGRGaHpOUi10SVZwLXdQa1VOTGdVcE9wRFZaMmNJQzB4YTE1UVZ5a05LVFROQk5vRVBsYTlJbnJfSzNkdE1rRTFQRjJnbVE5UmZzM21vOEVWZlRqTUw?oc=5)** - ScreenRant (2026-11-29T12:49) [score: 0.48]
-    - 原題: Harry Potter Officially Expands With Three New Books After HBO's Christmas Reboot
-    - 要約: ScreenRantは、HBOによるクリスマス時期のリブート展開に続き、「ハリー・ポッター」シリーズが新たに3冊の書籍で公式に拡大すると報じている。
-  - **[HBO版『ハリポタ』、映画未収録の原作場面6つを再現へ](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSVE0Z01JbGFlUnhxWGVhY1lOa0lzd0hFMUhKTHMtTG8xUlVEcUpRdXc2RGJudDdZSThrbndpcjNMTkxqNWVxNU0zaDRSR01paXd3VFlWUWN2M0JxZ2hlYk5lWnl6UWdJdGxfemFyNVI5SjJTQTFJRHRoc2ZtOG1JVEwzMEFEajA0OW9mLU5tY1diMWtGbDM3QkJMZ25PVFIwa3VtRzBIeHc5TjJLVmZRcnU1WkFMUGhNb2drVF9Db0laVmdIN21JM1FZSm5DZkc2?oc=5)** - GAMINGbible (2026-11-29T08:00) [score: 0.473]
-    - 原題: HBO's Harry Potter confirms 6 book scenes not in the films and 5 expanded storylines
-    - 要約: GAMINGbibleは、HBOのドラマ版『ハリー・ポッター』が、映画では描かれなかった原作の場面6つと、拡張される5つのストーリーを盛り込むと報じている。
-  - **[HBOの新ハリポタ、ローリングが太鼓判](https://news.google.com/rss/articles/CBMibEFVX3lxTE1Rd1RWQzJ3cXA4NWZUYVZEQUpaUmNleXk5RDlzNVFMVGQ4UHJGNGpVc3QzWTFIVEZJa0dtZWxvaWV4eFNqb0FfYk8tNzJtX2NJZ3FPQWRPenNnT05aTzl4czlPeDBhWW83V3NkZA?oc=5)** - Comic Book Resources (2026-11-27T22:42) [score: 0.427]
-    - 原題: HBO's New Harry Potter Series Gets J.K. Rowling's Seal of Approval
-    - 要約: Comic Book Resourcesは、HBOの新ドラマ『ハリー・ポッター』が原作者J・K・ローリング氏からお墨付きを得たと報じている。
-  - **[J・K・ローリング、HBO版ハリポタに公式見解](https://news.google.com/rss/articles/CBMid0FVX3lxTE1mUzVRUXRKcXJ3VHMtSVlDQlQxbUU2OU9jQzhIWHBuSFRQdEdDRDRIbUM0bHMtUVU3WVJNcnRqd2RreHU5Qlh2V1YzVC12Sm9DUWM0WWtOMWhza0FPRjVZZTl1ejRid2ttUFNoN0hGc2h4Z09ubUpz?oc=5)** - ScreenRant (2026-11-27T11:49) [score: 0.412]
-    - 原題: J.K. Rowling Delivers Official Verdict on HBO’s Harry Potter Adaptation
-    - 要約: ScreenRantによると、J・K・ローリング氏がHBOの新作『ハリー・ポッター』ドラマについて公式に評価を示したと報じられている。
-  - **[HBO版「ハリポタ」S1の主要舞台、先行映像で公開](https://news.google.com/rss/articles/CBMiekFVX3lxTE8yNFF5T3F3a0FidkhlVElPNVRsZzM4MTkyU3BRbDlQd0NUNXBoQ3JId1FNVXZIT0tWZnZEYWFTX3JCb0g0VklQNWRLc1hxYm5kV05Fc09pZTBaNWxuNmxGM19ETkhNSDU2QlRqTUpJaHlOQmRpX1dWb3pn?oc=5)** - ScreenRant (2026-11-26T13:40) [score: 0.381]
-    - 原題: HBO's Harry Potter Season 1's Major Location Unveiled In Sneak Peek
-    - 要約: HBOのドラマ版『ハリー・ポッター』シーズン1の主要な舞台が、公開された先行映像で明らかになったと報じられている。
+  - **[HBO『ハリー・ポッター』シーズン1の配信スケジュール確定、新画像も](https://news.google.com/rss/articles/CBMikgFBVV95cUxOYUV0VVhpUmlaZHlUNWFwY1U5SDZMTTJBbVUtanJ4a2Y5VFVYT2dCN2dMOEVSbi04dE1Hd3NvZm9pX1ZjRFJNQXdwbDloY21DaE5SaDZmZUtVUENuOWVsRmlySFFHMEp4dnZiR3dzbWF5VzBwQzdFVG9nUU8tQTFzcGxyS25GQm11WG5VRnJ2YkNvdw?oc=5)** - IGN (2026-12-01T15:22) [score: 0.5]
+    - 原題: Harry Potter Season 1 HBO TV Show Episode Schedule Confirmed, New Images Released
+    - 要約: HBOのドラマ『ハリー・ポッター』シーズン1のエピソード配信日程が確定し、新たな場面写真も公開されたとIGNが伝えている。
+  - **[HBO『ハリー・ポッター』世界各地の配信開始時刻を公表](https://news.google.com/rss/articles/CBMivwFBVV95cUxPc1lZbmM1cTlyanBzWGM2aDhKUlU5VDdEX0hHY0piSzBmSm9EcG9mZVJuQ3hMOW9mdDlHQUhxUDRWNDBoTjg1TTBqc01IbVJmT0VQQnk1UThaMy1seWl2TmpZc1JvbmhTaXFVeFljdFBVODhoOGNValJfclVDVmJ0SFBnR0podkxPdVN2TkZHdTg3RXNybWNISHJuWEFpRTVGeDFmb09BbXo0WVVmanNKS29wRDJTbmVhaEZKeDVhNA?oc=5)** - Harry Potter (2026-12-01T15:33) [score: 0.5]
+    - 原題: Harry Potter | Here’s the exact time the HBO Original Harry Potter television series premieres around the world
+    - 要約: HBOオリジナルのドラマ『ハリー・ポッター』について、世界各地での正確な配信開始時刻が公式に案内されている。
+  - **[HBO Max、クリスマス配信前に『ハリポタ』世界キャンペーン](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOGtrVTE3dFZ5ei1FY1pTUVdLb2JkMm5wa3pxNlh0NUQ0czNyZE5KaEN3bkY5Y3RlTnpxbk82blk3SmpSdjRtR1Y5dVU2aGN6N2lLRTRrbEkycWdyZjdVdFl6aFZBTnY5Rmw4anVZbTc0Rl9NS1U0WUlYSVpPWFNHVThNS1k1U04xeng0NW9zTVhyYkpSQ3Z0ODBvbkdsNGFlRUxFS2lTZmNFZkFMa3hxOE1BLUZZODht?oc=5)** - Broadband TV News (2026-12-01T12:17) [score: 0.5]
+    - 原題: HBO Max launches global Harry Potter campaign ahead of Christmas premiere
+    - 要約: HBO Maxが、クリスマスのドラマ『ハリー・ポッター』配信開始に向けて世界規模のプロモーション展開を始めたと報じられている。
+  - **[HBO Max、『ハリー・ポッター』の世界配信日程を確定](https://news.google.com/rss/articles/CBMinwFBVV95cUxNUmxpVmFGczAtYWhHVlA2Z1MwcDR5M183ek5LcmJCS2xhcTdyYUJXNnJzUnhpYWw1RGZuSGRPU01ReU1qVHRhNV9URUZmT2J4Z2EtXzctSkw5QkQwdnRVWEI2NjMxTmx2NW1UQng5MlZsS3duWkF5MDRrMnJ6XzRqaHh6VTNadF9NcGZ0SGoyemJVcm91SnhsUlpFR1NYWVE?oc=5)** - Broadband TV News (2026-12-02T11:19) [score: 0.5]
+    - 原題: HBO Max confirms global Harry Potter premiere schedule
+    - 要約: HBO Maxがドラマ『ハリー・ポッター』の世界各地でのプレミア日程を正式に確認したと、Broadband TV Newsが伝えている。
+  - **[HBO版『ハリー・ポッター』、クリスマスに世界同時配信へ](https://news.google.com/rss/articles/CBMinwFBVV95cUxQTWNhQUJRcjFvUFk0WGxvdkdHbDhKdlRjaDEzWGxrZ05IeXhxVXg2RThISGd3Tk1mWDV3MVlIS2lhWmN2SWQ3OE9Ma1BNbkJPRzlPM2lZRDB0Zjg4anhYdFVnS0R4WmpsLVA1TW9mN2lpX2pHZnRMZF9nVGs2S3VoRW9jYlhfaHplM2w2dkh2LXJBdm9uWWtZc0N4djdtOEk?oc=5)** - Anadolu Ajansı (2026-12-02T09:41) [score: 0.5]
+    - 原題: HBO’s Harry Potter series to premiere globally on Christmas Day
+    - 要約: HBOのドラマ『ハリー・ポッター』がクリスマスに世界同時でプレミア配信されると、アナドル通信が報じている。
 
 #### 動画: [【騒然】米アメフト試合後に着ぐるみマスコットが敵選手と乱闘寸前!?【すみあお時事】](https://www.youtube.com/watch?v=VsCtyUW6LUg)
-- 公開日: 2026-11-21 / 再生数: 1,259 / 高評価: 6 / 視聴者関心度: x1.17
+- 公開日: 2026-11-21 / 再生数: 1,260 / 高評価: 6 / 視聴者関心度: x1.21
 - キーワード: 時事, 騒然, アメフト, マスコット, 試合後, 乱闘寸前, 敵選手, 映画
 - 英訳キーワード: American football, Mascot, Film
-- 視聴者コメントの頻出語: 美味い酒が呑めそうな茶トラだな, マスコット, ドアラ, 選手, 出来, 仕事, 試合終了間際, 九郎
+- 視聴者コメントの頻出語: 美味い酒が呑めそうな茶トラだな, ドアラ, マスコット, 九郎, 選手, 出来, 仕事, 試合終了間際
 - 国内の関連ニュース:
-  - [立命大と関学大が4強入り アメフト全日本大学選手権（毎日新聞） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1KU2RoV1FOcjkyNHBob3VxSmg5bl81ZmxyLTFtelpORUh3MnZ4dlRQMVBaV0FNaGhUR2VvSHJHWUg5am1mQU81MUo0TjNmUEtHNUFjdzZ3RlFhejVFeGhNci1DSXdzdWpoN1dEcWVUU05Sc3BQQ05hWldvOHg3STA?oc=5) - Yahoo!ニュース (Sun, 29 Nov 2026) [score: 0.125]
-  - [ヨコ知リ！部活動紹介動画（アメフト部） - 横浜市立大学](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRVQyMDNXT3BOYkdvQVhhTXFPczFJRXp5RmMtRWs4d3lyRjF6aW5takhvN09FTFFBU0F2UmpMOThYa1JXcnRiUE5xYzNsSlg1T1NrYkxGSlh6UWhxU2IwOVpJS0w3TTZDWHZXZi1uaVlIMkpFNDViVXJTSTFyS3Y5T1FwTkRPck9M?oc=5) - 横浜市立大学 (Tue, 17 Nov 2026) [score: 0.125]
-  - [アメフトXリーグ、オービックがチームとのスポンサー契約解除 - 日本経済新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTFBYRUpNd0ZBMkxlUzROd2FPQmFhc1YwYklKZW9GZUdZQXp2cnRyNmJpZmtyY3JsemxJbGc5ZFNPazdRSjJhYUVGQzU3WlhSVC0xbThteFJObWF4V0dzbDAwbEhPYUh2c1VQVnBFbg?oc=5) - 日本経済新聞 (Fri, 27 Nov 2026) [score: 0.125]
-  - [【アメフト】オービックのスポンサー撤退は即日 名門シーガルズとXリーグには事前に情報なく - ベースボール･マガジン社](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tbXpLem5LSUNURzlYSHg4aGVDOURGLUJNeFVGMVBZdlNNYU9adDlOSEV0bkRvRGx5eWV5QXhXYkxRdnpfTUVZU19SRVpqVkxYZDVNaWp2WS1iUQ?oc=5) - ベースボール･マガジン社 (Fri, 27 Nov 2026) [score: 0.125]
-  - [萩生田氏、第３子１０００万円に慎重：時事ドットコム - 時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhRFJGNmNOemJmbG1yV05DYjRyZFpRTWN1aHdvV1o3MWd6OVN3ZFMwOEVobDNWTFF6M2h1akhsRWFsTkowV0o1VldLejVPb0d3bVJxcUxjMFhaUUdoTzhDMi1OZw?oc=5) - 時事ドットコム (Mon, 30 Nov 2026) [score: 0.125]
   - [【アメフト】オービックのスポンサー撤退は即日 名門シーガルズとXリーグには事前に情報なく（BBM Sports） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9KRDNibFFwVWc5bEhKWUlDaWl0T2hTcE9ydlNlZnZHYmZFbTJhV3Z4SVlZdDBMRTh3Z3lzdUlGaDBUaHJMZkgyTVFKX0lhdTh0ZXc0dXFqaDhIeEwwVFhYQTFYUkUtZXZsMy1DUVJ2MzVCR2gyMElkUktrRkt4QTQ?oc=5) - Yahoo!ニュース (Fri, 27 Nov 2026) [score: 0.125]
-  - [【アメフト】「規程違反と、その後の対応が不十分だったことに起因」オービックシーガルズの運営会社が声明 チーム名称は未定、存続に向けて「全力で」（スポーティングニュース日本版） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1tN1V4Y0h2MnBIelJhNHM1aVlrbW1NM2JZWUNERlZpajJoNjdSUmxjekxlSm1Rbm1lQkJFZ0ZJdV9PQVd3anRzRGRMN2tyeWJ0TlpRSksxZ0dsSngwUFZEZEdLenR3WE8wWi14UFZPaDVDS1pic2cwMjl5WmNoc28?oc=5) - Yahoo!ニュース (Sat, 28 Nov 2026) [score: 0.125]
-  - [【アメフト】Ｘリーグプレミア初代王者は？里崎智也氏が予想「決めた！優勝は…」29日PO開幕（日刊スポーツ） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE0tS2otUlFSem9IbGJsSDRZaTNtRjN0UTNTbkRGR0U4TFVLekpaZHpGdU1kVUE2bmFHQ0ppN2U3dmpsdl9MbUNJbFFqQmx0QVlzaGNsLWFvYUpvYmEzYzdSWTZvLVBMWXNiY2ZuZTVIeEQ2dWd0cEpiNUdKMmpzLTg?oc=5) - Yahoo!ニュース (Tue, 24 Nov 2026) [score: 0.125]
-  - [【アメフト】ライスボウル目指す6チームが決まる 最後の枠は東京ガス 初出場は富士フイルム海老名（BBM Sports） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9MYWJOSmE4bkdsSmVlNTR1WnJNUWdrWk4yMDlGbHdRRGZNODNyd0s3TmloQjl5Qkpabnd1dUZaSE5keXVrSDBhMU9YVDN0LU1pRkRpWUdDSXNUcVJQNF9fek16STd4MDNWeW1oTmJtZktzMHJSZEZLeFk4NnJfQUU?oc=5) - Yahoo!ニュース (Tue, 24 Nov 2026) [score: 0.125]
-  - [アメフト立命大 甲子園ボウル3連覇まであと2勝 ロス五輪種目と二刀流のRB奥村 83ヤード独走TD （スポニチアネックス） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1CRFF1NDlHaVM5Wk9NazBCRXVaWnZtZGdwWWtmSXNwdnFfc1hwb2ljY3IzWXR0eXk1TVI0OWtWa0I3N0tCZUJpQlRmcXFHckU3U0lONU1iVzBBWExnMTcwc2x0TlR3eG9pVE5oV1VKZk03QmR4QzFjbXZ2MjE1VGc?oc=5) - Yahoo!ニュース (Sun, 29 Nov 2026) [score: 0.125]
+  - [練習球売却、社員を懲戒解雇 時事通信：時事ドットコム - 時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUbWdfZ0xTcmtDdEpuSWtIZTJub2FqcF9aS1pDc2NtNXdLLWY4Qm56a29SdldPaTV1SXp6RGVJM3BwaDY3UWctQXhBNGgwZ2lqVXE2cHZGOFIyWWVqaTNqNzBRRQ?oc=5) - 時事ドットコム (Tue, 24 Nov 2026) [score: 0.125]
+  - [バスケBリーグが収入1000億円、不祥事のアメフトXリーグとの分岐点 - 日本経済新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE1uRGdzWGl2cktqR2Fpa2lYaFphWXNfRTRNUzJhb0s4cmZkdG14YkkzYmxPLTdaVjhud2JhX0xYRFVfQUVYUml1N3JacnU3TGsxVU9yMTFJeW95OXh5MUJ1dDhFSktCc3FtczJrbg?oc=5) - 日本経済新聞 (Sun, 22 Nov 2026) [score: 0.125]
+  - [【アメフト】東北大に逆転勝利で甲子園ボウルまであと１勝！ 攻守に課題が残るも宮本樹音の２つのタッチダウンで試合を決めた/全日本大学選手権 準々決勝 対東北大学 HORNETS – スポーツ法政 - スポーツ法政](https://news.google.com/rss/articles/CBMiRkFVX3lxTFAzRGNEMFV0c1BPZ01ZMEhIbHB3eEhQc2xFc3ppQXhtT05penFNbERpQ29UMnNENTJZZExyS0M0ZktSZmtXTVE?oc=5) - スポーツ法政 (Sat, 28 Nov 2026) [score: 0.125]
+  - [アメフト - 早稲田大OL・宇野業嘉 198cm、146kgの1年生が左タックルでリーグ戦全先発 - 4years](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CT01yTXBGRmdROUVOMjdsbFMtUDY5eDRNVTUxZFQyM2lPR2NxWlI3VngxYkVJaTlZMGhBdWZDNEd6MU5mZk5MVC14bWt2Nm1kanMw?oc=5) - 4years (Thu, 26 Nov 2026) [score: 0.125]
+  - [啓明、関学 決勝進出ならず 全国高校アメフト関西大会準決勝|スポーツ - 神戸新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTFB3a1ZGQnV4NGliV3JVNGhBQ2c4Tjd1NkJUQ3FBQW9oV1hESmZHSzZWWTByOEJkQUJ2UGFMQUp3eFl2NXNab3BKSXlOYjlqLTU5aXJRLURwX056cjdHS2xHVnQwMFQzOVBLOTRraQ?oc=5) - 神戸新聞 (Sat, 28 Nov 2026) [score: 0.125]
+  - [【アメフト】慶應義塾高校では関東制覇 悔しさを糧に大学では日本一を 大島拓翔×鶴田眞司×戸田旭／１年生インタビュー「ROOKIES FILE」Vol.2 - 慶應スポーツ新聞会](https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xUXFBd2M2b3k2NXZyN013S3ZRZndIYmZyRF9ibkFIaXRkZXZqanVGeS16OGhCOC1pUW80cWZUc3FUQzJkenRnazhlMA?oc=5) - 慶應スポーツ新聞会 (Thu, 19 Nov 2026) [score: 0.125]
+  - [【26年合格】公務員試験の時事対策おすすめ参考書・問題集4選！ - アガルートアカデミー](https://news.google.com/rss/articles/CBMidkFVX3lxTE9HVW85bDVONk5pOUNuSjdndHd4dGxJczlqM0N2WERvNS1LeUdLUTFfWXNfM25CZzlxdnI2ekJNTHFJOV9MaHZ0MVRPTXlpd2JMRlhHZ1BNUXZsVG1IaXBVdDBUd29ralNrSXNVdU9LckdGR2Jqa3c?oc=5) - アガルートアカデミー (Wed, 25 Nov 2026) [score: 0.125]
+  - [【アメフト】法政、残り1分56秒の決勝TDで東北大に逆転勝ち 1年生QB田邊悠人が2本のロングラン、パスは1回成功でもランで303yd - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFA4Rk8xMkxOM180MFdVcXhqeXUwRVNMeGxEb0x0NGRaMVZPaTZUNVB5T281enZMZi1aODRMVWR1SnppUVN1MExBb2E2WThQMFZVVlFrblpvVGp2bGlCbVdXbVljNG4tY1VCT0tqYUN3STlURTVuTWlqYmF3eGx2SHc?oc=5) - Yahoo!ニュース (Sat, 28 Nov 2026) [score: 0.125]
 - 海外の関連ニュース:
-  - **[ネットフリックス、元WBD幹部2人を新映画レーベルに起用](https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html)** - CNBC (2026-11-30T20:58) [score: 0.333]
-    - 原題: Netflix taps seasoned WBD execs for new film label
-    - 要約: スカイダンスとの合併を経てワーナー・ブラザース・ディスカバリーを退社したパム・アブディ氏とマイク・デ・ルーカ氏が、1か月後にネットフリックスへ移ると米CNBCが報じている。
-  - **[ゴッサム賞、作品賞は『The Invite』　4部門で同点受賞](https://deadline.com/2026/11/gotham-awards-2026-winners-list-1237235527/)** - Deadline (2026-12-01T03:15) [score: 0.333]
-    - 原題: Gotham Film Awards: ‘The Invite’ Takes Best Picture; Four Ties Including Acting Prizes & Director – Full List
-    - 要約: 第36回ゴッサム映画賞がニューヨークで発表され、A24の『The Invite』が最優秀作品賞を受賞。監督賞や演技部門など4部門で同点受賞となったとデッドラインが伝えている。
-  - **[タランティーノ、「最後の作品」撤回示唆 「老人映画を撮ることになる」](https://deadline.com/2026/11/quentin-tarantino-last-film-admission-1237236331/)** - Deadline (2026-12-01T01:10) [score: 0.333]
-    - 原題: Quentin Tarantino Admits His Last Film Probably Won’t Be Be His Last Film: “I’m Officially Gonna Be Making Old Man Movies”
-    - 要約: 映画監督クエンティン・タランティーノが、次回作を最後にするとの公言について「自分で自分を追い込んだ」と認め、引退しない可能性を示唆したと報じられている。「公式に老人映画を撮ることになる」と語ったという。
-  - **[オスカー候補ヤンス・フォード、ドキュメンタリー『Buckskin』に参加](https://deadline.com/2026/11/buckskin-documentary-yance-ford-ep-1237236352/)** - Deadline (2026-12-01T01:02) [score: 0.333]
-    - 原題: Oscar Nominee Yance Ford Joins ‘Buckskin’ Team; Award-Winning Film Explores Pioneering Forester & Entomologist Carroll B. Williams Jr.
-    - 要約: 『ストロング・アイランド』のヤンス・フォード監督が、マーズ・ヴェローネ監督のドキュメンタリー『Buckskin』に製作総指揮として参加すると報じられた。同作はシカゴ国際映画祭の銀ヒューゴ賞など複数の賞を受賞している。
-  - **[アヌシー最高賞『The Violinist』 スペインが支えた制作の舞台裏](https://variety.com/2026/film/global/the-violinist-raul-garcia-ervin-han-paloma-mora-1236961548/)** - Variety (2026-12-01T01:37) [score: 0.333]
-    - 原題: ‘The Violinist’: What Spain Brought to the Table on an Animated Film Steeped in Singapore’s History
-    - 要約: シンガポールの歴史を背景にしたアニメ映画『The Violinist』が、2026年アヌシー国際アニメ映画祭の最高賞クリスタル賞と金馬奨2部門を受賞。約80年にわたる愛の物語で、トロントや釜山にも出品されたと伝えている。
-  - **[スペイン総選挙 映画業界、極右VOXの台頭を懸念](https://variety.com/2026/film/global/spain-election-results-pedro-sanchez-vox-almodovar-1236961462/)** - Variety (2026-12-01T00:53) [score: 0.333]
-    - 原題: Spain’s Election Results: Film Industry Fears Threat from Far Right Vox
-    - 要約: 1982年以来の高投票率となったスペイン総選挙で、サンチェス首相が保守・国民党のフェイホー氏に電話したと報じられた。アルモドバル監督が最終集会に登場するなど、映画業界は極右VOXの影響を懸念しているという。
-  - **[ゴッサム賞、『The Invite』が最優秀作品賞](https://www.hollywoodreporter.com/movies/movie-news/2026-gotham-film-awards-winners-list-1236765145/)** - The Hollywood Reporter (2026-12-01T00:08) [score: 0.333]
-    - 原題: Gotham Film Awards: ‘The Invite’ Wins Best Feature
-    - 要約: 米インディペンデント映画の祭典ゴッサム映画賞で『The Invite』が最優秀作品賞を受賞したと報じられた。今年は同作を含む5作品が各4部門でノミネートされていた。
-  - **[ヴィルヌーヴ監督、次期007は「伝統的」路線と明言](https://www.breitbart.com/entertainment/2026/11/30/director-denis-villeneuve-pledges-a-traditional-unapologetic-james-bond-film-not-here-to-change-the-dna/)** - Breitbart (2026-11-30T13:43) [score: 0.333]
-    - 原題: Director Denis Villeneuve Pledges a Traditional, 'Unapologetic' James Bond Film: 'Not Here to Change the DNA'
-    - 要約: 次回作「007」の監督に決まった『デューン』のドゥニ・ヴィルヌーヴ氏が、「DNAを変えるつもりはない」として、伝統的で妥協しないボンド像を目指すと語ったとブライトバートが報じた。
-  - **[2026年ゴッサム映画賞 受賞リスト(随時更新)](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNWUtaEFaRHk2cjFmQzJXU2xIVEZoZ2xaOGVpNE1rNTRrWktCSmdnbU1UelQySE10SDY1alZfMjFuNG9zbFpXWTF4LVZyb2d5LS15QWhWeWlHRWlEUnRFcUVaUVdtQkVKbm9Gem45YTc1MDhucWtkcTNSQ2pZNmdLUjNhQTVzZFNFc3lBa3JXSzFvRzhHb3o5UVNyRk1TRUpmeWc?oc=5)** - The Hollywood Reporter (2026-12-01T02:58) [score: 0.333]
-    - 原題: 2026 Gotham Film Awards: Winners List (Updating Live)
-    - 要約: 2026年ゴッサム映画賞の受賞結果が各メディアで随時更新されている。ナオミ・ワッツらスターがレッドカーペットに登場したと伝えられている。
-  - **[トランプ氏、映画・TV制作の米国回帰へ法整備に着手と表明](https://news.google.com/rss/articles/CBMixwFBVV95cUxPZnBBSENzdjU0SFBzdGJyMTFwNVgtVU9vblZSYXF3VU5STHNsaHhTcnFTOTZMampXQnQzS2JIazQ3X3NOazNyWUJrcHZNbEk0bHBZZzlQUENHSmNiTF84ZDZTbE16bzNKM1dES09WQzA2OXlyUU9UXzNrbVVqU2tWTjhSY0MwMnV0ellkMHRMQ3licVZ0V1J6MkNDV1N4amxKN0lQNEp1YU9IVW5SUHR5cnNGSkNESWVvRTl5VHhXOXlHbzE3Tnlj?oc=5)** - Reuters (2026-11-30T04:11) [score: 0.333]
-    - 原題: Trump says he is working on legislation to bring film, TV production back to US
-    - 要約: トランプ米大統領が、海外に流出した映画やテレビの制作を米国内に呼び戻すための法案づくりを進めていると述べたと報じられている。
+  - **[ベルリン映画祭、AI題材の法廷劇『Zoma』で開幕へ](https://variety.com/2026/film/global/berlin-film-festival-zoma-leonie-benesch-barbara-sukowa-1236962433/)** - Variety (2026-12-02T10:15) [score: 0.333]
+    - 原題: Berlin Film Festival to Open With ‘Zoma,’ a Courtroom Drama With an AI Twist
+    - 要約: アリレザ・ゴラフシャン監督の法廷ドラマ『Zoma』が2月10日開幕の第77回ベルリン国際映画祭のオープニング作品に決まったと報じられた。レオニー・ベネシュとバルバラ・スコヴァが出演し、脚本はオスカー候補のモリッツ・ビンダーらが共同執筆。コンペ外のベルリナーレ特別ガラ上映となる。
+  - **[ベネシュ主演『Zoma』、2027年ベルリン映画祭の開幕作に](https://www.hollywoodreporter.com/movies/movie-news/zoma-with-leonie-benesch-to-open-2027-berlin-film-festival-1236764703/)** - The Hollywood Reporter (2026-12-02T10:15) [score: 0.333]
+    - 原題: ‘Zoma,’ Starring Leonie Benesch, to Open the 2027 Berlin Film Festival
+    - 要約: アリレザ・ゴラフシャン監督の法廷ドラマ『Zoma』が2月10日開幕の第77回ベルリナーレのオープニング作品になるとされる。レオニー・ベネシュが主演し、バルバラ・スコヴァが共演する。
+  - **[タランティーノ、「10本で引退」撤回示唆](https://boundingintocomics.com/movies/movie-news/quentin-tarantino-says-he-doesnt-know-when-therell-be-an-11th-film-loosening-his-10-movie-limit)** - Bounding into comics (2026-12-01T13:42) [score: 0.333]
+    - 原題: Quentin Tarantino says he doesn’t know ‘when there’ll be an 11th’ film, loosening his 10-movie limit
+    - 要約: 『パルプ・フィクション』のクエンティン・タランティーノ監督は長年、10作目で引退すると語ってきたが、「11作目がいつになるか分からない」と述べ、方針を緩めたと報じられている。9作目『ワンス・アポン・ア・タイム・イン・ハリウッド』から7年が経過している。
+  - **[タランティーノ、10本ルール見直し 11作目に含み](https://thatparkplace.com/quentin-tarantino-rethinks-his-10-movie-rule-opens-door-to-an-11th-film/)** - That park place (2026-12-01T13:42) [score: 0.333]
+    - 原題: Quentin Tarantino Rethinks His 10-Movie Rule, Opens Door to an 11th Film
+    - 要約: タランティーノ監督が、10作で引退するとしてきた自身のルールを再考し、11作目の可能性に扉を開いたと報じられた。9作目『ワンス・アポン・ア・タイム・イン・ハリウッド』から7年が経つ。
+  - **[ノーラン監督、『Digger』を擁護「永遠に語られる」](https://cosmicbook.news/nolan-digger)** - Cosmic Book News (2026-12-01T23:10) [score: 0.333]
+    - 原題: Christopher Nolan Defends Digger: ‘People Will Be Talking About This Film Forever’
+    - 要約: Cosmic Book Newsによると、クリストファー・ノーラン監督が全米監督協会でアレハンドロ・G・イニャリトゥ監督と対談し、映画『Digger』を擁護して「この映画は永遠に語り継がれる」と述べたという。
+  - **[ユタ州立大の新マスコット「シスル」お披露目](https://news.google.com/rss/articles/CBMic0FVX3lxTE56Vk1xbTRzSzN1aHNYWkdhTUJwZ2RJYnBPNWdMMTlZNU5oMS1EX19HLVdfcGRYT0pweHp2N3ZJTW5VZXNaWHYtUGlWOGV4N0drSF9Ib3ZvN3U0TDk4bl9lR3otRUtqSkNCTEJYLVZiQzIyeW8?oc=5)** - Utah State University (2026-12-01T13:38) [score: 0.333]
+    - 原題: Meet Thistle, USU's New Live Mascot
+    - 要約: 米ユタ州立大学が、新しい生きたマスコット「シスル」を紹介したと同大が伝えている。
+  - **[ニューヨーク映画批評家協会、2026年ベスト投票進行中](https://news.google.com/rss/articles/CBMigwFBVV95cUxQeUNHb1lMdmVmWERYdGRfZm5CRmlPbDNXYUZlWHdIZHBPWnR6SlA5eVdRRjFxaS1wbFZuaVIyaWVqdld5LVUyY3huMlQzcjNRb2VvYWlRQmFmYjIxbzlXZmY2QVZCMG82ODh5XzdnQVotbnQ0cTlDbGxKd2ttLXR5aGpRcw?oc=5)** - Deadline (2026-12-01T19:13) [score: 0.333]
+    - 原題: New York Film Critics Circle Voting Underway For Best Of 2026 (Updating Live)
+    - 要約: Deadlineは、ニューヨーク映画批評家協会賞の2026年ベスト作品を決める投票が進行中だとして、結果を随時更新で伝えている。
+  - **[NY批評家協会賞2026、作品賞に『You Can See Everything』](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcWg4eTdQWmlHd1lwZDZXcDRzTEhBZXpaQ0V0bi00RXotQ3VSUjdPRGxfSktONE5sSXJvWmRVbW1CUkZXdm11VE40Vk5ZZU41ZnpqT3U0eHZKVDdXN19CbmdfZTJfdEM0eUJPdWNFM1BGU3o0eGFnd0NLN2xwTHU5LVVvbmlJNE1vSzdqZUt4UkFGMHJH?oc=5)** - Variety (2026-12-01T14:00) [score: 0.333]
+    - 原題: New York Film Critics Circle Winners 2026: ‘You Can See Everything’ Named Best Film as Jeon Do-yeon, Antonio Banderas and More Take Acting Prizes
+    - 要約: ニューヨーク映画批評家協会賞2026の受賞結果が発表され、『You Can See Everything』が作品賞に選ばれたとVarietyが報じている。演技部門ではチョン・ドヨンやアントニオ・バンデラスらが受賞した。
+  - **[NY批評家協会賞、2026年最優秀作品に『You Can See Everything』](https://news.google.com/rss/articles/CBMirwFBVV95cUxOMUhkak9hX2h6WE8tb0I0WXVxMnJMMkFldnBlbTFGUFR5VzVyVDR6T1lSQVRPeV9URmp5bmJuNms3MnNqTUVVRTlmRDFEb3QzeWZJT0VuSDJZdWtWVFZPVW1OTmNabFE3RHduTjQ1NG90Y0ZSc3FOZVh5QkNTZEJLcXIxalp1T094YjB0NUZxWnZkaVJHV3h4QTMzRGZMVjUxdkRVRFplVzVyeWMwRGFR?oc=5)** - The Hollywood Reporter (2026-12-01T19:56) [score: 0.333]
+    - 原題: New York Film Critics Circle Picks ‘You Can See Everything’ as Best Film of 2026
+    - 要約: ニューヨーク映画批評家協会が2026年の最優秀作品に『You Can See Everything』を選出したと、ハリウッド・リポーターが報じている。
+  - **[『You Can See Everything』がNY批評家協会賞作品賞 受賞一覧](https://news.google.com/rss/articles/CBMisAFBVV95cUxOaFRfOUxvWTg1Zno3S3dmLXpUc0tCaVhubk0zZDk3OFJadnNoRkpqa0I3Y1ppeFVMQ1NabXFiOFl3ZlRUSUM4aEl6czM2OTFTSy05ZTA1cnF6MllJNUIzSWd4VEdNN0VUbjYtX2tLcnZIU0lILUNxVHFqU0pzR2FmMkZZUEd6aklyQXJQeE1QNXBhOWtiYy05MFQ3UXh2dTFaZHo3MGdKZy1ZYlhub2I2Zw?oc=5)** - IndieWire (2026-12-01T15:00) [score: 0.333]
+    - 原題: ‘You Can See Everything’ Wins Best Film at 2026 New York Film Critics Circle Awards — Full Winners List
+    - 要約: 2026年のニューヨーク映画批評家協会賞で『You Can See Everything』が作品賞を受賞。IndieWireが全受賞リストを伝えている。
 
 #### 動画: [【炎上】公開2週間で吹き替えを作り直し!? 映画｢ワイルドウッド｣が｢インフルエンサー声優｣を降ろしてプロ声優版を急きょ制作...【すみあお時事】](https://www.youtube.com/watch?v=z-SiVLjL41Q)
-- 公開日: 2026-11-21 / 再生数: 1,179 / 高評価: 24 / 視聴者関心度: x1.09
+- 公開日: 2026-11-21 / 再生数: 1,185 / 高評価: 25 / 視聴者関心度: x1.14
 - キーワード: 炎上, すみあお時事, 映画, 声優, ワイルドウッド, インフルエンサー, プロ, 公開
 - 英訳キーワード: Film, Voice acting in Japan, Wildwood, Influencer, Professional
 - 視聴者コメントの頻出語: ジブリ, 署名運動, 風立, ポチッとな, ギャグアドリブ, コレ, チラホラ, セリフ, ラテンアメリカレベル, オネアミス
 - 国内の関連ニュース:
-  - [映画『スピノザの診察室』公式サイト｜2027年8月27日（金）全国公開 - 松竹株式会社](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIWEtXWXZUZ1FMR3U0TEVwX1lrQkRYTEV1R011VU15YnN6dm04VlFvRklqMXN1Q3JzX0FKekNvV2VJQlljSFN6bDlvX0tNUkh4UnJacnQwcw?oc=5) - 松竹株式会社 (Wed, 25 Nov 2026) [score: 0.25]
-  - [映画マッシュル キャスト16人公開 - Yahoo!ニュース](https://news.google.com/rss/articles/CBMiUEFVX3lxTE55S2oyenhqUVh4WkpyVnVydTVxRmROWjlLbzMzOEVpRWpUeTVNUlBSOVhybndQaVJFcHk1VHNiV3hfMUtMYkd1QjI2cXg1eTI3?oc=5) - Yahoo!ニュース (Mon, 30 Nov 2026) [score: 0.25]
-  - [LINKIN PARK、ドキュメンタリー映画"LINKIN PARK: UNSHATTER"日本語字幕付きティーザー映像公開！"12/3を待つ"との情報も！？ - 激ロック](https://news.google.com/rss/articles/CBMie0FVX3lxTFBabUlxdFFrMTkxdm02RnJ5VUw5Z3o2bVJfSVVlYmVVN0JWeWcyTHU5eHNLVXZCWVlHalNQN2p6b1ktZXlfX0ViaEVfQVZhY19nMjlqaTdoaUo1Z2QxdDQwVUtPdkhOSHppVjlzeThoV3RtMnYtbW5TaXNmRQ?oc=5) - 激ロック (Fri, 27 Nov 2026) [score: 0.25]
-  - [ドキュメンタリー映画「OiBokkeShi 99歳の看板俳優」 - KSB瀬戸内海放送](https://news.google.com/rss/articles/CBMiUEFVX3lxTE05NnJ4YnM4MFd3eW0zUTdIdW9FWDFLTjdfNHR4dy1OUFhDbE1fQ1JWUTllU2pJUTN0Q3NCLVNkXzMwRG1MRFNWMEFIUnVacWZG?oc=5) - KSB瀬戸内海放送 (Fri, 27 Nov 2026) [score: 0.125]
-  - [12月1日「映画の日」、TOHOシネマズは1,000円据え置き イオンシネマ板橋・MOVIXさいたま・ユナイテッド・シネマ豊洲など5館も - 共同通信PRワイヤー](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvbnVWTkZWSzFWRm4zY2pQd3RwNTFUeXBUeUFLQldxUG9WSnJwV3U0Tjdycjd6blZJUFkyRmlxekFpNWg5blA5akRHeWlOdHdrWE1HWUNodw?oc=5) - 共同通信PRワイヤー (Mon, 30 Nov 2026) [score: 0.125]
-  - [映画『ダーウィンズゲーム』 本予告映像＆本ポスタービジュアル＆新キャスト解禁！！ - 東映株式会社](https://news.google.com/rss/articles/CBMidEFVX3lxTE0xNEJvWnpYN1FITXFwWmVWNExlV09EenhQVWxnaUVQSjFQV0swSVQ1eEMwT04tUWxCcUVRUEphODMxb1lYb204QUowOWt2ZTJhUWQweWZtVEZQX1NwTEVqVEl3akR2aW1wOWZKdHFWWnBrcWZM?oc=5) - 東映株式会社 (Fri, 27 Nov 2026) [score: 0.125]
-  - [映画『スペシャルズ』Blu-ray＆DVD発売記念キャンペーン・イベント実施決定！ - 映画『スペシャルズ』](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJZ1NLQXZkWnVoY0ExenhvWDFrX0hQSVNBVUp4ZXNvQ1U3LWJ3TGFpc2FqNzFGRGZ1TEJfY2RrU3c3YmR1VVBCLW1rZV9yTjJWbEx0QTBqWlNmMEJURE5rZ2pB?oc=5) - 映画『スペシャルズ』 (Wed, 18 Nov 2026) [score: 0.125]
-  - [映画復刻上映 商品情報｜アニメ「文豪ストレイドッグス」第5シーズン公式サイト - bungosd.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE43ZkdOVjE1SWxBRkNTQUMtNGZWdGhXU0pfbjRhYU10Tm5uN05vRkd0YVU4WnREUFd0U0Z1azZ6WThYX01ZNTdQT2VydVNISlBOdS1wODdrb3g1cG8?oc=5) - bungosd.com (Sat, 21 Nov 2026) [score: 0.125]
-  - [「ドラシアター 藤子・Ｆ・不二雄 短編映画祭」 全国約100館の劇場にて上映決定！ - ドラえもん公式サイト｜ドラえもんチャンネル](https://news.google.com/rss/articles/CBMiTEFVX3lxTE82UHZLTHlnOVFkYzNfanZWNmZqSElJUWVxMWV3OXBleXcwbVFnemx2QjlidldROTVaUURlWmtadHBLRU90aXdJSjhFOTM?oc=5) - ドラえもん公式サイト｜ドラえもんチャンネル (Fri, 27 Nov 2026) [score: 0.125]
-  - [映画初主演【 希空 】「みんなを引っ張りたい」意気込み語るも「鬼ごっこをやりたい」無邪気すぎる座長っぷりに会場笑顔 - TBS NEWS DIG](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MZ0tZckNiUFlrRkNxX2UwRHJoZkxCSzdTdTNEaU5uS3VleEt4R1JLV1U0Sl8wZzBpWFFfUzYxQ0t2NHlic1ktVmQ3a2IyWG9lcUxmay1OSQ?oc=5) - TBS NEWS DIG (Sat, 28 Nov 2026) [score: 0.125]
+  - [映画『コナン』新作、来年4月16日公開 30周年作品で題名は「ふたりの名探偵（シャーロック）」（オリコン） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBLd0t0VERIelYtZUtLQXRaX3pWWHZJb3lKcTdXa091NUJwT0J3REs5RGFMWHctVGR0cFp0VDlGSFhQS2RuRXNEcTVMTGlsZTFLMFl2cFZXUWt3OTVvVk5va3BHWU9venMwd0NXdjhPUUZmc0pRazVBOWtPYnF4Sjg?oc=5) - Yahoo!ニュース (Tue, 01 Dec 2026) [score: 0.25]
+  - [オフィシャルグッズ 発売決定！ | ニュース | 映画『君の話』公式サイト｜11月27日(金)公開 - 松竹株式会社](https://news.google.com/rss/articles/CBMia0FVX3lxTFBfcndXZTA5SWxlQ2s1azAzQzFXcFU3bnlCOThtV1ltNW1kcUJwQzRReURIaUFteUx3aHNvdk1KeUhrTFJPbXdzU2tzWVlKdF8zTUZBZmlWV2VHaDdNUGNqVnlDek9oekJmQkdB?oc=5) - 松竹株式会社 (Fri, 20 Nov 2026) [score: 0.25]
+  - [第12回 いい映画は誤解にも耐えうる | 一生、答えなんて出ない。だから、つくった。門脇監督と林プロデューサーと、 映画『我々は宇宙人』の話をしました。 | 門脇康平✕林健太郎 - ほぼ日](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WMWxrZEYySTJ6dmxwWXgyaFZqdnBDMXBILU04bUNUR2JVZ0MwTUZGeEdSTmJPeUgxS05qTzF5VGxCQ0pSNWpJTDFNTzlQQl96SmRaNlotdHQ0dXVkbzE4RHV3?oc=5) - ほぼ日 (Mon, 30 Nov 2026) [score: 0.25]
+  - [削除された最新グッズ…京都の映画館が『VIVANT』フライング公開か、ファン困惑も気になる“2500円の品”（週刊女性PRIME） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBMRjNpcVMzZEhVTmFZLUxGZWsxeVNSaUFuWHhLdlVWTGExVjc1ODd0RUk1LUtqSVpWQ1lFTURqNmtvVjRsdDV3S3hrdVNsT18tYTRXaE5JSklPa0QwR2pKY1M2NXNWZTFuQ05SakVwNFNINW1XQXdjZUtzWHBHN1U?oc=5) - Yahoo!ニュース (Tue, 01 Dec 2026) [score: 0.25]
+  - [映画会 - 郡山市](https://news.google.com/rss/articles/CBMieEFVX3lxTFBDUHFOam0xdzB2X1JkaHZXNTJhbXdhOXA5RkVxc0hmdXQ3cGZJWUhIb0xkRW5HZFZvQlBPMEFsV3Y5MzZSeU1EeG42bzNZc0MteE1fcXJycHgya1VZUndCMGNSVi1ZeE1kTHdST3V6RDJPaHdOX3hwUw?oc=5) - 郡山市 (Wed, 25 Nov 2026) [score: 0.125]
+  - [映画で旅する山の街-ネパール・カトマンズ-【やまがた秋の芸術祭】｜山形市公式ホームページ - 山形市公式ホームページ](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ05JZnFGdFp1QUpHaE84RV83Mk5jLXBZeVUxWkNtdHExOW9XU3dJTGNHNTc0aFpKZnctSlF2em44eVh5X0JvSkN4c3J4S2RtNXpDLXl6U3IwdmR6bm9iOHpnMDhvSG1xOFpjY0N5Ry1oanVfaFQ4TDRNbzJsMkJRdGxjbUxjVGZ6RTZtVnNwcHAtMUtXWmc?oc=5) - 山形市公式ホームページ (Thu, 19 Nov 2026) [score: 0.125]
+  - [令和8年度人権週間行事「講演と映画の集い」（注釈）受付は終了しました - 練馬区公式ホームページ](https://news.google.com/rss/articles/CBMilAFBVV95cUxQVloxaGpDMGpOb0JsM3UxRzI4dDRrSTBqUGswSFVyZXppZjBfcE5WdGZoVTB6V21WQl9TVmlMU0ZIRGROVmp0M0FzME92c2NoRHFQYURiNkpDc2VneUl2WjEzODBtNU03SU1paldBTkNPVEEzanhtRDlYeUNwcDVhVFVRdWNSQ204dnB5TlZuRG5leWV1?oc=5) - 練馬区公式ホームページ (Fri, 20 Nov 2026) [score: 0.125]
+  - [映画『VIVANT』はどこでみられる？U-NEXTやNetflixでの配信は？ - DAZN](https://news.google.com/rss/articles/CBMiowFBVV95cUxPcVkyNlFtZzFiUmFLVnRXcmFsNll0RDNIZDJOeUVaQi1HRURqQld6aFFpSVR1RGR6anJQTUhoNE1JY3NlUmRBNkkwdWs3UUZFa1o4UW5YZE9MVmxWR3F5UTQ4bzc0WUI1UXE3SXMwSmxWcHZxVTV1eEhERlQxdzdKWE1RZlE0WlRqNEZlRGwwSFI2VWo4cXkzZGFrSzNyLWZwN2Y4?oc=5) - DAZN (Wed, 02 Dec 2026) [score: 0.125]
+  - [人権尊重都市品川宣言33周年 人権週間講演と映画のつどい - www.city.shinagawa.tokyo.jp](https://news.google.com/rss/articles/CBMigAFBVV95cUxPY1JlX2p3NDVIU1NpbnFONWtONXpfT0pyYzhpM09UU3lpVlZOU210QzRCUlZ2MXFRSjQwaDRCRDRfQUhwbUZyRHlILVctM3BNSjdDcURaQkxuZFFrbUdfcDhsdjNMUWRpbk10TFJtTzdWdGpMSGR1akUtaXVWamlINA?oc=5) - www.city.shinagawa.tokyo.jp (Thu, 19 Nov 2026) [score: 0.125]
+  - [それとこの映画はぼくの中では似ていて、 門脇さんが映画をつくってることは、 じつはけっこう前から知っていたんです。 - ほぼ日](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NdHY3WmhIMUxVRUdRSFMyM01uZEdFSGhnTTd2aWpNMWpPUDd3SUR2Q1VXNlBSeVp2aVVDVzl5TFB0djZPdkRoZEN3MGdvenhNZGN4djVqSzVISHNfM0NGSUN3?oc=5) - ほぼ日 (Thu, 19 Nov 2026) [score: 0.125]
 - 海外の関連ニュース:
-  - **[ネットフリックス、元WBD幹部2人を新映画レーベルに起用](https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html)** - CNBC (2026-11-30T20:58) [score: 0.2]
-    - 原題: Netflix taps seasoned WBD execs for new film label
-    - 要約: スカイダンスとの合併を経てワーナー・ブラザース・ディスカバリーを退社したパム・アブディ氏とマイク・デ・ルーカ氏が、1か月後にネットフリックスへ移ると米CNBCが報じている。
-  - **[ゴッサム賞、作品賞は『The Invite』　4部門で同点受賞](https://deadline.com/2026/11/gotham-awards-2026-winners-list-1237235527/)** - Deadline (2026-12-01T03:15) [score: 0.2]
-    - 原題: Gotham Film Awards: ‘The Invite’ Takes Best Picture; Four Ties Including Acting Prizes & Director – Full List
-    - 要約: 第36回ゴッサム映画賞がニューヨークで発表され、A24の『The Invite』が最優秀作品賞を受賞。監督賞や演技部門など4部門で同点受賞となったとデッドラインが伝えている。
-  - **[タランティーノ、「最後の作品」撤回示唆 「老人映画を撮ることになる」](https://deadline.com/2026/11/quentin-tarantino-last-film-admission-1237236331/)** - Deadline (2026-12-01T01:10) [score: 0.2]
-    - 原題: Quentin Tarantino Admits His Last Film Probably Won’t Be Be His Last Film: “I’m Officially Gonna Be Making Old Man Movies”
-    - 要約: 映画監督クエンティン・タランティーノが、次回作を最後にするとの公言について「自分で自分を追い込んだ」と認め、引退しない可能性を示唆したと報じられている。「公式に老人映画を撮ることになる」と語ったという。
-  - **[オスカー候補ヤンス・フォード、ドキュメンタリー『Buckskin』に参加](https://deadline.com/2026/11/buckskin-documentary-yance-ford-ep-1237236352/)** - Deadline (2026-12-01T01:02) [score: 0.2]
-    - 原題: Oscar Nominee Yance Ford Joins ‘Buckskin’ Team; Award-Winning Film Explores Pioneering Forester & Entomologist Carroll B. Williams Jr.
-    - 要約: 『ストロング・アイランド』のヤンス・フォード監督が、マーズ・ヴェローネ監督のドキュメンタリー『Buckskin』に製作総指揮として参加すると報じられた。同作はシカゴ国際映画祭の銀ヒューゴ賞など複数の賞を受賞している。
-  - **[アヌシー最高賞『The Violinist』 スペインが支えた制作の舞台裏](https://variety.com/2026/film/global/the-violinist-raul-garcia-ervin-han-paloma-mora-1236961548/)** - Variety (2026-12-01T01:37) [score: 0.2]
-    - 原題: ‘The Violinist’: What Spain Brought to the Table on an Animated Film Steeped in Singapore’s History
-    - 要約: シンガポールの歴史を背景にしたアニメ映画『The Violinist』が、2026年アヌシー国際アニメ映画祭の最高賞クリスタル賞と金馬奨2部門を受賞。約80年にわたる愛の物語で、トロントや釜山にも出品されたと伝えている。
-  - **[スペイン総選挙 映画業界、極右VOXの台頭を懸念](https://variety.com/2026/film/global/spain-election-results-pedro-sanchez-vox-almodovar-1236961462/)** - Variety (2026-12-01T00:53) [score: 0.2]
-    - 原題: Spain’s Election Results: Film Industry Fears Threat from Far Right Vox
-    - 要約: 1982年以来の高投票率となったスペイン総選挙で、サンチェス首相が保守・国民党のフェイホー氏に電話したと報じられた。アルモドバル監督が最終集会に登場するなど、映画業界は極右VOXの影響を懸念しているという。
-  - **[ゴッサム賞、『The Invite』が最優秀作品賞](https://www.hollywoodreporter.com/movies/movie-news/2026-gotham-film-awards-winners-list-1236765145/)** - The Hollywood Reporter (2026-12-01T00:08) [score: 0.2]
-    - 原題: Gotham Film Awards: ‘The Invite’ Wins Best Feature
-    - 要約: 米インディペンデント映画の祭典ゴッサム映画賞で『The Invite』が最優秀作品賞を受賞したと報じられた。今年は同作を含む5作品が各4部門でノミネートされていた。
-  - **[ヴィルヌーヴ監督、次期007は「伝統的」路線と明言](https://www.breitbart.com/entertainment/2026/11/30/director-denis-villeneuve-pledges-a-traditional-unapologetic-james-bond-film-not-here-to-change-the-dna/)** - Breitbart (2026-11-30T13:43) [score: 0.2]
-    - 原題: Director Denis Villeneuve Pledges a Traditional, 'Unapologetic' James Bond Film: 'Not Here to Change the DNA'
-    - 要約: 次回作「007」の監督に決まった『デューン』のドゥニ・ヴィルヌーヴ氏が、「DNAを変えるつもりはない」として、伝統的で妥協しないボンド像を目指すと語ったとブライトバートが報じた。
-  - **[2026年ゴッサム映画賞 受賞リスト(随時更新)](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNWUtaEFaRHk2cjFmQzJXU2xIVEZoZ2xaOGVpNE1rNTRrWktCSmdnbU1UelQySE10SDY1alZfMjFuNG9zbFpXWTF4LVZyb2d5LS15QWhWeWlHRWlEUnRFcUVaUVdtQkVKbm9Gem45YTc1MDhucWtkcTNSQ2pZNmdLUjNhQTVzZFNFc3lBa3JXSzFvRzhHb3o5UVNyRk1TRUpmeWc?oc=5)** - The Hollywood Reporter (2026-12-01T02:58) [score: 0.2]
-    - 原題: 2026 Gotham Film Awards: Winners List (Updating Live)
-    - 要約: 2026年ゴッサム映画賞の受賞結果が各メディアで随時更新されている。ナオミ・ワッツらスターがレッドカーペットに登場したと伝えられている。
-  - **[トランプ氏、映画・TV制作の米国回帰へ法整備に着手と表明](https://news.google.com/rss/articles/CBMixwFBVV95cUxPZnBBSENzdjU0SFBzdGJyMTFwNVgtVU9vblZSYXF3VU5STHNsaHhTcnFTOTZMampXQnQzS2JIazQ3X3NOazNyWUJrcHZNbEk0bHBZZzlQUENHSmNiTF84ZDZTbE16bzNKM1dES09WQzA2OXlyUU9UXzNrbVVqU2tWTjhSY0MwMnV0ellkMHRMQ3licVZ0V1J6MkNDV1N4amxKN0lQNEp1YU9IVW5SUHR5cnNGSkNESWVvRTl5VHhXOXlHbzE3Tnlj?oc=5)** - Reuters (2026-11-30T04:11) [score: 0.2]
-    - 原題: Trump says he is working on legislation to bring film, TV production back to US
-    - 要約: トランプ米大統領が、海外に流出した映画やテレビの制作を米国内に呼び戻すための法案づくりを進めていると述べたと報じられている。
+  - **[ベルリン映画祭、AI題材の法廷劇『Zoma』で開幕へ](https://variety.com/2026/film/global/berlin-film-festival-zoma-leonie-benesch-barbara-sukowa-1236962433/)** - Variety (2026-12-02T10:15) [score: 0.2]
+    - 原題: Berlin Film Festival to Open With ‘Zoma,’ a Courtroom Drama With an AI Twist
+    - 要約: アリレザ・ゴラフシャン監督の法廷ドラマ『Zoma』が2月10日開幕の第77回ベルリン国際映画祭のオープニング作品に決まったと報じられた。レオニー・ベネシュとバルバラ・スコヴァが出演し、脚本はオスカー候補のモリッツ・ビンダーらが共同執筆。コンペ外のベルリナーレ特別ガラ上映となる。
+  - **[ベネシュ主演『Zoma』、2027年ベルリン映画祭の開幕作に](https://www.hollywoodreporter.com/movies/movie-news/zoma-with-leonie-benesch-to-open-2027-berlin-film-festival-1236764703/)** - The Hollywood Reporter (2026-12-02T10:15) [score: 0.2]
+    - 原題: ‘Zoma,’ Starring Leonie Benesch, to Open the 2027 Berlin Film Festival
+    - 要約: アリレザ・ゴラフシャン監督の法廷ドラマ『Zoma』が2月10日開幕の第77回ベルリナーレのオープニング作品になるとされる。レオニー・ベネシュが主演し、バルバラ・スコヴァが共演する。
+  - **[タランティーノ、「10本で引退」撤回示唆](https://boundingintocomics.com/movies/movie-news/quentin-tarantino-says-he-doesnt-know-when-therell-be-an-11th-film-loosening-his-10-movie-limit)** - Bounding into comics (2026-12-01T13:42) [score: 0.2]
+    - 原題: Quentin Tarantino says he doesn’t know ‘when there’ll be an 11th’ film, loosening his 10-movie limit
+    - 要約: 『パルプ・フィクション』のクエンティン・タランティーノ監督は長年、10作目で引退すると語ってきたが、「11作目がいつになるか分からない」と述べ、方針を緩めたと報じられている。9作目『ワンス・アポン・ア・タイム・イン・ハリウッド』から7年が経過している。
+  - **[タランティーノ、10本ルール見直し 11作目に含み](https://thatparkplace.com/quentin-tarantino-rethinks-his-10-movie-rule-opens-door-to-an-11th-film/)** - That park place (2026-12-01T13:42) [score: 0.2]
+    - 原題: Quentin Tarantino Rethinks His 10-Movie Rule, Opens Door to an 11th Film
+    - 要約: タランティーノ監督が、10作で引退するとしてきた自身のルールを再考し、11作目の可能性に扉を開いたと報じられた。9作目『ワンス・アポン・ア・タイム・イン・ハリウッド』から7年が経つ。
+  - **[ノーラン監督、『Digger』を擁護「永遠に語られる」](https://cosmicbook.news/nolan-digger)** - Cosmic Book News (2026-12-01T23:10) [score: 0.2]
+    - 原題: Christopher Nolan Defends Digger: ‘People Will Be Talking About This Film Forever’
+    - 要約: Cosmic Book Newsによると、クリストファー・ノーラン監督が全米監督協会でアレハンドロ・G・イニャリトゥ監督と対談し、映画『Digger』を擁護して「この映画は永遠に語り継がれる」と述べたという。
+  - **[NY批評家協会賞2026、作品賞に『You Can See Everything』](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcWg4eTdQWmlHd1lwZDZXcDRzTEhBZXpaQ0V0bi00RXotQ3VSUjdPRGxfSktONE5sSXJvWmRVbW1CUkZXdm11VE40Vk5ZZU41ZnpqT3U0eHZKVDdXN19CbmdfZTJfdEM0eUJPdWNFM1BGU3o0eGFnd0NLN2xwTHU5LVVvbmlJNE1vSzdqZUt4UkFGMHJH?oc=5)** - Variety (2026-12-01T14:00) [score: 0.2]
+    - 原題: New York Film Critics Circle Winners 2026: ‘You Can See Everything’ Named Best Film as Jeon Do-yeon, Antonio Banderas and More Take Acting Prizes
+    - 要約: ニューヨーク映画批評家協会賞2026の受賞結果が発表され、『You Can See Everything』が作品賞に選ばれたとVarietyが報じている。演技部門ではチョン・ドヨンやアントニオ・バンデラスらが受賞した。
+  - **[NY批評家協会賞、2026年最優秀作品に『You Can See Everything』](https://news.google.com/rss/articles/CBMirwFBVV95cUxOMUhkak9hX2h6WE8tb0I0WXVxMnJMMkFldnBlbTFGUFR5VzVyVDR6T1lSQVRPeV9URmp5bmJuNms3MnNqTUVVRTlmRDFEb3QzeWZJT0VuSDJZdWtWVFZPVW1OTmNabFE3RHduTjQ1NG90Y0ZSc3FOZVh5QkNTZEJLcXIxalp1T094YjB0NUZxWnZkaVJHV3h4QTMzRGZMVjUxdkRVRFplVzVyeWMwRGFR?oc=5)** - The Hollywood Reporter (2026-12-01T19:56) [score: 0.2]
+    - 原題: New York Film Critics Circle Picks ‘You Can See Everything’ as Best Film of 2026
+    - 要約: ニューヨーク映画批評家協会が2026年の最優秀作品に『You Can See Everything』を選出したと、ハリウッド・リポーターが報じている。
+  - **[『You Can See Everything』がNY批評家協会賞作品賞 受賞一覧](https://news.google.com/rss/articles/CBMisAFBVV95cUxOaFRfOUxvWTg1Zno3S3dmLXpUc0tCaVhubk0zZDk3OFJadnNoRkpqa0I3Y1ppeFVMQ1NabXFiOFl3ZlRUSUM4aEl6czM2OTFTSy05ZTA1cnF6MllJNUIzSWd4VEdNN0VUbjYtX2tLcnZIU0lILUNxVHFqU0pzR2FmMkZZUEd6aklyQXJQeE1QNXBhOWtiYy05MFQ3UXh2dTFaZHo3MGdKZy1ZYlhub2I2Zw?oc=5)** - IndieWire (2026-12-01T15:00) [score: 0.2]
+    - 原題: ‘You Can See Everything’ Wins Best Film at 2026 New York Film Critics Circle Awards — Full Winners List
+    - 要約: 2026年のニューヨーク映画批評家協会賞で『You Can See Everything』が作品賞を受賞。IndieWireが全受賞リストを伝えている。
+  - **[ニューヨーク映画批評家協会、2026年ベスト投票進行中](https://news.google.com/rss/articles/CBMigwFBVV95cUxQeUNHb1lMdmVmWERYdGRfZm5CRmlPbDNXYUZlWHdIZHBPWnR6SlA5eVdRRjFxaS1wbFZuaVIyaWVqdld5LVUyY3huMlQzcjNRb2VvYWlRQmFmYjIxbzlXZmY2QVZCMG82ODh5XzdnQVotbnQ0cTlDbGxKd2ttLXR5aGpRcw?oc=5)** - Deadline (2026-12-01T19:13) [score: 0.2]
+    - 原題: New York Film Critics Circle Voting Underway For Best Of 2026 (Updating Live)
+    - 要約: Deadlineは、ニューヨーク映画批評家協会賞の2026年ベスト作品を決める投票が進行中だとして、結果を随時更新で伝えている。
+  - **[16年温めた『Wildwood』、トラビス・ナイトが手放す時](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTXMwREdDZktXcFNUd0EwUm53TTVQRHBmclJqZkNwQXZQUTVqRnhHWnluRERWZ25vcEdxMEZrMUlRQW45eU9xZ1M1b2FIbWljTDRaLWNlSUJhWlRBWFpqZ0c4cTFrUy1yNDNmOFJ1YzdWRGZEUVJfbl9TVFFLMzF5elZNSGhNbkJNakRQRFhZUTJnMGtlOFhVeWZiT3ZiaWk0V1VYSnF1Q1VDWThXeHhzWkJMbw?oc=5)** - IndieWire (2026-12-01T16:00) [score: 0.2]
+    - 原題: Travis Knight Spent 16 Years Holding on to ‘Wildwood’ — Now, He Has to Let It Go
+    - 要約: アニメ監督トラビス・ナイトが16年にわたり企画を抱え続けた『Wildwood』について、ついに手放すことになったとIndieWireが報じている。
 
 #### 動画: [アダム･ドライバー､幻の｢ザ･ハント･フォー･ベン･ソロ｣の打ち切りを｢犯罪的｣と非難! ベン･ソロ映画はなぜ実現しなかった?【すみあお時事】](https://www.youtube.com/watch?v=foEjEPwwUCs)
-- 公開日: 2026-11-19 / 再生数: 928 / 高評価: 28 / 視聴者関心度: x0.86
+- 公開日: 2026-11-19 / 再生数: 930 / 高評価: 28 / 視聴者関心度: x0.89
 - キーワード: ベン, ソロ, すみあお時事, 映画, アダム, ドライバー, ハント, フォー
 - 英訳キーワード: Ben, Solo, Film, Adam, Driver, Hunt, Pho
 - 視聴者コメントの頻出語: ファン, 映画, SW, ウォッチシャドウサイド, レヴェル, ディズニー, シークエル, キャスリーン, ドラマ, 随分
 - 国内の関連ニュース:
-  - [アダム・ドライバー、幻の『スター・ウォーズ』ベン・ソロ映画の裏側を告白――企画は“ノーギャラ”だった - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFB5US1MOENQOFRqZ29aellNY2QwUWJYNGNKWDdLSEExaVR6UWN4ZGpDMFplbXoyenQyMW9MLUJxeFZLcFNfREJjY2F5ajJEWGp5TE5OMmF2WGtsSDBCWlMtRGNtTnF3bjhnRkFTN0lSZnVWNGlmUzFEWkVDVkYwUnM?oc=5) - Yahoo!ニュース (Tue, 24 Nov 2026) [score: 0.625]
-  - [M!LK塩﨑太智ソロ曲「しおざきわんだーらんど」が「オリコン週間ストリーミング急上昇ランキング」1位を記録（THE FIRST TIMES） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBwTms4NGZTLVEyVHdGRUJaeVB2TzNaVlB6M005cmlud3lSc182aTU0ZDRYSmcyb3U1T0dHODRtdXhfQUk2alJ1ckZWSnI2ZmNTN25nWHBEaGRieU1wYnZDN3FWRVNvYXdINEMxS0tCd1VBMkNNS1QydGJmQ2lMZkU?oc=5) - Yahoo!ニュース (Thu, 19 Nov 2026) [score: 0.125]
+  - [キンプリ髙橋海人が「KAITO」としてソロ活動を始めた理由「もっと本音で生きようと思うようになった」（AERA DIGITAL） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9LSUJtRjBDcksySjJvemFHUmtOdkNib0V0TEkzMkMwOWZzcXgySkdqNHdWLUExRDhmWVZoTmhmQllueTNacmJGUlcyUmNqdlpqOVlDRzNnX1kwYU1naGxmSGFUcWU4blAtM1g3anVKTWIyZnJuT0NUWFlBRGdMc2s?oc=5) - Yahoo!ニュース (Mon, 23 Nov 2026) [score: 0.125]
+  - [小林唯、約2年ぶりのソロコンサート『BEATS』開催決定 - エンタメ特化型情報メディア スパイス](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkYmJBZnlabmJBRUNmckE3djh0M3ZLeUZqcUtaZzhQaHFVYkQzWmE5ZFpXM3d6UlhicXRJMzdxaFFUdjF0aEhYTWpYNTkxaXfSAVRBVV95cUxQQ3hHdmhKZUNQaG5kYVRWNDFTMmNTZTNIcEZqemhjeWs0bERZbzBIcV9yM1BRUFVibTNnTzB3QS1IY1Q1djFEa3NMTEhYRnUzV3lCZzk?oc=5) - エンタメ特化型情報メディア スパイス (Wed, 25 Nov 2026) [score: 0.125]
+  - [YUKI、ソロ・デビュー25周年迎える2027年にニュー・アルバム『55』リリース決定。全国ツアー"55/25"開催も発表 - Skream!](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HOG9HenBiZGppREkxMUJKeFBMaUhIRmdvTTBfQUxYVFpkZDZzRktGcEdvamNmMTBEY1JhYXdGN21aMkFJZmx3T1pmZjctZEVYMDRJOXF1NzRORFNfa3c?oc=5) - Skream! (Tue, 01 Dec 2026) [score: 0.125]
+  - [King & Prince髙橋海人がKAITOとしてソロ始動、1st EPで描く心の風景 - ナタリー](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLUjNsREs2VzRNWEVuUjNyN0Q3SmRRUlMtTkRzMHlvMVRQRTNlaEs3THZTcTQ4dTdtRFU5clFtRjh5bVBUc0pTTDhfc1c5ak1Ldk5V?oc=5) - ナタリー (Wed, 25 Nov 2026) [score: 0.125]
+  - [2027年2月6日 YUKIソロデビュー25周年！！ | YUKI | ソニーミュージックオフィシャルサイト - ソニーミュージックオフィシャルサイト](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vXzV4Sk10TEIwZWRjMWRhTkNTNWlvNFQ0X2xTci1qZlR3ZXpJNFdSOHBLWTJRWUY4NTQyZklUdFBOT3o5dXFGR01XaGlPMmZ3cTVGeldJODZIZjRua0pOeQ?oc=5) - ソニーミュージックオフィシャルサイト (Tue, 01 Dec 2026) [score: 0.125]
+  - [LiSA、ソロデビュー15周年を締めくくる自身初のドーム公演開催決定 - DISK GARAGE （ディスクガレージ）](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9remw2bWVJZUlfNUNrT1dPT21XNUJDRTkta1NKdVlpTjdOaDJwUmRnX2JvbU13eXZORWhWa0VFOVd2T3hUVGduaXdCUTZ1MFVTMmlYVTlWaEtlazRDd2NoMA?oc=5) - DISK GARAGE （ディスクガレージ） (Wed, 02 Dec 2026) [score: 0.125]
+  - [【なるほどッ！】「おせち」も物価高“ソロ活”でお得に 販売の“早期化”傾向も（2026年12月1日掲載） - 日テレNEWS NNN](https://news.google.com/rss/articles/CBMifEFVX3lxTFBWZVQwS0hvQUZ3Y2duX1o4cVdFNmU1X0JXWEdwZHhKTkgzZGNuSzZWRGRMYjVTdWNkYU45NjhUeEVnVjVUUHhSZGd6Wno2VkxndmdKVXlJcGtUU0t2VXZaTnEycWxvY3hVVmEyZy01d1ZweG9EaWlidVhlMXo?oc=5) - 日テレNEWS NNN (Tue, 01 Dec 2026) [score: 0.125]
   - [「ドラゴンボール Sparking! ZERO」無料追加コンテンツ「力の塔」のソロモードを先行プレイで紹介！ - ドラゴンボールオフィシャルサイト](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CUWZsS0ZQcFQ2bWJpTnFubE16SENYVlR2OFpyYXRtd2dzQVZaV0w3UXhnNjZUTzQySFp6bm0tRzVKMVdHa211UHU1RThXTWxVYzVGRmNxejFaR3Q5dzRv?oc=5) - ドラゴンボールオフィシャルサイト (Mon, 30 Nov 2026) [score: 0.125]
-  - [宮本浩次が50代でソロ活動を始めた理由「“赤裸の心”で到達できる未来」(後編) - ウォーカープラス](https://news.google.com/rss/articles/CBMiVEFVX3lxTE83aW1RMk5qbVBndERMZzNfRWx6d3c1VjJYV2U3RXhLTFMxS3Q1eDhQWjE3WnhWLUZJc0FMa1pMRkNBMjhWVmhFcDFoZ0dGYWZqcEVFStIBWkFVX3lxTFBudExlbDNNdTY1WFk0NnU5ZlFxeGd5U051LTRpcklTbmVXOXR0UHp4a1dHdjA2WkVlRGlvMnFlWnh6XzZUVTFmWjVtUlRTN3JIWjBmMjFHMTBkZw?oc=5) - ウォーカープラス (Thu, 26 Nov 2026) [score: 0.125]
-  - [面会（ベン・ホロウィッツ アンドリーセンホロウィッツ社ゼネラルパートナー兼共同創業者）|令和8年(2026年)10月|知事の部屋 - 都庁総合ホームページ](https://news.google.com/rss/articles/CBMidkFVX3lxTE93UVdzUlBaVHowMXlxRHg5Q3dPcmdjNEtOaWhkWGd2MHdiOF9lOGxoeGtZbmhnTjlxbkNUM0s5SFB6U05lcUhsNm1WTWpZR0VrWTFrbjRPQS0xaFl1XzhJSzhIMWRPTDN6Q1p6bHBOTlh5MGxwQVE?oc=5) - 都庁総合ホームページ (Thu, 19 Nov 2026) [score: 0.125]
-  - [武市和希（mol-74）ソロ・プロジェクト Alt Quark、初のMV「月の匂い」公開。夜のコインランドリー舞台に"匂いの記憶"を描く。監督は常間地裕 - Skream!](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wMG45emhCZFZDdFJhbDcyVDRvOExwZEU3aWdXOGVQZFJTWF9mUkJHRXFVUWpDYkxkSklLelEtZTJOVW4wNW9BNnQ2RU40cE5YZnc1RWhrcWpHRFk?oc=5) - Skream! (Fri, 20 Nov 2026) [score: 0.125]
-  - [（画像）江口のりこ主演！なんとも贅沢で幅の広いソロ活の時間「ソロ活女子のススメ」【フルーツポンチ・村上健志】 - J:magazine!](https://news.google.com/rss/articles/CBMiekFVX3lxTE0yRG9OVzdDd2RDWnhsWW5JdVhQcVJtZmJsVzZLbEE5MjhfaEhBTExVRE43Nl9jdXpKa3ZPUWpJQkNYQzlkR2ZGNTJ3c1dkUXNSSlNUSkF4NlRNRGltQm1hdzdrZFBmbE5adUxrN0hpcEg5aHNWczFrMzVB?oc=5) - J:magazine! (Thu, 26 Nov 2026) [score: 0.125]
-  - [宮本浩次、ソロとしては初の全国アリーナツアー『宮本浩次 TOUR 2026〜2027 I AM HERO』メインビジュアルを公開 - エンタメ特化型情報メディア スパイス](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5xblFxb3dPaVgwdzJjaHBIZzZudm1oQjFHdFlWaVpObXVzVFRHN0pTNUx2RkJGTllYNElMblZUUlphRm8tcy11UVZZUkhsM0HSAVRBVV95cUxNRDJINXlTSW5JYW9MZi12TTJoLXdVYi1aLU90VzZFc1Nwa2VyTGI1WWthQkt0cmhUdERzaGFKaHVVZm15b3V5S0FxWnlnakZScUxjblM?oc=5) - エンタメ特化型情報メディア スパイス (Mon, 30 Nov 2026) [score: 0.125]
-  - [亀梨和也、ソロツアー最終公演のライブ音源をリリース！ 待ち受けもらえる各種キャンペーンも - 推し楽](https://news.google.com/rss/articles/CBMic0FVX3lxTFBIcXNIMG5Vc25lMTgwb28xaHdxdUk4d2NnbXdBeEtLNGtEanpaVGVaeUpXSUtGZ2pWVVdEWWRjLVFOSldGdG5nRUVzOGdjamxuNTRxOVB1cFQ1TFpFRWhQc05QNkp4MWx2T004SGROUzhYbHc?oc=5) - 推し楽 (Fri, 27 Nov 2026) [score: 0.125]
-  - [【ソロキャンパーからSOS「枯れ草に火が付き消せない！」】海岸でキャンプ中”まきストーブの火”が引火か_当時最大瞬間風速15メートル超の風…消防出動し鎮火〈北海道厚真町〉 - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9RTGo0em1aVEN0SUFkQjRYYnlybWpQem9JYTI1cndEMHlvVEc3QUg3UXY2Vm1xOVZrMi1QbVZBdFFLZ19zbUpoTnVnTWp2UzE5SEI0b0o3MFpicTZKdnZWYWd6RmJpLVBUWEl0UjRNbFAwRmxQZWhZWXFYaXRIZFk?oc=5) - Yahoo!ニュース (Sun, 29 Nov 2026) [score: 0.125]
+  - [WONK・荒田洸、ソロライブ映像公開 最新シングル“Fade into Silence”を披露 - Spincoaster（スピンコースター）](https://news.google.com/rss/articles/CBMickFVX3lxTE8zRFJEb3FlSGplcUZYVVBNSnNPbGFtdnVFMHYzQVNoVzh5UTVvWHN0Y0JscGxjMjdtUFM2MjB5LVJEa2lmZ3ZhYkdKWDdud2JCT2VwcW5lS0FnbTFyR1pvejJVNEd0T214ajhKTFVKN3RyQQ?oc=5) - Spincoaster（スピンコースター） (Tue, 01 Dec 2026) [score: 0.125]
+  - [【Xmas2026】Luxury collection×シュタイフアフタヌーンティー+テディベアのベン - オズモール](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fZlcwMDJFSmktQm55WlRfVDd3RTI0MWtxYkwyTnprcXlrdDF3QTdLMTZCY3pOQVhPaC1zSUtRRmgtWE0yS0F0MU0tQkgtOW54ZTg1VFFHNmtlbkJqWENsSUtNZFE?oc=5) - オズモール (Wed, 02 Dec 2026) [score: 0.125]
 - 海外の関連ニュース:
-  - **[アダム・ドライバー、ベン・ソロ単独作を演じる可能性を否定](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN0dFeXN5WUdsci1aY3pwS1FRWlFpc0xXTW5GQllsc3BKc2xaNmNwbzJXWFVyU0R0c2hUaHRXMERiaFJTQ3BTS1BDa0NiUmREdU5RRFl6bGo3UkR4UkJsNndqeDkxckx4WVlubWF6T0YtWTUyU2Rwa3p6RFhmMk5kSnhBOWF0Rk1heVJfaWlWdFN2WUU4M182NWZQbWpQU3Nyd0YzbjhlY2k?oc=5)** - TheWrap (2026-11-30T21:42) [score: 0.571]
-    - 原題: Adam Driver Explains Why There's 'Not a World' Where He'll Do the Ben Solo Spinoff in the Future
-    - 要約: 俳優アダム・ドライバーが、「スター・ウォーズ」のベン・ソロを主人公とするスピンオフ企画について、今後引き受ける「世界線はない」と語ったと報じられている。
-  - **[アダム・ドライバー、幻のベン・ソロ映画が実現しない理由を語る](https://news.google.com/rss/articles/CBMinAFBVV95cUxOV3NzcmY0cm9ZaW8tRk42Wmk3TEZjejIySTRSYUtPbDBvVU1wY3JJZHRhVXQtY0tDYklGd1NjS0xBSFkwYzhzY0t5NjFTUnJ6ajhWOXdmSmh3c3hjNHNqODc4ckhzSmt4T0drSzN3UWEwQ1Rtbkx2dVc4Y0xvX0tHaU5Ca21Wb0l2VFdKUDc4NElGWlVJUXNISnhtMWw?oc=5)** - Yahoo (2026-11-30T21:12) [score: 0.571]
-    - 原題: Star Wars: Adam Driver Reveals Why Canceled Ben Solo Movie Will Likely Never Happen
-    - 要約: 企画が中止となった「スター・ウォーズ」のベン・ソロ単独映画について、アダム・ドライバーが実現はまずないだろうとその理由を明かしたと報じられている。
-  - **[NHLゴードロー兄弟死亡事故、運転の男が有罪を認める](https://www.theguardian.com/us-news/2026/nov/30/driver-new-jersey-johnny-gaudreau-crash-guilty)** - The Guardian (2026-12-01T01:56) [score: 0.143]
-    - 原題: US driver pleads guilty to killing NHL star Johnny Gaudreau and brother
-    - 要約: 2024年にニュージャージー州でNHLスターのジョニー・ゴードロー選手と弟マシューさんを死亡させた事故で、運転していたショーン・ヒギンズ被告が車両による殺人2件で有罪を認めた。飲酒による運転能力低下と無謀運転を認め、最大20年の刑に直面していると報じられた。
-  - **[ネットフリックス、元WBD幹部2人を新映画レーベルに起用](https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html)** - CNBC (2026-11-30T20:58) [score: 0.143]
-    - 原題: Netflix taps seasoned WBD execs for new film label
-    - 要約: スカイダンスとの合併を経てワーナー・ブラザース・ディスカバリーを退社したパム・アブディ氏とマイク・デ・ルーカ氏が、1か月後にネットフリックスへ移ると米CNBCが報じている。
-  - **[ゴッサム賞、作品賞は『The Invite』　4部門で同点受賞](https://deadline.com/2026/11/gotham-awards-2026-winners-list-1237235527/)** - Deadline (2026-12-01T03:15) [score: 0.143]
-    - 原題: Gotham Film Awards: ‘The Invite’ Takes Best Picture; Four Ties Including Acting Prizes & Director – Full List
-    - 要約: 第36回ゴッサム映画賞がニューヨークで発表され、A24の『The Invite』が最優秀作品賞を受賞。監督賞や演技部門など4部門で同点受賞となったとデッドラインが伝えている。
-  - **[タランティーノ、「最後の作品」撤回示唆 「老人映画を撮ることになる」](https://deadline.com/2026/11/quentin-tarantino-last-film-admission-1237236331/)** - Deadline (2026-12-01T01:10) [score: 0.143]
-    - 原題: Quentin Tarantino Admits His Last Film Probably Won’t Be Be His Last Film: “I’m Officially Gonna Be Making Old Man Movies”
-    - 要約: 映画監督クエンティン・タランティーノが、次回作を最後にするとの公言について「自分で自分を追い込んだ」と認め、引退しない可能性を示唆したと報じられている。「公式に老人映画を撮ることになる」と語ったという。
-  - **[オスカー候補ヤンス・フォード、ドキュメンタリー『Buckskin』に参加](https://deadline.com/2026/11/buckskin-documentary-yance-ford-ep-1237236352/)** - Deadline (2026-12-01T01:02) [score: 0.143]
-    - 原題: Oscar Nominee Yance Ford Joins ‘Buckskin’ Team; Award-Winning Film Explores Pioneering Forester & Entomologist Carroll B. Williams Jr.
-    - 要約: 『ストロング・アイランド』のヤンス・フォード監督が、マーズ・ヴェローネ監督のドキュメンタリー『Buckskin』に製作総指揮として参加すると報じられた。同作はシカゴ国際映画祭の銀ヒューゴ賞など複数の賞を受賞している。
-  - **[アヌシー最高賞『The Violinist』 スペインが支えた制作の舞台裏](https://variety.com/2026/film/global/the-violinist-raul-garcia-ervin-han-paloma-mora-1236961548/)** - Variety (2026-12-01T01:37) [score: 0.143]
-    - 原題: ‘The Violinist’: What Spain Brought to the Table on an Animated Film Steeped in Singapore’s History
-    - 要約: シンガポールの歴史を背景にしたアニメ映画『The Violinist』が、2026年アヌシー国際アニメ映画祭の最高賞クリスタル賞と金馬奨2部門を受賞。約80年にわたる愛の物語で、トロントや釜山にも出品されたと伝えている。
-  - **[スペイン総選挙 映画業界、極右VOXの台頭を懸念](https://variety.com/2026/film/global/spain-election-results-pedro-sanchez-vox-almodovar-1236961462/)** - Variety (2026-12-01T00:53) [score: 0.143]
-    - 原題: Spain’s Election Results: Film Industry Fears Threat from Far Right Vox
-    - 要約: 1982年以来の高投票率となったスペイン総選挙で、サンチェス首相が保守・国民党のフェイホー氏に電話したと報じられた。アルモドバル監督が最終集会に登場するなど、映画業界は極右VOXの影響を懸念しているという。
-  - **[ゴッサム賞、『The Invite』が最優秀作品賞](https://www.hollywoodreporter.com/movies/movie-news/2026-gotham-film-awards-winners-list-1236765145/)** - The Hollywood Reporter (2026-12-01T00:08) [score: 0.143]
-    - 原題: Gotham Film Awards: ‘The Invite’ Wins Best Feature
-    - 要約: 米インディペンデント映画の祭典ゴッサム映画賞で『The Invite』が最優秀作品賞を受賞したと報じられた。今年は同作を含む5作品が各4部門でノミネートされていた。
+  - **[アダム・ドライバー、ベン・ソロ版スター・ウォーズは「完全に頓挫」](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWVhQZG90SDZKT1ZmRDVtRTI5LV9IM2dHMURNM2trZ1NoYTZuYTA4VDM2el9COElpUnZwWUtZWDQ0NHlBeVVWMVhlRVlvSzU1WnFMYWo4Yk5rMGwxQlFYaUhlOVl1U3JESVFfOUVCLXl5RGdreFh5OFhoTzRvd19Rd29GbW1fWlN0Ujh1MW51S3Y1cE0?oc=5)** - Esquire (2026-12-02T08:13) [score: 0.714]
+    - 原題: Adam Driver Says His Ben Solo Star Wars Film Is Dead for Good
+    - 要約: 俳優アダム・ドライバーが、自身の演じたベン・ソロを主役とするスター・ウォーズ映画の企画は完全に実現しないと語ったと、エスクァイアが報じている。
+  - **[A・ドライバー、幻のスター・ウォーズ企画を語る](https://news.google.com/rss/articles/CBMirgFBVV95cUxNWFpYUEYyYUphdDlIT3NOUVBUT200cEtxMWw3TUZhUHZRNDUteGQ5QjA4bGtvbWpoN0ZFMEt2M2ltUm90Qm5BcmgtMEVBSjlMZ3FuVDhTRjB2TzJKWlZHVlQ2QzQ0NTM1MHdLMXh0ZEY4QUFFUW5WLTc4TnB5NnZkMW5mVDBlUk10YndNUGtkM2w5S216MGpUc1lCRlEtaEpmbGtydk81N3VXUXFGY3c?oc=5)** - Variety (2026-11-23T08:00) [score: 0.357]
+    - 原題: Adam Driver: ‘No One Was Paying Us’ to Develop ‘The Hunt for Ben Solo’ and ‘Star Wars’ Boss Said ‘We Have a 100% Approval’ to Make It, Then Disney Killed It
+    - 要約: バラエティによると、アダム・ドライバーは企画『The Hunt for Ben Solo』を無報酬で開発し、スター・ウォーズ責任者から全面的な承認を得たがディズニーが中止にしたと語ったという。
+  - **[幻の『スター・ウォーズ』ベン・ソロ映画、2人は無報酬で制作](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTVJyU2FXVW1iTThLZWY1bjk2UVgtYkNVcy1XVEh2RUxPM3BfREl4WktmQzJHaGRZbThEd2dJVlI4V2g2UDhWZldTUHh2Sno4bGNSVGN2SWc5TU9GcllHTGJMamRZZlhTcTdzY1diOERXWFlBeDlFZTVOM3JuN1huX1NiMENLUVZBYjlSREtueDlLVGdSVTZnZVc3MmxJS2ZOWW90b2xZbUVnamxNVTBHOUd4UGI4ZVBIV1BR?oc=5)** - TheWrap (2026-11-22T08:00) [score: 0.286]
+    - 原題: Adam Driver and Steven Soderbergh Worked for Free on Scrapped 'Star Wars' Ben Solo Movie
+    - 要約: TheWrapによると、お蔵入りとなった『スター・ウォーズ』のベン・ソロを描く映画企画で、俳優アダム・ドライバーと監督スティーブン・ソダーバーグが無報酬で取り組んでいたと報じられている。
+  - **[「本当に卑怯だ」O'Connor、ひき逃げ運転手を非難](https://news.google.com/rss/articles/CBMiswFBVV95cUxNYUlDbE92V3A3eklJeEFhOGdtdzc5TzBEc2FDQVBYY2lVRlNUZmlXVW9FVDdWeE1abzBtdDVDVHdMOGdLVUhVLVBDT0RTV1g0QXotbFg4WjE3Qmg5U0RQNk9fbktaRzFoOE1yUVNHNnFOSWlUMkZJTy01VXVaMTdtZXpVSmtNbnBQWkV4R3JSOC1vcTJxYUwyRkJFSUxSZEJFWFMwWmFrX0xLQTQ0QlFTYTVpNA?oc=5)** - Cycling Weekly (2026-12-01T13:57) [score: 0.286]
+    - 原題: 'You're a true coward' – Ben O'Connor delivers angry message to hit-and-run driver
+    - 要約: 自転車ロードレース選手ベン・オコナーが、ひき逃げした運転手に対し「おまえは本当の卑怯者だ」と怒りのメッセージを発したとCycling Weeklyが報じている。
+  - **[B・スティラー、アリアナの演技を絶賛 続編にも意欲](https://news.google.com/rss/articles/CBMivwFBVV95cUxNeHRFaURuUUtmSWgzbGw3RUNGbm1Ed1lRR0xQalZVSGFXXzlqRm0xbUt3NGl5Y2Npd00tYk9mbjlxR0FLcFdKS2RaclJQTm1RMlpJUkVkQUh5emRBOTdNOFNmRWJmRHpfZnhlYzNvaG51eUZKdzMxdm51WmNxRERMNDhOU2h2SUYxVFJmbWhYYUlDUmQ1cWdESTJacUt5aHV1TDRXYzluVi1XblhCS19PLXFNSTBGRHVnMTNHY2Rvbw?oc=5)** - The Hollywood Reporter (2026-11-27T20:27) [score: 0.217]
+    - 原題: Ben Stiller Says Ariana Grande Exceeded His Expectations in ‘Focker-in-Law,’ Would Do a Fifth ‘Meet the Parents’ Film
+    - 要約: ベン・スティラーが新作『Focker-in-Law』でのアリアナ・グランデの演技が期待以上だったと語り、『ミート・ザ・ペアレンツ』シリーズ5作目にも前向きな姿勢を示したと報じられている。
+  - **[豪で飲酒運転のロールスロイス衝突、女性が罪認める](https://www.theguardian.com/australia-news/2026/dec/02/lanlan-yang-high-profile-sydney-chinese-heiress-pleads-guilty-dangerous-driving-rolls-royce-crash-ntwnfb)** - The Guardian (2026-12-02T03:19) [score: 0.143]
+    - 原題: Lanlan Yang admits drunken Sydney crash of $1.5m Rolls Royce that injured Kyle Sandilands’ driver
+    - 要約: シドニーで時価150万ドルのロールスロイスを飲酒運転し、ラジオ司会者カイル・サンディランズの運転手の車に衝突して重傷を負わせたとして、中国籍のランラン・ヤン被告が危険運転致傷罪を認めたとガーディアンが報じている。警察は残る訴追を取り下げた。
+  - **[ムンドルッツォ監督、スターリン描く歴史大作を撮了](https://variety.com/2026/film/global/kornel-mundruczo-wraps-stalin-epic-revolution-according-to-kamo-1236962136/)** - Variety (2026-12-02T11:00) [score: 0.143]
+    - 原題: Kornél Mundruczó Wraps Stalin Epic ‘The Revolution According to Kamo,’ Written by Paweł Pawlikowski, as MK2 Films Unveils First-Look Still (EXCLUSIVE)
+    - 要約: ハンガリーのコルネル・ムンドルッツォ監督が、スターリンの権力掌握を幼なじみの視点で描く『The Revolution According to Kamo』をブダペストで撮り終えた。脚本はパヴェウ・パヴリコフスキらが担当とVarietyが報じた。
+  - **[ベルリン映画祭、AI題材の法廷劇『Zoma』で開幕へ](https://variety.com/2026/film/global/berlin-film-festival-zoma-leonie-benesch-barbara-sukowa-1236962433/)** - Variety (2026-12-02T10:15) [score: 0.143]
+    - 原題: Berlin Film Festival to Open With ‘Zoma,’ a Courtroom Drama With an AI Twist
+    - 要約: アリレザ・ゴラフシャン監督の法廷ドラマ『Zoma』が2月10日開幕の第77回ベルリン国際映画祭のオープニング作品に決まったと報じられた。レオニー・ベネシュとバルバラ・スコヴァが出演し、脚本はオスカー候補のモリッツ・ビンダーらが共同執筆。コンペ外のベルリナーレ特別ガラ上映となる。
+  - **[ベネシュ主演『Zoma』、2027年ベルリン映画祭の開幕作に](https://www.hollywoodreporter.com/movies/movie-news/zoma-with-leonie-benesch-to-open-2027-berlin-film-festival-1236764703/)** - The Hollywood Reporter (2026-12-02T10:15) [score: 0.143]
+    - 原題: ‘Zoma,’ Starring Leonie Benesch, to Open the 2027 Berlin Film Festival
+    - 要約: アリレザ・ゴラフシャン監督の法廷ドラマ『Zoma』が2月10日開幕の第77回ベルリナーレのオープニング作品になるとされる。レオニー・ベネシュが主演し、バルバラ・スコヴァが共演する。
+  - **[タランティーノ、「10本で引退」撤回示唆](https://boundingintocomics.com/movies/movie-news/quentin-tarantino-says-he-doesnt-know-when-therell-be-an-11th-film-loosening-his-10-movie-limit)** - Bounding into comics (2026-12-01T13:42) [score: 0.143]
+    - 原題: Quentin Tarantino says he doesn’t know ‘when there’ll be an 11th’ film, loosening his 10-movie limit
+    - 要約: 『パルプ・フィクション』のクエンティン・タランティーノ監督は長年、10作目で引退すると語ってきたが、「11作目がいつになるか分からない」と述べ、方針を緩めたと報じられている。9作目『ワンス・アポン・ア・タイム・イン・ハリウッド』から7年が経過している。
 
 #### 動画: [世界で絶賛の｢ゴジラ-0.0｣､IMDb上で｢星1｣低評価攻撃!? そんな中､北米2週目はなんと73%減に...【すみあお時事】](https://www.youtube.com/watch?v=cyIUsGiqeqk)
-- 公開日: 2026-11-18 / 再生数: 3,217 / 高評価: 48 / 視聴者関心度: x2.98
+- 公開日: 2026-11-18 / 再生数: 3,220 / 高評価: 48 / 視聴者関心度: x3.0
 - キーワード: ゴジラ, すみあお時事, IMDb, 絶賛, 北米, 週目, 映画, 低評価攻撃
 - 英訳キーワード: Godzilla, IMDb, North America, Film
 - 視聴者コメントの頻出語: ゴジラ, 数字, インド, 映画, フィギ, グッツ, ロングラン, キングギドラ, ドラマ, スッキリ
 - 国内の関連ニュース:
-  - [『ゴジラ-0.0』世界興行収入が200億円超え 北米興収は外国語実写映画の歴代ランキング2位に - Yahoo!ニュース](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wNWR1emYwSlJsWmEySFhwdTA2QjhnRzRtS2J1MURPUGE2SUFnRVBJZDJ2NkhjYmVXTG94V1hYSlN1aGJBMzdoV0NwWVN3U2pp?oc=5) - Yahoo!ニュース (Mon, 30 Nov 2026) [score: 0.375]
-  - [「ゴジラ―0.0」世界興収200億円突破！北米興行収入では外国語実写映画の歴代ランキング2位に（スポニチアネックス） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5zUmZBQTJLVVp2ZWRnLWJaRmZWdW43SGRjdGpJY3pxYlNjb3FNcE16X0Z6Vno5bzVtTVp4aTB0d3luQU42OEtycWpFemZJbFRseG9PYUkxaFdlbURxSUhjYWstYzQ5Z0tqREphUDJOUHZicmlxLXctLXVOSFZLZEU?oc=5) - Yahoo!ニュース (Mon, 30 Nov 2026) [score: 0.375]
-  - [ゴジラ-0.0＞世界興収200億円超 北米における外国語実写映画の興収歴代2位に 国内ではV4 59億円突破（MANTANWEB） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5FODk4TXBOQklXUm02RjNTM2hhRzdMUXJMMVctODVUa2FnX1JlTS1janhIOXRZeXhJUE8temthNEtpWW9RU1ZSX0wyZnJ5Vng0OWF5d21NSE4tdXB5djR3QW1zM0J0cTBFa1VwU2paUUNtZEhIVTE3ZmU1cEtlYUU?oc=5) - Yahoo!ニュース (Mon, 30 Nov 2026) [score: 0.375]
-  - [映画「ゴジラ-0.0」ロケ地滋賀を巡ろう！！ - 滋賀県](https://news.google.com/rss/articles/CBMiakFVX3lxTFBZMUNEUXdDY1BoSEpXMVktcGk2LTFBVkVBMkJXYmlEWFlCaHJ0cTlfbmhDcWs2UDlWbFJrd2FRY0x4WS1LcmtTVTNHYXZSMjB0WC1hWXc5LUdHZGxwMmpLZEQyMFotcHM5Q0E?oc=5) - 滋賀県 (Fri, 20 Nov 2026) [score: 0.25]
   - [映画『ゴジラ-0.0』公開記念 リアル謎解き周遊ゲームを開催！ - 舞鶴市 公式ホームページ](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXbnhrQkRiRExRR2RrcGNuSTluQ0d0S2dyNW5Xc0pSTzR5ZkxmMmhxYWVMS1VSTHVHUElpNjllTHhmdHpGWGFHYVZDbW9sNUd0QlF4WnZ0LU43NHozVzJ1dDJKRy1RTm8?oc=5) - 舞鶴市 公式ホームページ (Fri, 20 Nov 2026) [score: 0.25]
-  - [「ゴジラ－0.0」応援上映が12月3日に開催決定！ 田中美央も参戦 - 映画.com](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1jX196VGF2TmV1S25HdkxxMVdwbE9pNkFncWhwR24xbmlRakRkMjJKSWRqRFB0ZFUxazAzUUxJTER2ZmgyVURnbw?oc=5) - 映画.com (Sat, 28 Nov 2026) [score: 0.25]
-  - [映画の推し事＞ネタバレ解説「ゴジラ-0.0」いくつ気付いた？ 再見必至のディテール集！（毎日新聞） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9nVXFISFdMWE9lREFUbTB4RW5yVnVFeVpHUElydFBLak83TW1MWEZmbHN6ajMxbEtrV2RRb2dINXhHQUR4WEFNcVlNUlFRMU1rZWNjckNsUTZzU3dZTl9lMU1RaGhxY2gwN0tuVm5PUmQxMWdaSTRVMHgtYWRVRWc?oc=5) - Yahoo!ニュース (Sat, 21 Nov 2026) [score: 0.25]
-  - [ティム・バートン監督 ゴジラ絶賛「日本の怪獣を演じる人になりたかった」 （スポニチアネックス） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5feVdTYm0xYlZCQ2lTd0pyMG9HR0ZVa0hnUjQ5UUh0MThRa0FIQ01tRXlLd1I1VVZrOTlxRTNNMkV0dmQwY3llcy02SVRyaVBtd1dYa0JlZGQ1N0xOc2ZxbHc2NXI2VjJaRFhXVUFsRlhxUjRkcUlPYjRRTmlNMDg?oc=5) - Yahoo!ニュース (Sun, 22 Nov 2026) [score: 0.25]
-  - [11/21（土）より『ゴジラ-0.0』| 松本山雅FC コラボレーショングッズ 通常販売開始のお知らせ ※11/21修正 - 松本山雅FC](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZZ0QxbTloM3gtX1ZGZnhRSUgwaDc0YVF3a0J5dkVjcFFHbjk0OVc0RzdraXhTczFac05ZZHNEbWJzQ2wtc3ZlOGVjdlc5YUFXdG04?oc=5) - 松本山雅FC (Tue, 17 Nov 2026) [score: 0.125]
-  - [東雲うみ、『ゴジラ-0.0』出演「キングギドラの最初の犠牲者になれたことがうれしかった」 山崎貴監督と模型誌の表紙も飾る - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE95bjByME5ma2JJU2RsbEpWWlJHcGdDR2hpWTQxM2tsaWs4aTUtWGZQYy1xRXdIaHQ5Nk0wWjlrZm9Gdl9LbFluTF9KSU83N2FYWmI5clZOSEJzdDZlSnprb2dTYTdpNGx4cW9BSExuS0syY1NROFVwMFdBMDZYOXc?oc=5) - Yahoo!ニュース (Thu, 26 Nov 2026) [score: 0.125]
+  - [ゴジラ-0.0、北米で大ヒット 前作の「幸運」去った東宝の秘策は - 朝日新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pd3lNUGpWZzU0ZndaMHNhR1Q2cktrSGFqZ1FkcHBBaFRMYzVMSjlyN2Y4UERUblhiUzdSNk4xWlVLT3pocjVhUjQzckI4eTVQQnVzdm9vZElHYjQ5bjAyUG1GQzZ3WjQ?oc=5) - 朝日新聞 (Mon, 30 Nov 2026) [score: 0.25]
+  - [豊川稲荷が映画「ゴジラ0.0」とコラボ第2弾 墨絵師の西元さんが「キングギドラ」描く - 東愛知新聞社](https://news.google.com/rss/articles/CBMiXEFVX3lxTE13UTdJYTBDTXZMcjZkY1dyaVpIejNsTUN5eUdqVlBHcDJ4ZXhud1hrMWRJQ1UzZWdTTWJWR05FSmwwdERJNnN3cVJ6WEJFdFdWR2RuWDdFQldleUJs?oc=5) - 東愛知新聞社 (Mon, 23 Nov 2026) [score: 0.25]
+  - [「ゴジラ-0.0」の重厚なシルエットが文具に！ “絵を描く手帳”「ターレンス」スケッチブックがコラボデザインで登場 - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE0wQXVIUVEwQ0N1bjJvT2dyZ3dCMzByTnpyY3J4UTllQm4yZnIzcTVwcmZESmVubGJEYWl4dzNUbS11SDI2NXdJdmhRMnlSaDNYOEY3U0Vhd1VYNmxYYmJOTklFZFdfM0RJSkVrSW5sWU5MTmh0ZFR6UzZXTkIxSEE?oc=5) - Yahoo!ニュース (Tue, 01 Dec 2026) [score: 0.125]
+  - [山崎貴監督、なぜ「ゴジラ」で広島を描いたのか 葛藤とニューヨークに込めた思い - オリコンニュース](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BV283eEtyVE9ybVVieFFQS3B3Q05NenlfU3k4ckRmME5IVm41QmxaTUpGaDE0OXRfNGF1YVk3MWtDX2pwdTdKbldzOUdiNzVDY2FiZVVB?oc=5) - オリコンニュース (Wed, 25 Nov 2026) [score: 0.125]
+  - [耳で楽しむ「ゴジラ-0.0」──特撮ファンのミュージシャンが「とんでもない偉業」を解説 - ナタリー](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmejB0RTFtbXk0eDdxVlFwNnl2QTRMem1HR1ZWdVh1anRkUW5lcXFtWG9kd25xSTJXcDJITU5Wd0VtMDF5RTdyS2cyNF9Wd0U?oc=5) - ナタリー (Sat, 21 Nov 2026) [score: 0.125]
+  - [東雲うみ、『ゴジラ-0.0』出演「キングギドラの最初の犠牲者になれたことがうれしかった」 山崎貴監督と模型誌の表紙も飾る - オリコンニュース](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FaXItLXI1cWpfWGk1RDVwZm1ESzdFSVpLQjhhM3JJV0NZQjRvaUhkUnJRNDRhXzRDT0hyaG53V1hwSUZlcUZWOFRSbTFDemh3VmUtWFh3?oc=5) - オリコンニュース (Thu, 26 Nov 2026) [score: 0.125]
 - 海外の関連ニュース:
-  - **[『ゴジラ マイナスゼロ』、東宝の邦画ゴジラで歴代最高興収に](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rWEl1WTFLUnlOV05vVFh3SDJ0SGdPd2RKa3kxWkZ4T01hS1k4c3lrWUwwMUhoTzdORk1ua0ZsTzFEZ2ZaMWJ1aVJGbGxHWEZObEJ2TGF5dGNVTjRSXzVMaEstVUN4SFk?oc=5)** - IMDb (2026-11-30T16:48) [score: 0.625]
+  - **[『Focker In-Law』北米興収、月曜はシリーズ最低も健闘](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8ySHJNMnVhNDBNZ3VyS1h6X1RzVUZOY2NLMFJfVkx2Y3hUamtDZXpGR3F2VkNUTDVVMHZTMFdRNlFCeGRzcjR5dVJjazNpNjNRVU1DVnlobUF3N0RoWFVVZ0p3M05UZEU?oc=5)** - IMDb (2026-12-02T06:11) [score: 0.625]
+    - 原題: Focker In-Law North America Box Office: Despite Lowest First Monday In Franchise History, Ben Stiller’s Film Beats Avengers: Endgame Encore
+    - 要約: ベン・スティラー主演の『Focker In-Law』が、シリーズ史上最低の初週月曜興行となりながらも『アベンジャーズ/エンドゲーム』の再上映を上回ったとIMDbが伝えている。
+  - **[『ゴジラ マイナスゼロ』、東宝の邦画ゴジラで歴代最高興収に](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rWEl1WTFLUnlOV05vVFh3SDJ0SGdPd2RKa3kxWkZ4T01hS1k4c3lrWUwwMUhoTzdORk1ua0ZsTzFEZ2ZaMWJ1aVJGbGxHWEZObEJ2TGF5dGNVTjRSXzVMaEstVUN4SFk?oc=5)** - IMDb (2026-11-30T16:48) [score: 0.593]
     - 原題: ‘Godzilla Minus Zero’ Is Now Toho’s Highest-Grossing Japanese ‘Godzilla’ Film
     - 要約: 映画『ゴジラ マイナスゼロ』が、東宝の日本製ゴジラ作品として歴代最高の興行収入を記録したと報じられている。
-  - **[『ワイルドウッド』北米興行、ライカ作品歴代3位に](https://news.google.com/rss/articles/CBMiYkFVX3lxTE42WGZxc3VWNGItaGFxd3dWMkUxczFfUTg1R1YxYnFUem5FbHYwMkhRWU5JWWFIX1Z6Y3ZDMXRnWUhSdWpjbjZrNDI1elJncldET0xIV3RjV0tvZmdoazg2ekZB?oc=5)** - IMDb (2026-11-30T18:45) [score: 0.625]
-    - 原題: Wildwood North America Box Office: Surpasses The Boxtrolls To Become Laika’s 3rd Highest-Grossing Film, Closing In On ParaNorman
-    - 要約: アニメスタジオ・ライカの新作『ワイルドウッド』が北米興行収入で『ボックストロール』を上回り、同スタジオ歴代3位の成績になったと報じられている。『パラノーマン』の記録に迫っているという。
-  - **[山崎貴監督インタビュー、新作『ゴジラ』は人と怪獣の物語を交差](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aRnlFR2FxZm5Hemd4QkJWRVc5enhHZnNIQ05mZV80dFRUQVRBVkdaYl9MbG9FZEVseTFXV29XTjBRSUs2d3BQeGtmd1VtSjdKNXlPTjN3?oc=5)** - 朝日新聞 (2026-11-30T22:00) [score: 0.5]
+  - **[『ゴジラ マイナスゼロ』北米で日本実写最高興収に](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnbDNGWi1Xd0V0dmNjMkQ3MUN4VmFaYzQ4UlFMRHJJODk0RFNVVF80VU5mWmxObnQ1dlBqY0d5VEhXNkpQSEtsS0FyN0FkLXppdXp0VXB4dEZoR1RmMkJkUW91ZDBRNDg?oc=5)** - IMDb (2026-11-30T13:10) [score: 0.586]
+    - 原題: Godzilla Minus Zero North America Box Office: Beats Godzilla Minus One To Become The Highest-Grossing Japanese Live-Action Release Ever
+    - 要約: 『ゴジラ マイナスゼロ』が北米興行で『ゴジラ-1.0』を抜き、日本の実写映画として歴代最高興収になったとIMDbが報じている。
+  - **[『You Can See Everything』A24歴代2位の興収に](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95QXQ3d0JhX1VuOU53c1ZnMU5tUl9iRkZhM0Z0aU9CRTh0eTNPSnpSb0dOU1VsVHF6TG14bDRleWRSWmk2M2IzYlhJX2MzWmpiczFOWWVXb3A5WldxNXUwMzFrTTg3Tnc?oc=5)** - IMDb (2026-11-30T13:11) [score: 0.586]
+    - 原題: You Can See Everything North America Box Office: Beats Marty Supreme To Become The 2nd Highest-Grossing A24 Film Ever!
+    - 要約: 『You Can See Everything』が北米興行で『Marty Supreme』を上回り、A24作品として歴代2位の興収になったとIMDbが伝えている。
+  - **[山崎貴監督インタビュー、新作『ゴジラ』は人と怪獣の物語を交差](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aRnlFR2FxZm5Hemd4QkJWRVc5enhHZnNIQ05mZV80dFRUQVRBVkdaYl9MbG9FZEVseTFXV29XTjBRSUs2d3BQeGtmd1VtSjdKNXlPTjN3?oc=5)** - 朝日新聞 (2026-11-30T22:00) [score: 0.481]
     - 原題: INTERVIEW/ Takashi Yamazaki: New ‘Godzilla’ film interweaves stories of people, monsters
     - 要約: 朝日新聞が山崎貴監督にインタビュー。新作『ゴジラ』映画は人間たちの物語と怪獣の物語を織り交ぜた作品だと語っている。
-  - **[映画『ゴジラ マイナスゼロ』は怪物級の傑作](https://news.google.com/rss/articles/CBMieEFVX3lxTFAzdjdNeXFHaURONUJSQW8ybDlmWnBhSzJhU3VPV29CVVJOdmRBdE9XWlhzTlVpRER0S3RGMkVjakxHcmZNWjJ4ZlJNc0ZXLW01aUlidUQ4OG1xY0xUVktOalB4bXdkYVdZS0N1a1dhVVNjS1ZZLWFZSQ?oc=5)** - The Rider News (2026-11-28T21:06) [score: 0.458]
-    - 原題: “Godzilla Minus Zero:” a monstrously good film
-    - 要約: 米学生紙ザ・ライダー・ニュースが、映画『ゴジラ マイナスゼロ』を高く評価するレビューを掲載した。
-  - **[『ゴジラ マイナスゼロ』1000館超で上映終了](https://news.google.com/rss/articles/CBMia0FVX3lxTE9BM2tYR0V3NUxlM2RweXpHaXFFQ0tFbkVXTy1XMDBaRWMyWWNVbjFTWXh1ZUVHMUx3blNZSFpNU1FoTEtZbDBKZzlUdjVHZ244M0lDbV9HZ3E5M2dJRU1LX3diS2l1YzdqNHlr?oc=5)** - IMDb (2026-11-30T22:23) [score: 0.375]
+  - **[論評：『ゴジラ マイナスゼロ』の怪獣選びは誤り](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Td1hsSXp5U3RRNVNfNVlRVWZFUU9ocjFyeFhVb2tTODFHQ1lTakFWUHQ0YUV0OHAzSkJzYjNuUkY2UmR4UnNzR1M5blhBeC1sVTFuUlFxYlMxa3FpdTFZX053NV9hR1k?oc=5)** - IMDb (2026-12-01T20:04) [score: 0.375]
+    - 原題: Opinion: 'Godzilla Minus Zero' Features the Wrong Godzilla Monster
+    - 要約: 『ゴジラ マイナスゼロ』が登場させた怪獣は適切ではなかったとする意見記事をIMDbが掲載している。
+  - **[『ハンガー・ゲーム』新作、『プラダを着た悪魔2』超え](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16eDc5OFUwblFEYVhmQl9uUld1V0JWSmw0MUx3NENIYUYtbmtjb09kUm5UUmZ1MHBzd3NZdmVkRHB2S1Bod0JINHJtX2pxNVFJcGRqcmxoZmRXUkpCQmczMjhUTUJELTQ?oc=5)** - IMDb (2026-12-02T07:56) [score: 0.375]
+    - 原題: The Hunger Games: Sunrise On The Reaping North America Box Office: Surpasses Anne Hathaway’s Second Biggest Hit Of The Year, The Devil Wears Prada 2
+    - 要約: 『ハンガー・ゲーム：サンライズ・オン・ザ・リーピング』が北米興行で、アン・ハサウェイの今年2番目のヒット作『プラダを着た悪魔2』を上回ったとIMDbが報じている。
+  - **[マイケル・ケインさん死去、93歳](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uNGV0QnpndEtCdzdtaVFnSko2NzYtR0pjWndSZkpwdWlGVWdfSGhhcGN4M3VhZDkyTVpIaHRDM3BVZWRFaXZSTzdfQzVPcTRGbmd5YzBDdGlxVU1fakw3c2V4b0o4TEE?oc=5)** - IMDb (2026-12-01T18:27) [score: 0.375]
+    - 原題: Michael Caine, Oscar-Winning Film Legend, Has Died At 93
+    - 要約: アカデミー賞俳優として知られる英映画界の重鎮マイケル・ケインさんが93歳で亡くなったとIMDbが伝えている。
+  - **[日本興行『ゴジラ マイナスゼロ』4週連続首位](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfeGhZSEJ4SllBNHJSOEhmdWJoU0NmMHpHVzRJR09EMVJ0NW1zMW53YjVNa3J5anhPLVpkX2hOc3JKNE43ZzVFcEJsNlNBc21uakVsNkkyc2RoRk1OXzlCZ1BR?oc=5)** - IMDb (2026-12-01T02:28) [score: 0.366]
+    - 原題: Japan Box Office: Godzilla Minus Zero Remains No. 1 in 4th Weekend
+    - 要約: 日本の週末興行ランキングで『ゴジラ マイナスゼロ』が公開4週目も1位を維持したとIMDbが報じている。
+  - **[『ゴジラ マイナスゼロ』1000館超で上映終了](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTRFIzczhsRl9uY19ZWF9YWlNlTkhIb29vQUlaVEV6UmVVdzIxakViYzlJNWJzRkdjTldHLUxYZEh5SmZPRUxIX0JCWXpQOTlBVV93UlZkRFFabWgzb0dlMFpqUGZscXc?oc=5)** - IMDb (2026-11-30T21:46) [score: 0.361]
     - 原題: ‘Godzilla Minus Zero’ Has Officially Disappeared From Over 1,000 Theaters
-    - 要約: 映画『ゴジラ マイナスゼロ』が北米で1000館を超える劇場から上映を外れたと報じられている。
-  - **[選挙で右派勝利、スペイン映画界が反応](https://news.google.com/rss/articles/CBMiZkFVX3lxTE90Sy1paFgxSGlWNkFmbXQ4dVhGY09ZVDdxYjJyNEtmUGZzaHhNUkxfXzVuakVBdkFZOEwxR3NiUnlvZ0c5Z3J1NHVSSEkwQWZfUlRSeXJHczg4bnJUY0V2RWlyZ0ozUQ?oc=5)** - IMDb (2026-11-30T22:23) [score: 0.375]
-    - 原題: Spanish film industry reacts after right triumphs at polls
-    - 要約: スペインの選挙で右派が勝利したことを受け、同国の映画業界関係者が反応を示していると報じられている。
-  - **[ゴッサム・フィルム・アワード2026、レッドカーペット写真集](https://news.google.com/rss/articles/CBMia0FVX3lxTE94cW5JR2dEMUloYlRnd2Y3V3R0bzVQRUpNelRTdnJqUHI0UjFHdUJBQzZISTlQTi13dTRjVE9QRUozdU5BLVVDVXB2M3hMa3h1WW44a1JWWlcxcElEME1SWUd5aGJ1bHVMMkRv?oc=5)** - IMDb (2026-12-01T00:16) [score: 0.375]
-    - 原題: Gotham Film Awards 2026 Photos: The Best Of The Red Carpet
-    - 要約: 2026年のゴッサム・フィルム・アワードで撮影されたレッドカーペットの注目ショットを紹介する記事。
-  - **[ゴッサム・フィルム・アワード、受賞者リスト（随時更新）](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEZ0toMVZLdUk5Vjg5a2J0X19NdU9iNzNVSUhGNGpUd1hNMV9yY3ZSdzZub0h6cUZkdnZaTkRpdF9QMk9URkx0TDJBZmZJbWdHd2VfTk85ZWtzeUtOdzBwNmxVTlFxQQ?oc=5)** - IMDb (2026-12-01T00:27) [score: 0.375]
-    - 原題: Gotham Film Awards: Winners List (Updating Live)
-    - 要約: ゴッサム・フィルム・アワードの受賞者を随時更新で伝える記事。
-  - **[2026年ゴッサム・フィルム・アワードの視聴方法](https://news.google.com/rss/articles/CBMiakFVX3lxTE5aS05tajNHcGNIRDVfbW5naHZJazlYWk0tOVEwa2NJckJLYWRnT2w3dFM1RmlYT3NvU3JveWphNk9tdl93bmVkUDdEMEMwMGUwUExiX29XVmJRaldPVXI1TDU1RmNBb3BSRkE?oc=5)** - IMDb (2026-11-30T22:51) [score: 0.375]
-    - 原題: How to Watch the 2026 Gotham Film Awards
-    - 要約: 2026年のゴッサム・フィルム・アワードをどこでどう視聴できるかを案内する記事。
-  - **[ネトフリ映画部門トップにパム・アブディ氏とマイク・デ・ルカ氏](https://news.google.com/rss/articles/CBMiakFVX3lxTE5tbVl4TE1QT2t2UVRHUVFIYTh6QWpPTEpNblVnZUlMM0dHMmRZZDVQZzZkSk9sNk9UX1l6TWpRcGpZVFUwaFVmckFhd2xpallNR3kwend1ZzhBdFNxNEktVkFRYUZ5aG1rc3c?oc=5)** - IMDb (2026-11-30T18:45) [score: 0.375]
-    - 原題: Pam Abdy, Mike De Luca to head Netflix film production label
-    - 要約: パム・アブディ氏とマイク・デ・ルカ氏がNetflixの映画製作レーベルを率いることになったと報じられている。
+    - 要約: 『ゴジラ マイナスゼロ』が1000館以上の劇場で上映を終えたとIMDbが伝えている。
 
 #### 動画: [J･K･ローリングが｢分霊箱(ホークラックス)｣ジョークでハリー･ポッターボイコット批判者を揶揄!【すみあお時事】](https://www.youtube.com/watch?v=DBQ2IofmKhA)
-- 公開日: 2026-11-16 / 再生数: 1,022 / 高評価: 21 / 視聴者関心度: x0.95
+- 公開日: 2026-11-16 / 再生数: 1,022 / 高評価: 21 / 視聴者関心度: x0.98
 - キーワード: すみあお時事, ローリング, ハリー, ホークラックス, 分霊箱, ジョーク, ポッターボイコット, 批判者
 - 英訳キーワード: Harry, Joke, Critic
 - 視聴者コメントの頻出語: 冗談, ジジイ, リトマス, アネクドート, ジョーク, クスリ, 基準, 試験紙, 見出, 小細工
 - 国内の関連ニュース:
-  - [ハリー・ポッター公式店、関西初の常設店 ルクア サウスに24日オープン（週刊大阪日日新聞） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1sSENDZGtFRmxqRktlQ3BQT2xwd3A1QXZmUEJ2QVpCOHNSRTd6NFpvSmhBZmdNTHZQaHFZZUQyN05EODVmcGxzNFRLWjhOc2lIYnZjUVVJMWc5QTdQODJ5OUpHbC15REhXZzFLMF9Od2pidmxId3psYVM3aTFwb1E?oc=5) - Yahoo!ニュース (Sat, 21 Nov 2026) [score: 0.125]
-  - [丸の内クリスマスマーケット、11月27日から 行幸通りに「ハリー・ポッター」限定メニュー - 共同通信PRワイヤー](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBBR0ZUR3FUTlhsMGllcUc3Q29fQjRLQXRDMldnbTJnQVRBRTJUTkEwVklPZVQ2eGxFeDU5Q3N6dHl6ZWc1NS14eHY5TlJNM2RJVlNGSVBETQ?oc=5) - 共同通信PRワイヤー (Fri, 27 Nov 2026) [score: 0.125]
+  - [「ハリーポッターのためのブックラック」サリュの『ハリーポッターの日本語訳単行本のためのブックラック』が上品！「お気に入りの本をより素敵に見せてくれそう」（LIMO） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE54a1o5RWJwcWh0VXpEWV9iU0l3MlBWYWY1N0lpOUdNWUtzWXdPaU8wVHVZX01GbmNGLU1IUjJUSG16STQtTUZwYTI0cDhOLXBqTXZuSG1ydjBLUlNCdU9jQlFNSVE0RGdGaV9OblVCclljSTJpYnpHc1ZqOTlqYjg?oc=5) - Yahoo!ニュース (Tue, 01 Dec 2026) [score: 0.125]
   - [目撃！ ハリー王子＆メーガン夫人が子供たちを連れてロンドンの人気遊園地へ - 25ans](https://news.google.com/rss/articles/CBMigwFBVV95cUxOczl4QXhrSFBHMHQ2X1dvUEN5QXE4cWU1QTF5TExMME9pU0xlaVhmUGg4VGhDT0RtZDBoaE85RGRWcW9kZzJaTEg0VHRRWl92Z2t1ZFJFR0VRaWhJakZFN3ZMT1pZajQxLTk4WUo0WkFES3MzMFI3dE84WTg3Y1hjRnFVRQ?oc=5) - 25ans (Fri, 20 Nov 2026) [score: 0.125]
-  - [ハリー・ポッター役 藤木直人による卒業コメントをお届け - 舞台『ハリー・ポッターと呪いの子』](https://news.google.com/rss/articles/CBMibEFVX3lxTE1vMUZIYThCNHJ0ZFZiSHl3OC1ZX0FCZW0zVXl1b2NsM2dOVk94YXNfczFKRHE3QXo1WnU0QjdjVExzdXFJM2lIZEJoRFdtNWFzWGszUl9uMjkwT1dNYjdTSkd4clRaM0c4MzI0VQ?oc=5) - 舞台『ハリー・ポッターと呪いの子』 (Mon, 23 Nov 2026) [score: 0.125]
+  - [ハリー・ポッター役 平岡祐太による卒業コメントをお届け - 舞台『ハリー・ポッターと呪いの子』](https://news.google.com/rss/articles/CBMibEFVX3lxTE4yOHhSU185QlZ0YU9FV2pHbVEwa2xzbFZNcm9SRlNPcWY2Rmo5bENma2x1MElZc2hjR3VnNDNUc3NFdWx5VjZ5eW1FcnNZTU1WVDhjTFFiUEtwc1RlTURncEpUMERhTDdDdGM2bQ?oc=5) - 舞台『ハリー・ポッターと呪いの子』 (Sun, 29 Nov 2026) [score: 0.125]
   - [ハリー王子とメーガン夫人、子どもたちとロンドンの遊園地へ。 - madameFIGARO.jp](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nSFdtcmlFZnpDb3M0UVVGQ2w2bjZzZ2hFZmFqTzRtY0Fwd3pqVUFNOWRPVHl0ZU0wcGdtMW4xWjh6S2RQZVhEZjhGUFBnMGRMeUxVN3FKYlFjcE9Rb3hwYldR?oc=5) - madameFIGARO.jp (Fri, 27 Nov 2026) [score: 0.125]
-  - [史上最高のパンク・アルバム100選 - Rolling Stone Japan(ローリングストーン ジャパン）](https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wWFkyQnNKUklJSEM2d3BybXRvWHEzbXhmRlNESFYwNVpscGloRkNsZFMwakNsZGJERkt2OVA1TXJWRUdqR1N2UmdONzB4dzNlWW1ad1NlSl83Y3lSQ2hNUg?oc=5) - Rolling Stone Japan(ローリングストーン ジャパン） (Sat, 21 Nov 2026) [score: 0.125]
-  - [Insta360、映画『ハリー・ポッター』25周年記念の360度カメラ「X6 ハリー・ポッター限定版」を発売 - kakaku.com](https://news.google.com/rss/articles/CBMib0FVX3lxTE94TUI2NGEtdUNlVXVzcERXbFpiNnV5bE9DX3pfY1FuZ2dJbDl0aThhTEFBRkNJR19hUUhVc0VkbGlrcVE3VzNKWE0yTzQ4M2V6UXRPZlR3WGtfTkZKOElOM3ZNMERPQ0RSX1pZSHNBVQ?oc=5) - kakaku.com (Sun, 29 Nov 2026) [score: 0.125]
   - [GUの「ハリー・ポッター」コラボグッズが待ち遠しい！“ホグワーツの冬”テーマのラウンジウェア、ルームソックスなど全8種 - インサイド](https://news.google.com/rss/articles/CBMiakFVX3lxTFBvWGNxUjhKWVdQRUdjdGxDYzFBMG9yeTJraGxhV2d4NUpKcXMxamNmN3hTM1VzbnZCNWl3UzkwM0pOTTcwWllwbzBodUk2U2ZHbHd6NDVYSndxbVZ1RlBVQnlXOVZDcWpfVFE?oc=5) - インサイド (Sat, 28 Nov 2026) [score: 0.125]
-  - [ドラマ版『ハリー・ポッター』はどこで撮影された？ 魔法の世界を映し出す、イギリスらしいロケ地を紹介 - Vogue Japan](https://news.google.com/rss/articles/CBMihwFBVV95cUxNa1duYV90MFhNZkpTdGZoTkFOSVpmdzRKcXRNa2NLZzVKNEdDekdYVkhSQjdOWXVreXhOU2ZoaE9mY2pzRGRueDc1ZEFpb1J2eTdRZzB1eGZjY1BYclZ1cTY5ZFFmbHFJVGE3Mk9nQ2pqdDVVSjBTU29IOTBMajFidFdfOWZyOU0?oc=5) - Vogue Japan (Wed, 18 Nov 2026) [score: 0.125]
+  - [Insta360、映画『ハリー・ポッター』25周年記念の360度カメラ「X6 ハリー・ポッター限定版」を発売 - kakaku.com](https://news.google.com/rss/articles/CBMib0FVX3lxTE94TUI2NGEtdUNlVXVzcERXbFpiNnV5bE9DX3pfY1FuZ2dJbDl0aThhTEFBRkNJR19hUUhVc0VkbGlrcVE3VzNKWE0yTzQ4M2V6UXRPZlR3WGtfTkZKOElOM3ZNMERPQ0RSX1pZSHNBVQ?oc=5) - kakaku.com (Sun, 29 Nov 2026) [score: 0.125]
+  - [ケースティファイ「ハリー・ポッター」ホグワーツの寮章入りスマホケースやドビーのぬいぐるみ風チャーム - ファッションプレス](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9kSUw2QTI2N2RXUjZnWlNXYmFqT2xJTV9RYTZjcjJqdWpCVUladzRBR2N2QlNfU1JrcjlhUTdEM0tOcFRTVG56ck1NR0JKWElpRHBR?oc=5) - ファッションプレス (Wed, 02 Dec 2026) [score: 0.125]
+  - [ハリー・ポッターのツリーとコラボメニューが丸の内に！18店舗のクリスマスマーケット - いこーよニュース](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOWHRwUmV6OFZBMUZsR0VSX3lWS1pBRE9BbDJrbTZLS2VxLUxTeTVUNnVLdjZIMmZTM1JlMGh3SG9ORnp4Mmk3dHhlWWRVTGdsdEE?oc=5) - いこーよニュース (Thu, 26 Nov 2026) [score: 0.125]
+  - [丸の内クリスマスマーケット、11月27日から 行幸通りに「ハリー・ポッター」限定メニュー - 共同通信PRワイヤー](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBBR0ZUR3FUTlhsMGllcUc3Q29fQjRLQXRDMldnbTJnQVRBRTJUTkEwVklPZVQ2eGxFeDU5Q3N6dHl6ZWc1NS14eHY5TlJNM2RJVlNGSVBETQ?oc=5) - 共同通信PRワイヤー (Fri, 27 Nov 2026) [score: 0.125]
   - [11月27日（金）フジテレビ「めざましテレビ」にてミック・ジャガーがインタビュー出演！ - UNIVERSAL MUSIC JAPAN](https://news.google.com/rss/articles/CBMic0FVX3lxTE82RlhycFM5Wjg0alBJUDdWMUpveG9pRl9JYzNLaWk5bkgzMUx2R1R2T2FwaHFVT01JT25idGtyNWJKbVBYQVJGc1pvcTVSZ1AyWU9sUkFVUURjWGxwcW9fTHdEdDlqRlhpSjJQZmpYTnpRWGM?oc=5) - UNIVERSAL MUSIC JAPAN (Thu, 26 Nov 2026) [score: 0.0]
 - 海外の関連ニュース:
-  - **[ダビデ像めぐる冗談でネトフリに罰金、イタリア裁判所](https://www.theguardian.com/world/2026/nov/30/netflix-italian-court-michelangelo-joke)** - The Guardian (2026-11-30T19:45) [score: 0.333]
+  - **[ヘンリー王子、何もかも手にしても満たされず](https://thatparkplace.com/prince-harry-has-almost-everything-yet-nothing-seems-to-be-enough/)** - That park place (2026-12-02T00:53) [score: 0.333]
+    - 原題: Prince Harry Has Almost Everything, Yet Nothing Seems to Be Enough
+    - 要約: 英王室に関心を寄せてきた筆者が、ヘンリー王子はほとんど全てを手にしながら満足していないように見えると論じるコラムを掲載している。
+  - **[HBO、ハリポタ配信日程公開 クリスマスに2話同時解禁](https://cosmicbook.news/harry-potter-release-schedule)** - Cosmic Book News (2026-12-01T14:42) [score: 0.333]
+    - 原題: HBO Reveals Harry Potter Episode Schedule, Two-Episode Christmas Premiere
+    - 要約: HBOがドラマ版『ハリー・ポッターと賢者の石』全8話の配信日時を発表し、クリスマスに2話同時プレミアとなると報じられている。
+  - **[ミケランジェロ「ダビデ像」下ネタでNetflixに罰金](https://news.google.com/rss/articles/CBMiekFVX3lxTE1oYjQ4b0kwRzNoV043TVZHakNuZnQwVlZVRkpicTljX0h1TTNkU2hTRGNkTVU3VjAzMklEUXdod0o2OXJpQ29CUlI3a2JOQUNTMGxNamxRR2taOUUwMjh0eUJUOHBJbjBvUzJvX016WW1GeWR3dW1pWVhn?oc=5)** - CBS News (2026-12-01T13:27) [score: 0.333]
+    - 原題: Netflix fined nearly half a million dollars over film's penis joke about Michelangelo's David
+    - 要約: Netflixが、ミケランジェロの「ダビデ像」をめぐる映画中の男性器ジョークを理由に、約50万ドル近い罰金を科されたとCBSニュースが報じている。
+  - **[チャールズ国王とヘンリー王子、バルモラルで極秘会談か](https://news.google.com/rss/articles/CBMiekFVX3lxTE1kQlNXZ2ZJQVluOFBROTl3T0tBRzB6akk1UmIyQjZFUkpxMmlYT2htNkVkUFpJejNGVlhNcjg0Q1ZJTUxTSW55RHM0RXp0RS1oODR6Q20wWWlhd1hnZnM2N3dvaUhHZDJObnI4aGV0Wk9PMXdNeFBES1Bn?oc=5)** - Vanity Fair (2026-12-01T17:16) [score: 0.333]
+    - 原題: The Mysterious Private Meeting Between King Charles III and Prince Harry at Balmoral
+    - 要約: 英チャールズ国王とヘンリー王子が、スコットランドのバルモラル城で非公開の会談を行ったと米誌バニティ・フェアが報じている。会談の詳細は明らかにされていないという。
+  - **[ミケランジェロ「ダビデ像」めぐる冗談、伊がネットフリックスに罰金](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZGdqaVVvSlBBRy1SNFNKMWlkR0pGUloyc2xxVnV4dWIySWhMWHZadVJjeVItS2xvQWpVbnpsVFR0Ny0xOTU5dXJhYUprdmxHS1RvMktvQm8tdXpIQTMtaGNJOHlhWU92cV80S01sZTNVM2hVSEhXY1NJWUlCUF8tNFhlWG9DeEpNYnhEdUx0UDBxcFhidVJUQ3lsNUY1eXM1MDNpS3B0WEFIbW5jc0pObl83Z0drU3k0eTBuOEJpa3I?oc=5)** - Reuters (2026-12-01T14:00) [score: 0.333]
+    - 原題: Italy fines Netflix over joke about Michelangelo's David genitals
+    - 要約: イタリア当局が、ミケランジェロの「ダビデ像」の性器に関する冗談をめぐりネットフリックスに罰金を科したとロイターが報じている。
+  - **[ドラマ版「ハリー・ポッターと賢者の石」全話の配信日時を発表](https://news.google.com/rss/articles/CBMinAFBVV95cUxQSG9laHNkU1I0SWpVTnQ4UURrYW5GZGYxU2NRQmRMTk1jeUhzeHFGNWlyb0lUaXgwempWVnlEeHdjYk53TTFKZ1F4aFBvY3d0WE40SUw3VzlQN0l4dVZUVFJDejlWZHllTUNQTW45Q25TUl9iQzdha3VPQVpvNExTeTh2MDBpZDhiTkhjR1EwTUVkU2pVRWg4MHBjbEI?oc=5)** - Deadline (2026-12-01T14:30) [score: 0.333]
+    - 原題: ‘Harry Potter And The Philosopher’s Stone’ TV Series Reveals Premiere Dates & Times For All Episodes
+    - 要約: テレビシリーズ版「ハリー・ポッターと賢者の石」について、全エピソードの配信開始日と時刻が明らかになったとデッドラインが伝えている。
+  - **[HBO版『ハリー・ポッター』は2話同時スタート、配信時刻も判明](https://news.google.com/rss/articles/CBMikAFBVV95cUxQQjBCSTNWbElSYWt1UDRyaHZYZFNSZVZsOWpJaHc3dW1WTFQ4MDFxU2tBRUk2dC1faUFHUkc3YkE1MFp5R2dGNWFiYXM1eGZGVlhvSWx5cEhUNW1EajJjRnBCWC1GclpkdFh4NDJkaUxUbVdfcTFNUFVaVUtsakpDYnVmY3FuRTZULUY4OER2VjM?oc=5)** - The Hollywood Reporter (2026-12-01T14:30) [score: 0.333]
+    - 原題: HBO’s ‘Harry Potter’ to Debut With Two Episodes, Exact Premiere Timing Revealed
+    - 要約: HBOのドラマ『ハリー・ポッター』が2話同時で幕を開け、正確なプレミア時刻も明らかになったとハリウッド・リポーターが報じた。
+  - **[HBO『ハリー・ポッター』全話の配信日を発表](https://news.google.com/rss/articles/CBMijwFBVV95cUxQS080MzljX3Z2WVRoRGpyUlJaYWxTUW43VmFuZU1zWnQwQkFOSC1hZkxVekxVNEJ1X2lpRk9LdUkwNThNcXpKeS1ZTjlqWllpcTI0Vk1pU0NBeXlnalc0bzB2SnBWMEtwYjF2bHpyeXJhWmdYMi14TkNmY3pvU2V0NEtsVFBqLWh5a3J0QTJocw?oc=5)** - Variety (2026-12-01T14:30) [score: 0.333]
+    - 原題: ‘Harry Potter’: HBO Sets Release Dates for All Episodes, Including Two-Episode Premiere
+    - 要約: HBOがドラマ『ハリー・ポッター』の全エピソード配信日を公表し、初回は2話同時配信になるとVarietyが伝えている。
+  - **[ハリー・スタイルズ、公演で転落した女性を極秘訪問か](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWC1ZMGprTVlQX3ZfS2dBOXM2YjFFYkVveEpvYXVyNjdVX0pJTFFxRExCRmFKRlhmOXFhUHE3OWFOWTdNM1I1cUJuVFBmN2x1UFNXOVpRYUVSVWJuY3FVX3dlWDZMN3ZCcHNSZ3hTTFNLdXhGdExyZGpGc1ZHMWNKS240dUlMQVJOZDc5UGkxaUs2cnBxOGpVd3NKZzc4dmVyR245TWR0QjNfRzV6UFM2YVo5cXJRcWF3LWtvVXk4UkFtd3lrM0NTSHJYM1FXLUVV?oc=5)** - Page Six (2026-12-01T16:40) [score: 0.333]
+    - 原題: Harry Styles ‘made secret trip’ to visit woman who fell from balcony at his concert: report
+    - 要約: 歌手ハリー・スタイルズが、自身のコンサートでバルコニーから転落した女性を見舞うため極秘に訪れたと米ページ・シックスが報じている。
+  - **[伊裁判所、ダビデ像めぐる映画の冗談でネットフリックスに罰金](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQazNGY3Q5ZGZNZzN2aDRzdDVrQ09Cdzk4X1ZlcHItMGIyQk5EdW1IZWpVV2hUWHFzMWFRMjFXek1FYURzcm5yNThSZy1JLUFvUmZ5TUY2YUZXY2JOTmZSS196WWtERGtRcUZISDU1NGZaeTVLS0piUVBQcVd1M1VVNDVEek9OdkQ1NEpkenQ0cVh2a3ZDaFV6cHYtUjRkbm92S2NhX0t6eGRqdw?oc=5)** - CNN (2026-12-01T23:05) [score: 0.333]
     - 原題: Italian court fines Netflix over movie joke about Michelangelo’s David’s penis
-    - 要約: フィレンツェの裁判所が、ミケランジェロのダビデ像の局部の大きさをめぐる下品な冗談を含む映画をめぐり、Netflixにイタリア文化省へ40万ユーロ超の支払いを命じた。問題の場面はライアン・レイノルズ主演、マイケル・ベイ監督『6アンダーグラウンド』のカーチェイス描写だという。
-  - **[ヘンリー王子、チャールズ国王と非公開会談か　ウィリアム皇太子との不和続く](https://thatparkplace.com/prince-harry-reportedly-met-privately-with-king-charles-as-prince-william-rift-continues-ahead-of-christmas/)** - That park place (2026-12-01T01:15) [score: 0.333]
-    - 原題: Prince Harry Reportedly Met Privately With King Charles as Prince William Rift Continues Ahead of Christmas
-    - 要約: ヘンリー王子が2026年10月にバルモラルでチャールズ国王と非公開で面会したと報じられた。兄ウィリアム皇太子との不仲が続く中での動きとして注目されている。
-  - **[ハリー・スタイルズ公演で観客がバルコニーから転落、搬送](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMlVpRktSV0JnYmZLUFF2VHZIZUlPZDdXTTg3cnB2a2dxVXBRRGZvSVlTcE1IanBHRXRtQ3cxbEs3dUFoRzhXVktRWWFINHh1Z0YzVGRyTU9YTktLdW1PNTBlbE5nVW9TMGlaYzBFQ1lRWENkSTk1dVh3SU14ZE8yb0lJMC13azFxZVQzQlpzekVHTmJhV2Nla1FxWUN2SG5xM1dwMTlCRWU?oc=5)** - Billboard (2026-11-30T06:38) [score: 0.333]
-    - 原題: Harry Styles Fan Hospitalized After Falling From Balcony While Taking Photos at Concert
-    - 要約: ハリー・スタイルズのコンサートで、写真を撮っていたファンがバルコニーから転落し病院に搬送されたと米ビルボードが報じている。
-  - **[ハリー・スタイルズ公演でファンが転落、搬送](https://news.google.com/rss/articles/CBMimAFBVV95cUxQV0E1ZGY1aVk1dlkzWDBPeDFVU2FfMFpzelVLMVlDeFNSU29tLU1QNHhyWXQzcWNXbEtyTmRWTGJtZ29CS2VWdVJKbzBjR29yWnFyMHplT1JjV2xfY3lZaTg3X21IRktYbGxfTkJYRVdwRnZRNFBKb2FFSi01UENwdFZpdTZ4MWFrRmVwWjBKRTZjVWpKZGYtaw?oc=5)** - CNN (2026-11-30T11:19) [score: 0.333]
-    - 原題: Fan hospitalized after fall at Harry Styles show
-    - 要約: CNNは、ハリー・スタイルズのコンサート会場でファンが転落し、病院に搬送されたと報じている。
-  - **[ダビデ像の冗談でネトフリに罰金　イタリア裁判所](https://news.google.com/rss/articles/CBMijgFBVV95cUxQUHFRSUt5QTVSNTdual82M0I4bTVVRV9UWUR4eVVOU2lXMU1RcFBVYlZ2S2dmdS15eV9fMTFJcXdMQl9lM3pCREFlODFGM3Y1dkl0czNESlVBXzJ1ZGtueE1vV0ZuTURwckpscVNabFNpcHQzZU5lRmN4b1pkU0RtNXc1OW1IQ1NTOWxfblRn?oc=5)** - The Guardian (2026-11-30T19:59) [score: 0.333]
-    - 原題: Italian court fines Netflix over movie joke about Michelangelo’s David’s penis | Italy
-    - 要約: イタリアの裁判所が、ミケランジェロのダビデ像に関する映画内の冗談をめぐりNetflixに罰金を科したとガーディアンが報じている。
-  - **[チャールズ国王、ヘンリー王子との「極秘会談」漏洩に不快感](https://news.google.com/rss/articles/CBMigAFBVV95cUxQOVFUMlhoWjhTNVVFVUZfSGRIaXNaSk9FWTJndkwtZGdEOVNadTFUQWtoNEFzUlNfdlFMY01jYkhCekVIQkc3SXVUaEE5Y2pUWHBzQ1RwN3RNN0tZUkpsRi1mSHdNQXQ0UUI4bFRRdHg3bkhKNDR3a1h4NE9IT1psZdIBhgFBVV95cUxPb09Fb3lRRW9TY0drSUd1S2N6VEVfbTg3NV95WnAwS0duSHhFb0drbkdodFNoMjBicFhkejIwYVJ3cEd5OVhGck90YVNhSk9VVGVlR1F4Y0JuR0EwbHg4dS1qU2JzSDRpdFVNN005TEs4ZVdkck4wMDloZ0pXWGVlZTBrVmNWZw?oc=5)** - The Mercury News (2026-11-30T18:29) [score: 0.333]
-    - 原題: King Charles, ‘hurt and wary of Harry,’ slams leak about their secret ‘summit’
-    - 要約: チャールズ国王はヘンリー王子に「傷つき警戒している」とされ、二人の秘密の会談が外部に漏れたことを強く批判していると報じられている。
-  - **[ハリー・スタイルズ公演でファンがバルコニーから転落、搬送](https://news.google.com/rss/articles/CBMirgFBVV95cUxQbnJxVkdFSnh4V2xXZGZidnpKcGdpSGpLWEFNRXZPbXY0UVY5QnlBMnl2MDNRUXVLcE5fNllhb0FKa1JXd1ZLQTNaR2JHNVVqd244ekpESV9GUVhHTmhnZmo0MGJTbmNudm1rLWdzOU5kd25PeDFSdDE3amR4VXpoekhhZFR2bV9IQ2FqLXRNTExfZ1p5S2tONG5EOFV0dlZQSHlxbThMRlU0NUxRUFE?oc=5)** - E! News (2026-11-30T19:52) [score: 0.333]
-    - 原題: Harry Styles Fan Hospitalized After Falling From Balcony at Melbourne Concert
-    - 要約: メルボルンで行われたハリー・スタイルズのコンサートで、ファンがバルコニーから転落し病院に搬送されたと報じられている。
-  - **[シャペル、チャーリー・カーク巡るジョーク擁護「漏洩者こそ言論の自由の敵」](https://news.google.com/rss/articles/CBMitwFBVV95cUxQRkxkTWJXa09RbDZOSEJzcnhNbHJxZTE5RUx5Z1pLLWlDODRjOXI3M1lISVFzRGVyX3lsMnpNNGJibTVUZEZiQktxLVpXTXVrUUtkT0hLZW5ZZkpySWpkOWJJSVFQT2luNHY4UXZxUzdfZmhya2lKdjdVUHpYNTA2Sm42UlI3cVZlWFlyWk1HdnZQalVZVmRMelUxUGNrOU1FTVBUNHF5d25OTWZ4MHFnM2I4eVVmZTQ?oc=5)** - Consequence of Sound (2026-11-30T19:37) [score: 0.333]
-    - 原題: Dave Chappelle Defends Charlie Kirk Joke, Says Leakers are "Real Enemy of Free Speech"
-    - 要約: コメディアンのデイヴ・シャペルが、チャーリー・カークに関するジョークを擁護し、内容を外部に漏らした者こそ「言論の自由の真の敵」だと述べたと報じられている。
-  - **[ヘンリー王子夫妻、今年も英国でクリスマスを過ごさない理由](https://news.google.com/rss/articles/CBMivwFBVV95cUxPczdPU09ONXV5aWg0Ukt3ZlRoZGxxSklLQ2tjUFZENzhHOGlySWFCVlI2OTBXZEVKXzRmNVBmd1htbHpLNzdpeEZCZlRzaTFaRE45aEx0QllEdE5zbUI2bm5oSnNxR3ZwZm00R2RNZllrLW5Wc0I4c0dDZHRYV0JWNzNuS3BmUEpqVGRqWG1kTHE0R0JORnEyZVktdzBrU01WbGZ3TGVKeGJBdFVWNWtYMkFpV00yZHM2UUlTSVBEZw?oc=5)** - ELLE (2026-11-30T16:28) [score: 0.333]
-    - 原題: Why Meghan Markle and Prince Harry Are No Longer Spending Christmas in the U.K.
-    - 要約: メーガン妃とヘンリー王子が英国でクリスマスを過ごさなくなった背景について、ELLEが伝えている。
-  - **[ヘンリー王子夫妻、クリスマスの予定を変更か](https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ0dEeGVraFRuTF9YZ2lkZU45bzFidUlSWExvNzZVUkRZOHo3cHlKNDJVNXZaMDZlbFkyU0hTQ092MmtyYnBoRjlNNnROWE5KbkNhd05CYW5SbkZMZXBLQWl6MzZUT19hTVJMNm0tUmhMbFQzUURjRFV5TkNsY1ZOaW52bGRpOVZpdTk4MWRFNkxVaGRkNUUtX0xZLWVZeWZqc3E2Q0pXVkdIcGVkbGVFNUM2REw?oc=5)** - Yahoo (2026-11-30T22:00) [score: 0.333]
-    - 原題: Prince Harry and Meghan Markle Reportedly Change Christmas Plans Just Days After Revealing Their Children’s Holiday Wishes
-    - 要約: ヘンリー王子とメーガン妃が、子どもたちのクリスマスの願いを明かした数日後に、クリスマスの予定を変更したと報じられている。
+    - 要約: イタリアの裁判所が、ミケランジェロの「ダビデ像」の性器に関する映画中の冗談をめぐり、ネットフリックスに罰金を命じたとCNNが報じている。
 
 #### 動画: [【迷走】映画｢クレイフェイス｣がDC正史から突然の除外!?【すみあお時事】](https://www.youtube.com/watch?v=DKUVM6GJvW8)
-- 公開日: 2026-11-15 / 再生数: 572 / 高評価: 6 / 視聴者関心度: x0.53
+- 公開日: 2026-11-15 / 再生数: 574 / 高評価: 6 / 視聴者関心度: x0.55
 - キーワード: 時事, 迷走, クレイフェイス, DC, 映画, 正史, 突然, 除外
 - 英訳キーワード: Clayface, DC, Film, Official history
 - 視聴者コメントの頻出語: フェイク, 無理
 - 国内の関連ニュース:
+  - [クレイフェイス：映画作品情報・あらすじ・評価 - MOVIE WALKER PRESS](https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zZEdOOVA4ZlJ1QkNOMU1fdTRBRkJReFVYWWtfX1JydEZCRzhQYkszSkpfM09CeWJRZ0g1YUtQY2RRbFJ2SjlXdXFWZlp5UQ?oc=5) - MOVIE WALKER PRESS (Tue, 01 Dec 2026) [score: 0.25]
   - [練習球売却、社員を懲戒解雇 時事通信：時事ドットコム - 時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUbWdfZ0xTcmtDdEpuSWtIZTJub2FqcF9aS1pDc2NtNXdLLWY4Qm56a29SdldPaTV1SXp6RGVJM3BwaDY3UWctQXhBNGgwZ2lqVXE2cHZGOFIyWWVqaTNqNzBRRQ?oc=5) - 時事ドットコム (Tue, 24 Nov 2026) [score: 0.125]
   - [タラップ故障の可能性大 高市首相出迎え時 中国（時事通信） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9qT2RvRmtMLTJnRGluSERYb3F2SWsyNlpzVXVERUdXUlVXaWdKeEtLLWhiWlp5RnZqNDZwMVJpMmIzdnFyMUYxNkpINHRkc29WdlBnTGNWRi1lV3BQOVluM210ZFJZd2lHQVJaRGpUOUlGR0RoTUEzLXVoNWxvV2s?oc=5) - Yahoo!ニュース (Tue, 24 Nov 2026) [score: 0.125]
-  - [時事雑感(2026年12月号) | 嶌峰 義清 | 第一ライフ資産運用経済研究所 - 第一ライフ資産運用経済研究所](https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzbHhYZ2ZIcEl5SEZpSUlWWFZqbDZ2bFNBUjBUX1h3ZkFYcDNMZTMyQjhRLVFxa0FxRkxTZm1LUExpN1NnNVQtRWRQVXRaLU9JSE9kZlpuZzdmUQ?oc=5) - 第一ライフ資産運用経済研究所 (Wed, 18 Nov 2026) [score: 0.125]
+  - [【26年合格】公務員試験の時事対策おすすめ参考書・問題集4選！ - アガルートアカデミー](https://news.google.com/rss/articles/CBMidkFVX3lxTE9HVW85bDVONk5pOUNuSjdndHd4dGxJczlqM0N2WERvNS1LeUdLUTFfWXNfM25CZzlxdnI2ekJNTHFJOV9MaHZ0MVRPTXlpd2JMRlhHZ1BNUXZsVG1IaXBVdDBUd29ralNrSXNVdU9LckdGR2Jqa3c?oc=5) - アガルートアカデミー (Wed, 25 Nov 2026) [score: 0.125]
   - [時事通信が社員を懲戒解雇 プロ野球キャンプで拾った練習球を売却 - 朝日新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaZkplNG5valNNMXhYMVNZWUItU2F4b19QV05UMzlueFZsOU9Ca19NWlhmME1CSmt0Y3B3UVpmRXlXVG52V2NTSTF1b3VreVNGTGpZWGgtQ2NNS1NMWV9RM2tVRkdkTlk?oc=5) - 朝日新聞 (Tue, 24 Nov 2026) [score: 0.125]
+  - [ChatGPT集中へ戦略転換 Sora統合が示すOpenAIの「迷走」 - 株式会社エクサウィザーズ](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kMUVvZGo3THRJT003S0hGTGV1QzdOWEpNb3BPaXUzSVRKalF5d0tsejBxWXlGU1h6OWtqVURJOGd4LUlwelI1VUk5a3VrTFo5Z2d5WG1PdV9hbURNSGp6b080dFFoUQ?oc=5) - 株式会社エクサウィザーズ (Tue, 01 Dec 2026) [score: 0.125]
   - [銀行預金、「１億円以上」３．６倍 富裕層に資産集まる構図に―日銀統計：時事ドットコム - 時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9VNFBjVzR5dm5vWXNRMm5Gb0hqMXdKUV9UamVVdHBLMWVkWFVEMzlsTGRBSmxGaTdEckg4ekgzVmREd2NZVFhZX3NtU3o1bHh2NDZyR2JibEVMV1Y4WncwV19sQQ?oc=5) - 時事ドットコム (Sat, 21 Nov 2026) [score: 0.125]
-  - [東京市場サマリー（17日）(時事通信) - Yahoo!ファイナンス](https://news.google.com/rss/articles/CBMihwFBVV95cUxPVGhYajhfaVB5elMxU0UxTkR6RGtlRjJqNzZwc1lSVGg0dzI5S0xrakZGZXpWRDBKTlFSX2VPYldtTk1Ma2NCSEd6cS1KVVBWdnRieHpha3F6SEFSLW1Ud293OWZUcWNCTWk2YnJCNVpKSVQ0MFJMV1hLZWpqMnV6VWdrMlVUUDA?oc=5) - Yahoo!ファイナンス (Tue, 17 Nov 2026) [score: 0.125]
-  - [防衛費、大幅増の要求続出 自民「国守れるか」：時事ドットコム - 時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tdzI5Qm13U1Y3YWhHdTlmNHNQVU4wZVBCNXZfTGhTV3EzSUdMdDA1ekNXcmhDRlMwTTFncWQ1dHp5UHJQNVE2UG5waEktVHFVdm5wX1VHWFo0QlFtMDF6a3VSYw?oc=5) - 時事ドットコム (Wed, 25 Nov 2026) [score: 0.125]
-  - [キオクシア、米エヌビディアと実証＝AI向けメモリー拡張(時事通信) - Yahoo!ファイナンス](https://news.google.com/rss/articles/CBMihwFBVV95cUxNVzZJem9zd3NnS0V4LVZGSGM2T1FyRWtwSG9qcUxfbFpoNUdhUHVnRHlZdlI4RDMzME14S2lGZHBmcEZEdF80ZmZ4d2tWaEstekt6OTRtdWEwRmVoMjhIamR0Zlg4UHNVLTBJM2pWUUFHSFd3LXZVT3NHZ2xwVkozbFkwUVhWRWs?oc=5) - Yahoo!ファイナンス (Thu, 26 Nov 2026) [score: 0.125]
-  - [装備発注、最大８割減 防衛省、企業に通知：時事ドットコム - 時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2dHBYd0dJb0JPQVVvWTRaWHByckFZV1ZXMTJMb0ZMV2IyalY1Z2ltY1gwQ0xLZEJHSXBhQWk3VElsM05TamVsdm5rdlNmRDVSdE1iNnlYdkVkZE80cWhCWThxNA?oc=5) - 時事ドットコム (Tue, 24 Nov 2026) [score: 0.125]
   - [政権交代ある二大勢力制目指す（時事通信） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9SWFRveFlEd2hJNXQ5RVlHWjkta2JSOERST0xoT2RRZTVHdDdHTndRNkxQSzhvTGs3NGRHSGxFMWd2UGI0OFlvMHFlRXhWMnVPMndUeGJ0ay1DM0dUZTJVT3J5QTVqNW9rZjd3X1ZFOFlqSmdrQmJqVjdNZUswNTg?oc=5) - Yahoo!ニュース (Mon, 23 Nov 2026) [score: 0.125]
+  - [防衛費、大幅増の要求続出 自民「国守れるか」：時事ドットコム - 時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tdzI5Qm13U1Y3YWhHdTlmNHNQVU4wZVBCNXZfTGhTV3EzSUdMdDA1ekNXcmhDRlMwTTFncWQ1dHp5UHJQNVE2UG5waEktVHFVdm5wX1VHWFo0QlFtMDF6a3VSYw?oc=5) - 時事ドットコム (Wed, 25 Nov 2026) [score: 0.125]
+  - [西武の最年長中村剛は６０００万円（時事通信） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1VWFRpa1Z6TFpLNVRFSWVMRnZEWGp4dVBKa1ctcE1mR1lYT3pIelg1VmJPbGJtWVQ3c1hoaHhQU19YY1ZUdjZrWkVjZlJqaDVGb3JfNFJDN3MzOG1xTVNWbkUwaWZQYUtKWndZVWdUN0Y1ZHdLb3Jka0ptejAyZW8?oc=5) - Yahoo!ニュース (Wed, 02 Dec 2026) [score: 0.125]
 - 海外の関連ニュース:
-  - **[中国興行：ディズニー『Hexed』が首位、DC『クレイフェイス』抑える](https://news.google.com/rss/articles/CBMijAFBVV95cUxQTU1zMWpfblI4ekZpZ2JybVI3QVdIbmt0dHBOajczRUI2RE03a2xZWFl6OXRIMmtZc2lOTWVxYkIwQ3hjZEpXbWUyVUdPWXRoUnFfZGd3alk3OFdNaTYxbGVKcV9wU3kzTU9mNVNrTTVlMlRiREZ0dFlQYUV1RmRENFlWLXc0eW90MGt1Ug?oc=5)** - Variety (2026-11-30T04:20) [score: 0.5]
+  - **[中国興行：ディズニー『Hexed』が首位、DC『クレイフェイス』抑える](https://news.google.com/rss/articles/CBMijAFBVV95cUxQTU1zMWpfblI4ekZpZ2JybVI3QVdIbmt0dHBOajczRUI2RE03a2xZWFl6OXRIMmtZc2lOTWVxYkIwQ3hjZEpXbWUyVUdPWXRoUnFfZGd3alk3OFdNaTYxbGVKcV9wU3kzTU9mNVNrTTVlMlRiREZ0dFlQYUV1RmRENFlWLXc0eW90MGt1Ug?oc=5)** - Variety (2026-11-30T04:20) [score: 0.457]
     - 原題: China Box Office: Disney’s ‘Hexed’ Conjures Top Spot Ahead of DC’s ‘Clayface’
     - 要約: 中国の週末興行収入で、ディズニーの『Hexed』がDCの『クレイフェイス』を上回り首位になったと米バラエティが報じている。
-  - **[DC映画『クレイフェイス』、感謝祭前に劇場公開終了](https://news.google.com/rss/articles/CBMiZkFVX3lxTE55MDBxNjJzLU80RGNPY0c1VzdkQ3FQN0J4VktpWWlORjVaczhKQmZaZDRHbzRLSVFpSUJJaHBFLUtEbnV6NFg4MEN3LTNIQ3ZrSnhid3QyNUltMUUwdkJsOHhHcUxHUQ?oc=5)** - Collider (2026-11-27T11:30) [score: 0.411]
+  - **[DC映画『クレイフェイス』、感謝祭前に劇場公開終了](https://news.google.com/rss/articles/CBMiZkFVX3lxTE55MDBxNjJzLU80RGNPY0c1VzdkQ3FQN0J4VktpWWlORjVaczhKQmZaZDRHbzRLSVFpSUJJaHBFLUtEbnV6NFg4MEN3LTNIQ3ZrSnhid3QyNUltMUUwdkJsOHhHcUxHUQ?oc=5)** - Collider (2026-11-27T11:30) [score: 0.367]
     - 原題: DC’s ‘Clayface’ Officially Removed From Theaters Ahead of Thanksgiving Weekend
     - 要約: DCの映画『クレイフェイス』が、感謝祭の週末を前に正式に劇場から外されたとColliderが伝えている。
-  - **[トランプ政権の首都治安対策、逮捕2万人超](https://www.foxnews.com/politics/trumps-dc-crime-crackdown-tops-20000-arrests-more-americans-say-capital-safe)** - Fox News (2026-11-30T06:00) [score: 0.25]
-    - 原題: EXCLUSIVE: Trump’s DC crime crackdown tops 20,000 arrests as more Americans say capital is safe
-    - 要約: ホワイトハウスによると、トランプ大統領によるワシントンD.C.の犯罪取り締まりで逮捕者が2万人を超え、殺人容疑者46人の拘束、違法銃器2400丁の押収があったとFOXニュースが報じた。
-  - **[ネットフリックス、元WBD幹部2人を新映画レーベルに起用](https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html)** - CNBC (2026-11-30T20:58) [score: 0.25]
-    - 原題: Netflix taps seasoned WBD execs for new film label
-    - 要約: スカイダンスとの合併を経てワーナー・ブラザース・ディスカバリーを退社したパム・アブディ氏とマイク・デ・ルーカ氏が、1か月後にネットフリックスへ移ると米CNBCが報じている。
-  - **[ゴッサム賞、作品賞は『The Invite』　4部門で同点受賞](https://deadline.com/2026/11/gotham-awards-2026-winners-list-1237235527/)** - Deadline (2026-12-01T03:15) [score: 0.25]
-    - 原題: Gotham Film Awards: ‘The Invite’ Takes Best Picture; Four Ties Including Acting Prizes & Director – Full List
-    - 要約: 第36回ゴッサム映画賞がニューヨークで発表され、A24の『The Invite』が最優秀作品賞を受賞。監督賞や演技部門など4部門で同点受賞となったとデッドラインが伝えている。
-  - **[タランティーノ、「最後の作品」撤回示唆 「老人映画を撮ることになる」](https://deadline.com/2026/11/quentin-tarantino-last-film-admission-1237236331/)** - Deadline (2026-12-01T01:10) [score: 0.25]
-    - 原題: Quentin Tarantino Admits His Last Film Probably Won’t Be Be His Last Film: “I’m Officially Gonna Be Making Old Man Movies”
-    - 要約: 映画監督クエンティン・タランティーノが、次回作を最後にするとの公言について「自分で自分を追い込んだ」と認め、引退しない可能性を示唆したと報じられている。「公式に老人映画を撮ることになる」と語ったという。
-  - **[オスカー候補ヤンス・フォード、ドキュメンタリー『Buckskin』に参加](https://deadline.com/2026/11/buckskin-documentary-yance-ford-ep-1237236352/)** - Deadline (2026-12-01T01:02) [score: 0.25]
-    - 原題: Oscar Nominee Yance Ford Joins ‘Buckskin’ Team; Award-Winning Film Explores Pioneering Forester & Entomologist Carroll B. Williams Jr.
-    - 要約: 『ストロング・アイランド』のヤンス・フォード監督が、マーズ・ヴェローネ監督のドキュメンタリー『Buckskin』に製作総指揮として参加すると報じられた。同作はシカゴ国際映画祭の銀ヒューゴ賞など複数の賞を受賞している。
-  - **[アヌシー最高賞『The Violinist』 スペインが支えた制作の舞台裏](https://variety.com/2026/film/global/the-violinist-raul-garcia-ervin-han-paloma-mora-1236961548/)** - Variety (2026-12-01T01:37) [score: 0.25]
-    - 原題: ‘The Violinist’: What Spain Brought to the Table on an Animated Film Steeped in Singapore’s History
-    - 要約: シンガポールの歴史を背景にしたアニメ映画『The Violinist』が、2026年アヌシー国際アニメ映画祭の最高賞クリスタル賞と金馬奨2部門を受賞。約80年にわたる愛の物語で、トロントや釜山にも出品されたと伝えている。
-  - **[スペイン総選挙 映画業界、極右VOXの台頭を懸念](https://variety.com/2026/film/global/spain-election-results-pedro-sanchez-vox-almodovar-1236961462/)** - Variety (2026-12-01T00:53) [score: 0.25]
-    - 原題: Spain’s Election Results: Film Industry Fears Threat from Far Right Vox
-    - 要約: 1982年以来の高投票率となったスペイン総選挙で、サンチェス首相が保守・国民党のフェイホー氏に電話したと報じられた。アルモドバル監督が最終集会に登場するなど、映画業界は極右VOXの影響を懸念しているという。
-  - **[ゴッサム賞、『The Invite』が最優秀作品賞](https://www.hollywoodreporter.com/movies/movie-news/2026-gotham-film-awards-winners-list-1236765145/)** - The Hollywood Reporter (2026-12-01T00:08) [score: 0.25]
-    - 原題: Gotham Film Awards: ‘The Invite’ Wins Best Feature
-    - 要約: 米インディペンデント映画の祭典ゴッサム映画賞で『The Invite』が最優秀作品賞を受賞したと報じられた。今年は同作を含む5作品が各4部門でノミネートされていた。
+  - **[ベルリン映画祭、AI題材の法廷劇『Zoma』で開幕へ](https://variety.com/2026/film/global/berlin-film-festival-zoma-leonie-benesch-barbara-sukowa-1236962433/)** - Variety (2026-12-02T10:15) [score: 0.25]
+    - 原題: Berlin Film Festival to Open With ‘Zoma,’ a Courtroom Drama With an AI Twist
+    - 要約: アリレザ・ゴラフシャン監督の法廷ドラマ『Zoma』が2月10日開幕の第77回ベルリン国際映画祭のオープニング作品に決まったと報じられた。レオニー・ベネシュとバルバラ・スコヴァが出演し、脚本はオスカー候補のモリッツ・ビンダーらが共同執筆。コンペ外のベルリナーレ特別ガラ上映となる。
+  - **[ベネシュ主演『Zoma』、2027年ベルリン映画祭の開幕作に](https://www.hollywoodreporter.com/movies/movie-news/zoma-with-leonie-benesch-to-open-2027-berlin-film-festival-1236764703/)** - The Hollywood Reporter (2026-12-02T10:15) [score: 0.25]
+    - 原題: ‘Zoma,’ Starring Leonie Benesch, to Open the 2027 Berlin Film Festival
+    - 要約: アリレザ・ゴラフシャン監督の法廷ドラマ『Zoma』が2月10日開幕の第77回ベルリナーレのオープニング作品になるとされる。レオニー・ベネシュが主演し、バルバラ・スコヴァが共演する。
+  - **[タランティーノ、「10本で引退」撤回示唆](https://boundingintocomics.com/movies/movie-news/quentin-tarantino-says-he-doesnt-know-when-therell-be-an-11th-film-loosening-his-10-movie-limit)** - Bounding into comics (2026-12-01T13:42) [score: 0.25]
+    - 原題: Quentin Tarantino says he doesn’t know ‘when there’ll be an 11th’ film, loosening his 10-movie limit
+    - 要約: 『パルプ・フィクション』のクエンティン・タランティーノ監督は長年、10作目で引退すると語ってきたが、「11作目がいつになるか分からない」と述べ、方針を緩めたと報じられている。9作目『ワンス・アポン・ア・タイム・イン・ハリウッド』から7年が経過している。
+  - **[タランティーノ、10本ルール見直し 11作目に含み](https://thatparkplace.com/quentin-tarantino-rethinks-his-10-movie-rule-opens-door-to-an-11th-film/)** - That park place (2026-12-01T13:42) [score: 0.25]
+    - 原題: Quentin Tarantino Rethinks His 10-Movie Rule, Opens Door to an 11th Film
+    - 要約: タランティーノ監督が、10作で引退するとしてきた自身のルールを再考し、11作目の可能性に扉を開いたと報じられた。9作目『ワンス・アポン・ア・タイム・イン・ハリウッド』から7年が経つ。
+  - **[ノーラン監督、『Digger』を擁護「永遠に語られる」](https://cosmicbook.news/nolan-digger)** - Cosmic Book News (2026-12-01T23:10) [score: 0.25]
+    - 原題: Christopher Nolan Defends Digger: ‘People Will Be Talking About This Film Forever’
+    - 要約: Cosmic Book Newsによると、クリストファー・ノーラン監督が全米監督協会でアレハンドロ・G・イニャリトゥ監督と対談し、映画『Digger』を擁護して「この映画は永遠に語り継がれる」と述べたという。
+  - **[DC映画『クレイフェイス』2300館で上映終了、配信前に](https://news.google.com/rss/articles/CBMijgFBVV95cUxQV1JHVUxJZTZjTl8wWm5idTdobHE5ckllLW93TFNiN0tNSGxtaGRVT0RBR3l2ZkpIZE5penpXaXVsU0w3UVJnUXpySk1LN05fdTR1aWZ1UmgxaEtzZjd0TXVBN2U4QW5XOXpjTk96R1hBd0FkRDFJWU5rUzdkdzEwTEk5MUd4S0g4aU5hMGxR?oc=5)** - Collider (2026-11-22T08:00) [score: 0.25]
+    - 原題: DC’s ‘Clayface’ Officially Removed From 2,300 Theaters Ahead of Digital Release
+    - 要約: DCの映画『Clayface』が、デジタル配信開始を前に2300の劇場から上映を打ち切られたとColliderが報じている。
+  - **[米ワシントンDC南東部で銃撃、3人負傷](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdnh4VzM2cXBFRUt0N2ZOM0lxN0VINUNmQ1lSTTNEMnBDZFU3OHc4RElfWTlnSVJyWlZka3pTUVhDUDJGQVE2dVdYXzhodXZkUk9uQV9XRE1tS1ZyQ0NpQzVSUWw4Q19WMmQ1X2ZHNFNRWGM2WjVLNlJXdlVjNDI4a3lSRkk5OFdwTEhmdkdkQ2JrNzNMMmpIYzBWUGhZSnRTdS0zbHVGMkpucnlfT2VkRmF6eldWNnRGcDJWR1VpVTcxQQ?oc=5)** - WUSA9 (2026-12-01T11:03) [score: 0.25]
+    - 原題: Southeast DC shooting leaves 3 hurt, cars damaged
+    - 要約: 米首都ワシントンDCの南東部で銃撃があり、3人が負傷し車両も損傷したと地元局WUSA9が伝えている。
+  - **[ニューヨーク映画批評家協会、2026年最優秀作品に『You Can See Everything』](https://news.google.com/rss/articles/CBMigAFBVV95cUxPa203UnFLSW5fblVoN3FUSHZITGgyNFNTTHIxVEQxcURoN1pYSUVteUttMTNIZTRmaUdoSUo2bGVyQ203bjZlRXI5QjRkYjVjdEE4cmtuWUNpV2JtZDROb0hKa3FJZkVBdkQ3c3IxaUxya3lSRUNpNDVQbXlhTzZaNQ?oc=5)** - Deadline (2026-12-01T19:19) [score: 0.25]
+    - 原題: ‘You Can See Everything’ Named Best Film Of 2026 By New York Film Critics Circle
+    - 要約: ニューヨーク映画批評家協会が、2026年の最優秀作品に『You Can See Everything』を選んだとデッドラインが報じている。
 
 #### 動画: [【大炎上】人気ラッパーがライブ中に｢股間を拭いたタオル｣を客席に投入し､SNSで批判殺到!?【すみあお時事】](https://www.youtube.com/watch?v=Ppjqf89SAkU)
 - 公開日: 2026-11-14 / 再生数: 187 / 高評価: 3 / 視聴者関心度: x0.5
 - キーワード: 時事, 大炎上, ラッパー, SNS, ライブ, タオル, 人気, 股間
 - 英訳キーワード: MC, SNS, Live, Towel, Popularity
 - 国内の関連ニュース:
-  - [ラッパーのBASIさん 5年前に死去 - Yahoo!ニュース](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zN2lZQ21KdVd1eDd4WlFEUEVfS0hITVZ0Njg5Vk1lSC12YVp5NmY0WlVzTk5kaXVFRE90SUEzQ1lqUlBLZ09qb3Q5MHZrZ194?oc=5) - Yahoo!ニュース (Tue, 24 Nov 2026) [score: 0.125]
-  - [練習球売却、社員を懲戒解雇 時事通信：時事ドットコム - 時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUbWdfZ0xTcmtDdEpuSWtIZTJub2FqcF9aS1pDc2NtNXdLLWY4Qm56a29SdldPaTV1SXp6RGVJM3BwaDY3UWctQXhBNGgwZ2lqVXE2cHZGOFIyWWVqaTNqNzBRRQ?oc=5) - 時事ドットコム (Tue, 24 Nov 2026) [score: 0.125]
   - [防衛費、大幅増の要求続出 自民「国守れるか」：時事ドットコム - 時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tdzI5Qm13U1Y3YWhHdTlmNHNQVU4wZVBCNXZfTGhTV3EzSUdMdDA1ekNXcmhDRlMwTTFncWQ1dHp5UHJQNVE2UG5waEktVHFVdm5wX1VHWFo0QlFtMDF6a3VSYw?oc=5) - 時事ドットコム (Wed, 25 Nov 2026) [score: 0.125]
-  - [鈴木誠也がパドレスと合意 5年175億円―米大リーグ（時事通信） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE10bWV1eXlfaU4xOXI5Y3VhQ0lFWEdHOENsVGJETFRiaTFZcUJkUUhCNTM5LUdlZHh0RUI3Yzk3RjgzRlphcG9RZXBRZUYwMHcyYlFJVkI3Q19MRTRYY3pmY3hMNFFaNXZ0YmJSRng4bnRBdUlzRHNWdVJRRmlQcUE?oc=5) - Yahoo!ニュース (Mon, 30 Nov 2026) [score: 0.125]
-  - [萩生田氏、第３子１０００万円に慎重：時事ドットコム - 時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhRFJGNmNOemJmbG1yV05DYjRyZFpRTWN1aHdvV1o3MWd6OVN3ZFMwOEVobDNWTFF6M2h1akhsRWFsTkowV0o1VldLejVPb0d3bVJxcUxjMFhaUUdoTzhDMi1OZw?oc=5) - 時事ドットコム (Mon, 30 Nov 2026) [score: 0.125]
-  - [日本生命、データHR買収へ（時事通信） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1TcGoxR2c0dlA3bDdTem1Hd3pDaE1zZ2FLdnZuaFVrZXdmaFFVQk40cGVaRXpNTDh1cnI5Nzd0ODItejVxRTNnbmswODdiYzk1RV9rb3dtajV2SEI5T3BVOEhNdXVoelNIWnNnOElKNFRHUkNOaS1EVVB2MWJBN3c?oc=5) - Yahoo!ニュース (Mon, 30 Nov 2026) [score: 0.125]
-  - [定数削減、１日衆院通過（時事通信） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GTWU0eXIyR09ycjYyZExkZUlFdmpuckRVdlZfZTBFWWxWVG5QX3VsVnU5RVpBMko1bURLRzIxZzlGTUN3T1JKR1RMQ3Zab3NTYkZrUTJVZ3c4REpFSW5xNnJ4YzR0WGNsTEdOcUtwMkhTTmJWS09fOFQ3RFpNbUU?oc=5) - Yahoo!ニュース (Mon, 30 Nov 2026) [score: 0.125]
+  - [西武の最年長中村剛は６０００万円（時事通信） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1VWFRpa1Z6TFpLNVRFSWVMRnZEWGp4dVBKa1ctcE1mR1lYT3pIelg1VmJPbGJtWVQ3c1hoaHhQU19YY1ZUdjZrWkVjZlJqaDVGb3JfNFJDN3MzOG1xTVNWbkUwaWZQYUtKWndZVWdUN0Y1ZHdLb3Jka0ptejAyZW8?oc=5) - Yahoo!ニュース (Wed, 02 Dec 2026) [score: 0.125]
+  - [政権交代ある二大勢力制目指す（時事通信） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9SWFRveFlEd2hJNXQ5RVlHWjkta2JSOERST0xoT2RRZTVHdDdHTndRNkxQSzhvTGs3NGRHSGxFMWd2UGI0OFlvMHFlRXhWMnVPMndUeGJ0ay1DM0dUZTJVT3J5QTVqNW9rZjd3X1ZFOFlqSmdrQmJqVjdNZUswNTg?oc=5) - Yahoo!ニュース (Mon, 23 Nov 2026) [score: 0.125]
   - [米、対日１５％関税へ 過剰生産、中国は２０％：時事ドットコム - 時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjclBaWVNfX3pZa3hVMm1uVHZ4bXVta2xZY1p4djkzV1BfUzRJcHQyWW1iaTQ4Mkp3NHZQSDdYM25HSU1Dd1BDVmNmX1Ztc1R1Sk1xRVRSMThla0dpc2lGTmp1TQ?oc=5) - 時事ドットコム (Wed, 25 Nov 2026) [score: 0.125]
+  - [広島から移籍の坂倉将吾「挑戦したい」（時事通信） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9fdGFUTWdSbU0zejRjZFZxbUNMbUNNQmJrcEFMdlZWMU8zUEdZSE5XNEc3dmRJYWJ4cTFjdEF4Y1dkZXowaXd3TDFJRXhSSUE1bjlIYXdBTFZGNXdsc3ZyT2Z3UXJSeklrU1B1Zl9FQnhhZ3pFc0RjOG5icTQ0SDQ?oc=5) - Yahoo!ニュース (Tue, 01 Dec 2026) [score: 0.125]
+  - [カナダ政府にサイバー攻撃 輸出許可システムで情報流出 - 時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VX05xbGlEQno4Y3hoVGZNZUhmV0ZtSE9EVmZVUkZWd0NNQ2RqZW5Sd3MwSTZUcDZSSWRYbjZKVjgzTG1NZTAwVE5rcE13OWp6WkJrT0R1Umk3MGZFeFNMN01KYw?oc=5) - 時事ドットコム (Wed, 02 Dec 2026) [score: 0.125]
+  - [四国の警察学校統合へ（時事通信） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5tM2lGQllRTC1SajNSR2FaNkplbmhoVmtYNVdiSS1kUFY5MU43cHphdV9iT2c1alVkdEE4QUJOTHk2ZEJScE5XSXo2SkJuZXdURUZ0RWFtZWM1UGJkR2xDQjJ0LWxtaWZZYl9HNDBiMUUtRFpCSzNFUlEyTVlqLWM?oc=5) - Yahoo!ニュース (Wed, 02 Dec 2026) [score: 0.125]
+  - [外務省「島嶼政策室」新設 太平洋島国と連携強化（時事通信） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1KX25vWVZpUm83a3otR3dFN05ZZV95aTMyZ1lhQ1c2WExXd0E2M25CVU93bE9PLWMyc2NUdTFqeXRSVVU3THpUZjlFM2tGSTBvNWZZalVGUjVYeU5yWm9xMmk4MkcxMmR3NldVWXZqQ1VmMF9SWUNNU215X1Y2UXc?oc=5) - Yahoo!ニュース (Tue, 01 Dec 2026) [score: 0.125]
+  - [おでんツンツンで大炎上 男性の今 - Yahoo!ニュース](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCX0VEMzBvMjZnUWhzMHlxQVdIZVVVY3YxSHV6UzZZcXhab1BHd0pXU01hdTFwNHlLaGE2OXJMcTRBVWdBRF9ZS0RFY01sOEVi?oc=5) - Yahoo!ニュース (Wed, 25 Nov 2026) [score: 0.125]
   - [高橋洋子さん死去（時事通信） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5mNlQtZkE5bjRnVnhleWZsSHBQZVJiVm80OFdzYS1uNzhfWTl2aXdqUWQ2Uk51Smg5VlNQTV9wbERPRlFtamIzbDNybmxyaGJSNnlQX2dES0ViS3pwM1UwdUF6bkJrME1Wd1NJS1dhaUlxZWtwNVM5aFd6akMwTTA?oc=5) - Yahoo!ニュース (Mon, 30 Nov 2026) [score: 0.125]
-  - [全面営業再開へ道険しく 顧客離れ、業績圧迫―プルデンシャル生命 - 時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yOEY3bTU3OUZINGJFNTREWGJVZjBMTE55ZGZENVk1V2t4MnZoclphMl9ZZHZ3aWFlcXZIMmdVQU9NaXd2VkE5N3VrZnZHRXQ1aElOVXgwNWVveVBvQmdWQmsxSQ?oc=5) - 時事ドットコム (Mon, 30 Nov 2026) [score: 0.125]
 - 海外の関連ニュース:
-  - **[イラン、米海上封鎖に「近く」新たな対抗措置](https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss)** - Al Jazeera (2026-12-01T00:00) [score: 0.2]
-    - 原題: Iran war live: Iran vows new naval steps to counter US blockade ‘soon’
-    - 要約: イラン海軍のシャフラム・イラニ司令官が、米国の海上封鎖に対抗するため「近く」新たな海上での行動を取ると述べたと報じられている。
-  - **[ゼレンスキー氏、在欧米軍司令官と会談 新たな露攻撃を警告](https://www.france24.com/en/europe/20261201-live-zelensky-meets-us-forces-chief-in-europe-warns-of-new-russian-strikes)** - © Evgeniy Maloletka, AP (2026-12-01T03:15) [score: 0.2]
-    - 原題: Live: Zelensky meets US forces chief in Europe, warns of new Russian strikes
-    - 要約: ウクライナのゼレンスキー大統領が月曜、キーウで在欧米軍司令官グリンキーウィッチ大将と会談。数日内にロシアによる新たな攻撃がある可能性を警告したと報じられている。
-  - **[英政府、チケット転売の禁止法を前倒しへ](https://www.hollywoodreporter.com/business/business-news/uk-law-ban-live-event-ticket-scalping-1236764839/)** - The Hollywood Reporter (2026-12-01T00:01) [score: 0.2]
-    - 原題: Music and Sports Fans, Rejoice: The U.K. Fast-Tracks Law to Ban Live Event Ticket Scalping
-    - 要約: 英政府がライブイベントのチケット高額転売を禁じる法整備を急ぐと発表。サム・フェンダーやデュア・リパらの公演で定価の5倍で売られた例を挙げ、転売屋を「弊害」と批判している。
-  - **[ロサンゼルスに異例のレベル4警戒、鉄砲水の恐れ](https://news.google.com/rss/articles/CBMixAFBVV95cUxQZFgtR3U3YWtESjhFOE9kNVFIV1FoNWRxQmswTkZmekJXamU0NWV3Z2YtNXdqMDc0bkNXeEl5NXM4TjdtRkNWQmhTVzFZb0x3bjBuLXhtLWJUa1RTWG9SZE1rV2tFaG5IOTJjMHJMcUlfQTdFYjlKQ19HM3pyR1BOTlhLc3NSeFRFZ2J6eUoxUEl3aHRpWnRXRlI2Y0JHb014aW1SdUwwaElUc042ZWJyVmg0V2JjMlhmcmNPN09VbUpiaHBY?oc=5)** - ABC7 Los Angeles (2026-12-01T02:21) [score: 0.2]
-    - 原題: Live: Rare level 4 storm risk expected for LA rain as SoCal braces for flash flooding
-    - 要約: 南カリフォルニアで大雨が予想され、ロサンゼルスに珍しいレベル4の暴風雨リスクが示された。命に関わる鉄砲水の恐れがあるとして、洪水警戒や休校、一部地域での避難命令が出ていると報じられている。
-  - **[イラン、米が戦争再開なら「今世紀最大の経済危機」と警告](https://news.google.com/rss/articles/CBMie0FVX3lxTE1fc205UlFWb0JsQ3RoWFlzQ1RnZGNLMnVnWU8wbms2S2tUVmg3QnhLYlNqcThGLTM3Vm5CTkN0bzVQR21ac1RfZkE5cGRlcHlnRkxEc3lkeDA5M3RHc2gwTDZSeEZRYjdyZHVRU1c4VndTdTBlY2lzeDNiQQ?oc=5)** - CBS News (2026-11-30T17:40) [score: 0.2]
-    - 原題: Live Updates: Iran threatens to inflict "greatest economic crisis of the century" if U.S. restarts war
-    - 要約: イランが、米国が戦闘を再開すれば「今世紀最大の経済危機」をもたらすと威嚇。米国の海上封鎖を突破する準備を進めているとの高官発言や、米所有のデータセンターへの脅しも報じられている。
-  - **[2026年ゴッサム映画賞 受賞リスト(随時更新)](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNWUtaEFaRHk2cjFmQzJXU2xIVEZoZ2xaOGVpNE1rNTRrWktCSmdnbU1UelQySE10SDY1alZfMjFuNG9zbFpXWTF4LVZyb2d5LS15QWhWeWlHRWlEUnRFcUVaUVdtQkVKbm9Gem45YTc1MDhucWtkcTNSQ2pZNmdLUjNhQTVzZFNFc3lBa3JXSzFvRzhHb3o5UVNyRk1TRUpmeWc?oc=5)** - The Hollywood Reporter (2026-12-01T02:58) [score: 0.2]
-    - 原題: 2026 Gotham Film Awards: Winners List (Updating Live)
-    - 要約: 2026年ゴッサム映画賞の受賞結果が各メディアで随時更新されている。ナオミ・ワッツらスターがレッドカーペットに登場したと伝えられている。
-  - **[米空軍の無人機YFQ-42「ヴェンジェンス」、実弾試験を実施](https://news.google.com/rss/articles/CBMirAFBVV95cUxNdjc2Wm54a2Q4MW5BNW5KQWp3bzV5cE5jR3lWN0FtZlN4NFRqWlBuTklCRl9Sc085azBGV3RBakkzZFhaLVczaEwySkhlV1pYQ2RVbjREbE52UGZYSklaM01zZl81WUZiQy1idjE3bDFZRG5hTWg2d1c3MEZhUEVnS29DRDk5cWlOS3U3MkJIZzRKa1JXcjJ4dE80VjFERW05X1N2UVhJYXhYU3Bz?oc=5)** - AF.mil (2026-11-30T22:14) [score: 0.2]
-    - 原題: Air Force’s YFQ-42 Vengeance executes live-fire test
-    - 要約: 米空軍は、YFQ-42「ヴェンジェンス」が実弾射撃試験を実施したと発表した。
-  - **[アリアナ・グランデ、ライブアルバム発表](https://news.google.com/rss/articles/CBMihwFBVV95cUxPY28zNkhONC0tTW5rTDhCVVRsS1ZsREVldmFRakdOVm0weXJFSU1obW5HUWdpNVBneGFXUFJEeThmVE91amFITDZsUHh4N0dDX25iLW1NdU40c3U5VHphRDFoTDdib3RWcmVfZTFyd0hoQW51bUp1NEpfZURiTWI4U0tpMlZRaEk?oc=5)** - Pitchfork (2026-11-30T16:58) [score: 0.2]
-    - 原題: Ariana Grande Announces Eternal Sunshine Live Album
-    - 要約: アリアナ・グランデが『Eternal Sunshine』のライブアルバムを発表したとPitchforkが伝えている。
-  - **[実写『マッシュル』、新キャスト16人と予告公開](https://news.google.com/rss/articles/CBMixwFBVV95cUxPNmZHQXFJblQ1NDhyXzRTanB0UlZWR3hSdl9qVHVLTjcxb19LaE0waUg3SnBISVBLbFpTX2Q1ekVZbUxjQ0c2OW5NckJxSktfT1lXb1VpdjFHRS10amloeVdzSGthcFlSTUhhbzNISHlLMEI2YTF0dzNrdy1HZ0VVN1lvX3BUZ193eFdPajZxcWo0Wk53U3RIcUVzZ0FpdXpndVltQ3J5SF9uZ1ptZGRSV0tCN29qVjU3RXduak1vcVE4eVN1cUg0?oc=5)** - Crunchyroll (2026-12-01T00:12) [score: 0.2]
-    - 原題: MASHLE: MAGIC AND MUSCLES Live-Action Movie Unveils 16 New Cast Members, Trailer, and Visuals
-    - 要約: 実写映画『マッシュル-MASHLE-』が、新たなキャスト16人と予告編、ビジュアルを公開したと報じられている。
-  - **[2026年F1カタールGP、ライブ速報](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVXRGbFpud0J4VUlIUlhRZVBjVElxZWpuSGQ2M083Um90bEduQjFYOFo2YVZxV3l5SkswNWx0Um5zalhzblZJdlFKY3VqbHZCMEdXTXV3V2hxTlN2dElVVEpwNUF0RkN0MUpxclRQWVVqSERiR2FobVlZcTZ4elpKSXlfelRKQVVDNl9NbVdVYktYRTAyUkZjMEVqSjhMQnNvaUd2dUtycEk4UF84TkVfQ0I1ZmRYeV9XVnAtaXlWaGFvNkE?oc=5)** - Formula 1 (2026-11-30T12:05) [score: 0.2]
-    - 原題: LIVE COVERAGE: All the action from the 2026 Qatar Grand Prix
-    - 要約: F1公式が2026年カタール・グランプリの模様をライブで伝えている。
-
-#### 動画: [HBOドラマ版｢ハリー･ポッター｣の新ポスターが賛否両論!｢顔の合成感｣､｢ハリーの青い目｣､｢マルフォイド｣ミームまで…【すみあお時事】](https://www.youtube.com/watch?v=LIQin0Nbmhw)
-- 公開日: 2026-11-14 / 再生数: 1,322 / 高評価: 25 / 視聴者関心度: x1.23
-- キーワード: ハリー, すみあお時事, マルフォイド, ドラマ, ポッター, ポスター, ミーム, HBO
-- 英訳キーワード: Harry, Drama, Potter, Poster, Meme, HBO
-- 視聴者コメントの頻出語: 翠眼, アーシタ, 演技, ZZ, 作中の男女丸ごと性別逆転, ドラマ, スネイプ, ファン, インパクト, イギリス
-- 国内の関連ニュース:
-  - [ハリー・ポッター公式店、関西初の常設店 ルクア サウスに24日オープン（週刊大阪日日新聞） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1sSENDZGtFRmxqRktlQ3BQT2xwd3A1QXZmUEJ2QVpCOHNSRTd6NFpvSmhBZmdNTHZQaHFZZUQyN05EODVmcGxzNFRLWjhOc2lIYnZjUVVJMWc5QTdQODJ5OUpHbC15REhXZzFLMF9Od2pidmxId3psYVM3aTFwb1E?oc=5) - Yahoo!ニュース (Sat, 21 Nov 2026) [score: 0.25]
-  - [ハリー・ポッター役 藤木直人による卒業コメントをお届け - 舞台『ハリー・ポッターと呪いの子』](https://news.google.com/rss/articles/CBMibEFVX3lxTE1vMUZIYThCNHJ0ZFZiSHl3OC1ZX0FCZW0zVXl1b2NsM2dOVk94YXNfczFKRHE3QXo1WnU0QjdjVExzdXFJM2lIZEJoRFdtNWFzWGszUl9uMjkwT1dNYjdTSkd4clRaM0c4MzI0VQ?oc=5) - 舞台『ハリー・ポッターと呪いの子』 (Mon, 23 Nov 2026) [score: 0.25]
-  - [【007】「オデュッセイア」「ハリー・ポッター」の俳優がジェームズ・ボンド役に！ - テレ朝NEWS](https://news.google.com/rss/articles/CBMicEFVX3lxTE5HSkUxakpsMHBEbkxOcnlFTExuNkQxQUtLejBaOEx6MFpxU1VjcEtXTEdLajZYNEswRFpaaG1yV2ZTUGMzeXU4cXdqVWEyWVhCa1E0RE9LaE94TUJyVlRQMjdTMmZ5VkdDSndhYUhtRTc?oc=5) - テレ朝NEWS (Tue, 17 Nov 2026) [score: 0.25]
-  - [丸の内クリスマスマーケット、11月27日から 行幸通りに「ハリー・ポッター」限定メニュー - 共同通信PRワイヤー](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBBR0ZUR3FUTlhsMGllcUc3Q29fQjRLQXRDMldnbTJnQVRBRTJUTkEwVklPZVQ2eGxFeDU5Q3N6dHl6ZWc1NS14eHY5TlJNM2RJVlNGSVBETQ?oc=5) - 共同通信PRワイヤー (Fri, 27 Nov 2026) [score: 0.25]
-  - [GUの「ハリー・ポッター」コラボグッズが待ち遠しい！“ホグワーツの冬”テーマのラウンジウェア、ルームソックスなど全8種 - インサイド](https://news.google.com/rss/articles/CBMiakFVX3lxTFBvWGNxUjhKWVdQRUdjdGxDYzFBMG9yeTJraGxhV2d4NUpKcXMxamNmN3hTM1VzbnZCNWl3UzkwM0pOTTcwWllwbzBodUk2U2ZHbHd6NDVYSndxbVZ1RlBVQnlXOVZDcWpfVFE?oc=5) - インサイド (Sat, 28 Nov 2026) [score: 0.25]
-  - [Insta360、映画『ハリー・ポッター』25周年記念の360度カメラ「X6 ハリー・ポッター限定版」を発売 - kakaku.com](https://news.google.com/rss/articles/CBMib0FVX3lxTE94TUI2NGEtdUNlVXVzcERXbFpiNnV5bE9DX3pfY1FuZ2dJbDl0aThhTEFBRkNJR19hUUhVc0VkbGlrcVE3VzNKWE0yTzQ4M2V6UXRPZlR3WGtfTkZKOElOM3ZNMERPQ0RSX1pZSHNBVQ?oc=5) - kakaku.com (Sun, 29 Nov 2026) [score: 0.25]
-  - [【2026東京イルミ】ハリー・ポッターの世界が丸の内に！クリスマスツリーや映画の世界感を楽しむ冬の無料イベント - BAILA（バイラ）](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9keWVyclcyeEE2bVNReUM1VGo3WTZyQ2xId3o2OHdQMDEtTkhiVVB0aGg1TnF3dWV2ZzJ4YTVfcTNxVTFMRHQyNld0dFZ2OUhCZHAtV3BKbjA?oc=5) - BAILA（バイラ） (Wed, 25 Nov 2026) [score: 0.25]
-  - [ハリー・ポッターのツリーとコラボメニューが丸の内に！18店舗のクリスマスマーケット - いこーよニュース](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOWHRwUmV6OFZBMUZsR0VSX3lWS1pBRE9BbDJrbTZLS2VxLUxTeTVUNnVLdjZIMmZTM1JlMGh3SG9ORnp4Mmk3dHhlWWRVTGdsdEE?oc=5) - いこーよニュース (Thu, 26 Nov 2026) [score: 0.25]
-  - [目撃！ ハリー王子＆メーガン夫人が子供たちを連れてロンドンの人気遊園地へ - 25ans](https://news.google.com/rss/articles/CBMigwFBVV95cUxOczl4QXhrSFBHMHQ2X1dvUEN5QXE4cWU1QTF5TExMME9pU0xlaVhmUGg4VGhDT0RtZDBoaE85RGRWcW9kZzJaTEg0VHRRWl92Z2t1ZFJFR0VRaWhJakZFN3ZMT1pZajQxLTk4WUo0WkFES3MzMFI3dE84WTg3Y1hjRnFVRQ?oc=5) - 25ans (Fri, 20 Nov 2026) [score: 0.125]
-  - [ハリー王子とメーガン夫人、子どもたちとロンドンの遊園地へ。 - madameFIGARO.jp](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nSFdtcmlFZnpDb3M0UVVGQ2w2bjZzZ2hFZmFqTzRtY0Fwd3pqVUFNOWRPVHl0ZU0wcGdtMW4xWjh6S2RQZVhEZjhGUFBnMGRMeUxVN3FKYlFjcE9Rb3hwYldR?oc=5) - madameFIGARO.jp (Fri, 27 Nov 2026) [score: 0.125]
-- 海外の関連ニュース:
-  - **[HBO版「ハリー・ポッター」、ホグワーツの公式映像を公開](https://news.google.com/rss/articles/CBMic0FVX3lxTE5SYWpjbkZIOUlEZ0dNZ3VLOXBSSGItcEJYVkJGWDhwM3pZVlg4U3QtTWNvaUVzTERxdkFpQURIZ0g5bzZWQTliMFR0Nnk4YldKVkFZVXU5ZThJYkZ3RlhJNnpfWDNhVlg3QVMxYmxGdW5LVGs?oc=5)** - ScreenRant (2026-11-30T10:09) [score: 0.5]
-    - 原題: HBO’s Harry Potter Unveils Magical Official Look At Hogwarts
-    - 要約: HBOが制作するドラマ版「ハリー・ポッター」で、ホグワーツ城の公式ビジュアルが初公開されたと報じられている。
-  - **[HBO版ハリポタ役を逃した子役、「JKローリングはNO」と発言](https://news.google.com/rss/articles/CBMikAFBVV95cUxNUWxMeHlDNHNMLVdoWFNKaFBqYTJxQy1RNFJDQnZ4VGNRTzc1VkVkN01hbDd0ZTNSdnM0TnFmRWhqa05UamxrZ1VFS3dyN2RhVTFfcVRrS0hfckFJQy1ZY2k1UG5mbkVIWE5hbWhlM2NmX0ZwM0VsZWFDLVpEMVNJNTNUalkzRDVOY1AwMnpKazE?oc=5)** - PinkNews (2026-11-30T10:42) [score: 0.5]
-    - 原題: Child actor who nearly landed HBO’s Harry Potter role says JK Rowling is ‘a no’
-    - 要約: HBOの「ハリー・ポッター」の役にあと一歩まで迫ったという子役が、原作者J・K・ローリングについて「ノーだ」と否定的な見解を示したと報じられている。
-  - **[HBO Max、ドラマ版『ハリー・ポッター』配信時間を発表](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tWFJ1ZVgxanlWSW9oVzZBbVYtdW9wOWdxSFhaUmhpWGxVdVlsdl92YURTX3ZCYkNNZ1BweXF0bm9oUHR0cHBZNlFPNmUtRzVFVHVaLTQwS2xJMWtUUXNCd2JmcWI?oc=5)** - Comic Book Resources (2026-11-29T20:36) [score: 0.491]
-    - 原題: HBO Max Confirms Harry Potter's Release Time 1 Month Away
-    - 要約: HBO Maxが、約1カ月後に迫ったドラマ版『ハリー・ポッター』の配信開始時間を正式に明らかにしたと報じられている。
-  - **[ハリー・ポッター、新刊3冊で公式に拡大　HBO版リブート後](https://news.google.com/rss/articles/CBMicEFVX3lxTE12Q1hEc2RVUlREUmNjaXlGQk90aGRGaHpOUi10SVZwLXdQa1VOTGdVcE9wRFZaMmNJQzB4YTE1UVZ5a05LVFROQk5vRVBsYTlJbnJfSzNkdE1rRTFQRjJnbVE5UmZzM21vOEVWZlRqTUw?oc=5)** - ScreenRant (2026-11-29T12:49) [score: 0.48]
-    - 原題: Harry Potter Officially Expands With Three New Books After HBO's Christmas Reboot
-    - 要約: ScreenRantは、HBOによるクリスマス時期のリブート展開に続き、「ハリー・ポッター」シリーズが新たに3冊の書籍で公式に拡大すると報じている。
-  - **[HBOの新ハリポタ、ローリングが太鼓判](https://news.google.com/rss/articles/CBMibEFVX3lxTE1Rd1RWQzJ3cXA4NWZUYVZEQUpaUmNleXk5RDlzNVFMVGQ4UHJGNGpVc3QzWTFIVEZJa0dtZWxvaWV4eFNqb0FfYk8tNzJtX2NJZ3FPQWRPenNnT05aTzl4czlPeDBhWW83V3NkZA?oc=5)** - Comic Book Resources (2026-11-27T22:42) [score: 0.427]
-    - 原題: HBO's New Harry Potter Series Gets J.K. Rowling's Seal of Approval
-    - 要約: Comic Book Resourcesは、HBOの新ドラマ『ハリー・ポッター』が原作者J・K・ローリング氏からお墨付きを得たと報じている。
-  - **[HBO版「ハリポタ」S1の主要舞台、先行映像で公開](https://news.google.com/rss/articles/CBMiekFVX3lxTE8yNFF5T3F3a0FidkhlVElPNVRsZzM4MTkyU3BRbDlQd0NUNXBoQ3JId1FNVXZIT0tWZnZEYWFTX3JCb0g0VklQNWRLc1hxYm5kV05Fc09pZTBaNWxuNmxGM19ETkhNSDU2QlRqTUpJaHlOQmRpX1dWb3pn?oc=5)** - ScreenRant (2026-11-26T13:40) [score: 0.381]
-    - 原題: HBO's Harry Potter Season 1's Major Location Unveiled In Sneak Peek
-    - 要約: HBOのドラマ版『ハリー・ポッター』シーズン1の主要な舞台が、公開された先行映像で明らかになったと報じられている。
-  - **[『ハリポタ』ダンブルドア、スピンオフ正式決定　HBO Max新シリーズに先行](https://news.google.com/rss/articles/CBMilgFBVV95cUxORnJOckEyQ29fakFoaFF3aDNGa0ZHMFhfRDJ6ZThaM0lqYk5sX2JPTjVqaS1JekM0QVRzclVHdEliNlFBd0J3MUN0ai1fY0xfWDVscGFlVXNjZExqZjBnd2NuQnlrNWJ4eVJVamtfY25XakpVcEtYSWk1bUlHM0otZG5uQUYtNFNRcU55UTZ3TUdxNDROT3c?oc=5)** - Collider (2026-11-25T14:30) [score: 0.349]
-    - 原題: Harry Potter’s Dumbledore Officially Scores a Spin-Off Ahead of HBO Max’s Reboot Series
-    - 要約: 映画サイトColliderは、『ハリー・ポッター』のダンブルドアを題材にしたスピンオフ作品が正式に決まったと報じている。HBO Maxのリブート・シリーズ本編に先行する形になるとしている。
-  - **[ハリー・ポッター、25日間の記念企画を発表](https://news.google.com/rss/articles/CBMidkFVX3lxTE1hZ3BFS3Njb0h5RlZqVm04ZjJLZl91dzUyOEc0djdkWTUxNGc3ZmtsLThZZEJlUDJoZ0hLVTdGVVRQdEE4MkVDMDBSS2VEcWJ2d2lHVmpGdVFDdjZSNHBRLUFLeGxGZ0h5bEhoRE1DbU1FaGR0Znc?oc=5)** - Collider (2026-11-30T17:29) [score: 0.333]
-    - 原題: Harry Potter Officially Announces a 25-Day Celebration With New Series Reveals
-    - 要約: ハリー・ポッター公式が25日間にわたる記念イベントを発表し、新ドラマシリーズに関する情報も明らかにされるという。
-  - **[ラドクリフ、唯一最後まで見た作品を明かす](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR1VGSTl6QWZUZE1iRktNbTdxUlJOeFFzQkk3WmNCWW9lTC11TUptd2RfN1RxYjZIbUtTblAzOEdsM3BsZE1renhvdGdLNFhCel9oZEI0NXQ1TkU3bk5xeEQzSm10dEdMZlJpdi1wcmdHcl9DX1dSZ3JvaXpuU2hxcXdqTW9sYWtmTjRZVFNvaXAySzNtLUNIcUpGZHptYzVGOHNRVExCQ3VxOWRCSVNOSmQxWm9YVWpZVW9QTFl6Z1NsZw?oc=5)** - The Independent (2026-11-30T19:50) [score: 0.333]
-    - 原題: Daniel Radcliffe reveals the only show he has ever watched in full after Harry Potter confession
-    - 要約: 俳優ダニエル・ラドクリフが、ハリー・ポッターに関する告白の後、これまで唯一全話を見通した番組を明かしたと報じられている。
-  - **[新ハリポタドラマ、クィディッチに大きな変更](https://news.google.com/rss/articles/CBMikgFBVV95cUxOLTBXV1Bvd3g3emZYSE5mWWdHSlhjWGE3WmVyd0owZUJzOW10d2cyZ1RFZEhPaTZvMW1VQ29xdzhXYmxqTnpvNUdMdzQtVFJoMDhXbm9VM1NlN05NX3BmZTRPZm1jTFNkN1d0dXZpNXF5UTF0dmhDUktuS2x3eXg3SXpCZXBsX0ExLUxxUDJWUUlLUQ?oc=5)** - Cinemablend (2026-11-29T21:24) [score: 0.328]
-    - 原題: The New Harry Potter Show Made A Major Change To Quidditch, And The Sports Fan In Me Approves
-    - 要約: 新しいハリー・ポッターのドラマシリーズがクィディッチの設定に大きな変更を加えたとして、スポーツファンの視点から評価する記事が出ている。
+  - **[ルビオ氏「ウクライナ戦争の拡大リスク高まる」](https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates)** - The Guardian (2026-12-02T10:58) [score: 0.2]
+    - 原題: Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says – Europe live
+    - 要約: 米ルビオ国務長官がブリュッセルで、ウクライナ戦争が他国に波及する危険が憂慮すべき形で高まったと述べたと報じられている。NATOのルッテ事務総長は外相会合で、厳しい冬を迎えるウクライナへの最大限の支援を各国に求めた。
+  - **[英バデノック党首、候補者選考を停止 「不適格者」懸念で](https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates)** - The Guardian (2026-12-02T11:15) [score: 0.2]
+    - 原題: Badenoch suspends MP selection process over concerns the ‘wrong candidates’ are getting through – UK politics live
+    - 要約: 英保守党のバデノック党首が、「ふさわしくない候補」が通過しているとの懸念から下院議員候補の選考手続きを停止したと報じられている。党は候補者に欧州人権条約脱退とEU非加盟の支持を誓約させる方針も発表した。
+  - **[議員「フアン氏がNVIDIA製チップの中国流出を認めた」](https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates)** - The Guardian (2026-12-02T11:15) [score: 0.2]
+    - 原題: Lawmaker says Jensen Huang admitted Nvidia chips were diverted to China – US politics live
+    - 要約: ガーディアンのライブ記事によると、議員らはNVIDIAのフアンCEOが重要な質問に答えず「意図的な無関心」だったと批判。あるの議員は同氏がチップの一部が中国に流出したと認めたと述べた。
+  - **[ガザで嵐、人道状況さらに悪化](https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation?traffic_source=rss)** - Al Jazeera (2026-12-02T07:42) [score: 0.2]
+    - 原題: Gaza storm live: Enclave facing worsening humanitarian situation
+    - 要約: アルジャジーラによると、冬の嵐がガザ地区を襲い人道危機が深刻化。戦争の影響が続く中、避難民の家族はテント生活で苦境に立たされているという。
+  - **[HIV治療進歩、患者は「普通の健康な生活」可能に](https://www.france24.com/en/advances-in-hiv-treatment-allow-patients-to-live-a-normal-healthy-life)** - France 24 (2026-12-01T20:28) [score: 0.2]
+    - 原題: Advances in HIV treatment allow patients 'to live a normal, healthy life'
+    - 要約: HIV感染者は年100ドル未満の1日1錠の薬で通常の生活を送れるようになったとフランス24が伝えている。長期作用型注射薬も登場する一方、地域によって入手が困難で、USAIDの資金削減がアフリカでの成果を脅かしているという。
+  - **[Disney+がHulu+Live TVと100超のチャンネル追加、Hulu単体アプリは継続](https://boundingintocomics.com/movies/movie-news/disney-adds-hulu-live-tv-and-100-plus-channels-but-the-standalone-hulu-app-stays)** - Bounding into comics (2026-12-01T20:45) [score: 0.2]
+    - 原題: Disney+ adds Hulu + Live TV and 100-plus channels, but the standalone Hulu app stays
+    - 要約: ディズニーは2026年12月1日、Disney+内でHulu + Live TVやプレミアム追加サービスの提供を開始したと報じられている。Disney+はスポーツ中継などを含む総合プラットフォームへと変わるという。
+  - **[Hulu+Live TVとプレミアム追加機能がDisney+に、加入者への影響は](https://news.google.com/rss/articles/CBMihgFBVV95cUxQR19WczNZWXoyTFUyaVBkaEJEZlE5UzBLeDlfWGhoTnFldTY4RkFmX1oweS1ZbUdtb2JfNUlJelNEdzFUQUZnZU5GbGFyRHBkSlZkTl9qUkNMZ2ZKc2dNN1RxUW1nXzIyTWFaSFBtUm1BbU9DbnllTnFDT0FHaEVrVHJHajktUQ?oc=5)** - The Walt Disney Company (2026-12-01T16:00) [score: 0.2]
+    - 原題: Hulu + Live TV and Premium Add-Ons are Coming to Disney+: What This Means for Subscribers
+    - 要約: ウォルト・ディズニー社が、Hulu + Live TVとプレミアムの追加オプションをDisney+に統合すると発表し、契約者への意味を説明している。
+  - **[SCOTUSblogの新ライブブログについて知っておくべきこと](https://news.google.com/rss/articles/CBMihwFBVV95cUxQZEFlaHVQUWFMZUljVnlTaVdsclJ0UEstN0JPZ21CMEdzc0UtcDE0T1Blb0R3bHhSZEpUbThBeHlkN0FmczhBdlJzdTE2aXZ3MkNjWlUzalJsaGJsdDhOcFhOR05nYXoxelhqVzN4d0VqQUhRZjBzaVRHY1Q2RFJrOTZvR1pvOVE?oc=5)** - SCOTUSblog (2026-12-01T14:33) [score: 0.2]
+    - 原題: What to know about SCOTUSblog’s new live blog
+    - 要約: 米連邦最高裁を専門に扱うSCOTUSblogが、新たに始めるライブブログの内容や使い方を紹介している。
+  - **[米最高裁、AR-15規制の合憲性めぐり弁論](https://news.google.com/rss/articles/CBMivgFBVV95cUxPSFRsckdrUl8zbmV0SnY3bk0xU3B5ZDVZRTlYMV9EbkNzY2NTNWJ1QkJUWkFCTFBUVnFDM2xSZTM4Y0JXNURPRC1CZGZRdnMwQi03bl82WFNibm96aWN1LVpDaS1TTi1raDloZVNJX3l3Q0RCcEtaR3lUSkppelZiU3NsdGNVLThuT1luZGc3Z09YRzlNSTFLZVZtVmkzbWROaXpHMHdwZWNzV3hiRGNMREVJS2FlMHFIOHh3bjlR0gHDAUFVX3lxTFBuQXREWUZUN2VsdVlfYzVQMkxYYmFId05fWTZBZDlIVUs4SUV4VV9kN3JsNEdQTzNsTVNKZnZLaTQ2enBiNndLejV2ZFplNEpuLU5PNTNJQ1ZtSklIS0RTbUoyMVBENTlyZU55S1lfQUZ5Y2VhNkxQam9hVThIU1RZQkZEOWRNOGRmZ0dGU0JIU0lIcnNIdlNyVVk3R3VjcDRNZ3FPTmtSMVA2a2RkQUR5X0NDNXhqSEtEbnl0VGc4dkZHRQ?oc=5)** - PBS (2026-12-01T23:05) [score: 0.2]
+    - 原題: LISTEN LIVE: Supreme Court weighs arguments on whether AR-15 bans are constitutional
+    - 要約: 米連邦最高裁が、AR-15型ライフルの禁止措置が憲法に適合するかをめぐる口頭弁論を審理していると、PBSがライブ中継とともに伝えている。
+  - **[実写版『ボルトロン』予告編公開　主演はヘンリー・カビル](https://news.google.com/rss/articles/CBMimAFBVV95cUxQbDd5Q0c5cDdHbUVEV0FVdURNS0ZaUTJBUGs1NkdnLWJXdkRNLXJPRjZVLXRUbmlPUGZCaW04MlFzOEJkVGU5RFhkT1VVRHNjcjZWaDJRekRwMnhrRXBWN1FfZWQ2b2ZUY2tLaXlfN1lUTUFEX1p4bC1nUGFWelJoWjFwc3MyLXdabjVkaS1lY05Ycjc1dXNGTQ?oc=5)** - Variety (2026-12-01T14:12) [score: 0.2]
+    - 原題: ‘Voltron’ Trailer: Henry Cavill Stars in Live-Action Movie About ’80s Animated Mech Series
+    - 要約: Varietyによると、1980年代のロボットアニメを実写化した映画『ボルトロン』の予告編が公開された。ヘンリー・カビルが主演を務めるとしている。
 
 ### プク太の世界時事ニュース (@pukujiji)
 
+#### 動画: [【全米で論争】家族向けパレードにR指定映画のミュージカルが登場し、批判が殺到！出演俳優がこれに逆ギレし実態が悪化してしまう・・・](https://www.youtube.com/watch?v=U-3gyVMnEFE)
+- 公開日: 2026-12-01 / 再生数: 201,006 / 高評価: 4,975 / 視聴者関心度: x0.58
+- キーワード: パレード, ミュージカル, 家族向, 批判, 出演俳優, 全米で論争, ギレ, 指定映画
+- 英訳キーワード: Parade, Musical theatre, Criticism, Gillet
+- 視聴者コメントの頻出語: 子供, 出来, パレード, ゾーニング, 思想, 多様性, 自分, 批判, 自由, 目覚
+- 国内の関連ニュース:
+  - [ミュージカル「仮面ライダーガヴ」-ストマック・スイートホーム- 上演決定！ - 仮面ライダーWEB【公式】](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fZzd4cEthUl96ZTZ2TDVqbi11NC1MTHdVOGFCTHBjTlVUMENXZnpHcjF0WHQ4a1ZpZGdNaEsxdDRwWGRhaDJ2NWhWMU9rRnZxSjJEaTg1VXQxblN4U1ZrZHBTb2xCUQ?oc=5) - 仮面ライダーWEB【公式】 (Tue, 24 Nov 2026) [score: 0.125]
+  - [【受付終了】和泉市制施行70周年記念スペシャルパレード開催にかかる臨時駐車場の開設について - 和泉市](https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3ZsLWdOR01vdnJSS3BFTlBxeFNLNzZQSENaSDR4X0ZZOUpSOEhlbXhUbE8tQk9PWkJCWkZUdVNvN0xqVlE1VUFTaGlJWGhtQ3NjdmhDUlo1X3VPMUNLZWM1Y2d2N1dMd3hsemxLc3k0NkFDR1NTUnJjcDg5d3FWSDZsMG9FMGx4YzhOeXFFaU5UdlNaWS1WNjB2bVBaNG1WM3dUZHpDMWJZMVhreGFJQkdEbw?oc=5) - 和泉市 (Fri, 27 Nov 2026) [score: 0.125]
+  - [100回目のNY感謝祭パレード、悪天候で初めて延期 米各地で停電や浸水の被害 - CNN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE10Zml3S0sxQ3IyVkZhRlN5MXByRnZWeldyY210R19hYmdUd2piV1RZdzRnbU1ETnNKaW1DSEpEcGZqNVo5SG44eDk2NTF2dHBU?oc=5) - CNN (Fri, 27 Nov 2026) [score: 0.125]
+  - [NYの第100回感謝祭パレード バルーン100個でやり直し開催（AP通信） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1RWEdvU1BrWkJyTFVDT0VYVmkzb05BWlE3Q1BZLXlsSHg0eFR4aEtudUdlV2dnYmVRMHZOenlwcjZyblNKSjUtTnI0VUFmMThjRWpwSlYycFNUcExDM1d5UmIxbTJza0ZUMkRYSWNHNmJIc1JJZkJQeXlteVU0ZVk?oc=5) - Yahoo!ニュース (Sun, 29 Nov 2026) [score: 0.125]
+  - [【2027年2月開幕】ミュージカル『白爪草』韓国プロダクション版 上演決定！ - horipro-stage.jp](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xNXV1aVpsZE5weUpxU2k3S3hZYVoxZ1EtU2FOOXNZYTZJNzJ0MHFIZXF5d1g0ZjA2ZGxGT054cVQ5WEFpOXprU2JOZmE1OFBnTFFBX1pvNXlvdW1QQ0lZamY4Mlhfdw?oc=5) - horipro-stage.jp (Mon, 30 Nov 2026) [score: 0.125]
+  - [千葉開府900年記念パレード【特設ページ】 - 千葉市](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PQi1SZzlNS2dlc3NCdUpvdTRyeTUtT3dFYmFlR1B5TEF2cnRmVFZCT3lWZzZoMmxOTnc0WkczUklPZkg3U0VPT3ZDNXZjbVJnWW1ObzZGTzU1NjlSNXc1WVRuZkxkbkhS?oc=5) - 千葉市 (Sat, 21 Nov 2026) [score: 0.125]
+  - [ギリシャ神話をモチーフにした愛の物語、ミュージカル「HADESTOWN」日本版キャストで上演 - ナタリー](https://news.google.com/rss/articles/CBMiTEFVX3lxTE13a0hXYzduc0ZnakVRQVYxNXNOdV96Z3h2N1ByS1BNR2RKU2ZOcGs4UVZnVVhYYXRyNkZrN2RiMlJpWHFoVk5BRFhUMk4?oc=5) - ナタリー (Wed, 25 Nov 2026) [score: 0.125]
+  - [東京六大学野球 秋季リーグ 優勝パレードおよび祝勝会の開催について｜体育会硬式野球部 ｜明治大学 - Meiji NOW](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCTjdBaW9zMWdaZTk1bE1JVXpWS1lSVllzWlE5SVJ0NWh1dnlKSTZ3SVo4T1ZFNkp0RjBQaE1RUHJxVTBMNUM2Y2dqNkJya3N1NldXMUItYmJNYi1iZ0E?oc=5) - Meiji NOW (Thu, 19 Nov 2026) [score: 0.125]
+  - [米沿岸部で大雨と強風、広い範囲で停電　ニューヨークでは感謝祭パレードが初の延期　 - BBC](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VUW9fTHFqcnRxY2V6VEtxSmxsOFBOTUJEMnRTaW91eUpLN2VSamMxZ2l2SjRMa3hiRU53MEpBOUp0cV9FSWk2aElmaml1RnlIaHZkbUZpdGlsNHNhZGl2VdIBZkFVX3lxTE50MklQeWYyUktFMXNuamN6M0JoTy1PSlNHTEU0ekhybjFRSnF2eElrV2lGS1lxazdrWXZ1UlkxQVp6eDllSHc2NDgyNVVpZFBmUVVVMkRVZnlpaUg0WEdHMkU0YUNRZw?oc=5) - BBC (Sat, 28 Nov 2026) [score: 0.125]
+  - [【写真】ミュージカル俳優のイ・ドンヨンとごみ捨て場で発見されたファンの手紙 - 時事ドットコム](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CWk1TMXpYemhQdFMzX2xpNjhBMnNaT2F0bkxUOEQ2a0ZXcndjSHIxZDhsSE9Ib05na3VRODQ5eVliNTJ0YWxzRHpmZVVtcnhBaUgyNlNhX1FEbWNZYk90LWlnOWtSZw?oc=5) - 時事ドットコム (Thu, 26 Nov 2026) [score: 0.125]
+- 海外の関連ニュース:
+  - **[メイシーズ感謝祭パレードの『ロッキー・ホラー・ショー』に批判](https://news.google.com/rss/articles/CBMingNBVV95cUxPVUdQODhDZktIZDNJVUlBWUtrUTNwU08tNTdNLVN6bDh4OEdCUFJ4R0lOajdnTVJjQVozb18tX1YzR2tzUlJfaWg2VDhfbDBlVm90aWpOcGhETTFhT01zZnJXUFpfZnM0RUhEYmlITGRGX1FwNVpjZTF3dTF3QnZ4ZE14Q2tYOHo5MURLOHN6UzdjbnUyT3lUN3FUa0ZOamJEc24tNWtVLW9oeUl6S0N1UGJTYWJtTktHanVrc25KZEZ6ZnIwbWtsZUtzX2NaUlQ4RUg3NEpTZFRaNmxmRVVqdFVSY3VqdU9jOUdwZEFQT0VTTnVwRk9rSjBOblQzSVRZaU85V1IzbkZDYzBSNVhJeWp2R3V6RGMwcXg5dTU4Q1hXbDM0aVRkVzRZQXc5bkVVcEw4OHNFaWpxcFpuZUJMRnhkMFBxLWNQSEtkOVhia2FvM2ZqSmNkTzV6TWpKdVNJSXJrbnRuUlQ1WkhYaVFpdWRlZnlxUGx3R0NPcXN4VlJ4RXBmdVYtTk9tdHVJLVgxTTN4aGZldl9CNUQxOUE?oc=5)** - WJAR (2026-11-29T02:07) [score: 0.42]
+    - 原題: 'What the hell?' | 'Rocky Horror Show' performance at Macy's parade draws viewer criticism
+    - 要約: 米WJARは、メイシーズの感謝祭パレードで行われた『ロッキー・ホラー・ショー』のパフォーマンスに視聴者から「何だこれは」といった批判が寄せられたと報じている。
+  - **[ウィルコックス氏がマンU退団　ファンから強い批判](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSkxfbGlzWFFUTU5WWFN5dy02eEpyTV9XeDlaTDlRWGZjcE13MGNjU0VHUWpuOFNpYlJJX1dmWTVDdDBYUGdSNll2Uzd0R1VSRm12amJrc25sM0hWUmtrS0pNSjZEdjNiV0NCcmZwYmtWUFFOZXRBUUQ3SVBHN0ZzMkdDNlZKWmFhTUdXbklGX3NhOGlVMlVGeG01Qm8xcE8xdEVXYWJKY1h6WFVBaEU1UVFkMUM0c0RO?oc=5)** - The Guardian (2026-12-01T12:21) [score: 0.25]
+    - 原題: Jason Wilcox leaves Manchester United after heavy criticism from fans
+    - 要約: ガーディアンによると、マンチェスター・ユナイテッドのジェイソン・ウィルコックス氏が、ファンから強い批判を受けた末にクラブを去ったという。
+  - **[英カンボーンのランタンパレードに数千人](https://news.google.com/rss/articles/CBMimgFBVV95cUxOeDdQTlZEMHFHSGRic1hxRVg1X2Y0YTdnUXFfakk1dm5zeXAyRHJ0RkJ0ZkhYbGlkRHpWT09CNUNsUUZPdTd6VFAyNnVzYVQ5dDRFS2Rfdl9lbUtZRDBGVVh2NE1LdzF5cDNpTE1fc2JUWXE3X0pMNmJkazJ5RkFNdHlSREtqR2lXSWhXY0RfRmtLV1dBcGYybGZB?oc=5)** - Cornwall's Rewind Radio (2026-12-02T10:35) [score: 0.25]
+    - 原題: Thousands turn out for Camborne's Afina Lantern Parade
+    - 要約: 英コーンウォール地方の地元メディアによると、カンボーンで開かれた「アフィナ・ランタン・パレード」に数千人が集まったと報じられている。
+  - **[英チャンネル4、ヒュー・エドワーズ番組を批判受け放送中止](https://news.google.com/rss/articles/CBMipwFBVV95cUxQcHlEd2FPY3lCZmZsSlM5dGdVMXV0Uk9zLUNOLXFINUttNWRnVW9zdDZkdDZ2R1hTTkdVY2l6cjRFWlJLN1BwQlFoUms4M3pyZUhzY1RtY2Z5bjhEbHhVM21FSVJyZmdtb2JnN1Mya2wwN2huam9pSkdkXzhWalVrQkdYalMxYXlUa3UwYTIxVldRUjh5X3BzRWhVTHB0NFVKWm10M1N6QQ?oc=5)** - Reuters (2026-12-01T22:25) [score: 0.25]
+    - 原題: UK's Channel 4 pulls Huw Edwards documentary after criticism
+    - 要約: ロイターによると、英チャンネル4は元BBCキャスター、ヒュー・エドワーズ氏を扱ったドキュメンタリーを、批判を受けて取り下げたとしている。
+  - **[ウォルソール監督「リーグ最難関の地」　ニューポートと引き分け](https://news.google.com/rss/articles/CBMivAFBVV95cUxNMGVYd18wWjNkd25DNnpfNTl2akVpVDh2YldXVkd4Ujh2eHVqbEdOYjROWGFzLUNPMGtCZ3VYbUF6b2dXNXU5bEIxa0llS3l6ZHk4Y3BhTy1Cekk1WXRCOVcyM3lzLVVNSThuRkJUZTlSU282RE81NHkyaGxrQkJDTW1YQlhaQXBtcUxkQ0pnYlVycHljbzM4aE56OFBTOWJtemRyRmdvZTBDenJSVXdkaUcwU0U4NVlsUWR0bQ?oc=5)** - Nation.Cymru (2026-12-02T07:50) [score: 0.25]
+    - 原題: Walsall boss describes Rodney Parade as ‘toughest place in league’ after Newport draw
+    - 要約: Nation.Cymruによると、ニューポートと引き分けたウォルソールの監督が、本拠地ロドニー・パレードを「リーグで最も厳しい場所」と評したという。
+  - **[サフロン・ウォルデン、クリスマス市とランタンパレード準備](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM05MUXBRc2tnQ21hSC1BZ3AxSU5KOHFxOFdRN1puc0tkbGlsOXdXZHlxUWVyMnphZ2JqbzVkbVZiSkloYVExVlZPSVVvM1ZWRTF2VGhEeWRSa0MtdE03ZlZCUFlNblViMlVjbGJHem9SUkRzRFdxRVB5SjFGY0FkMzRVUWR4VEliUld1N01jOHFXMTI0dmtjSW9iSDluekxwa0RRUTZyaVg?oc=5)** - Saffron Walden Reporter (2026-12-02T09:45) [score: 0.25]
+    - 原題: Saffron Walden gets ready for Christmas Fayre and Lantern Parade
+    - 要約: 英地元紙によると、イングランドのサフロン・ウォルデンでクリスマス・フェアとランタンパレードの開催準備が進んでいると報じられている。
+  - **[トランプ一族とエヌビディアの関係に疑問と批判](https://news.google.com/rss/articles/CBMimAFBVV95cUxQWWNzd29NMGh0dXY2TDN1SGpad1NpdlgxYWJ6NVRWWHhUOEtHZTBRWTM1NGZMdDJTOGNHbG04LUlTdi1ORjJuYXcyRW0tR0lxM285dVlzUmlsYTJLN2huZm1BU28wRVE5SWdabDZuR0syMEVlZEw5bVFGTkJPRThfcFJXNzdUUW9pN3hxZ1hORzRUWjRVTEtXYQ?oc=5)** - The New York Times (2026-12-02T10:10) [score: 0.25]
+    - 原題: Trump Family’s Ties to Nvidia Draw Questions and Criticism
+    - 要約: ニューヨーク・タイムズは、トランプ大統領の一族と半導体大手エヌビディアとのつながりに疑問や批判が出ていると報じている。
+  - **[インド代表ガンビール監督、シラジ外しで批判](https://news.google.com/rss/articles/CBMiugFBVV95cUxOTE5KVmVPSk5NZi01VUxWZ3JFdFRnV2NzWDVQWERieFZZN2kwZjlHbDJyQkRUYnRYRzdXVnMzZ191XzkzUWVrR3ZHWjZtS2Q4Y3RWWlFBSlFtYmlKZ1VBbEVYUjRGREJxN28tNHd5MlhJRVNDUFlxNE1fbmNmTjZvMk0yY2swUkw0OEk2YWlzb2ZmVzhNZnhMajB2N0JVTzctSno2eTdROFZoVm9hUUJqdWZzVFBLYXBzY1HSAb8BQVVfeXFMTVFBdEY2NkhvY2lMWTlpRjBYZExSd3U0VVMzV1FkUlJna2dRSTA5dE9sZ0lFQmprcFFJMy1UdFZ0ZWpjQ2RlNEdvVFp4THYydUtrck84VFpHSTdfVlZLeVBBcTNlcHpnTWtQcl9zcExFcjRSYjhfSmQzVFJDNjluXzhPUTR3Q1ZqYnpHYS10bVQyXzJlOXJfemIwR2xYRmh2azZVNDJRYkRXUVBlTkwtZVZmYjRsYjhJSGFGVHE0aTg?oc=5)** - Al Jazeera (2026-12-01T12:50) [score: 0.25]
+    - 原題: India’s cricket coach Gambhir faces criticism for excluding Mohammed Siraj
+    - 要約: アルジャジーラによると、インドのクリケット代表監督ガンビール氏が、モハメド・シラジ選手を選考から外したことで批判に直面しているという。
+  - **[ラントウィット・メジャーのクリスマスパレード　レーザーショーで締め](https://news.google.com/rss/articles/CBMirgFBVV95cUxPbkxGUmVFcC1QcDExLVBFTzRSbnNzQ04wNE5jWUNvV0ZDLXd6YW5acW0yel9pWnIzdUUzSW1iVEVTUG1QdVZRVkgzYVRMT21qQzJMODE5Zy1YQVlaMGNTTFRnOHdFLURrczRUdWZpbjFKMWdRRnQxUHpWei1VaDlRNXhwb2hzYTU5dmZqTWVpNDRBYVdLOXplNUxlcTJ0UHdoOTJPaFNQMVFzcFVJdWc?oc=5)** - Barry and District News (2026-12-02T05:00) [score: 0.25]
+    - 原題: Llantwit Major Christmas parade ends with laser light show behind town hall
+    - 要約: 英地元紙によると、ウェールズのラントウィット・メジャーで行われたクリスマスパレードは、町役場裏でのレーザー光のショーで幕を閉じたと報じている。
+  - **[イアン・ギャリー、ホワイト代表のマカチェフ戦批判に疑問](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcTE1NllpbVJZckYzNDFkb2JnbHRoNGQzUEdmVlYxRTVVRkpXRm1MY1NmN1MtQWZKSUQ0c3dfU3NkT3BwaWhQVnlGa1RDMDhrb3YtRmoxMjI1QlduQnNQREZiWGdaalRKeW0wbzVCenVRY2lDMUpiaDIxZDFuZEVJZnllWU9wUjFjQ254cHN0enZjZklDOGtXdzM2cDdydTV0VGtJNWNKbW02NVnSAbABQVVfeXFMUFQ4QVdSdFQ2MzFtQWFRZmZXOW42T1F3M3FfTVJ3clNNd0RVcUVsRlN4TUZBUVYwVkRpUjhxZHhiNWlfNFpCbXVoRkhaZjhfT0JCVG91RzMzdU9GZXMzVHZCUkdiTm0yN2Y0d3MwVUY3UnR3dVVsRXoxMG5Kc01hQlZ3bHJXb3hZX3I3eHR2ZHU2S0lWZ25IZUlldzJLNmw5RkFnTk54WENocU5QLUszXzc?oc=5)** - Sherdog (2026-12-02T02:45) [score: 0.25]
+    - 原題: Ian Garry questions Dana White’s criticism of Islam Makhachev fight
+    - 要約: 格闘技メディアSherdogによると、UFCのイアン・ギャリー選手が、イスラム・マカチェフ戦をめぐるダナ・ホワイト代表の批判に疑問を呈したという。
+
 #### 動画: [いよいよ公開！ディズニー最新作「ビリーと魔法のはじまり」の興行収入が壊滅...水準はあの悪夢「ウィッシュ」と同等で絶望的なスタートとなってしまう・・・](https://www.youtube.com/watch?v=D1kE_hRzfxg)
-- 公開日: 2026-11-30 / 再生数: 124,172 / 高評価: 3,705 / 視聴者関心度: x0.5
+- 公開日: 2026-11-30 / 再生数: 417,758 / 高評価: 5,899 / 視聴者関心度: x1.2
 - キーワード: ウィッシュ, ディズニー, ビリーと魔法のはじまり, 興行収入, スタート, 公開, 最新作, 壊滅
 - 英訳キーワード: Wish, Disney, Hexed, Start
-- 視聴者コメントの頻出語: ディズニー, ジャングル, 自分, 大帝, 映画, 攻撃的, 他責的, アラジン, ルール, レベル
+- 視聴者コメントの頻出語: ディズニー, 映画, プリンセス, 自分, 予告編, 思想, アラジン, 攻撃的, 他責的, ルール
 - 国内の関連ニュース:
+  - [ディズニー映画最新作『ビリーと魔法のはじまり』公開記念札幌市交通局プレゼントキャンペーンの開催について - 札幌市](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JNDdaeFZVbWFraEVRdGctdHFfZUF3NERhR01SNi1MRTNYRTVXdjVZNkk1bS03MVVrTDBGUGZDMTl4cHJjdHZaZkpBaTM1M2VYd1FDdHlZLW03b0k?oc=5) - 札幌市 (Fri, 27 Nov 2026) [score: 0.5]
+  - [今月のおすすめ動画ラインナップ｜Disney+（ディズニープラス）ナビ 公式サイト - Disney Plus](https://news.google.com/rss/articles/CBMiigFBVV95cUxOT1ZkY2pRS0V1UldEbk5DLWsyNXU5YWg4QlpSeXpmVk5MQ1k1VGRKb0NHS0FHdXBTcUtBZXRncnVJTVp4c2JJYTBwN1JtRkl0Vkl6VXV6V1pWZ0hHOUppUEF0b3M0Vy1zQzB6QzlRV2hzaW5ZaHp3dUVVOV9mZ3k1YktxcDY0UkljLXc?oc=5) - Disney Plus (Wed, 25 Nov 2026) [score: 0.125]
   - [ステージショー「ダンス・ザ・グローブ！」の 華やかな衣装に身を包んだ ディズニーの仲間たちのグッズ - ディズニー](https://news.google.com/rss/articles/CBMid0FVX3lxTE9CeGpCNGk1SldsZ3Q2MlZsRktnZll2OVpqS2Fxa1VtNlIxMFFpM25sMHhhRV91WkZ5WmNsNi1PNjVmd1IxbzFleVlWVlJmeVo4NW0xRm15RTY2bGd1Qm9mN2hvaGxoQko0WHNTd3J5X1BwajVSdUtR?oc=5) - ディズニー (Wed, 25 Nov 2026) [score: 0.125]
-  - [クリスマスの魔法：ディズニー・ワールドと運命の恋を配信で見る | Disney+(ディズニープラス) - Disney Plus](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVkU3a3V2T0djRHhfNzNlbFNiQUYxQ3dHdXQ5MGRLdF85T21CZGQ1X2RDVk9CT3FaSjZNT2U5bWMxdVJlZ01XY3YtbF8wd0dUWTk1MDdwQ2lFTGsxTTRmcnRuOTQ3ZkNlN2oweVh2QUFiTktWdFp5YUNYX0h3SVVxUDhuYTZtM3R2WWI4?oc=5) - Disney Plus (Sun, 29 Nov 2026) [score: 0.125]
-  - [「ディズニーストア」×「MARY QUANT」がコラボ！ 『わんわん物語』レディの新コレクション登場（クランクイン！） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpZm9JQ3dTNmZZSXZmanVtU2ROaURpRHdCYmhMNVl2WTh3OV9YNEJsZUpQVWgtWVRRLXRqbE15c3Utb2h2eUN1cG9IUEZpLXQzOU14Z1Rxb3A2ZDJCMnY2a0djUjNkZUNWTmpKQTY0VHRlOVRKR29pRFRlalZXb0E?oc=5) - Yahoo!ニュース (Sun, 29 Nov 2026) [score: 0.125]
+  - [ディズニーシーに初のカプセルトイ専門ショップがオープン決定！ インディ・ジョーンズのフォト施設跡地に（トラベル Watch） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1feEFfaXZ1N0JCVFdfZEJMQWNFanNqRXIxclB5ekU0UlZodmZmdXBWeG9rbW0xQkdMTEtVQnV0YmwtUlhhaHFnNDVIWVJrOHU2QzZteXdkZlpETVREWkZMaFYwdk5MZ0xBYkJYOVRUZmhFOXFlRjh2LVRiRkswNjA?oc=5) - Yahoo!ニュース (Sun, 29 Nov 2026) [score: 0.125]
   - [aespa 「KISS N TELL (English Ver.)」本日リリース！ディズニーの年末特番「The Wonderful World of Disney: Holiday Spectacular」への出演も決定！ - https://aespa-official.jp/](https://news.google.com/rss/articles/CBMiXkFVX3lxTE80cGVKYUJ4NlFPTE9QTWZ1X2lIOHNPTUZSRXpjU0RlMkhzSmVOU0hDeVlzNkE1SjV5Y0tWZnJrcG04ZGJFWVNRRUtYb1Vnak9sYUpkVEx1QklQLV9ra1E?oc=5) - https://aespa-official.jp/ (Fri, 27 Nov 2026) [score: 0.125]
-  - [東京ディズニーシー、初のカプセルトイ専門ショップが2027年秋以降にオープン決定 - GAME Watch](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TRDRBbS1lYW94YXVWWGpBQ3lLTlhDY1FJQkJ6aG1hNDhUMFk0c2otQWFCYnBkNGpYNFVHU1dXSkZ4QjF1dlY3ZjhMaUtzUGh5V3hzdXgyczJteGdiWXpZLVk2SWYtZw?oc=5) - GAME Watch (Sun, 29 Nov 2026) [score: 0.125]
-  - [12月11日(金)「ボンボンドロップシール」発売！ | ディズニー スパークリンク・スターズ 公式サイト - 株式会社coly](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TZ0IyRVg5d3M3RFhrTDFPQjQzLUhWeG9GM2JWbDYyRzJVUWpzLWt2SGgxNFBraFNUa1FuMmNSRmRBWXRUUUxuNlhibnRRSENVUDFpN0FrVmt6dUhsVjhqRw?oc=5) - 株式会社coly (Tue, 17 Nov 2026) [score: 0.125]
-  - [ディズニーロルカナ 最新デッキ情報局 Vol.39 | ニュース | ディズニー・ロルカナ・トレーディングカードゲーム(TCG) - タカラトミー](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ITm41N1JzRHBuYjlSZlBZUXBWeXU3aVFQM1Qxd0ptb21xQmUtYVhVb0hDVC1VMktxZGhmVmFkazJ0YnN3MDJ0LTVINUZkcmFfVm0za2xQNkh2NzRkVXlkRTFvUkJGZmZxcmZ5cXZVZ3NlV3F4a0J6V0lSaw?oc=5) - タカラトミー (Fri, 20 Nov 2026) [score: 0.125]
+  - [イモト「ディズニーは楽しいけど辛い瞬間も少しある」 - TBSラジオ](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NNExlUjJWOVhaeEdRcnJlSUlmek96OTRhRFN2SlVENW5iNWRyMDJzQm1ZS2taOTRBNEo2enlXdnJyT0c0RjI5ZFBsQi1KVm5ibmc?oc=5) - TBSラジオ (Wed, 25 Nov 2026) [score: 0.125]
+  - [東京ディズニーシーに「新エントランス」が誕生！さらに効率的に楽しめる“ディズニーの周り方”を解説 - ぴあエンタメ情報](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6c2VSZW1Qai1jem9faHlXWUs0SzVlWDJUQ3VaSDF0SHctaW9tUm9EZHkwVG1idmFFUTZVVHNpT1ZVdGpaNlVjWnlUSmxfdmRFcEFzT1R2YnVpa1NpMUtN?oc=5) - ぴあエンタメ情報 (Mon, 30 Nov 2026) [score: 0.125]
+  - [クリスマスディズニーシーへ♡大混雑でも満喫できる大人の楽しみ方｜＠BAILA（バイラ） - BAILA（バイラ）](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ueUhSOVlKdE9ZOHlVcnkxS2ExRkJQeUFMazRpa0F3SFdReFJONUVsbVVpWVdxVVJiU0NINEZEaktaT0ZsdDFjQ3hBSHo2ZHZ0WS1Bd0JVZktRMU5UY2c?oc=5) - BAILA（バイラ） (Tue, 01 Dec 2026) [score: 0.125]
   - [映画『ビリーと魔法のはじまり』新時代の歌姫・LANAさんの「Like a Flower」がイメージソングに決定！スペシャルPVを解禁！ - Disney.jp](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzNWFXQ2FrXzNFQ3JLOGdqNmswYVlPRlFLanl3ZTFfNDhYNHVRN0tVN1NPN1ZWWGFpWDVsVUtDd3E5cGNCUDY1T3BYU2tkS05pSlBSYTZoOFMybG96UW8taS1YenQ?oc=5) - Disney.jp (Thu, 26 Nov 2026) [score: 0.125]
-  - [ダッフィー＆フレンズといっしょだともっと楽しい。心がほどけるとっておきの時間を。 - ディズニー](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FSXRacURvMDRkYkNDRVNyNmQxdkR3NDBZMWU4S3dpdjJsSHk5TC1oVmt1ZHFudkg2aVZ0ZERqUVdxUnpIczh5SjljQWV6NG40XzN0T2ZBdERvMkRydkt3N1VUZElSU2s?oc=5) - ディズニー (Wed, 25 Nov 2026) [score: 0.125]
-  - [今年は日本からも豪華アーティストが登場！『2026 Asia Artist Awards Live』の見どころを紹介 - Disney Plus](https://news.google.com/rss/articles/CBMifEFVX3lxTFBNMzZfSFpXMTFNYm5uRjloY25IRS1VUWtOWlFlU3FZSWtTd3VTMkxqMDNCTS00RUwzSlBGX0ZGVXA3OTJjTFprck5mWXNXVEFfWnhoVWtWQlpCYVJWckNIS2pTajM2UkFnUWZsa1dnX2dNQXA4dzBnZ0ZCMXE?oc=5) - Disney Plus (Thu, 26 Nov 2026) [score: 0.0]
+  - [和泉市制施行70周年記念スペシャルパレード - 和泉市](https://news.google.com/rss/articles/CBMiswFBVV95cUxOZTdwaEdneHVhR25yWUNMYkZ1elFjUGd0UzFyeU04U0RwWjhWZVc0bnQxYnpDa1Z4ZUctSjl3SzhiQ29xZGJyUkxDdzdoWHo4MmVSOVdTSG9Scm9vTk5BemtoN3dkbHBvTkwtTm9qZ2xKUEhIaUxQVWNaSDhJMGpzMnBWZDNwekxUdnpGZHdxbW1rMXp1RGF4TWtDbm94NWlqZ2taX251OFpDUXpwdC1KSHlsQQ?oc=5) - 和泉市 (Wed, 02 Dec 2026) [score: 0.0]
 - 海外の関連ニュース:
-  - **[ディズニー新作『Hexed』、感謝祭興行で3位に](https://boundingintocomics.com/movies/movie-news/disneys-hexed-opens-in-third-at-thanksgiving-box-office-tracking-close-to-wish)** - Bounding into comics (2026-11-30T22:32) [score: 0.75]
+  - **[ディズニー新作『Hexed』、感謝祭興行で3位に](https://boundingintocomics.com/movies/movie-news/disneys-hexed-opens-in-third-at-thanksgiving-box-office-tracking-close-to-wish)** - Bounding into comics (2026-11-30T22:32) [score: 0.723]
     - 原題: Disney’s Hexed opens in third at Thanksgiving box office, tracking close to Wish
     - 要約: ディズニーのオリジナル長編アニメ『Hexed』が感謝祭の5日間興行で3位にとどまり、『ハンガー・ゲーム』前日譚の2週目や『ミート・ザ・ペアレンツ』新作に敗れたと伝えられている。
-  - **[ディズニー『Hexed』感謝祭興収3400万ドル予想、『ウィッシュ』並み](https://boundingintocomics.com/movies/movie-news/disneys-hexed-heads-for-34m-thanksgiving-opening-barely-ahead-of-wish)** - Bounding into comics (2026-11-29T15:17) [score: 0.725]
-    - 原題: Disney’s Hexed heads for $34M Thanksgiving opening, barely ahead of Wish
-    - 要約: ウォルト・ディズニー・アニメーション・スタジオの新作『Hexed』が、感謝祭5日間の北米興収で約3400万ドルにとどまる見通しと報じられた。魔法の力に目覚める少女を主人公にした作品で、『ウィッシュ』をわずかに上回る水準だという。
-  - **[『Hexed』評：ディズニーの魔女冒険譚は終始期待外れ](https://news.google.com/rss/articles/CBMitAFBVV95cUxNUlRCXzU2blhvUTVFUDJwNExkUUtrOVVJd09OelFmVnpXYXNhRFdNZjdjaFJUM3U2TlBVaXNHZWtmcTZHdTVvNk9Bc2NWc09jeWNnbEItaEZ3SGRSREVEYkhfUFBmVXBaNUR5a3ZxQ1RWVnVxbjVnT1hPOWRzMDNhUUM0VVhZZTFnZDRfcURkbVVVUDZINEQ3enlmQTV3SE1WUWdEeG1KcE1pSEEyVWpETG5rVkY?oc=5)** - Movies We Texted About (2026-11-28T19:54) [score: 0.684]
+  - **[『Hexed』評：ディズニーの魔女冒険譚は終始期待外れ](https://news.google.com/rss/articles/CBMitAFBVV95cUxNUlRCXzU2blhvUTVFUDJwNExkUUtrOVVJd09OelFmVnpXYXNhRFdNZjdjaFJUM3U2TlBVaXNHZWtmcTZHdTVvNk9Bc2NWc09jeWNnbEItaEZ3SGRSREVEYkhfUFBmVXBaNUR5a3ZxQ1RWVnVxbjVnT1hPOWRzMDNhUUM0VVhZZTFnZDRfcURkbVVVUDZINEQ3enlmQTV3SE1WUWdEeG1KcE1pSEEyVWpETG5rVkY?oc=5)** - Movies We Texted About (2026-11-28T19:54) [score: 0.618]
     - 原題: 'Hexed' Movie Review: Disney's Witchy Adventure is Disappointing From Start to Finish -
     - 要約: 映画レビューサイトが、ディズニーの魔女をテーマにした冒険アニメ『Hexed』を始めから終わりまで期待外れだと酷評している。
-  - **[『Hexed』3位に失速、感謝祭興行は『ハンガー・ゲーム』が席巻](https://thatparkplace.com/disneys-hexed-stumbles-to-third-place-at-thanksgiving-box-office-as-hunger-games-dominates/)** - That park place (2026-11-30T22:32) [score: 0.5]
-    - 原題: Disney’s Hexed Stumbles to Third Place at Thanksgiving Box Office as Hunger Games Dominates
-    - 要約: ディズニーの新作アニメ『Hexed』が感謝祭興行で3位に沈み、『ハンガー・ゲーム』前日譚などに後れを取ったと報じられている。かつての同社の感謝祭興行の強さに陰りが見えるとの指摘も出ている。
-  - **[中国興行：ディズニー『Hexed』が首位、DC『クレイフェイス』抑える](https://news.google.com/rss/articles/CBMijAFBVV95cUxQTU1zMWpfblI4ekZpZ2JybVI3QVdIbmt0dHBOajczRUI2RE03a2xZWFl6OXRIMmtZc2lOTWVxYkIwQ3hjZEpXbWUyVUdPWXRoUnFfZGd3alk3OFdNaTYxbGVKcV9wU3kzTU9mNVNrTTVlMlRiREZ0dFlQYUV1RmRENFlWLXc0eW90MGt1Ug?oc=5)** - Variety (2026-11-30T04:20) [score: 0.5]
+  - **[『Hexed』興行不振、ディズニーアニメの課題浮き彫りに](https://news.google.com/rss/articles/CBMinwFBVV95cUxOM3FrYXBDcVo4UDJKZmQyT0RaellpaHk5elZsUHFOc2h2Z2YySHV2R1U3ZjItZHhKNExKYl9CMjNXcWNqLVJvTlhBRl9ZcjUzS1NJMTdjZVk0UWM1dEVuWXd3MmVSLVlvcTNpMXY0YWU5clU2NXBFSm4yZ3I2Q21XY0MzZVo0NzdXd2NaMFVFa3ZNb3NTY2tEbUhjclNlYmc?oc=5)** - SlashFilm (2026-12-01T12:45) [score: 0.5]
+    - 原題: Hexed's Box Office Failure Proves One Thing About Disney Animated Movies
+    - 要約: SlashFilmは、ディズニーのアニメ映画『Hexed』の興行的失敗が、同社のアニメ作品についてある一点を証明していると論じている。
+  - **[論評：ディズニー『Hexed』は現代の子供向け作品の問題を象徴](https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ0ROVUR0RzBFNzZZbzJNLURRNmlZOHdLN1FRX1BhUm9fVGNlVV9mUW1FMHg1Q1NDc2lZS21XdzdHbmFvSDBlQ3Ezd0UwWGxaQjlKdFBlTmpPMkMzZ1V1UTFUS0hVN2lHaURzdlBQTUpWcC1MNEFGT2FnelFhc3o4Q3lEcjJVV0ttZDdMTXl6bGc4Zm45UDM5T1JLQk5xUEt3VHo2TXhqaGwzTXVSbFhTSE9HVmw?oc=5)** - Brown Daily Herald (2026-12-02T04:23) [score: 0.5]
+    - 原題: Disney’s ‘Hexed’ is exactly what’s wrong with modern children’s media
+    - 要約: ブラウン大学の学生紙は、ディズニーの新作『Hexed』が現代の子ども向けメディアの問題点をそのまま示していると論じている。
+  - **[『Hexed』、ディズニーの魔法を取り戻せず](https://news.google.com/rss/articles/CBMipAFBVV95cUxPQnQ0d3ZtdjViN2poMlhCRjBlQ3pGbmpIOWZ6dk1PZnBlaEZseV83Qy1ValN2MVhqTU5IUzd4aHRhTV9uYVZ3WTFCRGtOcEdqM3JtMGFlNE81NC1wNXlOamJIcG0zYVRKZm91VHVTaktFdThtOGF4MGRQQkNwUkUzSi1DVVRtMmxTY0RFWUNBbWRuNGxvSk1TWEVvUXpZWGNKWmlMbw?oc=5)** - The Hawk Eye (2026-12-02T07:18) [score: 0.5]
+    - 原題: “Hexed” fails to bring back Disney magic
+    - 要約: The Hawk Eyeは、ディズニーの新作『Hexed』がかつてのディズニーらしい魅力を再現できていないと評している。
+  - **[中国興行：ディズニー『Hexed』が首位、DC『クレイフェイス』抑える](https://news.google.com/rss/articles/CBMijAFBVV95cUxQTU1zMWpfblI4ekZpZ2JybVI3QVdIbmt0dHBOajczRUI2RE03a2xZWFl6OXRIMmtZc2lOTWVxYkIwQ3hjZEpXbWUyVUdPWXRoUnFfZGd3alk3OFdNaTYxbGVKcV9wU3kzTU9mNVNrTTVlMlRiREZ0dFlQYUV1RmRENFlWLXc0eW90MGt1Ug?oc=5)** - Variety (2026-11-30T04:20) [score: 0.457]
     - 原題: China Box Office: Disney’s ‘Hexed’ Conjures Top Spot Ahead of DC’s ‘Clayface’
     - 要約: 中国の週末興行収入で、ディズニーの『Hexed』がDCの『クレイフェイス』を上回り首位になったと米バラエティが報じている。
-  - **[ディズニー新作『Hexed』、感謝祭興行3200万ドル](https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2xoWVBwRXcyQURTc0t5R0ZsNTdIMmlqUmk5Z2J4MUprVktLM0JZeExMZmdjcmNrYThsUlNaMFU3WFlmQTZvbkNBSlBWTXFLVE9vZ0FNRWVfRFBiQjFWRzNmZF81dXh0RC00S1lTaGw2LXFaUlM3RkliWjhnQ0VhbWtGcTd1TjlrdzZKbTM5Yi1iZmFxYlZzOEM3V2E?oc=5)** - Cartoon Brew (2026-11-30T14:19) [score: 0.5]
-    - 原題: ‘Hexed’ Extends Disney’s Original Animation Curse With $32 Million Thanksgiving Debut
-    - 要約: ディズニーのオリジナルアニメ『Hexed』が感謝祭に3200万ドルで初登場し、同社のオリジナル作品の苦戦が続いているとCartoon Brewが報じた。
-  - **[韓国興行：ミステリー『White Blast』が首位維持](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdnBRNV9ncVJUNktBY0dQQXR6MjlnaFN1cnNNV3J6cXdmbTF4ZldJM2FJMXRSaU1jdl9mNldERk5uc3dreEpoTzNfYVBmbWN5SHV3Q29tUllIdFpvd19WcU9sZ0tQX1RyMTJtZXU5bm53QzVOZlozNHpzYVBHc0JVbVlEb0FUSE1keENfS0JNQW10RzRjS2lVWUdXOEJEYUhDMW5FSkRqYjg?oc=5)** - Variety (2026-11-30T03:24) [score: 0.5]
-    - 原題: Korea Box Office: Mystery Thriller ‘White Blast’ Holds Top Spot Ahead of Disney’s ‘Hexed’ and ‘Tristes Tropiques’
-    - 要約: 韓国の興行収入ランキングで、ミステリースリラー『White Blast』が『Hexed』や『Tristes Tropiques』を抑えて首位を守ったと米バラエティが伝えている。
-  - **[ディズニー『Hexed』、興行で「呪われた」出だし](https://news.google.com/rss/articles/CBMigAFBVV95cUxObVF4NW13VlhXRHY1ajN3eURhWnA2UVhic1hVMHg5QTlSZ3NCaHh1WmFFSU54dko4Sk1mRjBiSkV0SERXRXFWUjdnU183NkFpeXZXZGxucVdndU9hQkpEcWFzSHMzQ3R4bG0tcGJLaWFuWGVnR2RBZjBzOTdUWWxncQ?oc=5)** - A.V. Club (2026-11-30T19:47) [score: 0.5]
-    - 原題: Disney's Hexed is cursed at the box office
-    - 要約: ディズニーの新作『Hexed』が興行成績で苦戦していると米A.V. Clubが報じている。
-  - **[難病の少年の夢かなう　ホールマーク・ディズニー作品に出演](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQURiYlVfYk9LLXZuRTFaMlFJNGU0eDFaRl9nNmp3d05sUU5QaHY1d2t1V21Tb0VvWlo2MlpjWkdOQUotYzZUcEo2QkV6Rzg4Z1BmMVFNTDlBSHd0QVF2b1p3QVFaTmFDVC1mTEJWSlBoZG55dFRtX25fZ2Z5TjRFd1o1eFlGc0lGTV9Z?oc=5)** - Times Union (2026-11-30T16:23) [score: 0.5]
-    - 原題: Make-A-Wish grants Clifton Park teen’s desire to be in Hallmark-Disney movie
-    - 要約: 米ニューヨーク州クリフトンパークの10代の若者の「ハリウッド映画に出たい」という願いを、難病の子どもの夢をかなえる団体メイク・ア・ウィッシュが実現させたとタイムズ・ユニオンが報じている。
-  - **[ディズニーの魔女映画『HEXED』は子ども向き？保護者ガイド](https://news.google.com/rss/articles/CBMipgFBVV95cUxPUnhTdFF6cUZ3TVMzYzROb0g1UmJ5UXpyRzJZRGN1ekwzejNJRVhBcmh1OHNWazRkV0lyQVBBMTlKX1BITWI3RThyS0I2RldyUmdzenM1XzBKQlA2VlFESXdzNlc2Y1MzaG5LUVphekFRbFNtMTJjVFBiODY4TUZJdTV3clNQODd0Tm5LS1llS0tDZW8tOWF2ZGxqWUFBdHBPQnUyMkd3?oc=5)** - Movieguide (2026-11-30T17:35) [score: 0.5]
-    - 原題: Is HEXED OK for Kids? Parents Guide to Disney’s Witch Movie
-    - 要約: ディズニーの魔女を題材にした映画『HEXED』について、子どもが見ても問題ないかを保護者向けに解説する内容をMovieguideが掲載している。
+  - **[『Hexed』が示すディズニーの厳しい「新常態」](https://news.google.com/rss/articles/CBMinwFBVV95cUxNaXB5RG5vTFBlaHdMejhoZWdqazJNTEpIcW9PSlpnRFI1SmVISzlndnBlcnpGQURRMWo3WlBfb3k3VjVHQy12cVo5T0NKcTF3UGJQRngxcmlpRXBSRUpHS2hKMDkteGxZTlI5b1NwZjdub3E1OEY2eGNMb2VMVFdtTF85b3NaZTJieU1na0NhcVU1ZGJjXzdqaUg1SkJ4bGc?oc=5)** - The Outside Scoop | Scott Mendelson (2026-11-29T23:05) [score: 0.449]
+    - 原題: ‘Hexed’ Affirms Disney’s Grim New Normal
+    - 要約: 映画評論家スコット・メンデルソン氏は、『Hexed』の結果がディズニーにとっての厳しい新たな常態を裏付けるものだと論じている。
+  - **[ディズニー『Hexed』、5700万ドルで興行失敗](https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ3ZINWJERXRQdnJqSkF5dEdCeGxFZW4tVTVlUUZlZWVFVnVjaTVfRl94czE4a3p1aF9kblVTem95ajY4RWRXcmdrMldxSkxIVFVfWmNaaXctV0R3SlRvemNYbXBxbnhfb3hncVcxdTE3M05fNjc0eUE2eHhPcFdqY1VyaXp6MV9xWVFiekhiTVdsM2RUbFZUaA?oc=5)** - IGN (2026-11-29T21:44) [score: 0.448]
+    - 原題: Disney's Hexed Bombs in Theaters With $57 Million Box Office Debut
+    - 要約: ディズニーの新作『Hexed』が公開時興行収入5700万ドルにとどまり、興行的に振るわなかったとIGNが報じている。
+  - **[ディズニー新作『Hexed』も不振、オリジナルアニメ苦戦続く](https://news.google.com/rss/articles/CBMirgFBVV95cUxPbjk3enl6Y0dERlh6RHpxcFRwWGJIVXI0VGxmS084ZFM5TFBETklrNzhySzlGY292WGhCNE4zYWdtYTBFd0pyazNlOTJUOHMzS2s1VVcwYUdHTUZ4elVvTTJFd21FRXRobXhON1NpWnk0Y3RXdWlSbTVyV2d0UHVxUF8wWnpWNUdiU3J0S3FGR05VbFNISTZsNUZhem9EVkw0a0RpWTVvSUIyRWlweVE?oc=5)** - WSJ (2026-11-29T17:52) [score: 0.442]
+    - 原題: Disney’s ‘Hexed’ Is Hollywood’s Latest Original Animated Film to Flop
+    - 要約: 米WSJは、ディズニーのアニメ映画『Hexed』が興行的に振るわず、ハリウッドにおけるオリジナルアニメ映画の不振が続いていると報じている。
+  - **[『Hexed』3200万ドルで惨敗、ディズニーの苦戦続く](https://news.google.com/rss/articles/CBMiowFBVV95cUxNVEdza2h4ODRFOWdFcGhTV2UtSEl6Y1oyUi0yaWZTYmExYmJzcTRVMkY4NlJlYnpnNEtKOTFIOEZtMzAxbEhhRlBmek5pSkdQb2JzSTBzeENFeGdsUUV0MU5RS21kUkczcmkxeV9rV2N4TnA3NkwyTTg4SzRjSTFTUnhDZEdaSEZZMkxDYnMzc1lvdU9VRE1USk5EcHpiTUoxQmln?oc=5)** - IndieWire (2026-11-29T16:18) [score: 0.44]
+    - 原題: Box Office: ‘Hexed’ Bombs with $32 Million, Continuing Disney’s Original Animation Struggles
+    - 要約: IndieWireによると、ディズニーのアニメ『Hexed』は興収3200万ドルにとどまり不発に終わった。同社のオリジナルアニメの苦境が続いているとしている。
 
 #### 動画: [この同僚怖すぎる...英マンチェスター市議会が、JKローリングの投稿にいいねをしたなどでDEI部署の職員を解雇。そのエグすぎる実態が暴かれる！裁判所の出した結論は！？](https://www.youtube.com/watch?v=aGRsEbzO248)
-- 公開日: 2026-11-29 / 再生数: 155,681 / 高評価: 5,881 / 視聴者関心度: x0.5
+- 公開日: 2026-11-29 / 再生数: 167,881 / 高評価: 6,098 / 視聴者関心度: x0.5
 - キーワード: ローリング, JK, マンチェスター, 市議会, 投稿, 解雇, DEI, エグ
 - 英訳キーワード: JK, Manchester, Dismissal, DEI
-- 視聴者コメントの頻出語: 多様性, 国連, アホ, ガスライティング, 組織, 移民, 横行, 魔女狩, 否定, 判決
+- 視聴者コメントの頻出語: 多様性, 国連, 差別, 必要, 否定, アホ, ガスライティング, 組織, 部署, 移民
 - 国内の関連ニュース:
   - [【11月29日】マンチェスター・ユナイテッドvsブレントフォードのテレビ放送・ネット配信予定・視聴方法｜プレミアリーグ第12節 - DAZN](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQOS1Sa1BvRENzTndGcURUb0Q3VDlWU3dmNks4cVNVYmFWS3JKTDktX21KR3BWTlc2ZnN6SHAtX3BZT3RIN3dzb3ZDeXhSUDU4bHhaZmNKYzlGMU91ZzR1RjhjYzJNallGY0pRUW45Y0V5UThUS0JiZ1FHR3RFYml3M0YtTEpFaTNYN2VxOEExOTUwWjY0VC1mRlN4WllJWEE4UldfbEFzcUZlNVBuNnVZc1JiS0RQMkpwVnY2dm9jQno4MHVXQWJEb0pzVUdhcDVMR1FaTjJXZjJZM2J3eWIzUUFyZVAwWVpXVkxGSUJIQkc3NnNaSW9aOVZ2bDdnZw?oc=5) - DAZN (Fri, 27 Nov 2026) [score: 0.125]
-  - [マンチェスター・U、今冬の大幅な戦力刷新は困難か ポチェッティーノ監督が直面する厳しい補強事情 - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1VWmFGRnNRWGNpY3F0dmNSTDFkYlhFNGFKUGZhcC1MS1FPNmszOVBaYmN4eWFvNG1oWlgtaHpGd1NzUGVnMDNoX0JGUnJUazNva3R3UXo4cml0aHVQMXlLWG04TVphYThyenA3dkVlX0FEOXhfNmlPbDFjNzJlMzg?oc=5) - Yahoo!ニュース (Tue, 24 Nov 2026) [score: 0.125]
-  - [衝撃のパラドックス、すべての道はマンチェスター・ユナイテッドの降格に通ず - Goal.com](https://news.google.com/rss/articles/CBMi3wRBVV95cUxPRVNMa0FyQzZLQUJPZ0VISzRzalhCY2FYQTcwWExqQ1hBT3k0T0FTYTQzUE1PUl9wRDgxUnUzclRNVEg1aUNtVVJzWHZfaENITWI3RTdjV1pkT1N0N01obXFrcVpOeENQQ3VBdVk5NU5jc3ROREV0cXB0MjV6OTgybmVfNGxRSWVCRTl1ci1ZYV96a0ZoaVRtYXpVRXRZLURueGZRQzZVRFhKTnMzaGxpTXlrblR0YUtDcXFKbGpieE1LZlJHNEFhcjk1OF9aZ3RZQWdmVkNfTXljeEwwSGhBTEdDNTBfemx3RzJrblRGQVZGVVN2RDRUOTlyZjNrOUNkNFNvS0xxWEpReWlsSEtBZUtoQjN4aXlkZkdOWTZGSHBmSkc3Y3ByWDFkd2M1ajlyelVjemxEekozVFRZLU9hdjBDakplMGtzT2lJdHRDYUlzX2RZVFNvdGpsT3gzeHU0ZlhmMTNCNm1yRU1hRmkzM2t5bEtfcjk5aWFiaTFTNW5FQU1nY3VXQlJLRGt4NmVPLWRXTlU1enRKNHZ3WHRMakJrWkl6cVZsUkVKOGdCMUNEbTlaa3ZSV2EwZXdpdHM4bnNmYUJyRlJmSHRuR3JQcW1vV29qWGJHZW82QkN1WEJFWUNuYnpSSzJGR0xYRTFKcU50M0pRbmJNWm5Ma0o5VGtxUU1Na0g3SWVDTHRZTWFfakxRZTYweG53MUFkQ09WanBsMmp2dFFMVFBzdjhFT0J6M0FkNjJEdE1ZbFdCSUxvN0NuWmNpSXRqeDYwRjdTTTlzbWhFcXNTR3NiZUJR?oc=5) - Goal.com (Sat, 28 Nov 2026) [score: 0.125]
-  - [【プレミアリーグ】世界屈指の名門がまさかの降格危機…マンチェスター・ユナイテッドに何が起きたのか - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE42XzFza0F5dXVxTXp2WmpVUzlQaERhWXdSRVFPQUZ3ZzA2X2ppNF82ZkRlOTZWNEdSMHVOVnBEQnpuQzltbHJaYmR5a2lQSU1DQVBRMHd1SlNUc043ZmRvaXNnbS1UVFFZZzNzRkY2SXMwT2xEZlZCUlZtc2ltV3c?oc=5) - Yahoo!ニュース (Sun, 29 Nov 2026) [score: 0.125]
-  - [プレミアリーグのライバルクラブ、財務規則違反の処分としてマンチェスター・シティ所有者にクラブ売却を要求 - Goal.com](https://news.google.com/rss/articles/CBMikwZBVV95cUxQN3NPXzliVFEzc3JfX2F0VFdoRnJzYlRISWZHUDJnQml0OVBsQk5LeXE2RUhUczMzUnlNMXBUVnpCVkJRbmlNWEJ0cXZpSUlCanpCNksxd2VGYVdDODRCOEtpZC1nR0RVcDl2dUpjbzdvZFdFQnNOUXhCclFfOHRGeUZlZG5BTldlVkdERTduTTRjVlhkU3ptSXUyVEdpWFd6d0hnRHdhOVlCRThnN3J6aDFpSzJ0RS0zVDZ1WnVGZm9ZV0NwYkJYTFdsNzdvYmZBUDNKRll6RXdSSG9nWTNnb2xKRFFrbnRmVkdsZjZ1WUhKOFJiQ1UzMlVkWWg3YTFiaWZhR2Y2Y1I3dmpKOE42Y0t5WnJtYm1hQ204dWx5VjZlb1ZKYjQ0ck1JSmRnMEZRZDljQnRFclNQOEk2bXVLYjdBYzVZYnJRRzRYQWxZWVNPWnNBSlF2SGV0cFl5WVNiN1lsOWpCd0dtdWhCUllZOXFyYTZZZlUxZnBWWC1kS293d2VZLVl6RGpvWVkwREp5ZjRrQU1YaXhlZ2txOW15cjR2R1Bma1huQnVaZUdoUnBObFUyUnA2V0s5NjJ1TllxYUlSUkV5VGVXanZXNXNKX2d1WG9qWkRvRGFxMEg5S2RsbGplR1FBbmpIcG1vQlMydUlPc2J0WUNJdWRxZXVrNjF0NGdrM1ZPRXV2dnRIeTZaWW10VjRfb042TGxBUzF6Z09jcGVxTlFEQUhHVDNOaXNuaGItWUpnT2pwTmxrVFExdE9MVG1TdmRzd0N6U0hoUWxiajVLSndxa1lPLXJ5T3p3NnowSlBPazduclltaG5kVHpoS0duOXBDeWFPbkNHQ3VTMjhCOFBaQ2Q3d1lUdUdxdE8yR1Z0SVJLTzZrVnk5N2lvQ2l0VTZFcjg3WkFoaThGTFBQN3dJQWx3YkNvR2k2dVd4aXlTOElNeEZLdXZFMXdxNXFZaDBlMExqc2xzbVVzbVJmcjZWYWdBdnRJbk9FTHprS01qTk1ZeHZMUlpkQ25ZRmNodWhLLXNxUHhkcFhF?oc=5) - Goal.com (Fri, 27 Nov 2026) [score: 0.125]
-  - [マンチェスター・ユナイテッドがブルーノ・フェルナンデスの契約延長オプションを行使！ 2028年まで延長も退団の可能性は消えず……（theWORLD（ザ・ワールドWeb）） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9DV3R4NUR1LWJ4OTM5eFNYX1dhbGtKTFA0MnJQVHBuclNsMlFJSGQ5cnRjYVV5Y2pISXJXOVRwa2w0dnZsdXdWSkZFYjYteEZGaU5FV3hOQnFiWndQdTZXZGExQ0RyNzQ4NTFHV2dya2N6aXlxbU9zRUxtYktWSnc?oc=5) - Yahoo!ニュース (Fri, 27 Nov 2026) [score: 0.125]
+  - [マンチェスター・ユナイテッド、リヴァプール戦予想スタメン＆フォーメーション。ポチェッティーノ体制の初陣、宿敵相手に復活を示せるか（フットボールチャンネル） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBlM09BUmYtWXZYY0FXc2Rwd2x0eDNhZGFrTXNQeFdMN3l5U1pNTVdvTDJ0bXBkdWhwZ2NrMTFLd1NiX2dpeHRTWjhoOXRNQkoxX0FHbk1yWHdBWkdpVExTT3FsSTNZVWxxZ3NsM1N0WGUwd0U5R1BPNVhFT0NkQ0k?oc=5) - Yahoo!ニュース (Sat, 21 Nov 2026) [score: 0.125]
+  - [マンチェスター・シティ、114件の規則違反巡り降格なら選手たちが退団準備と報道 - Goal.com](https://news.google.com/rss/articles/CBMiswRBVV95cUxOWXQtbnYwenVta21yTms5MzVTNXoyZ0hzdHZtYm81OUc4XzdqMUtGdTdrcXhscElXNTM4VHFzSE93MDEyWG5zMnZDRVBQWnZaeXdtR3VEWWNqOXVTU2RUV0VvT2Rxd1Y2QkFRcjRncDI0Nk1FWGIySi1CN1FJZEMtcG82NTlreTUxTUtjalM0NzFFY1RLRWxMZzd2S1MxNG96bjctOWlXanl0SDFjSjk4TjZfc1dSRTFnaWhpN3BsaXBQcWVrUnctV0VnWk95d2xOeVFPOVhVT0dDaEFRTzF1V3FEM1JDUURvd3VNUmJmLU9Rb1I3R1VoQ3p2YUg1djJtS09ieWFKVUEyeGVPbmNsT29MVGVzeFEzOXpBVHdFU3VYRUtGdkZpQ2NzejhlQTROYnBaWGMtQ0owa1pVQTNCY05ScXpkTWoxak15cEtSOHpqRVRtNFBSLUxKV044SzQzVFZoRHRCYUpJR1NDMGc1ZVhwaExRLXZpcG9zVjRDQXB3cml6SnJfeVZ1N0xYWWFISlo0WWQ0TjJJUzJ1Sy1kUEN3UmhSNW1fQkJxSGpxbEJfNTNaTGJnQ2RTS0loXzVGdDkxdVlCWG14UnRzRE13NUJXczdtSkFlYzZrWDJvMTYxYjhQQmZRUGFyMGVsTnJMNmI2cjkxVy1Ic2RWY2FkVF9ZN1N2WWRBeHU2OU0zVkN5eEREejNrR0wtUWxUbjZTeUxvVV9rdVc2UW9MMTdtejNsRQ?oc=5) - Goal.com (Tue, 01 Dec 2026) [score: 0.125]
+  - [アーセナル対マンチェスター・シティ、予想スタメン＆フォーメーション。注目の上位対決の布陣は？ - フットボールチャンネル](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hdTJ0dzVGUGNnaEFJUHQ4YkNiZTJ2S0NZT25jYnlwVnJING1yUGs5UXJPbzVwMTN1VVBXUlRWbk12TnJNMmNXMnRrd3VITkhYWlY4X3h4Y3h1X245bDJtNW9qRGI?oc=5) - フットボールチャンネル (Sat, 28 Nov 2026) [score: 0.125]
+  - ["マンチェスターイズブルー"に真っ向反論！ ユナイテッドを新たに指揮するポチェッティーノ監督「時間をもらえれば変えてみせる」 - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5Qb1NYWjIxQVRrZ0k2VmpZckd5dDV1b1pIYkl0OGtGd0V2Y0NINHJ0NDd3aEdRRUFFam5yWmVpWkU5VUc2dW1scmNpSVlUMEFucTJYLU03WlJNX0lzMFZqZHRRZzFhcTNVNEhjcm5ubENFdkVRSjJJTndzUXViNFE?oc=5) - Yahoo!ニュース (Thu, 19 Nov 2026) [score: 0.125]
   - [「黙ってはいない」マンチェスター・シティ、アーセナル戦後に怒りの声明を発表 - Goal.com](https://news.google.com/rss/articles/CBMimARBVV95cUxNWVhOanV4YnJFQTJpR0IzMUYtOVRDdTd6TGszVjNnX2JaeFdTdG9kdm1oLWt1UWRIZWl5LTM0eE1ibEVNck8xcVJXb2c3OTMtTWhJNEYyQ0JRWEd6VTZGYVQ5eFFrMzNKWWtzSVBBanlQdnpka3l3bFpmRFE1R053LWlJVk5wMU9OZVEzd1FSN1lCRDRLVmljRER4aG80Ynluel9KdGFQbF9ENF9OTlFkZ1VIM3NQSE5CS1ZpOGMwb25UWFJKWUNTNENmZWwxYlhfZHBFRU8wV0lfaEtuVW1ESW1EeDF0RjAzR3djUGFneE50OXU5aGxWelhkQU8wSjBjLXJINjV2ZjBxZUF1SEMyZURFRUdIdFlUaGEwSzR5ZHJPUm5kV3NmdmM5VFpZRUlkSHhqNWp4X3VKRkJRWF9tY1hzUGpyajh2V0p3MW5NcGhfWFRhMjNZS0J0N0FkYmxvZjQ5SWwxTlpfcGRCUE1YZl9RSE4xLVhJV0FtS0ZoRllhQ3pCS3V1VUVDd1I4ZGFVQl9zalhCSk1TUUNJNXlHSE13dWIzQmFPUTVvQWh4NGVyZnJ1N2RoV2dqSHhOZ0dnVjlkLXZjbDBBN3NRMFBzMTEzcEJTWGQ5bGJBaXZFV2pOeGdKU240RVF6bVViLTRNUEdrQkxScWFUc25IUmRsaFQyOXpPRWk4dUhyb3M3dE9hN041VG1CRw?oc=5) - Goal.com (Sun, 29 Nov 2026) [score: 0.125]
-  - [開幕7連勝から一転、4戦未勝利の泥沼へ 新生マンチェスター・シティに何が起きているのか？英紙が指摘する「7つの失速理由」 - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBEQTVIcldIbU81YzhQbWZXRi1jTlo2bkxzelZMVFJRZ2VaMmpuYjJFX2QyaHU3Vkh3LXB3N1J0QXpBQmV5UkNIdUhja3QxLUtIejZMV0ZoOUVFSzNLYUlERlNXSlNBc2hJZjlNSjZSb0xPZjdJVXpaOUtkdFl1bzA?oc=5) - Yahoo!ニュース (Sun, 29 Nov 2026) [score: 0.125]
-  - [「降格するぞ」マンチェスター・Uは「三流サーカス」初陣大敗のポチェティーノ新監督ではなく、地元紙が糾弾したのは「批判の目が向けられるべき」（THE DIGEST） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE4tUEdrLWV0X255UEd1MmdTWDFwR29qYkozM09xOGdKQmlxb2NRajZQc29pS2x4ckEycVRXaV96dXpobXp1ekdpRXlZZkFOQWxZdmd5Ymkyemd1WVozSFRrLWhpVklZVUFqd20xU0JsSFA5WTZYeUtNdkMxdFBtYjA?oc=5) - Yahoo!ニュース (Tue, 24 Nov 2026) [score: 0.125]
-  - [マンチェスター・ユナイテッドはフェルミン・ロペスを諦めず？ チェルシーも獲得に関心か（theWORLD（ザ・ワールドWeb）） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBjam5nM0ZVcXhTU0xaaVRnLXVPYVJIMWM5MDBoRGx3Y3V1am4wN241Mi04eHJwT09SQXhHWFVuc2U0QnJoc180Rl95T0Y2cV94N215MHVXOUhLZlg4X01ZTV9lbGdaQXdTcTNDaTBZLWRxcmlFZ0ZZN0Y4QnBHYUU?oc=5) - Yahoo!ニュース (Tue, 17 Nov 2026) [score: 0.125]
+  - [ポチェッティーノ監督、マンチェスター・ユナイテッドで初陣のリヴァプール戦へ「時間を無駄にしている暇はない」（GOAL） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9HTUVvdENjTmZPVzljLUVpRm8tLTBUdVQ0T3JZWnZ4bmhLOEpDYUF2R2w4TnVuaE9rVXN1SUVLTVNmb1VQWC1jdlZGRDRtcXYzZElCRFZEVm1WaV9Ic1lTb0FwVVBMcFdDSE9mNXVoU0wtV09CNUFCNHBlMklEQ2M?oc=5) - Yahoo!ニュース (Thu, 19 Nov 2026) [score: 0.125]
+  - [プレミアリーグのライバルクラブ、財務規則違反の処分としてマンチェスター・シティ所有者にクラブ売却を要求 - Goal.com](https://news.google.com/rss/articles/CBMikwZBVV95cUxQN3NPXzliVFEzc3JfX2F0VFdoRnJzYlRISWZHUDJnQml0OVBsQk5LeXE2RUhUczMzUnlNMXBUVnpCVkJRbmlNWEJ0cXZpSUlCanpCNksxd2VGYVdDODRCOEtpZC1nR0RVcDl2dUpjbzdvZFdFQnNOUXhCclFfOHRGeUZlZG5BTldlVkdERTduTTRjVlhkU3ptSXUyVEdpWFd6d0hnRHdhOVlCRThnN3J6aDFpSzJ0RS0zVDZ1WnVGZm9ZV0NwYkJYTFdsNzdvYmZBUDNKRll6RXdSSG9nWTNnb2xKRFFrbnRmVkdsZjZ1WUhKOFJiQ1UzMlVkWWg3YTFiaWZhR2Y2Y1I3dmpKOE42Y0t5WnJtYm1hQ204dWx5VjZlb1ZKYjQ0ck1JSmRnMEZRZDljQnRFclNQOEk2bXVLYjdBYzVZYnJRRzRYQWxZWVNPWnNBSlF2SGV0cFl5WVNiN1lsOWpCd0dtdWhCUllZOXFyYTZZZlUxZnBWWC1kS293d2VZLVl6RGpvWVkwREp5ZjRrQU1YaXhlZ2txOW15cjR2R1Bma1huQnVaZUdoUnBObFUyUnA2V0s5NjJ1TllxYUlSUkV5VGVXanZXNXNKX2d1WG9qWkRvRGFxMEg5S2RsbGplR1FBbmpIcG1vQlMydUlPc2J0WUNJdWRxZXVrNjF0NGdrM1ZPRXV2dnRIeTZaWW10VjRfb042TGxBUzF6Z09jcGVxTlFEQUhHVDNOaXNuaGItWUpnT2pwTmxrVFExdE9MVG1TdmRzd0N6U0hoUWxiajVLSndxa1lPLXJ5T3p3NnowSlBPazduclltaG5kVHpoS0duOXBDeWFPbkNHQ3VTMjhCOFBaQ2Q3d1lUdUdxdE8yR1Z0SVJLTzZrVnk5N2lvQ2l0VTZFcjg3WkFoaThGTFBQN3dJQWx3YkNvR2k2dVd4aXlTOElNeEZLdXZFMXdxNXFZaDBlMExqc2xzbVVzbVJmcjZWYWdBdnRJbk9FTHprS01qTk1ZeHZMUlpkQ25ZRmNodWhLLXNxUHhkcFhF?oc=5) - Goal.com (Fri, 27 Nov 2026) [score: 0.125]
+  - [【11月30日】アーセナルvsマンチェスター・シティのテレビ放送・ネット配信予定・視聴方法｜プレミアリーグ第12節 - DAZN](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVUp3N2ZIZERsX2VUdGU0eDY0cTljSDBHemtYTUtSZm1pc3NQTzRDZTNyVFJ1VWZRdzNfMEdnVVM0cm1VcWwzd1VydkdJYWdaLUc1WlRialRLeDNKdjZvc1hQajljSmF1MzR5dTQ1QUE5V1g0VVlKZGpmWUhnRGxNWHpHRm9WaGJleTlPeWxScTlKSlNqcmJSZHNwdE5tR2x2THBTN0ppRmtZaHdhUGJqU09rS1pwUWR5YklXOVNFazQ3NHliblhPVTFQMDJTVS11MVVtaWRBSFN2ZEFHaFFOQkFXNlN4SUNXN3IzbWc3cnZSZUtyS1hV?oc=5) - DAZN (Sat, 28 Nov 2026) [score: 0.125]
+  - [マンチェスター・ユナイテッドのウィルコックスFDが退任 英メディア報道「大規模な再編が必要」（theWORLD（ザ・ワールドWeb）） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5SakhHNXpKVGw4NU5uU3VMTjdDcHZWZ09XZmNyQVJ6VEZKX1gyazRGU3pJWW1Ha0RaOVlOV1h3eEl1MENGeWJRSndQWDQ1N2hsZF9OQmRvSnJoWlhxNXZiLXA3RWVQX3ctdFZHekJlOW1XS01Gb1EtZVF1VFNGOU0?oc=5) - Yahoo!ニュース (Tue, 01 Dec 2026) [score: 0.125]
 - 海外の関連ニュース:
-  - **[マンチェスター・U、降格の可能性はどれほどか](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbmJzaVNDSUNiUGVCRE10ZGJVd25YUng1TWQ0N1lwendULXp6RkhoUnI3T1JfXzFISWRySWRqRl9Jdk1zdVItQzU5eXlyODgyTllMOHZ0eDJ5LXJBVkZ0X3pIX3luNGpKdEUweTMzXzdsVnhXc0FTTlp2OVhzNUFHMGJPZzNqOGNERjZHNXBfdWgyQk1rXzh2UFFJTllSWmsyVHUyWkJPczZQOFnSAbABQVVfeXFMUEhHX0lFSzZUYmM4M3N0eUJDS1pvbEh2Z25NdjB3UEFZNDZjeUlFY3VuRFFocVBsbXhBX2xqdU5fLXYtNGxzN2tWZG1EZVlPbnBuLUtyZGlfQU9hZ1RyY3hHMDZEUXpOR25ZeGZ2ZUhsOElxNkthNjN6THgxYVJLMEI5anFhajFDbmlJRUt6Vm1NaEhyWmZmZXJjbHIxTXV1dXY1ZnhfRk5SNlFYMVk5bXc?oc=5)** - Al Jazeera (2026-11-30T09:42) [score: 0.25]
-    - 原題: How likely are Manchester United to be relegated from the Premier League?
-    - 要約: プレミアリーグの名門マンチェスター・ユナイテッドが降格する可能性はどの程度あるのか、アルジャジーラが分析している。
-  - **[プレミアリーグ討論　マンU降格もあり得るか](https://news.google.com/rss/articles/CBMinwFBVV95cUxNUTlPcXQtQmVJQlhtclJodFNIWDRrcld4NFVadVhkT2kwVmEzbFBpX1dBX2lIU29qQUtLQ3pQbWg4SnU1eWpiYnI4M1d2VmpnT09zTnFHT1BIOVFOZFY1V1FrRld0bWNUNTdpREttN29oQUdPT3FWa0FoanpnRlQwS1lNaVNNYU5FZVhYNW8xVl9DZldLX0NqYkcwdkY0akE?oc=5)** - The New York Times (2026-11-30T13:55) [score: 0.25]
-    - 原題: Premier League Forum: Could Manchester United go down? - The Athletic
-    - 要約: ニューヨーク・タイムズ傘下のジ・アスレチックが、マンチェスター・ユナイテッドの降格の可能性をテーマに識者の議論を掲載している。
-  - **[ポチェッティーノ氏「マンUは良くなっている」](https://news.google.com/rss/articles/CBMilwFBVV95cUxPVF9YTVdVbUNHLWw4M181aXFFbGdtT1VZaS15eENqUU5QWk02N1VSTWxEeUZhNkNOYU9jMVd4NThEVWUtOHkzV3pOZ0hfelhlN3k2UHB2TnpEQUU1bG16TVMxSXkyOGRid1lFRnA4eXpBWDhlckxNdEctOWlIMVZVWm5WdjNxUHZ6WWVLekV2d0JoRzJsZWZN?oc=5)** - ESPN (2026-11-30T18:43) [score: 0.25]
-    - 原題: Pochettino adamant Manchester United are improving
-    - 要約: ポチェッティーノ監督がマンチェスター・ユナイテッドは改善しつつあると強調したと、ESPNが報じている。
-  - **[アーセナル対マンC、激闘で物議　だが意味はあったのか](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZks5Y2w4ZVlpd2tHYzIxcm1FT2djZGlZTmZVVGVUT25abUNFaWtsdWdYaTRIVS1TUktaOUZzRWFJRjYxNlI3dnFFcFdRakQ3ZVpTdU45VEtVeTZib0NJRHJEWUVNN21YdTdRRk9uR0dQWHdOUGI2YlVsMk5PNG1qUkI0Y2M2dkFOLWVwbTNDdUhfY0gyQldSenBUV1hoOTZwWDdWTmRJNW56RmR5WVJwMWVR?oc=5)** - The New York Times (2026-11-30T21:49) [score: 0.25]
-    - 原題: Arsenal vs Manchester City was an intense and controversial Premier League throwback. But did it matter?
-    - 要約: プレミアリーグのアーセナル対マンチェスター・シティ戦は、かつての激しい一戦を思わせる論争含みの試合だったとして、ニューヨーク・タイムズがその意義を論じている。
-  - **[マンCがアーセナルの圧力を破った単純な戦術　ハーランドへ蹴り込む](https://news.google.com/rss/articles/CBMipgFBVV95cUxNSU5hNkRDTlZ4N2hNY25hRmxmNUJzOWpVVXh1dWdEaFNwWnFHY0cwNjc3Nk1Xb01yY2RpaHhBejdJbVY0WFZCU25iX3NlRWN1MGJETFhPa3dkOXE4VzJXVGpiaFpaSElURHJBcUFkeGFpWnBweUJfTmhXWGVWZkR4MEF3WXFjc3hPZFZONGF0aDZicGI3WmtiWlZtdUI3WWZQS0pUSnNn?oc=5)** - The New York Times (2026-11-30T21:50) [score: 0.25]
-    - 原題: The simple tactic that helped Manchester City beat Arsenal’s press: Hit Haaland
-    - 要約: マンチェスター・シティがアーセナルのプレスを攻略した鍵は、ハーランドへ直接ボールを当てる単純な手法だったとニューヨーク・タイムズが分析している。
-  - **[マンUサポーター、横断幕で退場処分と主張](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTEQtNmxWYy1XVWhVQUhBakw4NW9OZnRxT3JCMUROM0lSM2xqRE85Z1pzMzZnTXNIUG9DcWdGSldRMmx5RkdmQzlnUGdTbG53QVFPZFA5OWFmcmdFczJldDl2UzFsUS0xeGZ0R2RqTGZPMVljdUpYbXA2MkxmWWVqdVR5cnp6SFFXVkZwZHFSN0tvX181SERvSXhlUGlXaTR6S18xbmVLTXBSY1lINGc?oc=5)** - The New York Times (2026-11-30T12:02) [score: 0.25]
-    - 原題: Manchester United fan says he was ejected from Old Trafford for ‘Chuckle Brothers’ banner
-    - 要約: マンチェスター・ユナイテッドのファンが、英コメディー「チャックル・ブラザーズ」をもじった横断幕を掲げたためオールド・トラフォードから退場させられたと訴えていると報じられている。
-  - **[マンC、アーセナル戦の5場面で審判団に説明要求](https://news.google.com/rss/articles/CBMijwFBVV95cUxOSjZKYzlWZmNJbFVpX2NXVWxXRzZqUVdSc2c1eXV1OG5QdzluMDJOQ0tJRUlRa00yMWE0d2Y2SnJSMHBVNVY3NkEyZ0d3ZmxkeGE3eXlGX2owTE52Rk1CNks0LWZPN1ZGeUZQdXJNOEhNUWlFeEpUaFBnb2sxVkU1QzQxbjRNRmVUTzQtWEJTWQ?oc=5)** - The New York Times (2026-11-30T21:00) [score: 0.25]
-    - 原題: Manchester City contact Pro Ref seeking clarity over five incidents vs. Arsenal - The Athletic
-    - 要約: マンチェスター・シティがアーセナル戦での5つの判定について、審判組織（Pro Ref）に説明を求め接触したとジ・アスレチックが報じている。
-  - **[記者アンディ・ミッテン氏がマンUの質問に回答](https://news.google.com/rss/articles/CBMikgFBVV95cUxOMHFHZ2h2TjhtUUlDbTlsN1diQUhGVnFVSFBEazFUVTRJNEJDTXc3MFZmTEc3UWRsRWFZNFZkb2kwRFpMZERVMlVBTXVmSFJPNm1yUjBnaUJWZ2MxQXFoX0k1YjZOTENEb0ZQcWc2R042TEhrYVd4cVp3anF0QUxCdWpZM2tzQ2NQcnh5TFVENjJMZw?oc=5)** - The New York Times (2026-11-30T09:16) [score: 0.25]
-    - 原題: Ask Andy Mitten your Manchester United questions
-    - 要約: ニューヨーク・タイムズが、マンチェスター・ユナイテッドについて読者からの質問を記者アンディ・ミッテン氏が受け付ける企画を掲載している。
-  - **[マンC、アーセナル戦の「複数の判定」で審判団に書簡へ](https://news.google.com/rss/articles/CBMijgFBVV95cUxNTWFCQlJ3eFRFcEUzSTdCdXFXOU11YmtsNVFfTGgyUVZNYlVNNmJmekxKRHVlTWFBcWVGd3lfaFZjR0d4Tm9nZmFZMkp2dDBGSW0xMGJkczNEMG9WNno1SXVGbHlHdmNXaHJHRVRUR0txSUpmN2oxaHo2dVFvbjR6Wjh5YVppQVhybV9YRk93?oc=5)** - The New York Times (2026-11-30T13:58) [score: 0.25]
-    - 原題: Manchester City to write to Pro Ref over ‘a number of decisions’ vs. Arsenal
-    - 要約: マンチェスター・シティがアーセナル戦での「いくつかの判定」をめぐり、審判組織に書面で問い合わせる方針だと報じられている。
-  - **[マンチェスター市、通学路安全策を再検討　新たな助成金も](https://news.google.com/rss/articles/CBMivAFBVV95cUxOWllUOE5GTS1uODZaYWZocktIb2pZTFIyc3p3Zm1aLWZnSVV2Ti1KNHhWeEZuZ1BTQ3BQbFU1c21SWEhJZ09iYUtvdVRmc1QtUUN1d05nRlpIcEk1aTA5VFJ4dTZQY1lOa0FtQlJBVVVuWVdYYzlTZ3B3Wlkzc0hSd2hHQnpJS2tJQ2R4ZlhHYUVWU2lkX2dlMExyQ2YzRkdJcFY5VWlfZWdpVVlETENINUxrMEdfNVc3dVNzeQ?oc=5)** - The Manchester Mirror (2026-11-30T17:43) [score: 0.25]
-    - 原題: Manchester revisits Safe Routes to School initiative, new grants in the works
-    - 要約: 米マンチェスターが「セーフ・ルーツ・トゥ・スクール（安全な通学路）」の取り組みを見直し、新たな助成金の申請を進めているとマンチェスター・ミラーが報じている。
+  - **[マンU、ウィルコックス・フットボールディレクターが退任](https://news.google.com/rss/articles/CBMilAFBVV95cUxQV0xHMWFrUktPNjdTX3JxMnUwRFUtb1FXSGkzd01SWVphbGZ6cnJZM0hRQVFLazJzRTJzYnFvZ2FybElCdWk1UzdmN0pnN0JhQXZpclg3cmZSNGxwWXlWa1BQb0NybVdnX2lkSWtqQXc1TTJSTS1peUtZcHA1RzZnMFFpVS0telBSY05QQUV1NnUycnFG?oc=5)** - The New York Times (2026-12-01T15:42) [score: 0.25]
+    - 原題: Manchester United director of football Jason Wilcox leaves club - The Athletic
+    - 要約: The Athletic（NYT）によると、マンチェスター・ユナイテッドのフットボールディレクター、ジェイソン・ウィルコックス氏がクラブを去ったと報じられている。
+  - **[選手市場価値、マンUが欧州で最も期待外れのチーム](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNzh3VklZeTB6clR3XzEwTUoxb1Qxd3BvVmFIRWJPSU1pZFZodUJDazY1TTcya2FlQkJJNHdoX1Axa3UyT0VlZ0drTEdqQUk2Wi00WGVmVFhXazZ3RkY3VHY4LWpIN0FhUlFCVE4tc0I0dmNVaTV4dEU2elNDZDc1SDJodllQSFg1ZUFTcXhrb213cVVWcWkzazNXZThDZDU0YUh2SUtoV0QtZw?oc=5)** - ESPN (2026-12-02T09:29) [score: 0.25]
+    - 原題: Squad market value: Manchester United are Europe's most underperforming team
+    - 要約: ESPNは、スカッドの市場価値と成績を比較した結果、マンチェスター・ユナイテッドが欧州で最も期待に届いていないチームだと伝えている。
+  - **[ミズーリ州獣医委員会、苦情却下の説明義務なしと裁判所判断](https://news.google.com/rss/articles/CBMixwFBVV95cUxPdGtZbkpMV3I5bjFZcHMwNTFMMHcxMkhFaFhuLWplb09NNmRjbTh4bV8wendaWk9oLUFhTlgwRjFYODNkM2d4Vm44STZTanNVYjFZdlRRQU9iSklsNnRhbHJjYUhpWEdPckdXdUkydTlTS3dBSEJENmJFZUxmZWJqMlJ6X0hyQ2RGU2s4MjdWOGFHZ1pmbVc1dGdxUjA3TFVDR3hzYl9zdW9lSVFUeDhscUlZalhuOHA2SWQyUnZ1cDlyOVY1WGh3?oc=5)** - Missouri Independent (2026-12-01T11:55) [score: 0.25]
+    - 原題: Missouri veterinary board doesn’t have to explain dismissal of complaints, court rules
+    - 要約: 米ミズーリ州の獣医師免許関連委員会が、寄せられた苦情を却下した理由を説明する必要はないとの判断を裁判所が示したと、ミズーリ・インディペンデントが報じている。
+  - **[ハーランドら、マンC新4thユニフォームを公開](https://news.google.com/rss/articles/CBMiigFBVV95cUxPM0R4M0xmaGhYczZDTktRTDZxZURGOHdLc0VwMWl4enA2cGR0OC00Mk1BV1k0VmpEMDhlMjVQeW94ZXg4YUItSXQ1NTVJUnhRU29HTVljaW5zekVOSlhGb2lrWHY0R3BBZWZDNkZReFZlMTA1QWlPcGF5djhPTGt3UHdWYVNMX1phZVE?oc=5)** - ESPN (2026-12-01T12:30) [score: 0.25]
+    - 原題: Erling Haaland, Manchester City stars officially release new 2026-27 fourth kit
+    - 要約: マンチェスター・シティがエルリング・ハーランドら選手を起用し、2026-27シーズンの4thキットを正式発表したとESPNが伝えている。
+  - **[ニューカッスル対マンU、プレミアリーグ戦の見どころ](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRUUwOERNWloyeXdGRFNtZXl2V1BXQUdXaURZWkszampLcGRnb3REM0NCUmtuUml1emxabkE2eHctd0RhMXMxR3E0Sy03S3JfeWFTUXNlM3hDX2RRU3Bkc2pDRUlHdVRydEhzc0dBUWt6MDYtM0xucnp3OHJjV2k2Wm5aazFiNm5hYWhuMjd0YlVldUlacUZfRkt30gGfAUFVX3lxTE5pZzVpVi1BLVo0LXRCcy1YTzFvc0ZRcWV2SkpKRzFBNW9mVUFXc3BBWGNtRGJFOWE1c3dmMmw0QVB5OVZ0ODRCelAtbmp2V0JIMXJ2LWkySDlkSlZwbDkydlg4ZFRweml2YUNfVXlPaVJTZC1JZ3BDa05Ua3E1aDEycWR3R0x0ckdoOGdMeTlHeHRTT09ISFVrYTBTT1pNTQ?oc=5)** - Al Jazeera (2026-12-01T22:15) [score: 0.25]
+    - 原題: Newcastle vs Manchester United: Premier League – teams, prediction, lineups
+    - 要約: アルジャジーラが、プレミアリーグのニューカッスル対マンチェスター・ユナイテッド戦について、両チームの情報や予想スタメンなどを紹介している。
+  - **[アルテタ監督「判定はまだ借りがある」マンCと引き分け](https://news.google.com/rss/articles/CBMikwFBVV95cUxPMTN1LW14TXVYZFA3a24yS0NpTXdSd0tSUm91cGN3LXczcG1iOXhkY2ZwU3hUY2xlbWhUMi1vTy1pcklwZkwtZlBvVkhYbTVxZ2RtNU9YMW9ZdWhRQm8tT3dJUHZMWExyTFNkV2dWVllZOTM2by1LS1ZtdnFaay01QV9VQkY2czlnRGVvSE9kRVBRLUE?oc=5)** - The New York Times (2026-12-01T16:02) [score: 0.25]
+    - 原題: Arsenal still ‘owed a lot’ of referee decisions after Manchester City draw – Mikel Arteta
+    - 要約: アーセナルのミケル・アルテタ監督が、マンチェスター・シティとの引き分け後、審判の判定について「まだ多くの借りがある」と述べたと報じられている。
+  - **[マンチェスター警察、映像のあおり運転事案を捜査](https://news.google.com/rss/articles/CBMickFVX3lxTE9FUXRHMURpUGYzOS1ZbmNSckFtdk5mQU50Yk9aN1RQTzVGcDRiTEpTNUJNYkw4akRnV0dmeW42eFhXUENtdUMtaGd4V2twdVZLQ0J0WGNKd2hCT28tSngzaGxnc0V6MW5OQWl2NFRTWkNQQQ?oc=5)** - WMUR (2026-12-01T12:52) [score: 0.25]
+    - 原題: Manchester police investigating alleged road rage incident caught on camera
+    - 要約: 米ニューハンプシャー州マンチェスターの警察が、カメラに記録されたあおり運転とみられる事案を捜査していると地元局WMURが伝えている。
+  - **[元マンU指導者ビニオン氏、ブラックプール監督に](https://news.google.com/rss/articles/CBMipgFBVV95cUxNbDl2MnZZTlZDRlRyRGwxRkVCMFlWM1hja0lqVUtucVZRX3o5UFl2RkNTd3dieGYyWnYtYWdEWVgxQWxjaDR2NFo0ck1lbXdaLXlTQnk0YzlMRVJuVDNrWXNwOVRxQUxoQjVGZGxreU9FeFZreUkxVG01alJzZ0pFMTlXWlJyZWxoaFB0Qktod2hScjB1WEhaYzNzSUYycWM4Qy1zU3ZR?oc=5)** - The New York Times (2026-12-01T20:02) [score: 0.25]
+    - 原題: Former Manchester United coach Travis Binnion takes charge of Blackpool - The Athletic
+    - 要約: マンチェスター・ユナイテッドでコーチを務めたトラビス・ビニオン氏が、ブラックプールの指揮官に就任したとThe Athleticが報じている。
+  - **[マンC対リーズ、チーム情報と注目データ](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYi1Ba3pRdm5IMlNxX0FfWGI3bWZNM2NZVFdrWVVsUzRXQ1VzQklqc2JmaTJwZkpPZmRmSlNqaGd2NUlKZ244dGp4X3pSaWk0bVRMZWpPR0IzYjNEVEdtLWZWdjBvZXFPREJtTFg2endIVURaclVGWmMwTzRKMmNtWUU0ZGtDaTBMYTZYTE9oNHJzWDJQaVBNLUFWMTc1WEdXbUVBTDM5bG54VWMzWVRwVW1tSE10NGVUTVFF?oc=5)** - Leeds United | Official Website (2026-12-01T15:37) [score: 0.25]
+    - 原題: Manchester City vs Leeds United: Team news, key stats and everything you need to know
+    - 要約: リーズ・ユナイテッド公式サイトが、マンチェスター・シティ戦に向けた選手の状況や主要スタッツなど試合前情報をまとめている。
+  - **[ウィルコックス氏がマンU退団　ファンから強い批判](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSkxfbGlzWFFUTU5WWFN5dy02eEpyTV9XeDlaTDlRWGZjcE13MGNjU0VHUWpuOFNpYlJJX1dmWTVDdDBYUGdSNll2Uzd0R1VSRm12amJrc25sM0hWUmtrS0pNSjZEdjNiV0NCcmZwYmtWUFFOZXRBUUQ3SVBHN0ZzMkdDNlZKWmFhTUdXbklGX3NhOGlVMlVGeG01Qm8xcE8xdEVXYWJKY1h6WFVBaEU1UVFkMUM0c0RO?oc=5)** - The Guardian (2026-12-01T12:21) [score: 0.25]
+    - 原題: Jason Wilcox leaves Manchester United after heavy criticism from fans
+    - 要約: ガーディアンによると、マンチェスター・ユナイテッドのジェイソン・ウィルコックス氏が、ファンから強い批判を受けた末にクラブを去ったという。
 
 #### 動画: [「よく言ってくれた！」ハリーポッターの原作者JKローリングが国連の投稿に反論！新スネイプの主張や新店舗への妨害など、完膚なきまでに叩きのめす正論をぶつけてしまう](https://www.youtube.com/watch?v=doP2x120STM)
-- 公開日: 2026-11-26 / 再生数: 449,372 / 高評価: 8,417 / 視聴者関心度: x1.3
+- 公開日: 2026-11-26 / 再生数: 466,565 / 高評価: 8,549 / 視聴者関心度: x1.34
 - キーワード: ハリーポッター, ローリング, スネイプ, 国連, 投稿, 反論, 主張, JK
 - 英訳キーワード: Harry Potter, Severus Snape, United Nations, Rebuttal, Opinion, JK
-- 視聴者コメントの頻出語: JK, ローリング, 女性, スネイプ, 権利, トランス, 原作者, 国連, 作品, 馬鹿
+- 視聴者コメントの頻出語: JK, ローリング, 女性, 権利, 国連, スネイプ, トランス, 原作者, 作品, 思想
 - 国内の関連ニュース:
   - [史上最高のパンク・アルバム100選 - Rolling Stone Japan(ローリングストーン ジャパン）](https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wWFkyQnNKUklJSEM2d3BybXRvWHEzbXhmRlNESFYwNVpscGloRkNsZFMwakNsZGJERkt2OVA1TXJWRUdqR1N2UmdONzB4dzNlWW1ad1NlSl83Y3lSQ2hNUg?oc=5) - Rolling Stone Japan(ローリングストーン ジャパン） (Sat, 21 Nov 2026) [score: 0.125]
+  - [たんぱく質備蓄のススメ、食品選びとローリングストックのコツを紹介 - 読売新聞](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBEeDZMdmp0czROb3ExNjNTNGZKRUZSbmp3X3RsRGxkMkJ3MXlPc21TdHhDMURTcXNWQzFIQ3k1a2M2TGc5MGY0SEZCeG93VzBQbXVRVHBsOFItdU0zWk1WMGRn?oc=5) - 読売新聞 (Mon, 30 Nov 2026) [score: 0.125]
   - [ハリー・ポッター役 藤木直人による卒業コメントをお届け - 舞台『ハリー・ポッターと呪いの子』](https://news.google.com/rss/articles/CBMibEFVX3lxTE1vMUZIYThCNHJ0ZFZiSHl3OC1ZX0FCZW0zVXl1b2NsM2dOVk94YXNfczFKRHE3QXo1WnU0QjdjVExzdXFJM2lIZEJoRFdtNWFzWGszUl9uMjkwT1dNYjdTSkd4clRaM0c4MzI0VQ?oc=5) - 舞台『ハリー・ポッターと呪いの子』 (Mon, 23 Nov 2026) [score: 0.0]
-  - [11月27日（金）フジテレビ「めざましテレビ」にてミック・ジャガーがインタビュー出演！ - UNIVERSAL MUSIC JAPAN](https://news.google.com/rss/articles/CBMic0FVX3lxTE82RlhycFM5Wjg0alBJUDdWMUpveG9pRl9JYzNLaWk5bkgzMUx2R1R2T2FwaHFVT01JT25idGtyNWJKbVBYQVJGc1pvcTVSZ1AyWU9sUkFVUURjWGxwcW9fTHdEdDlqRlhpSjJQZmpYTnpRWGM?oc=5) - UNIVERSAL MUSIC JAPAN (Thu, 26 Nov 2026) [score: 0.0]
-  - [ドラマ版『ハリー・ポッター』はどこで撮影された？ 魔法の世界を映し出す、イギリスらしいロケ地を紹介 - Vogue Japan](https://news.google.com/rss/articles/CBMihwFBVV95cUxNa1duYV90MFhNZkpTdGZoTkFOSVpmdzRKcXRNa2NLZzVKNEdDekdYVkhSQjdOWXVreXhOU2ZoaE9mY2pzRGRueDc1ZEFpb1J2eTdRZzB1eGZjY1BYclZ1cTY5ZFFmbHFJVGE3Mk9nQ2pqdDVVSjBTU29IOTBMajFidFdfOWZyOU0?oc=5) - Vogue Japan (Wed, 18 Nov 2026) [score: 0.0]
   - [Insta360、映画『ハリー・ポッター』25周年記念の360度カメラ「X6 ハリー・ポッター限定版」を発売 - kakaku.com](https://news.google.com/rss/articles/CBMib0FVX3lxTE94TUI2NGEtdUNlVXVzcERXbFpiNnV5bE9DX3pfY1FuZ2dJbDl0aThhTEFBRkNJR19hUUhVc0VkbGlrcVE3VzNKWE0yTzQ4M2V6UXRPZlR3WGtfTkZKOElOM3ZNMERPQ0RSX1pZSHNBVQ?oc=5) - kakaku.com (Sun, 29 Nov 2026) [score: 0.0]
-  - [ホグワーツ魔法魔術学校、ホグズミード、ダイアゴン横丁…「ハリー・ポッター×salut!」第3弾発売（cinemacafe.net） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE0yQUZQY2ZZYW5DQnpIcVFSNXZLTHMtUHF3ek1rSV94TFF3ODNDeWxVekJKZlNJbUNFa2FNbVRDdWE1bWp1ODlOMVZHSDR3bmxIdHp2RHYzbzd0QlR4MGFLcE5yRkMxaTdYeXY5ZWdPak9Sd3UyRlZnY3J0UjBHVzA?oc=5) - Yahoo!ニュース (Sun, 29 Nov 2026) [score: 0.0]
-  - [ホグワーツ魔法魔術学校、ホグズミード、ダイアゴン横丁…「ハリー・ポッター×salut!」第3弾発売 1枚目の写真・画像 - cinemacafe.net](https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZWmNfV0RLWTRkOXRfX1lIRllPcjNXV25rR012VGlWX0pmWWtJWDVJTnVwU2FSZlBBbzMtMnlXSmtZZ0lsdU16UnRwX2R4YUpzRFhQYV81X1NnZ0tKbUFxdjBjTnp5dmlncWpiZnRkaUF1MmpxTjY4?oc=5) - cinemacafe.net (Sun, 29 Nov 2026) [score: 0.0]
-  - [映画「ハリー・ポッターシリーズ」の全8作から2,200枚超のアートやキャスト陣のコメントが収録！ - eeo](https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4MUVhT0t1R2dIWjJ1anR6SGM4OFkwN0NkUWJoemRmLXM4dlg1NXU2c2ZCZUlIR2l1SW80WDVwNVJSclFwcDl2NEhlZnFKNG9aRVJ5cg?oc=5) - eeo (Fri, 27 Nov 2026) [score: 0.0]
-  - [『ハリー・ポッター』全作品をサブスクで一気見！見放題・無料視聴できる配信サービスを徹底比較 - 海外ドラマNAVI](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9PZWJxSUFGVV9HM1EzWjJ5YXZDNkVxQ0FPVC0tajZxRWI4TklSVTRTYzlPU1JIbkRfX2VyejV4d183dw?oc=5) - 海外ドラマNAVI (Tue, 17 Nov 2026) [score: 0.0]
-  - [【007】「オデュッセイア」「ハリー・ポッター」の俳優がジェームズ・ボンド役に！ – Quebee キュエビー - QAB 琉球朝日放送](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QS01McmtheFhlcUJPc3U4V3hEU1FVcXk5T3BWbFhBcDVVNjd6T0QwaTFrUDBFZ2xTaHRsb3RvVjZvVGNhb0t6T2FfbndwRVpOQl9DbUstdEg?oc=5) - QAB 琉球朝日放送 (Tue, 17 Nov 2026) [score: 0.0]
+  - [11月27日（金）フジテレビ「めざましテレビ」にてミック・ジャガーがインタビュー出演！ - UNIVERSAL MUSIC JAPAN](https://news.google.com/rss/articles/CBMic0FVX3lxTE82RlhycFM5Wjg0alBJUDdWMUpveG9pRl9JYzNLaWk5bkgzMUx2R1R2T2FwaHFVT01JT25idGtyNWJKbVBYQVJGc1pvcTVSZ1AyWU9sUkFVUURjWGxwcW9fTHdEdDlqRlhpSjJQZmpYTnpRWGM?oc=5) - UNIVERSAL MUSIC JAPAN (Thu, 26 Nov 2026) [score: 0.0]
+  - [CASETiFY×「ハリー・ポッター」のスマホケース＆テックアクセサリーほか、ホリデーコレクションが発売 - cinemacafe.net](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLcTJjczFRRk5ra0x6R3hEa3d4cGVtbUhpTVRnTi1kZHowcTZRZFpGb2hLV0t5bEdxemJzQ3R0VnJWUEtxZVpsYlVYYnVLY3pIZDZUNnl4NzY4aG13NEZpZm1TNi1Gd0lL?oc=5) - cinemacafe.net (Wed, 02 Dec 2026) [score: 0.0]
+  - [ドラマ版「ハリー・ポッター」、クリスマスに2話同時配信（映画.com） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9Ha0FTRlVaeUZPVm5taTBlWUJfM0gzOVI3ay1xYkpjaDlOOHd0S2pINmJhZ3Fib0xQNjZvR3VYaWNKM2w1V1ppOWE0Mmt6Y2VBN2VscFNRUFJYTjZ6WWZrTGk1d2NFd1hhbi1WT2NVcFlKN0J0bXhXQXcxTkdvbFk?oc=5) - Yahoo!ニュース (Wed, 02 Dec 2026) [score: 0.0]
+  - [ハリー・ポッターの冬に没入する、期間限定イベント「マジカルウィンター」に潜入&レビュー！雪景色に包まれた幻想的な「禁じられた森」が初登場！ - MEN'S NON-NO WEB](https://news.google.com/rss/articles/CBMiYkFVX3lxTE92Tnh5MjBNb0ZBZlJGeFdxTjViVEZEbXNidWstOVA5OXNOUWRTSk1qeFF0SkxTaVJESWxqYW11akNNOGtHbWk2dGtFR3dwY2RVU2ptR3p3eXg3Rk1va2E3WlN3?oc=5) - MEN'S NON-NO WEB (Fri, 27 Nov 2026) [score: 0.0]
+  - [「ハリー・ポッター」箱付き「めじるしアクセサリー＋」ガシャポン第4弾が再販！忍びの地図＆ハリー・ポッターの杖など集めたくなる全5種 - インサイド](https://news.google.com/rss/articles/CBMiakFVX3lxTE10cnUybFRsNWd6VVFUc2lDU0dSNmlKWHR2Nlc4MkctcWIyclpxRnlPUWo5LVBFWk03dTdOX2kyU3VxbjBoTTNRSmlsYkNsRU1nWEw4emtSOVNheU5WYk5Hc2xzZU5FSF9XQ0E?oc=5) - インサイド (Tue, 01 Dec 2026) [score: 0.0]
+  - [JR九州と「ハリー・ポッター」がコラボ ラッピング列車やフォトブース 映画の世界を再現 大分 - TOSオンライン](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TR0JVcWdjWlVtMUZKZnNhQkFTUnFjUWpITmo2anFHT2lhckRfLTRjNkliY1dWRk5qVlF6blRMeVU2VUt3dWZvZnlhV0dfT0dvSExWcjJLNDVlNEZi?oc=5) - TOSオンライン (Thu, 19 Nov 2026) [score: 0.0]
 - 海外の関連ニュース:
-  - **[14歳子役、ハリポタ新作の主役落選でローリング氏を公然と批判](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQR29Rcmg2SmxnbHNfdWlTa0pfaUxwUktqbTlkN01kRFUzWHl3eUJZTUxCVnZqdzROMXItUDJwNHdYVG9CSHJOX05id3lkS0NiRlBtQWlsalU3SlYzOHRWbERlTGZqWko3cGtNazFmSkh4RkdsdnZvM0pxdEpHRDMwYS1lSXBQTVJlM1M1Z2xicEQwbmZQRk01YXhBeFVvRmFSMEZFMDEyRVAtWVZNN0JaY3Y4eDJtclB4YTlLY1RWajcwOVk5dEdYX2pnSFV1RXRqYUJYWE40YXVlWDA?oc=5)** - Page Six (2026-11-30T20:48) [score: 0.333]
+  - **[14歳子役、ハリポタ新作の主役落選でローリング氏を公然と批判](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQR29Rcmg2SmxnbHNfdWlTa0pfaUxwUktqbTlkN01kRFUzWHl3eUJZTUxCVnZqdzROMXItUDJwNHdYVG9CSHJOX05id3lkS0NiRlBtQWlsalU3SlYzOHRWbERlTGZqWko3cGtNazFmSkh4RkdsdnZvM0pxdEpHRDMwYS1lSXBQTVJlM1M1Z2xicEQwbmZQRk01YXhBeFVvRmFSMEZFMDEyRVAtWVZNN0JaY3Y4eDJtclB4YTlLY1RWajcwOVk5dEdYX2pnSFV1RXRqYUJYWE40YXVlWDA?oc=5)** - Page Six (2026-11-30T20:48) [score: 0.32]
     - 原題: Child star, 14, publicly blasts JK Rowling after losing out on lead role in new 'Harry Potter' series
     - 要約: 新「ハリー・ポッター」シリーズの主役を逃した14歳の子役が、原作者J・K・ローリング氏を公に批判したとページ・シックスが報じている。
-  - **[HBO版ハリポタ役を逃した子役、「JKローリングはNO」と発言](https://news.google.com/rss/articles/CBMikAFBVV95cUxNUWxMeHlDNHNMLVdoWFNKaFBqYTJxQy1RNFJDQnZ4VGNRTzc1VkVkN01hbDd0ZTNSdnM0TnFmRWhqa05UamxrZ1VFS3dyN2RhVTFfcVRrS0hfckFJQy1ZY2k1UG5mbkVIWE5hbWhlM2NmX0ZwM0VsZWFDLVpEMVNJNTNUalkzRDVOY1AwMnpKazE?oc=5)** - PinkNews (2026-11-30T10:42) [score: 0.333]
+  - **[HBO版ハリポタ役を逃した子役、「JKローリングはNO」と発言](https://news.google.com/rss/articles/CBMikAFBVV95cUxNUWxMeHlDNHNMLVdoWFNKaFBqYTJxQy1RNFJDQnZ4VGNRTzc1VkVkN01hbDd0ZTNSdnM0TnFmRWhqa05UamxrZ1VFS3dyN2RhVTFfcVRrS0hfckFJQy1ZY2k1UG5mbkVIWE5hbWhlM2NmX0ZwM0VsZWFDLVpEMVNJNTNUalkzRDVOY1AwMnpKazE?oc=5)** - PinkNews (2026-11-30T17:42) [score: 0.317]
     - 原題: Child actor who nearly landed HBO’s Harry Potter role says JK Rowling is ‘a no’
     - 要約: HBOの「ハリー・ポッター」の役にあと一歩まで迫ったという子役が、原作者J・K・ローリングについて「ノーだ」と否定的な見解を示したと報じられている。
-  - **[子役「ローリングがノーと言った」　ハリポタ審査を回顧](https://news.google.com/rss/articles/CBMitAFBVV95cUxPV0RpT3hrLURhVzEyNlFzMjd6cWVKWkVjVTFMNG1ZOTNPdTh5dUxVeU1sbnRncDFQZ1ZQUmdZZlpZMjBQbkFuS1NFUXhYa04zUTdDb3RVdHY2aUlyNFItM3FpVmd3QVB4a1dlYm11ZVREenpmaEktWFJubzBlME1OajI5cFhhUUJwQjFIak96SE1FLWF6aXVuVFhGMjZaa3UtVGwwWGJXeFppTTNLR0pmUnlGNmY?oc=5)** - HuffPost UK (2026-11-30T13:35) [score: 0.333]
-    - 原題: Club Kid Star Claims 'JK Rowling Is A No' As He Reflects On Harry Potter Audition
-    - 要約: 「クラブ・キッド」出演の子役が、ハリー・ポッターのオーディションを振り返り、J・K・ローリング氏が自分を不可としたと主張したとハフポストUKが伝えている。
-  - **[若手俳優、ハリポタ役を逃しJ・K・ローリングを批判](https://news.google.com/rss/articles/CBMinAFBVV95cUxNM3gtS1NBSmZ0b0JyN1NnWjBQUTVneXpkd2owUUJoUTdrd3FqOVo0enU0SHhzbm12OEdmRm1QUUgtZnN5cVFKR2NIMlA2YWJFTkJaR0VkNWNoZU1tNDB4ZmtRWHpUUlFHck1Kdk1PSmZmN0NqNlZXX2p5a1pvSlpGdXdZWDlaUFJOMjc5YWl5SkZfV0xuRlVsZDI3Zkk?oc=5)** - Oxford Mail (2026-11-29T13:03) [score: 0.32]
-    - 原題: Young actor takes swipe at JK Rowling after missing Harry Potter role
-    - 要約: オックスフォード・メール紙は、「ハリー・ポッター」の役を得られなかった若手俳優が、原作者J・K・ローリングに対し批判的な発言をしたと報じている。
-  - **[HBO、スネイプ役を正式発表 新「ハリー・ポッター」](https://news.google.com/rss/articles/CBMihAFBVV95cUxQbFpWSWdNY3o0VnZsYU1qelpGYzMxb191T3ZHd1Nwc0RWVEFVZl9reEE3YXFOYlk0M0NOUkVoWklyajcyd3dIWldRQnFNdkt6UDRZaFlzbGxyLTJxVmtFYWJidHZKR2hhUVY1STE0VTlKUXI1WnQzQ0FLaW1IdXlDVjRVZEU?oc=5)** - Collider (2026-11-23T00:30) [score: 0.175]
-    - 原題: HBO Officially Makes Severus Snape the New Harry Potter
-    - 要約: HBOが制作中のドラマ版『ハリー・ポッター』で、セブルス・スネイプ役が正式に決まったとColliderが報じている。
-  - **[アビー・チョイさん殺害裁判　弁護側「世論に流されるな」](https://www.scmp.com/news/hong-kong/law-and-crime/article/3376330/abby-choi-murder-trial-defence-urges-jury-not-let-public-opinion-sway-verdict)** - South China Morning Post (2026-11-30T13:58) [score: 0.167]
-    - 原題: Abby Choi murder trial: defence urges jury not to let public opinion sway verdict
-    - 要約: 香港の社交界で知られたアビー・チョイさん殺害事件の裁判で、弁護側は陪審に対し世論で有罪を判断しないよう求め、元夫ら被告に動機や利益はなかったと主張したとSCMPが報じている。
-  - **[国連総会81会期、人権擁護者決議への支持を市民社会が要請](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQVMzeTZYMjNoUDBBT29DZ0RmX3FoWDdFX3FiNFZlSXVuN25GdnZCYmZKN0ExaG5oUFNFbjZuQ2hWOFhzU1NONF9vZkUyV2ZYcS1iQm80TXY5ajBmdW9FRjJhN0h1UERFc3hNdVFQMkl6UUYweE5qSWgtZGh4TXJMY1NQWmJ6UEJTYXZHVHdZcHhPbWNSNFF1OUppU25Ib2NUc1gxNlBSN2hKRVFpcDhENGU5QnJqaTgtQWF6MEVLb0FlQ2NXaDVCd0VubzN0OWUw?oc=5)** - Fédération internationale pour les droits humains (2026-11-30T17:32) [score: 0.167]
-    - 原題: United Nations: Civil society call for support for the resolution on human rights defenders at the 81st session of the UN General Assembly
-    - 要約: 国際人権連盟(FIDH)は、国連総会第81会期で審議される人権擁護者に関する決議について、各国に支持を求める市民社会の共同呼びかけを行ったと伝えている。
-  - **[12月のHBO Max配信作に『ハリー・ポッターと賢者の石』など](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOFJ5cG84UFRsQUZ6bVNjdFhlZzVPdXprQy1mMlYwZmNBemtDdW1LQU9aX3B4cm93N05qa2lBcWQyQjE1cmJaS296c09lQV9PS1JHS3ptQVRHdWowdzFUV1RTWVR4N0NZMHJLcHBNMUFvQU5WNUhUd2dzeVlxWTBOd2NlT0lPRjFHcHIzUHgxQ0N2bVBNRnJ5N3FHdWZLREgzNW0xQlZwSld0LUo2eER4bHNFXy16TjRrd0JwX29zT216MG1ib2xONW9yak1NUHR3dXkxWg?oc=5)** - CNET (2026-11-30T13:00) [score: 0.167]
-    - 原題: 'Harry Potter and the Philosopher's Stone,' 'It's Florida, Man' and More Arrive on HBO Max in December
-    - 要約: CNETによると、動画配信サービスHBO Maxで12月に『ハリー・ポッターと賢者の石』や『It's Florida, Man』などの作品が配信開始される。
-  - **[国連事務総長、ウィーン国連広報センター所長にヴェヒター氏を任命](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nWUFTNjhEaDcxY0tuQVA5OEtIbVRvcnd1QWo3c2lmSDAtekxxRVNialVJUlRzY3gtZ3k3dGpHYUE2al9VZ0dCNjNvSG5WekYydzVKRGJuTQ?oc=5)** - UN Meetings Coverage and Press Releases (2026-11-30T05:00) [score: 0.167]
-    - 原題: Secretary-General Appoints Elisabeth Waechter Director, United Nations Information Service in Vienna
-    - 要約: 国連の発表によると、事務総長はエリザベート・ヴェヒター氏をウィーンの国連広報サービス(UNIS)所長に任命した。
-  - **[ブロードウェイ『ハリポタと呪いの子』、『ハロー・ドーリー!』の記録を超える](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSEZIZ05XekowWVctbU9GRG9oamNIckJwenNTcEkxUFRnbEhyQWczamFhWXBJZXFabTdtMjVUbWtxRC04a09FWkh3TG1qTmhNNW9mRzFtUXFmcXVLQlNRc1RBUUR5aEQwU3JkZ3BVaks4UkxBR3JseFpQcHdqZG55Sy02bS1FSEFURHl5TTlHU01qd0YySFdFWlVZM2ZfcG4zbVFNNmFjaC1aYzJSaVFTY0xXYjA?oc=5)** - Playbill (2026-11-30T15:31) [score: 0.167]
-    - 原題: Broadway's Harry Potter and the Cursed Child Surpasses Hello, Dolly! in the Record Books
-    - 要約: Playbillは、ブロードウェイで上演中の『ハリー・ポッターと呪いの子』が記録面で『ハロー・ドーリー!』を上回ったと報じている。
+  - **[HBO、ハリポタ配信日程公開 クリスマスに2話同時解禁](https://cosmicbook.news/harry-potter-release-schedule)** - Cosmic Book News (2026-12-01T14:42) [score: 0.167]
+    - 原題: HBO Reveals Harry Potter Episode Schedule, Two-Episode Christmas Premiere
+    - 要約: HBOがドラマ版『ハリー・ポッターと賢者の石』全8話の配信日時を発表し、クリスマスに2話同時プレミアとなると報じられている。
+  - **[ドラマ版「ハリー・ポッター」、クリスマスに世界同時配信](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLUhhUmNDZTdDN3gxR0JJZkw1UnZETjBoZlJpcWM1VU5rVEV2NXFqMW1udFZKNWRwckxTNVZlNVZkd0MtRGs0Y2lHdDRBNWZOMFB0bzZGVmQ5OVZWVzFVenp3RUtyenkxSGtXS2EydlhDc3hITVJ0T3UzZE1GNER2aFhQNkVCblFYWGhwRWxpVTZiMkdiN0RxYXI1SDd2T3VmNjNMa0hVeTdHUQ?oc=5)** - Los Angeles Times (2026-12-01T21:45) [score: 0.167]
+    - 原題: ‘Harry Potter’ series premiere hits worldwide on Christmas Day
+    - 要約: 新たなドラマシリーズ「ハリー・ポッター」が12月25日のクリスマスに世界で配信開始されると、ロサンゼルス・タイムズが報じている。
+  - **[新「ハリー・ポッター」ドラマ、配信スケジュール決定](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTW9lRkYtczYtQzJzZGpNb2NKWVdsMnJsb1VLNW1TSW84aWlOWmJmZjVuM3JPYlJFd2REalZHRGVudHp1MGxCTVZueUV2RGMzTXc0U09XWVVnZjZhekxjYmNoMVljSEVyRWdLRG5rQ093aTdZN0dVVWVKLXNiRFZfaVdPcVhqV2txbGEwUkVXUkxWRm1x?oc=5)** - Deseret News (2026-12-01T19:39) [score: 0.167]
+    - 原題: The new ‘Harry Potter’ series officially has a release schedule. Here’s when you can watch it
+    - 要約: 新しい「ハリー・ポッター」ドラマシリーズの配信スケジュールが正式に発表されたと、デゼレト・ニュースが伝えている。
+  - **[「賢者の石」ドラマ、HBO配信日と第1季あらすじ公開](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYW5YMHk1a2NkRE45cGluOVdpclpFdDZ0bTlhSlc5Z1NqU2JtM05WZkFiT0VJeTBwVlc5WkdZdG9ZM3JzY3JGekRWMkY4cURMem52Ny1EOUppWjVTenVLSmxwYzB4elJ0UklrUmUyVlZydWF0aVlIcnFWNVdtRll5VTVTeXJqQ2lLblFObThrTzVyQThRNE0wSmo1c3hxUnA3anloQ2NmeF9sTXVtT2NCbWhXUkQyTVd1ZENienAwZDFpMHI2YjN4SEhHeFE1bVkxTXhEcw?oc=5)** - Facebook (2026-12-01T20:00) [score: 0.167]
+    - 原題: 'Harry Potter & The Philosopher's Stone' TV Series sets HBO premiere date, reveals Season 1 plot and drops new photos. Read more below.
+    - 要約: ドラマ版「ハリー・ポッターと賢者の石」のHBOでの配信開始日が決まり、シーズン1のあらすじや新たな場面写真も公開されたと伝えられている。
+  - **[ハリー・ポッターの新アトラクション、2027年にスモーキー地域へ](https://news.google.com/rss/articles/CBMimAFBVV95cUxQY1BfYXdMdjNFd2FfbXh4OVY5MkRwOVBJbDRyRFZzdUtPTnhIaTZZRk5nTnVTX1E0Z3NZMTJsMFNsSGFOLVMwU2dZaGU4Y28tcE1JNGpOQUJvS3BZeGJOZ3hsZ2ZfV09EM3M0U1MwbEwyREM5a2RJaGNISDJzOXJrSDRoUW1tQ3cybF9tUFhmRjFrTTJyZlh4bw?oc=5)** - 828 News Now (2026-12-01T16:03) [score: 0.167]
+    - 原題: New Harry Potter attraction coming to the Smokies in 2027
+    - 要約: 米スモーキー山地に2027年、ハリー・ポッターをテーマにした新アトラクションが登場すると地元メディアが報じている。
+  - **[「ハリー・ポッター」ドラマ、12月25日に2話同時公開](https://news.google.com/rss/articles/CBMinAFBVV95cUxNS3RDOHI2RTNmcjdZbkx3b0pzWXQzaXdVR09XWVJhOGN6US1FTjVwbm9zbDVQaG5GTEhIRVdHOW5EMkxwTFJjNGxLTkwyQnc3V0NGYy1CeFZWVjJFN1ZoZVp0VUo3SG1POXc2cTMyc0VZV21ha1hscGN4dlczY0t4RmY1Z0FCcENkTUw1d1hBQnVIb1FGOExJcWFsaXXSAaIBQVVfeXFMUGlJVHFhU3RtX2p6RUVhMXYwb1dYVnNlcTlOZl9JSzZOSURPcDJOclBYVG9pemdVZXZjdUpEWHpqR29aOEExTnRHV3FhUmt4MUpjUWtZWEdPYWI5RUNDX05nZW5Zai04eDB1YkZtakxON19BZ05PYmZOdXpFNmVZdTFUOThIYzZJV1o2SGcwTktRV2x1T3BpRlQtRE9NZnJ3Ymp3?oc=5)** - upi (2026-12-01T17:36) [score: 0.167]
+    - 原題: 'Harry Potter' series to have two-episode premiere Dec. 25
+    - 要約: 新ドラマ「ハリー・ポッター」が12月25日に2話連続で配信開始されると、UPIが報じている。
+  - **[HBO『ハリー・ポッター』全話の配信日を発表](https://news.google.com/rss/articles/CBMijwFBVV95cUxQS080MzljX3Z2WVRoRGpyUlJaYWxTUW43VmFuZU1zWnQwQkFOSC1hZkxVekxVNEJ1X2lpRk9LdUkwNThNcXpKeS1ZTjlqWllpcTI0Vk1pU0NBeXlnalc0bzB2SnBWMEtwYjF2bHpyeXJhWmdYMi14TkNmY3pvU2V0NEtsVFBqLWh5a3J0QTJocw?oc=5)** - Variety (2026-12-01T14:30) [score: 0.167]
+    - 原題: ‘Harry Potter’: HBO Sets Release Dates for All Episodes, Including Two-Episode Premiere
+    - 要約: HBOがドラマ『ハリー・ポッター』の全エピソード配信日を公表し、初回は2話同時配信になるとVarietyが伝えている。
+  - **[書評『Behind the Cloak』 人種とハリー・ポッターを論じる](https://news.google.com/rss/articles/CBMivgFBVV95cUxQOUZ4WVJJOUF1cG5PNU96cGNwZjNZeGVDZzh5NGZoSzhDUFNoUXljZEh3RHNGMVZFMmVsUGxxZTkzM3pjMjR2VEh0NmRPbWZWS0w0ODBOUzBibkRtdGYxZFhaZlp4MnlpLU5YeXFxZ0JMZmVmVnRlaGladWVSQ1VfRmFKT1BCWUI1VXIwZXphNVFmM3czWHlWRDdpaFlkWWZVYzRCRDJRMG1MRGhjM3pacUpVcXB0R2VjbkEwelBB?oc=5)** - The-Leaky-Cauldron.org (2026-12-02T04:24) [score: 0.167]
+    - 原題: Book Review: "Behind the Cloak: Race, Identity, and Harry Potter" released today
+    - 要約: 人種やアイデンティティとハリー・ポッターの関係を扱う書籍『Behind the Cloak』が発売され、ファンサイトThe Leaky Cauldronが書評を掲載した。
 
 #### 動画: [【GTA6】大人気でミーム化したキャラクター“マンディ”の女優が炎上！発売からわずか3日で栄光から一転、そのやばすぎるSNSに批判が殺到してしまう](https://www.youtube.com/watch?v=UfmG4P-W8io)
-- 公開日: 2026-11-25 / 再生数: 253,186 / 高評価: 5,536 / 視聴者関心度: x0.73
+- 公開日: 2026-11-25 / 再生数: 256,805 / 高評価: 5,568 / 視聴者関心度: x0.74
 - キーワード: GTA6, マンディ, 女優, 炎上, ミーム, キャラクター, 大人気, 発売
 - 英訳キーワード: GTA6, Mandy, Meme, Character
-- 視聴者コメントの頻出語: ゲーム, 自分, アメリカ, 差別, 宗教, 必要, 目覚, 共感, 病気, 左翼
+- 視聴者コメントの頻出語: 自分, ゲーム, 目覚, アメリカ, ネット, 差別, 宗教, 共感, 左翼, 病気
 - 国内の関連ニュース:
   - [「GTA6」発売初日の売り上げ約6000億円とバケモノ級…ここまでとんでもない作品は“滅多に登場しない”と言い切れる事情 - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBqeFgzaktBeWJibFIzcU1LSGhYMk9XRWd4MFotSm92akNhZ1ZJT3J5a25QLUZwSmQ0dFVQZEZ5Nzhnc0pJc2ZiT19XSEdVV0dvWUs1NFEtV0J2ZWNWOUtvVUpoNGdZQTI3VjVxZXhqWFdUUmJXZk5zaXhwMHhIbmc?oc=5) - Yahoo!ニュース (Wed, 25 Nov 2026) [score: 0.25]
-  - [ゲーム『GTA6』発売日に米労働者の18％が休暇。外食や宅配が仕掛ける「買いだめ需要」の捉え方（DIGIDAY［日本版］） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE15TXhtTlJDRHpRb1VOLWJVVm1waHhYbTduOXFNZG81aGZ2SXg0aC1aOW01Y0k5NjB4WVFlQlpDYXNNMGg5VjhiQzNuM0pqMjY2Z1hWM2FHbXZPWlNTdWdELUtQa1RWN0gtLTRUeFRBZDMwazFXRnQ4c1lvM1c4TFk?oc=5) - Yahoo!ニュース (Fri, 27 Nov 2026) [score: 0.25]
-  - [「GTA6」に心の底から圧倒された リークを避けて本当に良かった - IGN Japan](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1MQU9qNGg0MVZyT3JJMzFqSktMVUdPeHUxOVkyMFM1WFd2UVdTSVpYbmpBVzd5emNwb05jdTB0a3Y1TmI2ZkM5X29ZVVBuZnBDSXF1TFFDcXNhVmJ1OWc?oc=5) - IGN Japan (Fri, 20 Nov 2026) [score: 0.125]
+  - [「GTA6」発売で買い替えブーム、日本でPS5の週間販売台数が初めてSwitch 2を逆転 - BigGo ファイナンス](https://news.google.com/rss/articles/CBMidEFVX3lxTFBoYXRuWlZpNjhhYjBSaG9TaW0wMTdYTndrclZmM2dPQkpidm02TXV5TUJLbkFnTWZBMzlCX29ldGpMTEdGN3ltblRybmQyUnJ6aVNsZTV0VmE1S0ZLWmNxTDJHRFVqOGNla21kSW9jbi0zVW5F?oc=5) - BigGo ファイナンス (Fri, 27 Nov 2026) [score: 0.25]
+  - [『グランド・セフト・オートVI（GTA6）』開発元、チェーンソーが登場しないのは「やりすぎ」だったからと明かす。二人は刃を振り回すような人じゃない - AUTOMATON](https://news.google.com/rss/articles/CBMibEFVX3lxTE5BRWlwN09VS2FvaWdEbF9LZjEweHd3TGE0NnZHazdhWmYtMzNsNVhXR2RBRGhXQWtxWDJwXzhQckZnNUc3Xzh2NDdvSW42aTdydl8wX09aZ0w5SmM2Mk9nX2ptVnp0dGlwMHZRUA?oc=5) - AUTOMATON (Sat, 28 Nov 2026) [score: 0.125]
+  - [【GTA6攻略】序盤で覚えておくと役立つ豆知識。ファストトラベルの方法やアイテム探索に便利なフォーカス、侵入できる建物の見分けかたなどを伝授 - ファミ通](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1OMVlHRk8wbUdRQ2dIOHZpSWE0cXRzc0RabDlQX2JSRmVyUjl2aExtZDlhcllyalM3VzJKQjlFaTN2SlFPZEdBN2d5MEZFZjFyTFgteXViSQ?oc=5) - ファミ通 (Tue, 24 Nov 2026) [score: 0.125]
   - [『GTA6』の良いところ・悪いところ。街で生きるだけでも面白い！でもリアルすぎて窮屈な面も？【特集】 - Game*Spark](https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xQjlJVW5oaXMwV25RdnVDLXY2VmlqaHZUMzBYemhiQ2haWkJlZjlkSWhINWg4ZGUzWFZqdFFmWkI0dUI3b2hDWWF1d2djTmxoZmxoUjJrc2FTcHpXdzZiNVdDS3dNZw?oc=5) - Game*Spark (Mon, 23 Nov 2026) [score: 0.125]
-  - [『GTA6』のPC勝手移植をGitHubが称賛？物議を醸しXのポストが削除―関連リポジトリ大量削除の直後に（Game Spark） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9RMm1HV2o3U1RxZ1V4a1o0QW1nZDNsd2dxRTMwOHNtR3k0M3pfSTM3cG0xOXEzZmdQNDMtNHpUQWlOc2lSbkVNcHNoWnBlVlo5QlNBLTd3YmI0MTY3V2FsXzFCQ2ZwTlFUcFFfREVpWkM4RFJNaG5HT2hPbzUtRkE?oc=5) - Yahoo!ニュース (Fri, 27 Nov 2026) [score: 0.125]
-  - [「GTA6」で手配度マックスの「星6」に到達するには、完全なサイコパスになるしかない - IGN Japan](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tdmRqa0JQZUNUWjV2TTdNTnBrNzdMVWlwLWJaNEhMNG1DSVRHTnUxdWlpZ0ZRdURYTEI2bEJYa2NMWE9iNW9NcjNxRVpsRl9NWk9yci1YeHRPLTBJcVdj?oc=5) - IGN Japan (Fri, 20 Nov 2026) [score: 0.125]
-  - [『GTA6』アップデート配信、進行不能バグやクラッシュを多数修正―「主人公が汗だくのままになる」不具合も解消 - Game*Spark](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mYkxVX2N2X0ZZc3JVdEo4Y2x3cHNqanJ5aHBxU1VHcVhUdzMtM00wSkFKRkt4VG0xNDNUZHV2MXFFdnN6dTdlQm8tU2U3dGZhYllUTUFZRDVnY2EtU3NSV1N6Nkw3QQ?oc=5) - Game*Spark (Mon, 30 Nov 2026) [score: 0.125]
+  - [【GTA6初心者攻略】序盤の重要テク7選！ オススメ武器・金策・取り返しのつかない要素など（ネタバレあり） - 電撃オンライン](https://news.google.com/rss/articles/CBMiWkFVX3lxTE96blpmQ21OaVJ3c1pWeXZRb2d1MUJTYXNJUXFmUGlPdmhoMzhzQzFPNzFzaGNuaU9pYWZBMGNQQVpxZFdyQ3d2WTh1MldOX1cwS0g4M2hrSlBqZw?oc=5) - 電撃オンライン (Wed, 25 Nov 2026) [score: 0.125]
   - [人気ゲーム『GTA6』、初日売上は約6000億円で全エンタメ史上最大。それでも賛否が分かれる理由とは #エキスパートトピ - Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSjZsTHdhMDBhdjFib3Y3NWxlMjVqQlBWREIySk9DcWhWSkQ4dkY4QUhSOHh6dTJpRDBRcHdGSXAyZ3hTdTFValhLWXpRLWMtci02OFpwdWxkUzB5d0M5anc1Q1VpY2FpOTU2Z2hBQnlCcW01YThkOUJ4WkZNeHoxM2JzNEdzaVEw?oc=5) - Yahoo!ニュース (Sun, 22 Nov 2026) [score: 0.125]
-  - [3000を超える『GTA6』PC移植プロジェクト、Githubから削除。AIツールが非公式開発の大量発生を助長？（テクノエッジ） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE4zNkVzRU9oUGw3Q3p0eDNCa3lYeC1CZHpjRThBckxEbklCVjIwQkRoN00tdTBja25mdWp1YTBtNzRPV3VKbFpTUl9qaDlQelFuLWRtbmcyTndleDFqQ3h0SGRaMXVfU2VlYnZXbENucjdzWEJ3LTcxRDg2X0V6Wkk?oc=5) - Yahoo!ニュース (Fri, 27 Nov 2026) [score: 0.125]
-  - [『GTA6』推計5,300万本で早くも歴代ランキング上位争いに！初代『ポケモン』や『サイバーパンク2077』超え。市場調査会社が報告（Game Spark） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBQajFMbEtseWR1cFBWOWFRNlVYRi13MUdYcnluUlB2MFZDWGJ2MmgxNkRxb2cxVFZMN0tzd1A1ZXZsYVZhZ3NjNXQ1b3B6cG93NFloUWVwWFFjWDkzU3IzNGwtUTdGU1F3RFNiWHdrQWkyVi1TRlJ6R2VmNU5JZGM?oc=5) - Yahoo!ニュース (Sat, 28 Nov 2026) [score: 0.125]
+  - [『GTA6』ヒットの裏で、『Call of Duty』プレイヤーが“40％以上”減少。ごっそり人が消え、なかなか帰ってこない - AUTOMATON](https://news.google.com/rss/articles/CBMibEFVX3lxTFBFUE43cmRjekFqUjV4elE1NTU3UU1CVzlvVVpCUHhUMDlHVEMxSjUwOVczaUVEU1hwcmZ4UGk1RG4zeEFxOGU3cjd1X2JIZzJNSjM2aWVJZlhJU3pKTFZXSTdURWRXRHNNSzIwNw?oc=5) - AUTOMATON (Thu, 26 Nov 2026) [score: 0.125]
+  - [『GTA6』アップデート配信、進行不能バグやクラッシュを多数修正―「主人公が汗だくのままになる」不具合も解消 - Game*Spark](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mYkxVX2N2X0ZZc3JVdEo4Y2x3cHNqanJ5aHBxU1VHcVhUdzMtM00wSkFKRkt4VG0xNDNUZHV2MXFFdnN6dTdlQm8tU2U3dGZhYllUTUFZRDVnY2EtU3NSV1N6Nkw3QQ?oc=5) - Game*Spark (Mon, 30 Nov 2026) [score: 0.125]
+  - [売上額は約6,350億円！？『GTA6』各プラットフォームで3人に1人は遊んでいるとの市場調査販売推計発表―『COD』等他タイトルのプレイヤー数にも大きな影響（Game Spark） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE52VjFLcjNFcEhqWFI1T1pOYzdwTWFHRDBaZ0Nzck9sd1dTNGE0ZEozekJfaU1kamFzR3BQRENBZFc2NFVRS1o1emE2MmZQdTI0Y2FYMFdBQWJGTmYwZnV4b0ZWUnEycjZuWktGYlRwamJqaDBHalFSS1pxY2Rid28?oc=5) - Yahoo!ニュース (Tue, 24 Nov 2026) [score: 0.125]
 - 海外の関連ニュース:
-  - **[GTA6初の大型パッチ、キャラ切替不具合やXboxのフレームレート問題を修正](https://boundingintocomics.com/video-games/video-game-news/gta-vis-first-big-patch-fixes-character-switch-bugs-stuck-missions-and-an-xbox-frame-rate-glitch)** - Bounding into comics (2026-11-30T23:15) [score: 0.25]
-    - 原題: GTA VI’s first big patch fixes character-switch bugs, stuck missions and an Xbox frame rate glitch
-    - 要約: 『GTA VI』の初の大規模アップデートが配信され、進行不能バグやキャラクター切り替えの不具合、Xbox Series X/Sでの復帰後のフレームレート異常などが修正されたと報じられている。
-  - **[GTA6初の大型アップデート、進行バグやXboxのフレームレート不具合を修正](https://thatparkplace.com/gta-vi-first-major-update-fixes-character-swaps-xbox-frame-rate/)** - That park place (2026-11-30T23:15) [score: 0.25]
-    - 原題: GTA VI’s First Major Update Fixes Character Swaps, Progress Bugs and an Xbox Frame Rate Glitch
-    - 要約: 『GTA VI』の初の大規模アップデートで、ゲーム進行を妨げるバグやキャラクター切り替えの問題、Xbox Series X/Sで再開時に生じるフレームレート異常が修正されたとされる。
-  - **[GTA6のマンディとは何者か 最も危険な人物か](https://news.google.com/rss/articles/CBMibEFVX3lxTE1QSUZVLS1zUWZGU2EtVVBwSXMtYWhPc0dlUndyZVhOTHk1YlNuNE9VSXc5eFpTWGpfcDc5SllvVmJscjU3dk9NT2wtSEd1MXdESUNGT1JMdDdEUFdqaW5yelYzWWwzdzZIdkhpOQ?oc=5)** - SVG (2026-11-20T08:00) [score: 0.25]
-    - 原題: Who Is Mandy In GTA 6? The Surprise Fan-Favorite Might Be The Game's Most Dangerous Character
-    - 要約: SVGは、『GTA6』で予想外に人気を集めたキャラクター「マンディ」を取り上げ、作中で最も危険な人物かもしれないと論じている。
   - **[GTA6で話題のマンディ、演じる女優は誰か](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOFBWMEVILUNReEVwcmp5RnFUTkNWV2laV1pOODE3ci1ETXZQMlRLR0xYcWJfLTczMHpxcHJGa0lBODlxMW9fUWxnTHp0bzFlVkpBUTFpNmZoS0xoS25leHlZbkFCMWJuRDB3b2tuVm1Cenh2cHpXVVJtSmdTN0hoWDUxMWNYN040?oc=5)** - Complex (2026-11-19T08:00) [score: 0.25]
     - 原題: 'Grand Theft Auto VI': Meet the Actress Who Plays Breakout Character Mandy
     - 要約: Complexが、『グランド・セフト・オートVI』で注目を集めるキャラクター「マンディ」を演じる女優を紹介している。
-  - **[マンディ・マコーマック、HEY NOWレコードに加入](https://news.google.com/rss/articles/CBMidkFVX3lxTE1xdXp0WUFhdmJoMTdQYTBJaFloaC1SS1gxTFdBMVNBY0JqaEdrZXhfNk16cEpuN09ZeHR6NEsycnM0YkFBWUtOaFFlVFN3N1lmSUR3SVViajl6bWxwUm85RVFDRnlOT2hZajFMbzVqZ2ZoOFZGQWc?oc=5)** - MusicRow.com (2026-11-30T19:42) [score: 0.25]
-    - 原題: Mandy McCormack Joins HEY NOW Records
-    - 要約: 音楽業界誌MusicRow.comは、マンディ・マコーマック氏がレーベルHEY NOW Recordsに加わったと伝えている。
-  - **[GTA6マンディ役、人気沸騰後に正体を公式に認める](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pZ1pfQnk2S1QxSEx5UWRLYXU2UERTZzdxOUtTd0c2ck5sMkZYNU9GYTdQWjM2S0hoUFVXWjNaSmlUeVFxZkQzQW53b2NsTHYtUjZkWVBWa2xNNjlMLWdqSA?oc=5)** - ScreenRant (2026-11-20T08:00) [score: 0.25]
-    - 原題: GTA 6 Mandy Actor Officially Confirms Her Identity After Character Becomes Breakout Hit
-    - 要約: ScreenRantによると、『GTA6』の「マンディ」が一躍人気キャラとなった後、演じた俳優が自ら役であることを公式に認めたとしている。
-  - **[GTA6が日本上陸、新作ゼルダに勝てるか](https://news.google.com/rss/articles/CBMidEFVX3lxTE5kQTVDejNxSjE3S0EtSWhEbDFrOUduNXVlZGlZLW1aMVFHWFBtc2RyZGN0VU1nTVZJR1hXa3hvR3dTSUc1WF8tMS1ha01NUGs2ajRZVVhwemEtV3JpemJmYjI4NWZ3cjBobmplcVhsaUlLNnFq?oc=5)** - JAPAN Forward (2026-11-30T12:37) [score: 0.25]
-    - 原題: Gamer's World | GTA6 Debuts in Japan, but Can It Beat the New Zelda?
-    - 要約: JAPAN Forwardのゲーム連載は、日本で発売された『GTA6』が新作『ゼルダ』に対抗できるかを論じている。
-  - **[ジャガーズ、勝利を「GTA6」ミームで祝う](https://news.google.com/rss/articles/CBMid0FVX3lxTE5QUE9wdTd6QTVHdzVJUGFfTTc5VnVlbFU4eGhZZ0YzQVBmZHk0VnNwTlE2RTdSY0V5Wk5CTHBtbVNGV0N2LUJmWW9IdDdQQW43RUw3QzFPcmZ4SkVWcTI1VzlBM3M4YWVCbHVVMDhiYTAtY1o2cjFz?oc=5)** - Bellingham Herald (2026-11-30T13:17) [score: 0.25]
-    - 原題: The Jaguars celebrate win with perfect 'GTA 6' meme
-    - 要約: 米NFLのジャクソンビル・ジャガーズが、試合の勝利を『GTA6』をもじったミームで祝ったと報じられている。
-  - **[泣くアラバマ大ファンの写真、名画風ミームに](https://news.google.com/rss/articles/CBMioAFBVV95cUxPN1dTLWRrYnppVGxIX3FmT3p1MHFMM1paYU1wNGd2VUpkUUtMYVAtYnJ3OHN2czJNNVRwMWJsenBnU3ZEaHU3dEowMzQ5VmpzV1BTOHpjb2ZkcFV2aTN3Y2FSVDRFNXZ0RzRtVnNFSXNhVTR3REZxdElMek5tR2hqREotXzFWcm1fbUpBVEJTR3MzS3NtYnp6T3BPOEd0dDFu?oc=5)** - Yahoo Sports (2026-11-30T15:24) [score: 0.25]
-    - 原題: Viral crying Alabama football fan becomes ArtButMakeItSports meme
-    - 要約: 米大学アメフトのアラバマ大ファンが涙する写真が拡散し、スポーツ写真を名画になぞらえる「ArtButMakeItSports」のミームになったと伝えている。
-  - **[『GTA6』ファン、ルシアではない「マンディ」に夢中](https://news.google.com/rss/articles/CBMipwFBVV95cUxPTEhHcUtrQjR4SHhkck5oSlREa1huakU1NWdCcGY4NjlkeDVLR20tLWdJVklPWkllMVRjcDlKZjV1THk5WTFjNUpJWWdWM05aUDQtRlJDWGQ3V3RQNE43eDEyeGo4YWQ0RkMzWl9paXVRbDZRc3VpRkV3bUJsdkx3UHdsZ1ZSRm9zeUhTTm9mbTFXWnZvVUxPX1dKV0g1SjljMC1UWm15SQ?oc=5)** - USA Today (2026-11-19T08:00) [score: 0.25]
+  - **[GTA6のマンディとは何者か 最も危険な人物か](https://news.google.com/rss/articles/CBMibEFVX3lxTE1QSUZVLS1zUWZGU2EtVVBwSXMtYWhPc0dlUndyZVhOTHk1YlNuNE9VSXc5eFpTWGpfcDc5SllvVmJscjU3dk9NT2wtSEd1MXdESUNGT1JMdDdEUFdqaW5yelYzWWwzdzZIdkhpOQ?oc=5)** - SVG (2026-11-20T08:00) [score: 0.25]
+    - 原題: Who Is Mandy In GTA 6? The Surprise Fan-Favorite Might Be The Game's Most Dangerous Character
+    - 要約: SVGは、『GTA6』で予想外に人気を集めたキャラクター「マンディ」を取り上げ、作中で最も危険な人物かもしれないと論じている。
+  - **[コロラド史上最も有名な「ミーム」の裏側](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNzBkUGRjNU1tVHVEbV9uT3BCbzNTOVRtRzIxcVZ5R3JZeTdRVzNuTWlCck80UlFXeW5UM21IOHVzb3V6M2IwY0dtS2ZCMXRSRUVRR0tubzd2SWV4cGQtUjNrY25VQnNYekNJaVhtTmFKWVFSMzNYb25qcGw1SDlIU3A5ZUNzck9KQVRsbG9CeVpmY0E1NGI3c2t6eVo2akZnMUo5YUJLX0dKWkxCTkQ2b25DRTAxWkl5ZGVDa2pKTlZLRFE?oc=5)** - Denver Gazette (2026-12-01T19:13) [score: 0.25]
+    - 原題: Here’s the story behind the most memorable ‘meme’ in Colorado history
+    - 要約: デンバー・ガゼットが、コロラド州で最も記憶に残るインターネット・ミームが生まれた経緯を紹介している。
+  - **[GTA6「マンディ」役の俳優、動画で正体を公表](https://news.google.com/rss/articles/CBMiigFBVV95cUxNejROejZwYk5pQ3lfZE85ckJ5aXZ1OHVFUFRYdWtFUEgwXy0yTUdVaTBrRFh0NnNtNVZLSFdRN09TbnRfTWFSTTZJQWg1MW5KZmxyWTZMYXhXTURQdG9BRFMybHotcmFmRG9PYlpmUEF5NmVWTUZ2ekNFUjFtN0VvNWs3T2o3UGpfYnc?oc=5)** - Yahoo Tech (2026-11-19T08:00) [score: 0.25]
+    - 原題: GTA 6 Mandy Actor Officially Reveals Her Identity in Video After Character Goes Viral
+    - 要約: ゲーム「GTA6」の登場人物マンディが話題となる中、同キャラクターを演じた俳優が動画で自身の正体を明らかにしたと報じられている。
+  - **[『GTA6』ファンが熱狂、主役ルシア以外の「マンディ」に注目](https://news.google.com/rss/articles/CBMifkFVX3lxTE5WNThLWWduNE9sOU9sSGxQeDdFQkRxdnFpUlZtU0cwY29vTTY4LUN2ZjlXOHBPSWhubUJpdUtJal91VlRjMlNDb05wRHNvLThZbE5Sbk5mRjV3Vlc4bm1DS2dZTEtpbTlkakV3d3FMTS1zT2pqdzFPeFdBdlpLZw?oc=5)** - Yahoo Tech (2026-11-19T08:00) [score: 0.25]
     - 原題: Oh Mandy! ‘GTA 6’ fans are obsessed with character who's not Lucia
-    - 要約: 米USA Todayは、人気ゲーム『グランド・セフト・オート6』のファンの間で、主人公ルシアではなく「マンディ」という登場人物が大きな注目を集めていると伝えている。
+    - 要約: Yahoo Techは、話題のゲーム『GTA6』をめぐり、ファンが主人公ルシアではない「マンディ」というキャラクターに強い関心を寄せていると報じている。
+  - **[スロバキア極右議員、GTA6で虹の「平和」看板を銃撃し通報される](https://news.google.com/rss/articles/CBMidkFVX3lxTFBpS0JKSHRxQmJrRzQ0dXR1UEltYXBCblhuSVRaQ3B1N09hSkwzeWhYay1SZ0ZTZDFQdXBycGhjalU5cHluLVl3dEhNMlJ1X0g1V25GWnc4MTAzMEVZa19YZU83ZXJYcmNyQ2pYZnBZVU5maUE0TGc?oc=5)** - PinkNews (2026-12-01T11:13) [score: 0.25]
+    - 原題: Slovak far-right MP reported to police after GTA6 clip shows her shooting at rainbow ‘Peace’ sign
+    - 要約: PinkNewsによると、スロバキアの極右政党の女性議員が、ゲーム『GTA6』の映像内で虹色の「Peace（平和）」看板を銃撃する様子を公開し、警察に通報されたという。
+  - **[ソラナのミームコイン開発者が200万ドル利益、購入者は損失](https://news.google.com/rss/articles/CBMigwFBVV95cUxOVTdqcDY3SFR0UWxyTXlJM2U1cm1kNXlLVWJrOUJfUHoya1YxVDJmZ21zYXRaM284NUtETWxJRjNnQS11QV83SlpiUnJHY29YemtZaEs4QTNkTWhDYmUxS0U3cFhiN0dtRHpqdWNFenBseHEwOGlwbVNLYlZhSUJQVVdWNA?oc=5)** - BeInCrypto (2026-12-01T13:11) [score: 0.25]
+    - 原題: Solana Meme Coin Creator Made $2 Million. Buyers Paid the Price
+    - 要約: BeInCryptoは、ソラナ上のミームコインを作成した人物が約200万ドルを得た一方、購入した投資家が損失を被ったと報じている。
+  - **[「風力発電は鳥を殺す」　気候否定論の歪曲の一例と指摘](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOckRXUTFKZWlpT1V3MGd5ODNIdWdIWEhSSUhsN05GOTNMR0FNcjZ6bDZneFVBZ1FBN1NPRkxzbzl4azF4andTNWhQRl9xMk5Ea1BCRk5kTEswNm5venhDTmRocFFoU3R0TFcwNTZwblF0RzdlS2VZUGFIZTVYaWNGSGFETGUtZ2otbGJlLWR0WWdMdlEyX3Z1a2w3TG9ubXBuNDdzaFJMSWxxYUVDLW1hb0JGUzhHQ2JlZUIwZ3dJUDhSbGVxOU13NDIxUlJEODVIMFBGN0UtV3pyeUQ0MEcydUJBdUxKWjd6RTljbDlfQnY?oc=5)** - Genetic Literacy Project (2026-12-01T15:26) [score: 0.25]
+    - 原題: Wind farms kill birds? Popular anti-climate meme is one of many distortions promoted by climate change denialists
+    - 要約: Genetic Literacy Projectは、風力発電所が鳥を大量に殺すという人気のネットミームについて、気候変動否定論者が広める多くの歪曲の一つだと論じている。
+  - **[トランプ氏とメラニア氏のミームコインが上昇、その理由は](https://news.google.com/rss/articles/CBMifkFVX3lxTE1YMTBQczF4T3UyRU9EYmgxZFlMMFJMLXcyRmp3S2hzSVNITURtZmk3SFV5Q1lqTERkRk1BTV9JblRoTG1TWjFtT0dJeFhpeU4zYlpWN3R0NDNvR1liMWswczV0TjNFUy1XUzljWFg2QmpCMi03cXltbE8wakwxZw?oc=5)** - Coinpaper (2026-12-01T18:18) [score: 0.25]
+    - 原題: Why Are Trump and Melania Meme Coins Up Today?
+    - 要約: Coinpaperが、トランプ米大統領と妻メラニア氏の名を冠したミームコインが値上がりしている背景を解説している。
+  - **[インディーレーベル「Haunted Starbucks」はミーム以上の存在](https://news.google.com/rss/articles/CBMisAFBVV95cUxOallhNjBsdVhsZEwzN0hQb1dQZndnY0hmVVo2SGtLUkRLMlMtSXZCWXVzNnRiQlBnVnFZcWxscXh6UElXeDB2N0lqb2dPbUg1RkNxZ2FMM3dQNV95Tmg5SzUyYUlxN1diWmJRM3RSY3VOUDZOUmhuRXd0RF8tdHJuNER0QWk4cXZFQ0VicG84SjZZR1J2TVNIc25oZWF6R1dsWERxcTJndS1BNlVlT2VvMg?oc=5)** - Dazed (2026-12-01T15:26) [score: 0.25]
+    - 原題: Indie label Haunted Starbucks is so much more than a meme
+    - 要約: Dazedは、ネットミール的な名前で話題のインディー音楽レーベル「Haunted Starbucks」を取り上げ、単なるミームにとどまらない存在だと紹介している。
 
 #### 動画: [【白雪姫のゼグラー激怒】ジョージフロイドの風刺ミュージカルが大炎上！歌手募集の広告に批判が殺到し、会社は一発バンへ！その立案者は反DEIを掲げるあの人物だった・・・](https://www.youtube.com/watch?v=4VL3iDMN7-c)
-- 公開日: 2026-11-24 / 再生数: 291,321 / 高評価: 5,602 / 視聴者関心度: x0.84
+- 公開日: 2026-11-24 / 再生数: 298,917 / 高評価: 5,642 / 視聴者関心度: x0.86
 - キーワード: 風刺, ゼグラー, ミュージカル, 白雪姫, 大炎上, 批判, DEI, ジョージフロイド
 - 英訳キーワード: Satire, Rachel Zegler, Musical theatre, Snow White, Criticism, DEI
-- 視聴者コメントの頻出語: ジョージフロイド, アメリカ, チャーリーカーク, 風刺, 界隈, 黒人, 嘲笑, 親善大使, 批判, 犯罪者
+- 視聴者コメントの頻出語: ジョージフロイド, アメリカ, 風刺, 親善大使, チャーリーカーク, 黒人, 批判, 作品, ジョーク, コメディ
 - 国内の関連ニュース:
-  - [ミュージカル「仮面ライダーガヴ」-ストマック・スイートホーム- 上演決定！ - 仮面ライダーWEB【公式】](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fZzd4cEthUl96ZTZ2TDVqbi11NC1MTHdVOGFCTHBjTlVUMENXZnpHcjF0WHQ4a1ZpZGdNaEsxdDRwWGRhaDJ2NWhWMU9rRnZxSjJEaTg1VXQxblN4U1ZrZHBTb2xCUQ?oc=5) - 仮面ライダーWEB【公式】 (Tue, 24 Nov 2026) [score: 0.125]
   - [ミュージカル『HADESTOWN』日本版キャストにて初上演が決定　トニー賞8冠＆グラミー賞受賞作 - エンタメ特化型情報メディア スパイス](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TU3hEc1pCTURWNkxINFd2Q21JS2xsbG84Nm5MUUY3UlVzUkI1T2FnNzNDXzk4NTBsLVlHM0g4X3laM1djc0VwTXFyUEFmc3fSAVRBVV95cUxNX0ZBYjV1OEYyVGNQMzd4aXZwamtlZllja252NzQtMDVja3EtUldoRG0ybGpiM051QS1JX0NoclllcXFXTEdOOG9faUhaVlllNXoxaC0?oc=5) - エンタメ特化型情報メディア スパイス (Wed, 25 Nov 2026) [score: 0.125]
+  - [ミュージカル「仮面ライダーガヴ」-ストマック・スイートホーム- 上演決定！ - 仮面ライダーWEB【公式】](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fZzd4cEthUl96ZTZ2TDVqbi11NC1MTHdVOGFCTHBjTlVUMENXZnpHcjF0WHQ4a1ZpZGdNaEsxdDRwWGRhaDJ2NWhWMU9rRnZxSjJEaTg1VXQxblN4U1ZrZHBTb2xCUQ?oc=5) - 仮面ライダーWEB【公式】 (Tue, 24 Nov 2026) [score: 0.125]
   - [堀江貴文、毎年恒例のミュージカルに主演「汚く稼いだ金を浄財して」 ゲストに愛沢えみり、林尚弘、溝口勇児ら 乙武洋匡はDJ OTOに（オリコン） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9CNC1INzBhYnFsSDY1bnhhUzhLbXZXdV84Z3BKd180Nm0ybWl6cTdvcVBESnFia3Y3bE1TRHFHVkRLMHBIeDV1eW4zZXhFRFptQVdSeTdBYjlOR3dLN3dpbjhkUGJOVzNROTBSVmY0MnY1MlY0VlphMzBtZDlXOUU?oc=5) - Yahoo!ニュース (Thu, 26 Nov 2026) [score: 0.125]
-  - [痛快政治エンターテインメントミュージカル「民王」 WOWOWにて2027年2月放送‧配信決定！ - WOWOW ニュース](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5JZ2U5bUtHYkRlTFEyaWo5X3pMTUJub0trUWd1bGxJc2J5LTdNMXNOejI0cWRndXN2Q1NkMTVpalFFYmtYdDRDSEh3?oc=5) - WOWOW ニュース (Tue, 17 Nov 2026) [score: 0.125]
+  - [【2027年2月開幕】ミュージカル『白爪草』韓国プロダクション版 上演決定！ - horipro-stage.jp](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xNXV1aVpsZE5weUpxU2k3S3hZYVoxZ1EtU2FOOXNZYTZJNzJ0MHFIZXF5d1g0ZjA2ZGxGT054cVQ5WEFpOXprU2JOZmE1OFBnTFFBX1pvNXlvdW1QQ0lZamY4Mlhfdw?oc=5) - horipro-stage.jp (Mon, 30 Nov 2026) [score: 0.125]
   - [ギリシャ神話をモチーフにした愛の物語、ミュージカル「HADESTOWN」日本版キャストで上演 - ナタリー](https://news.google.com/rss/articles/CBMiTEFVX3lxTE13a0hXYzduc0ZnakVRQVYxNXNOdV96Z3h2N1ByS1BNR2RKU2ZOcGs4UVZnVVhYYXRyNkZrN2RiMlJpWHFoVk5BRFhUMk4?oc=5) - ナタリー (Wed, 25 Nov 2026) [score: 0.125]
-  - [【2027年2月開幕】ミュージカル『白爪草』韓国プロダクション版 上演決定！ - horipro-stage.jp](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBWHRkN2VCTFRmZFI4ckVwd1plQUJnazl2SGRpejlNUEE0SzJsQVFlMk1pMmJQSkY5bFo5cnR0UWoteEtWVlZ6Wk5YRXdJczZzdFNXRXk0X2RDU2NyRVZXQ1F6aTY?oc=5) - horipro-stage.jp (Mon, 30 Nov 2026) [score: 0.125]
+  - [日本発ミュージカルを世界へ ワタナベエンタ社長「今こそ」長年の夢 - 朝日新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QbDFCSkdKV0JMdUJjbUM2akRRMENIMjdTN0kxRTNFdzZyTVA1Y0NORDlGRkN5VkFHUjQwZ2NvaUhFbi1heUpFMzJoZ192Y2lFYjd0R2kwMjZHQTR2UExsUnp0eEM0RmM?oc=5) - 朝日新聞 (Sun, 29 Nov 2026) [score: 0.125]
+  - [ミュージカル 「メイビー、ハッピーエンディング」 観劇レビュー 2026/11/21｜Yu_Se - note](https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xd1RpSnB6VU1PWlNqVmFSNlVheHJwX1hjdC01bjZXdWpaTE5Ldms0ZlRxSjdVTDhzR3IyVlBtZFFXdFFVYV92RzRDaWlBVUhUQjB6SDZn?oc=5) - note (Mon, 30 Nov 2026) [score: 0.125]
   - [ミュージカル『メアリ・シェリー』RAY COMPANY会員先行＜東京・大阪公演＞受付開始！ - fan.pia.jp](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jTVBxZzJnRXpZS2FPSzZLQUVzQ2pKSUdfek5yaERLWnhCZmlyZm5aTld4RWJ6Mkl0RXRtQWVod2JkdklUOXpfekd4ZWVqbEo1cUJ6NExFNFRDNEtuR1E?oc=5) - fan.pia.jp (Fri, 20 Nov 2026) [score: 0.125]
+  - [幾田りらが選ぶ『ハイスクール・ミュージカル』プレイリスト - Disney Music - UNIVERSAL MUSIC JAPAN](https://news.google.com/rss/articles/CBMieEFVX3lxTFBqSTJ5aER0Y3dXd0Z1eDR4eDIyWFYxaExOc0RRRWhwT05Jd3BnTU5PUFdBOEJ6RlRGcGZvTGFWeWlxUDNiSWVjN2hDeG5pRUlyWjlGcURDQjQxSmVudkNnVDdlRTFqWTJNNER1bUxZWEhyUXZZQXk3Sw?oc=5) - UNIVERSAL MUSIC JAPAN (Thu, 19 Nov 2026) [score: 0.125]
   - [日本のミュージカルを拓いた「日吉の青春」（高等学校） - 慶應義塾](https://news.google.com/rss/articles/CBMicEFVX3lxTE9BTTdqcXhGWllLVW1mWWVsOUUzQlJ2TDlUZWFldTlNNTVyTXR2Q2llNWhneTZWdE9XMkhnbDdoUUpkcWhETFZ1NmFlR2tpWmU2V2kyVG9NbmNEb0hrV09OVklTMDFrYVVjSl9mTjYyMDM?oc=5) - 慶應義塾 (Fri, 20 Nov 2026) [score: 0.125]
-  - [中国指導者風刺の台湾コメディアン、襲撃受けてもスタイル変えず - Reuters](https://news.google.com/rss/articles/CBMihAFBVV95cUxQS0tZMFpsdXM2V2FJcEFhN1lSZnVEQ3ZXa21wMTRYMGFlcW1qOEV0STRJQ2tqWlJmcGtldlJfbkxPcElRZ3VycWJaM3ZkLXlFVUlTclJrc0ZTaTNSX0dPTWVwdm9OZS1oOEU2UUFma3JLMzJpU2JzaV9uVC0yNTVZTVdIUjE?oc=5) - Reuters (Wed, 25 Nov 2026) [score: 0.125]
-  - [西本茉生 ミュージカル「さよならソルシエ」出演決定！ - NEWS | 男女7人組ダンス&ボーカルグループ GENIC（ジェニック） - avex.jp](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BZ2N0LW4wRmdOZThDZ0tGdmlPV1M4TkxZdDJhWlRzaEFSWTk0Q3VSMzJ6dkNoUzVvci1OdHpxcXRPdUlGY2pVdUVnaGR2cmp4M1dFTTFEbkRZQXo4?oc=5) - avex.jp (Tue, 17 Nov 2026) [score: 0.125]
 - 海外の関連ニュース:
-  - **[風刺：ルームメイト地獄から届いた悲痛な手紙](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa0tNOXpkTWhNd2h1WmE0MkU5SkxYc2ZEcWYzOTlwM1FjUTlDZXBhX3VHNE9wbmNBdzdkc0JuSERTOWNLdjV5NGQ2TnVkdWMtelZCeFk4SjIyM25MMWdna3NuQ1EyVVpmQUUzbzV0SWFMR1BBcXhoZlhYZUhldnQyYWFOMlFMTUhROXg0?oc=5)** - The Daily Tar Heel (2026-11-30T22:17) [score: 0.167]
+  - **[風刺：ルームメイト地獄から届いた悲痛な手紙](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa0tNOXpkTWhNd2h1WmE0MkU5SkxYc2ZEcWYzOTlwM1FjUTlDZXBhX3VHNE9wbmNBdzdkc0JuSERTOWNLdjV5NGQ2TnVkdWMtelZCeFk4SjIyM25MMWdna3NuQ1EyVVpmQUUzbzV0SWFMR1BBcXhoZlhYZUhldnQyYWFOMlFMTUhROXg0?oc=5)** - The Daily Tar Heel (2026-12-02T10:06) [score: 0.167]
     - 原題: Satire: A distressed letter home from roommate hell
     - 要約: 米大学紙デイリー・ター・ヒールが、ルームメイトとの共同生活の苦労を題材にした風刺記事を掲載している。
-  - **[風刺:不人気な大統領のあなたへ](https://news.google.com/rss/articles/CBMihAFBVV95cUxQVDRPOFVEeHJvbE1WQldvWWpucG5lVHMyS3d0YUJRWV9NbEF5XzkxYUQ1UjN4SE04U1ZjRXI3M0hSd0tSUTFOWFVuYUdvbGJoMEF2ZGFNdEFPaXdJTHZxcHM5ZFJTVDloWEx2V1JoMzB2WXRZYS01SDdrRnA1WVh2dUQxWkI?oc=5)** - The Minnesota Daily (2026-11-30T05:57) [score: 0.167]
-    - 原題: Satire: So, you’re an unpopular president
-    - 要約: 米ミネソタ大の学生新聞が、不人気な大統領を題材にした風刺コラムを掲載した。
-  - **[映画『Snatchers』評:異形を恐れぬ身体乗っ取りミュージカル風刺](https://news.google.com/rss/articles/CBMilwFBVV95cUxNNFFCaUthbnVSZmlCeGRfU0lyTEtrNkQ4akp6NVJBQk9TNkJ2S1FLZHVjdndOQ21aay1PTmVIZXFXZV9zSnlzNzhqcTVUU0UyMDhDenI0NVNwTkNuNjR3R0RLNnVfUnZrUjN1RHVRTUp0MXE2MldKYk51cGZtWmFYYTkyY2puZTducFUtSjRwWllkOFB1b2tR?oc=5)** - iHorror (2026-11-30T15:22) [score: 0.167]
-    - 原題: Snatchers Review: A Body Snatching Musical Satire That Dares to Be Weird
-    - 要約: ホラー専門サイトiHorrorが、身体乗っ取りを題材にしたミュージカル風刺映画『Snatchers』をレビューし、あえて奇抜さを追求した作品だと評している。
-  - **[風刺:ノースイースタン大の公共アートを勝手にランキング](https://news.google.com/rss/articles/CBMiowFBVV95cUxQWmtIRU5tV1ZDRUl1NUV5a1VEREt6Rzh5c0RHdGNNcGJmZGNDTU81cXFBZS11a3lGRFZiZnVEV19reGlMRUkyUW5LZi03c0gyYkdiLVBoUzZtOGk4Skh1YzRzVmF5cnR3bmxBUTRRZGFBYkFHVTd3SmgyUGRjT21YWUxsdWFQX3l1eGFkQVhnQXpaTmRVX0tkaXRGeG9oVzNFMm5Z?oc=5)** - The Huntington News (2026-11-30T19:57) [score: 0.167]
-    - 原題: Satire: A very unqualified ranking of Northeastern’s public art
-    - 要約: 米ノースイースタン大の学生新聞が、学内の公共アートを「まったく資格のない」ランキングで評価する風刺記事を掲載した。
-  - **[風刺映画『The Gallerist』、美術の正確さを支えた画商の存在](https://news.google.com/rss/articles/CBMipwFBVV95cUxQdHBpbmRqRFlac1JVaV9VT1dDa0F1bTA3MmhEWm1OZmtKN1dNakZXTmlzTFhDMnhHVUlERDZ5V0NUUDZMcmMwQlF4Y1NmeUNYbDVyQkVZeUlEV2JpMGpMSWVMdDdBNnQxb2ttWmowa2Q5M3pCQTBhNFc2Mm14OWRhY0hsandpaDV1TXdKUy1iazNhRG5OWVR6VnNUdFF3TXowQTVCNzlaTQ?oc=5)** - ARTnews.com (2026-11-30T15:07) [score: 0.167]
-    - 原題: How a Dealer Was Key in Getting the Art Right in the Antic Satire ‘The Gallerist’
-    - 要約: ARTnewsは、アート界を描く風刺映画『The Gallerist』で、作中の美術描写をリアルにする上である画商が重要な役割を果たしたと伝えている。
-  - **[タコマパークのNIMBYを風刺した絵本『The Nimbee Book』](https://news.google.com/rss/articles/CBMisgFBVV95cUxQNS1OSzZmU0FDdWtqa1NWalJxOE90YXBwSTlUVlYzTkdCWnRyQlFOUlpGZ1JMaXZ4YXdOcXRiOExoU1VsSWF1eVN5UVF5RW1CbHhzQWRHNEdhdWV2eE1kc1FUOGdHYTRRMEpJcUMybWtHZVBkYkdxYkVRMndqZklCcDdmZkZoY0s0dk1aR3JTQXNrMWk2WXpTaWtJdmZndmNPSjJ6YWpHbmRza0RYWTE0TWFn?oc=5)** - Source of the Spring (2026-11-30T11:00) [score: 0.167]
-    - 原題: The Nimbee Book Turns Takoma Park NIMBYs Into Satire
-    - 要約: 地域メディアSource of the Springは、米メリーランド州タコマパークの開発反対派(NIMBY)を風刺した書籍『The Nimbee Book』を紹介している。
-  - **[シード劇場「ザ・サンクスギビング・プレイ」は鋭く笑える風刺劇](https://news.google.com/rss/articles/CBMixgFBVV95cUxNR2lReWpwSnpHVllUeVNhQ2p0aWVfRUU2RXA2Q1JENDhTY1ZOMzJ4OHhNZk45X251M3dUOS1GNW1aRnJwVW12ZUw1aGRlVEJyR19Pd3BTRVZUcDI4SlZfOWwtZGJfX20tdjlUTFVVZVhrNlhOZmNySzIxZ0I0NVBsTk9sSDlWUWczb2FmVXR5bV9tQm5POC12YUdRQk00X1VVTjFWQ1dPclpmYmxoRGtUZDBzSzdBbWVxVktMZEhVdXFFZnVKOFE?oc=5)** - Chattanooga Pulse (2026-11-30T10:50) [score: 0.167]
-    - 原題: Seed Theatre's "The Thanksgiving Play" Is A Sharp, Hilarious And Unique Satire
-    - 要約: 地元紙チャタヌーガ・パルスが、シード劇場の上演作『ザ・サンクスギビング・プレイ』を、鋭く愉快で独特な風刺作品だと評している。
-  - **[英議員アサト氏、マスク氏のGrokを提訴へ「ビキニ姿が風刺か」](https://news.google.com/rss/articles/CBMivgFBVV95cUxQNXo5cTJXdFlicGVxaDRRMjFUb0YxUjZaRE1vTlEyV28tTTZ0MzUyTDZyelduSXBubnYybENTemlNQWRaREpTc2k2SG5BUFZ6RlYwUVNnNlhPcWVkb3dJMktNeUlNaGx4bWV5Xy1SS0E1ZndtRFNhNEg0RFpEeHRmS1ZXUmFtT2o1UUFuam5hbk5pX2dINUF4bkM5TUR1aTdRb0ZSTEs1dFRmYTY3bW9uQzZhcjZuYkY1LXhjRmRn?oc=5)** - The Guardian (2026-11-30T05:00) [score: 0.167]
-    - 原題: ‘How is putting me in a bikini satire?’ MP Jess Asato on a ‘stream of horror’ – and why she’s suing Elon Musk’s Grok
-    - 要約: 英国のジェス・アサト議員が、イーロン・マスク氏のAI「Grok」で自身をビキニ姿にした画像が生成されたとして提訴する方針だとガーディアンが報じた。議員は「恐怖の連続だった」と語っている。
-  - **[映画『DreamQuil』評　家庭用ロボット描く風刺作](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQT1dwN1ZDMHg2dE9raDVxYk1uNm9ZeXYzdjRDNHQtWTA2MmJFZ2VQRnBUbVhiUml6ZDBYSGJZMkhIOVk5RXU5TnZuT0ZYN3NCRlFyMENqOTZUVFZXeVpsMVpJaUpTNWFydHBVMGNsLVNmSzdiREk1eTgtYlJaenFtUi0tNTJpemhRN2pnczlibFI1cUhnd085WG5tRHZLYTVQSldYa2Vud0hYakd6NFluRVBMbGpaVFhRYWdSMmM2NFlBdFF5WmtZMzJCUEFQTXNlRjdSNHBWaGhnMF9tUjVPbTFXOA?oc=5)** - The Guardian (2026-11-30T21:14) [score: 0.167]
-    - 原題: DreamQuil review – Elizabeth Banks and John C Reilly lead line in Stepford Wives-ish domestic-robot satire
-    - 要約: ガーディアンが、エリザベス・バンクスとジョン・C・ライリー主演の映画『DreamQuil』を評し、『ステップフォード・ワイフ』を思わせる家庭用ロボットの風刺劇だとしている。
-  - **[『To Die for [a Comedy]』評　漆黒の風刺が漫画的に楽しい](https://news.google.com/rss/articles/CBMivAFBVV95cUxObjA1NXdheTJlREZGZlIzRDRWYnhoUk1lSHUxaWxOWVN0WXNXcmRUSm1IbGpkX0d3ZjhpSUNxbVhZdkZQeUVEV2pIaUp3bnpOeENLSDdpR1RLeXdSTWZSd29jdkNJa0p1SnppVUczOGtra0xoUy1YUFdreENfUmFjMUlOZ2hNUGFiTEt6c1Rfam1uZ3EzOVFtdFBWU1Ntd09HZFI1czhDY01DUzJaUmdsa0UwbFplZVhHMTJXSQ?oc=5)** - The Guardian (2026-11-30T14:56) [score: 0.167]
-    - 原題: To Die for [a Comedy] review – with airheads, a fat suit and fake priests, Langer’s jet-black satire is cartoonish fun
-    - 要約: ガーディアンがランガー監督作を評し、おバカなキャラクターや着ぐるみ、偽の神父などが登場する真っ黒な風刺喜劇で、漫画的な面白さがあるとしている。
+  - **[【論説】風刺は守られるべきだ　笑えなければ泣くしかない](https://news.google.com/rss/articles/CBMiggFBVV95cUxQWGNxZ0w2eVZScU03cl96V1VpcFhhN0FEMW5IT01XdzR1VWlZMVlKcldXbDduOEphdEtnNUR5OERuMzFiZktQOWEwWDJ1a1RWaUxlZFU3M2psMDhheVNHVmVraU1vNlJTSXZrdTNxVk84LU5TS2VScEhOX1B5emM1eGFn?oc=5)** - The Denver Post (2026-12-01T16:29) [score: 0.167]
+    - 原題: Satire must be protected. If we couldn’t laugh about politics, we would surely cry. (Opinion)
+    - 要約: デンバー・ポストの論説は、政治を笑い飛ばす風刺の自由は保護されるべきだと主張し、笑えなければ泣くほかないと論じている。
+  - **[【風刺】私の親しい友人たちの秘密の生活](https://news.google.com/rss/articles/CBMipgFBVV95cUxQS0JQLUhTbmtmVjZBLUZDbkozUFEzTEhrWFdKZXBVM1dxU2JvRDlmMkE5OF9WX1N3ZHo5QWI1RkF1SGdvSFJ1M2p3RjhFbkZmQkFqcnVlVGRmYUtjeFliYWE3SGZ5aVFNRjZ5VTkydjY4ejJZeFFFV1c1T0NaaGNERzVMTUdBZEtoY3d4aXZoZTJFbmJMSHNjUDhVU2Ewem5OaDFiSUV3?oc=5)** - The Daily Tar Heel (2026-12-02T01:48) [score: 0.167]
+    - 原題: Satire: The secret lives of my close and personal friends
+    - 要約: 米大学紙デイリー・ター・ヒールが掲載した風刺コラム。身近な友人たちの「秘密の生活」をユーモラスに描いている。
+  - **[【風刺】神よ、こっちはかなりひどい状況です](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaXBEQ1lkbHV4WUY2UjU0N2RCZXJtM0JjSVotMzQ0eUM5VEl0YUdJQ05IZHFGTy0xdjRkRURzdHpvWkljMEU4U1Ryb0pGZDVqWHIteW9kdWlKeU9xSXlpdDlHVXR5Um1sQVFzaXlmRkZYS1pCZ3NLWlY1dTJBMWxoaDQ1OVdiY0U3cHVQX1dBa0MzRlBNOFl3Zg?oc=5)** - The Daily Tar Heel (2026-12-01T20:37) [score: 0.167]
+    - 原題: Satire: Hey God, things are pretty bad down here
+    - 要約: 米大学紙デイリー・ター・ヒールの風刺記事で、神に語りかける形で現在の状況のひどさをユーモラスに嘆いている。
+  - **[レイチェル・ゼグラーのファッション遍歴、ハイファッションから『白雪姫』まで](https://news.google.com/rss/articles/CBMilAFBVV95cUxNbUlXc1FZZkZ3cXlYeTdqSFVvMno5aEFhcktoYlNoVFdnWExmQUl4U2VlcGtPZFRQSlVkc0ZLZXRRMTROMEVzczV0dDVQS0d3UUlmTU54bFhEWlBGTF92RUdmbTlSaEpvZUJEMzdRV1BFdE5fdmptUHNhaXNRYTJpQndsSzBYRF91ODNTYk9nYlg4M2RE?oc=5)** - Yahoo (2026-11-22T11:48) [score: 0.167]
+    - 原題: Rachel Zegler’s Fashion Story, From High Fashion to Snow White
+    - 要約: Yahooが、女優レイチェル・ゼグラーのこれまでのファッションの歩みを、ハイファッションから映画『白雪姫』までたどる記事を掲載している。
+  - **[【風刺】この冬、キャンパスで陽気な気分になる方法](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOHhaejdtX1JLdWRuUk5IOVZ0VHRUdnczRUdlWG9YNjZjc1lENHpvT1hnYTlldHJERER3U0JnRG9jR2dEbHg4aVNlWEdaVE5HeXhicjZJbUtabFd4bWYxNFJLVE5VdDhJR1NOdnFnR2tPTHotN2lYcENndUhIZWU4dV9FMU5mVndwRUR3N3JDNHN5SWdNdW9LVG82ZElDYW1HMDVTUmxJdXpRUnR1WWo0SjRhT3g4RWFWODdpaHZGcWx5ajlGRkVFRUhmdjJPdTNwbFBmRkJNZw?oc=5)** - The Daily Collegian (2026-12-02T08:00) [score: 0.167]
+    - 原題: Satire | How to get holly and jolly on campus this winter
+    - 要約: 米大学紙デイリー・コリージャンの風刺コラムで、冬のキャンパスでホリデー気分を楽しむ方法を茶化して紹介している。
+  - **[『ザ・スタジオ』S2予告公開　ローゲンのハリウッド風刺が3月復帰](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSG5YYkR1MURPbXFSRE5PUVE2dnNHN3FzaWEzeGJrLTBNSnl3NWxOdUU0Vjd5MDlTSWZJZjFYNjVMbzVCM0dQSlBtUlJxSWQwb0hBZHZFS0M3Yl9mQjd2QzZZNVp0RG1sbkFfbEpHTl9kbTNRdzNpT2lRUjlFaXV5cHRrU01nUDFa?oc=5)** - The Playlist (2026-12-01T14:10) [score: 0.167]
+    - 原題: ‘The Studio’ Season 2 Teaser Trailer: Seth Rogen’s Emmy-Winning Hollywood Satire Returns In March
+    - 要約: The Playlistによると、セス・ローゲン主演でエミー賞を受賞したハリウッド風刺ドラマ『ザ・スタジオ』のシーズン2のティザー予告が公開され、3月に配信される。
+  - **[ノーラン監督、トム・クルーズ出演作『Digger』を予言的風刺と擁護](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HaDdtM0h3SjVCRjBrcm1ad0lpZUU0QVk2bWlnQU5CWnVZYWRqLW9ZYUg5WU9sOHlMTjd1SnpISHF4M08wZmpYNDdQWmVUdjFRSjVSNGZGNnRyZlQxNjJLc1lYclI0QWs?oc=5)** - IMDb (2026-12-02T07:53) [score: 0.167]
+    - 原題: Christopher Nolan Defends Tom Cruise’s “Digger” as Prophetic Satire
+    - 要約: IMDbは、クリストファー・ノーラン監督がトム・クルーズ出演作「Digger」について、予言的な風刺作品だと擁護したと伝えている。
+  - **[【風刺】クーパー氏「2032年までにノースカロライナを共産国家に」](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU3E4SXQ5UF82ZUsta09iV3pLVFNZUnpNaC1OU2pWdjNBOHNEUXRqX2JzZWs4ZkV5UnJ4ckNaWHNlZkRuemQwRHN1LVU5RmJONzdvNEpLNkNVWm4xNE5qWkRFT2tNM0ZUb25WMG8tVGRQUEtlcktkTnNfdjQtSUV1TDNDMmdod3I3aE5n?oc=5)** - The Daily Tar Heel (2026-12-01T20:40) [score: 0.167]
+    - 原題: Satire: ‘Marx my words’ ⁠— Roy Cooper promises to make N.C. a communist state by 2032
+    - 要約: 米大学紙デイリー・ター・ヒールの風刺記事。ロイ・クーパー氏がノースカロライナ州を2032年までに共産主義国家にすると約束した、という設定で政治を茶化している。
+  - **[「移民は給付目当て」発言動画は風刺　ファクトチェック](https://news.google.com/rss/articles/CBMibkFVX3lxTE1GMXZ6czhKYlR2akVoUlFTeEp6Q3d4azlhb1VKb19NTElOSWc1Q1d2ck5TaHRWZzl0WUZMd1dUXzV1MDd3SnlOVF8tOGFEcmFwZ3RmbG9PTVJoOUdZWXVnbzFDdlJqWmEweTBteTlR?oc=5)** - Full Fact (2026-12-01T14:25) [score: 0.167]
+    - 原題: Video of a woman saying immigrants only come to the UK 'for the benefits' is satire
+    - 要約: 英ファクトチェック団体Full Factは、移民は給付金目当てで英国に来ると女性が語る拡散動画について、事実ではなく風刺であると指摘している。
 
 #### 動画: [「有名人枠やめろ！」映画『WILDWOOD』スペイン語吹き替えが大炎上！インフルエンサー起用に批判が殺到し、声優3人を“本物の”声優へ交代へ！](https://www.youtube.com/watch?v=mjt8UBDnk6I)
-- 公開日: 2026-11-17 / 再生数: 312,378 / 高評価: 5,400 / 視聴者関心度: x0.9
+- 公開日: 2026-11-17 / 再生数: 313,979 / 高評価: 5,412 / 視聴者関心度: x0.9
 - キーワード: WILDWOOD, 声優, インフルエンサー, 批判, スペイン, 映画, 語吹, 殺到
 - 英訳キーワード: WILDWOOD, Voice acting in Japan, Influencer, Criticism, Spain, Film
-- 視聴者コメントの頻出語: 声優, 起用, プロ, タレント, インフルエンサー, 仕事, 演技, 俳優, 映画, アニメ
+- 視聴者コメントの頻出語: 声優, 起用, タレント, プロ, インフルエンサー, 仕事, 演技, 映画, 芸能人, 素人
 - 国内の関連ニュース:
   - [声優・筈見純さん死去 92歳 テレビ草創期からアニメ、映画で活躍 「ジャングル大帝」など出演作多数 - Yahoo!ニュース](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TWC15SE1kcTA4VEc1OE15Mkd1QTNrbTA3akRrcHNDOEN4SFEzMXBEaENjazJqaWh1X1JSTi15R3dHQTFIUXNSRmZabGJJRWxa?oc=5) - Yahoo!ニュース (Tue, 24 Nov 2026) [score: 0.25]
   - [『映画ドラえもん のび太の蒸気時間車』 個性豊かな5名のキャラクターと豪華声優陣を一挙解禁！ - ドラえもん公式サイト｜ドラえもんチャンネル](https://news.google.com/rss/articles/CBMiTEFVX3lxTE8xRGp2NTJSOXN6cGxfUzdNNlZQYm5DWjUwS2tQN2xlSC1jUjFFWUxLUWdSTFJpaHFUOC12WUJlSjZsV1BNNXR5eWQtanU?oc=5) - ドラえもん公式サイト｜ドラえもんチャンネル (Fri, 20 Nov 2026) [score: 0.25]
-  - [映画『ビリーと魔法のはじまり』津田健次郎さん、田中真弓さん、茶風林さんほか超豪華日本版声優陣が一挙解禁！ - Disney.jp](https://news.google.com/rss/articles/CBMiZEFVX3lxTE83bWY0N0VTTlBoNUJzNnRxQkZfdGVFRWZ1MFRkNGVUY2l6MnB0WmxKSl9RUWR2enRmUE1RX3hCcWlvOElmcnN6c3ZKeFF3dE11cGo2aTctYWUxM2w4ck0xTHJjSHI?oc=5) - Disney.jp (Wed, 25 Nov 2026) [score: 0.25]
   - [安野希世乃からのご報告 - NEWS | 声優 安野希世乃オフィシャルサイト - avex.jp](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPRF9Pd3dnRXF3RnZDcTJRM3RweW43NVltb3VocmFvXzBBVUhsa09adFUzU25fTkYtSHNXZ1N6aHVvMEpLWEJfZmNLZEVxOER2YThMdm5UQWhMT2tHM1JoZDFoemFiRGc?oc=5) - avex.jp (Sun, 22 Nov 2026) [score: 0.125]
-  - [MAZZELが声優＆タップダンスに挑戦！『MAZZEL DUO MISSION』シーズン2第3回地上波放送決定 - FOD INFO](https://news.google.com/rss/articles/CBMiVkFVX3lxTE80X1NCLVdNUHhhdjRlcnE1ZVVXS2dhYjJVWHR4QzJHaFRjNXpJUmVqMjJ5bnF6aUN2RTJReFBZS2VpWWhmVXFnVHZPbUxvX19YWE5sZ1lB?oc=5) - FOD INFO (Tue, 01 Dec 2026) [score: 0.125]
-  - [【ミートたけし】MTGインフルエンサー，LAへ行く - 4Gamer.net](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VMDdWUnU1cnpQSHBScXRvbS1lTVYwQk9NZDhHWFJqZTdvR1JlbnZGVWN4T184N3pWSkFKaUN0cVdyYXRRYW41elNaNnk0aVViT2RVeUdleHg5blZ2RURnSFU1cw?oc=5) - 4Gamer.net (Mon, 30 Nov 2026) [score: 0.125]
-  - [『SING／シング』吹替声優は誰？本当に本人が歌ってる？【金曜ロードショー】 - シネマトゥデイ](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoaWwxVW8yR0tvVUNjM1pOb3NoNEw3a1BqNzQ0TTQ3ekgwTFIzWGZSR1VvQml2TGJPZW1Udno4NG1IdTg2Y3lQRUhmUzdWdWotcFE?oc=5) - シネマトゥデイ (Fri, 20 Nov 2026) [score: 0.125]
-  - [声優と夜あそび 木【浪川大輔×下野紘】#24 - ABEMA](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfWTlWU0F5OEMxS3lDWmU1eWdJTnZkcWhPRUNQRXIxZnFhY3V1aFd1aTh2Y2Z6b2NmTllfajZ5ZWxWLW81M0JyYUZQLWNaTVFIVTZ3NmRYcjQ3WW5ZcmFrODF4VWxQX0Fx?oc=5) - ABEMA (Thu, 26 Nov 2026) [score: 0.125]
+  - [声優・筈見純さん 老衰のため死去 『機動警察パトレイバー』や『ルパン三世』など（2026年11月24日掲載）｜日テレNEWS NNN - 日テレNEWS NNN](https://news.google.com/rss/articles/CBMifEFVX3lxTE8yZ1ZYVFBtRmJSb0NOZl9lc0dwSlh5a3pxSGYzdVBzYmFrQ3VCY0VPRWJkR3hmaUlHbFAyYjJLZm5RamJ5NE1fX2VzUkZFWnZlSGNTLWJEWDFyd09vUS00azJWdzJ2VWJXYzFHeWRteER3c0xURjhra2xMdHI?oc=5) - 日テレNEWS NNN (Tue, 24 Nov 2026) [score: 0.125]
+  - [声優・岡本信彦とアンチエイジング体験 - TVer](https://news.google.com/rss/articles/CBMiS0FVX3lxTE91Q0dDUHpIRm9ONm9nNUM1REY4V19mVmNEbnVlT1RhYkVCM2JObVpPcGY0LUxfWHo1QmQ2clRpTS1LRWNwSzZYQkpMOA?oc=5) - TVer (Mon, 23 Nov 2026) [score: 0.125]
+  - [声優 Lynnさんと学ぶ「声優体験ワークショップ」新潟市で開催！ - 新潟日報](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZTkxJRDY1VC11U2FfSEZKM1hlSDM4VllmZHRYUElseUFmZC1HRVNfc3NSR19XSHFoWC0xWGE1YldXLTNUSnQzcTgtcGFOOW9MaDA1S0p5Y0t1djFwUEE?oc=5) - 新潟日報 (Wed, 02 Dec 2026) [score: 0.125]
   - [【ALS闘病】声優・津久井教生さん 川越の花火大会を自宅から満喫 「真正面の窓からバッチリ」「元気をもらいました」【ニャンちゅう】 - TBS NEWS DIG](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBZVDVfMHQ5aGRMVmxrTXIySkdTcEF0UkxHR0FDYlk5cGlXamg5NFUtNFA5QzNhTkl5Q25rVzBaRFhENGI3OUhzTXU4RlROQnh0LVJmeEVnQQ?oc=5) - TBS NEWS DIG (Tue, 24 Nov 2026) [score: 0.125]
-  - [『ペルソナ4 リバイバル』八十神高校で出会う生徒と担当声優が一挙公開。一条、長瀬、海老原あい、小西尚紀など6人 - ファミ通](https://news.google.com/rss/articles/CBMiV0FVX3lxTFAyUTU3RzJMTllIMDNQc0tsTHhoMzlZUmVWZ1NvMUI2S3Z0ajJMcmZQbWxSUUVpdXFUOVVXRUZ6dWZqSUxnaUlMTE5Da21qcFV2SGQ2X040Zw?oc=5) - ファミ通 (Tue, 24 Nov 2026) [score: 0.125]
+  - [声優と夜あそび 月【安元洋貴×榎木淳弥】#25 - ABEMA](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SLW1rMU1nendfYktaSjc3TVFEeElyUzNMbGZhM0J5VnR1ano5Y0hRS3dSRTR3OWhib2EzZERDWlh3ZHRFQzJxUWVOODhmenpweXZuZ1JmVlhURWd3MjBjU0pMRkg5a0NS?oc=5) - ABEMA (Mon, 30 Nov 2026) [score: 0.125]
+  - [『デレマス』声優・青木志貴が30歳で性自認カミングアウトに踏み切った理由と、返ってきた驚きの反応「セクシャルマイノリティビジネスやめて、と…」 - 文春オンライン](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5GakZ2TTZlblNJckQ5ZXF5Mk5GZkl3ZlI3M1FjMk9Ub0RRQUpjU2tfRmZYdlVHenc4Z3hwZURCeWpJdDA0Ukwydk5tTQ?oc=5) - 文春オンライン (Sun, 22 Nov 2026) [score: 0.125]
+  - [【NHK ONEで配信中】津田健次郎× 大塚明夫のアンコール放送 - ビストロボイスのリリース情報 - ビストロボイス - NHK](https://news.google.com/rss/articles/CBMid0FVX3lxTFBpLVlJaUZOODF6eGJ4UGJtNFF4WDBpczc3b1Q3WTRjYjZlVVhSTjUxUXQtWktNOXNrY19SOU1pWUNBcXJyY051NzQ5eXh4dDgyZy15WFFtYlROanZsbUhzNXdvNDdWaGZQNHNueHQ3aVhkOTI1eG9Z?oc=5) - NHK (Sat, 28 Nov 2026) [score: 0.0]
 - 海外の関連ニュース:
-  - **[アヌシー最高賞『The Violinist』 スペインが支えた制作の舞台裏](https://variety.com/2026/film/global/the-violinist-raul-garcia-ervin-han-paloma-mora-1236961548/)** - Variety (2026-12-01T01:37) [score: 0.333]
-    - 原題: ‘The Violinist’: What Spain Brought to the Table on an Animated Film Steeped in Singapore’s History
-    - 要約: シンガポールの歴史を背景にしたアニメ映画『The Violinist』が、2026年アヌシー国際アニメ映画祭の最高賞クリスタル賞と金馬奨2部門を受賞。約80年にわたる愛の物語で、トロントや釜山にも出品されたと伝えている。
-  - **[スペイン総選挙 映画業界、極右VOXの台頭を懸念](https://variety.com/2026/film/global/spain-election-results-pedro-sanchez-vox-almodovar-1236961462/)** - Variety (2026-12-01T00:53) [score: 0.333]
-    - 原題: Spain’s Election Results: Film Industry Fears Threat from Far Right Vox
-    - 要約: 1982年以来の高投票率となったスペイン総選挙で、サンチェス首相が保守・国民党のフェイホー氏に電話したと報じられた。アルモドバル監督が最終集会に登場するなど、映画業界は極右VOXの影響を懸念しているという。
-  - **[『ワイルドウッド』北米興行、ライカ作品歴代3位に](https://news.google.com/rss/articles/CBMiYkFVX3lxTE42WGZxc3VWNGItaGFxd3dWMkUxczFfUTg1R1YxYnFUem5FbHYwMkhRWU5JWWFIX1Z6Y3ZDMXRnWUhSdWpjbjZrNDI1elJncldET0xIV3RjV0tvZmdoazg2ekZB?oc=5)** - IMDb (2026-11-30T18:45) [score: 0.333]
+  - **[ゴールデングローブ賞予想　『Wildwood』『Ray Gunn』がアニメ部門で有力](https://news.google.com/rss/articles/CBMimAFBVV95cUxPWG1GYnRZOExFcENkQ2RaWllNdkhhcG8tT0ZDVm1ZTHZMeE1aMDE0dGdvNGtxUzYxNlhWd0owejlNaVg0eUtXejVDdUExdU9GaFBZdFhfQWo2dWhCZjhNODBkbzJYczhwanhhQXRmdl9wX3FoVWNES1hCZzdHWlBYdEw2dmQ5eS1rT3gtXzFKd24xVzdQVHNOcw?oc=5)** - Gold Derby (2026-12-01T20:30) [score: 0.333]
+    - 原題: Golden Globes ballot breakdown: ‘Wildwood’ and ‘Ray Gunn’ are among the ‘toons hoping to land Best Film nods
+    - 要約: Gold Derbyは、ゴールデングローブ賞の投票動向を分析し、『Wildwood』や『Ray Gunn』などのアニメ作品が最優秀作品賞ノミネートを狙っていると伝えている。
+  - **[『ワイルドウッド』北米興行、ライカ作品歴代3位に](https://news.google.com/rss/articles/CBMiYkFVX3lxTE42WGZxc3VWNGItaGFxd3dWMkUxczFfUTg1R1YxYnFUem5FbHYwMkhRWU5JWWFIX1Z6Y3ZDMXRnWUhSdWpjbjZrNDI1elJncldET0xIV3RjV0tvZmdoazg2ekZB?oc=5)** - IMDb (2026-11-30T18:45) [score: 0.318]
     - 原題: Wildwood North America Box Office: Surpasses The Boxtrolls To Become Laika’s 3rd Highest-Grossing Film, Closing In On ParaNorman
     - 要約: アニメスタジオ・ライカの新作『ワイルドウッド』が北米興行収入で『ボックストロール』を上回り、同スタジオ歴代3位の成績になったと報じられている。『パラノーマン』の記録に迫っているという。
-  - **[米インフルエンサーがスペインのバルを紹介 なぜ熱狂?](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPLXdDcDM3ci1tbFNJbjh5UEJJRG1ETjNJNjRpTExiMF92ZXBoOEVFZGUtUFlEMnIwWWx4bm9hTEg0eW9wdERKNEgwOHJCNVFCTkpUYnZjcy1XOGw1Z2Z5M1ZkLW1DTDlFaVkyOG9MSnQxZmdUUHJLUjV6SHdtbnhrUi03d24wU05DbEFZcUlZVnFlR2YxT2MxcDZtSGVydy11RUw5X0Iyb1JpV3daQW5fWFQtTF8zdHlXNHkzX3lCLWJySnhIWkRoODRkZlZzRHFIRG5Mb3dldTk2SlVET2VkYV9QM2Z3ZmJ2VGhBQkNQZGpsRnhNWFJERmRn0gGOAkFVX3lxTE5waFJiSUdyendGWWVwQ29NRWJzNm9oVmRZN1VuVHRCR0Y1RDlpeGxYQ2lnd0RwSnVoeXhxTDVBSXI0UmVJc1JRUlBtbFZGbV9Hb0pZUmUyTExua0RnVTlBbkdjWTlhb3pnNUUyakhTNlJPemlNTGpwWm9QanBSN09vRTBpS2k0VVFvYlZ4Z3ZjVW94RVZtZGU3Z0UxcWJIUmRZVFVjSkgwekJ5WFdUQnZqeEZsT0xrNHBDUFFBb1puQ09xc25PdTg3Wk5jd003eGd1MmhmaGk4RU05MXBSYXRlTFEwd3pETmw5cW1tS1ZPQVJEcHhOLVZwMHF3djBJdmRfZ3l4WW13ZEhSQVo2UQ?oc=5)** - EL PAÍS English (2026-11-27T14:01) [score: 0.277]
+  - **[米インフルエンサーがスペインのバルを紹介 なぜ熱狂?](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPLXdDcDM3ci1tbFNJbjh5UEJJRG1ETjNJNjRpTExiMF92ZXBoOEVFZGUtUFlEMnIwWWx4bm9hTEg0eW9wdERKNEgwOHJCNVFCTkpUYnZjcy1XOGw1Z2Z5M1ZkLW1DTDlFaVkyOG9MSnQxZmdUUHJLUjV6SHdtbnhrUi03d24wU05DbEFZcUlZVnFlR2YxT2MxcDZtSGVydy11RUw5X0Iyb1JpV3daQW5fWFQtTF8zdHlXNHkzX3lCLWJySnhIWkRoODRkZlZzRHFIRG5Mb3dldTk2SlVET2VkYV9QM2Z3ZmJ2VGhBQkNQZGpsRnhNWFJERmRn0gGOAkFVX3lxTE5waFJiSUdyendGWWVwQ29NRWJzNm9oVmRZN1VuVHRCR0Y1RDlpeGxYQ2lnd0RwSnVoeXhxTDVBSXI0UmVJc1JRUlBtbFZGbV9Hb0pZUmUyTExua0RnVTlBbkdjWTlhb3pnNUUyakhTNlJPemlNTGpwWm9QanBSN09vRTBpS2k0VVFvYlZ4Z3ZjVW94RVZtZGU3Z0UxcWJIUmRZVFVjSkgwekJ5WFdUQnZqeEZsT0xrNHBDUFFBb1puQ09xc25PdTg3Wk5jd003eGd1MmhmaGk4RU05MXBSYXRlTFEwd3pETmw5cW1tS1ZPQVJEcHhOLVZwMHF3djBJdmRfZ3l4WW13ZEhSQVo2UQ?oc=5)** - EL PAÍS English (2026-11-27T14:01) [score: 0.247]
     - 原題: When an American influencer recommends a bar in Spain: why Spaniards are fascinated by how foreigners see them
     - 要約: 米国人インフルエンサーがスペインの店を勧める動画が注目される現象を取り上げ、スペイン人が「外国人から見た自分たち」に強い関心を抱く理由をエル・パイス紙が論じている。
-  - **[英バーナム首相、インフルエンサー起用を擁護](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS0xnTmdhekdRN3I1QWxPcU5CbkVsUzZCNEpVRHBkLUk2VWQ3Y3pJYS1rLXQ4RlQ1T3VwemxOQ1I2dkVib1FjbklNVnR3eHFRc1BDUHE4UF82TGs4aXd0dlUzZTcyVnVIbDc4N3dtODlsM01lektILW9vclVrdzJpY1J0bll2VkRiU3cwUGZ4NG8xVXktcXRoMEdpbElFcTR0S0Y5R1h2cWlYenhJbDRjUUxCc3BiUVU1Sm44?oc=5)** - Reuters (2026-11-25T14:24) [score: 0.232]
+  - **[英バーナム首相、インフルエンサー起用を擁護](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS0xnTmdhekdRN3I1QWxPcU5CbkVsUzZCNEpVRHBkLUk2VWQ3Y3pJYS1rLXQ4RlQ1T3VwemxOQ1I2dkVib1FjbklNVnR3eHFRc1BDUHE4UF82TGs4aXd0dlUzZTcyVnVIbDc4N3dtODlsM01lektILW9vclVrdzJpY1J0bll2VkRiU3cwUGZ4NG8xVXktcXRoMEdpbElFcTR0S0Y5R1h2cWlYenhJbDRjUUxCc3BiUVU1Sm44?oc=5)** - Reuters (2026-11-25T14:24) [score: 0.203]
     - 原題: UK PM Burnham defends influencer engagement after criticism of Downing Street videos
     - 要約: ロイターによると、英国のバーナム首相は、首相官邸の動画をめぐる批判を受けてもインフルエンサーとの連携を擁護したと報じられている。
-  - **[『Wildwood』—16年かけた手作りファンタジーアニメ](https://news.google.com/rss/articles/CBMixgFBVV95cUxPX0JFc1JWOTQyckg3YXNKemRzc3V6d1BjUEZ4S1ppc01oWXNLYm1RV1ctWFBrZk5DYmhLTGlQNENyVDduQk1uSlViQzE0TlpJWnZzaW00YVpoZWNfV0dtMmtTd0NlaG5RdHdUR3RDbGtpXzBFLUtQclZsa2l2SnVRb2JvVjQ0U2ZRWmdfS00zVTZkWUpQQkk5cVFVRzZ4N1VTa0l6enFrMDcxajdnYVh4N25abVhyc2FTVGcySWJNN2RKRjNBNkE?oc=5)** - Daily Maverick (2026-11-25T12:59) [score: 0.231]
+  - **[『Wildwood』—16年かけた手作りファンタジーアニメ](https://news.google.com/rss/articles/CBMixgFBVV95cUxPX0JFc1JWOTQyckg3YXNKemRzc3V6d1BjUEZ4S1ppc01oWXNLYm1RV1ctWFBrZk5DYmhLTGlQNENyVDduQk1uSlViQzE0TlpJWnZzaW00YVpoZWNfV0dtMmtTd0NlaG5RdHdUR3RDbGtpXzBFLUtQclZsa2l2SnVRb2JvVjQ0U2ZRWmdfS00zVTZkWUpQQkk5cVFVRzZ4N1VTa0l6enFrMDcxajdnYVh4N25abVhyc2FTVGcySWJNN2RKRjNBNkE?oc=5)** - Daily Maverick (2026-11-25T12:59) [score: 0.201]
     - 原題: Wildwood — the hand-crafted fantasy animation film that took 16 years to make
     - 要約: 南アフリカのDaily Mavericksが、制作に16年を要した手作りのファンタジーアニメ映画『Wildwood』を取り上げている。
-  - **[スペイン右派が連立模索　首相は敗北で党首辞任](https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss)** - BBC News (2026-11-30T15:46) [score: 0.167]
-    - 原題: Spain's right wing seeks coalition as PM resigns as party leader over election loss
-    - 要約: スペイン総選挙を受け、国民党のフェイホー党首が反移民政党ボックスと組めば過半数を得られるとBBCが報道。首相は選挙敗北の責任を取り党首を辞任した。
-  - **[スペイン総選挙が欧州に与える意味とは](https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss)** - BBC News (2026-11-30T19:23) [score: 0.167]
-    - 原題: What Spain's election means for Europe
-    - 要約: BBCは、スペインの選挙が欧州各地で続く一連の選挙の一つであり、他国の有権者も右派政党を支持すれば大陸の政治地図が塗り替わる可能性があると伝えている。
-  - **[スペイン極右、51年ぶりの政権入りをうかがう](https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss)** - BBC News (2026-11-30T06:03) [score: 0.167]
-    - 原題: Spain's far right eyeing role in power for first time in 51 years
-    - 要約: スペインの国民党と極右政党ボックスが連立で合意すれば議席の過半数を握る見通しだとBBCが報じている。実現すれば極右の政権関与は51年ぶりとなる。
-  - **[スペイン次期首相、連立へ右派に接近](https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo?at_medium=RSS&at_campaign=rss)** - BBC News (2026-11-30T15:36) [score: 0.167]
-    - 原題: Spain's likely new leader looks to his right as coalition looms
-    - 要約: BBCによると、新政権樹立には両勢力の関係強化が不可欠だが、これまでの関係は波乱含みだったという。
+  - [Spain's vote-winner vows to govern but not cling to power at all costs](https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss) - BBC News (2026-12-01T15:36) [score: 0.167]
+  - [Spain’s socialist defeat gives Trump admin opening to push for major global policy shift](https://www.foxnews.com/politics/spain-socialist-defeat-gives-trump-admin-opening-push-major-global-policy-shift) - Fox News (2026-12-01T11:00) [score: 0.167]
+  - **[ベルリン映画祭、AI題材の法廷劇『Zoma』で開幕へ](https://variety.com/2026/film/global/berlin-film-festival-zoma-leonie-benesch-barbara-sukowa-1236962433/)** - Variety (2026-12-02T10:15) [score: 0.167]
+    - 原題: Berlin Film Festival to Open With ‘Zoma,’ a Courtroom Drama With an AI Twist
+    - 要約: アリレザ・ゴラフシャン監督の法廷ドラマ『Zoma』が2月10日開幕の第77回ベルリン国際映画祭のオープニング作品に決まったと報じられた。レオニー・ベネシュとバルバラ・スコヴァが出演し、脚本はオスカー候補のモリッツ・ビンダーらが共同執筆。コンペ外のベルリナーレ特別ガラ上映となる。
+  - **[ベネシュ主演『Zoma』、2027年ベルリン映画祭の開幕作に](https://www.hollywoodreporter.com/movies/movie-news/zoma-with-leonie-benesch-to-open-2027-berlin-film-festival-1236764703/)** - The Hollywood Reporter (2026-12-02T10:15) [score: 0.167]
+    - 原題: ‘Zoma,’ Starring Leonie Benesch, to Open the 2027 Berlin Film Festival
+    - 要約: アリレザ・ゴラフシャン監督の法廷ドラマ『Zoma』が2月10日開幕の第77回ベルリナーレのオープニング作品になるとされる。レオニー・ベネシュが主演し、バルバラ・スコヴァが共演する。
+  - **[タランティーノ、「10本で引退」撤回示唆](https://boundingintocomics.com/movies/movie-news/quentin-tarantino-says-he-doesnt-know-when-therell-be-an-11th-film-loosening-his-10-movie-limit)** - Bounding into comics (2026-12-01T13:42) [score: 0.167]
+    - 原題: Quentin Tarantino says he doesn’t know ‘when there’ll be an 11th’ film, loosening his 10-movie limit
+    - 要約: 『パルプ・フィクション』のクエンティン・タランティーノ監督は長年、10作目で引退すると語ってきたが、「11作目がいつになるか分からない」と述べ、方針を緩めたと報じられている。9作目『ワンス・アポン・ア・タイム・イン・ハリウッド』から7年が経過している。
 
 #### 動画: [地獄の裁判から7年...ジョニーデップが興行収入ランキング1位に返り咲き！新作映画「クリスマス・キャロル 3人のゴーストたち」の評価が観客と批評家で完全に割れてしまう](https://www.youtube.com/watch?v=pKAFC2zFU00)
-- 公開日: 2026-11-16 / 再生数: 351,023 / 高評価: 5,661 / 視聴者関心度: x1.01
+- 公開日: 2026-11-16 / 再生数: 352,853 / 高評価: 5,670 / 視聴者関心度: x1.02
 - キーワード: ジョニーデップ, ランキング, クリスマス, キャロル, ゴースト, 裁判, 地獄, 興行収入
 - 英訳キーワード: Johnny Depp, Ranking, Christmas, Carol, Ghost, Court decision, Hell
-- 視聴者コメントの頻出語: ジョニー, デップ, アンバー, 映画, 人権団体, 批評家, ハード, キャリア, クリスマス, キャロル
+- 視聴者コメントの頻出語: ジョニー, デップ, アンバー, 映画, リメイク, 作品, 人権団体, キャリア, クリスマス, キャロル
 - 国内の関連ニュース:
-  - [ジョニー・デップ復活なるか!?久々のメジャー主演作『クリスマス・キャロル／3人のゴーストたち』が北米でNo. 1発進 - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1VcGl2WHVteERnUVFjNzFFdG5hdld3Q05UTG5SWl83cy0yN2YzVElLTkxCQXd6VE52UGJhcG9FTTFVN0xBUXJSSWxWZU1PZ1RpeFgxc2diYTFWM0d2dDdGU0Z3UWQ2ZVpwbEk4Y3ZMMExYNExaY1JOMXZmcmdQeG8?oc=5) - Yahoo!ニュース (Sat, 21 Nov 2026) [score: 0.375]
-  - [「クリスマスバス2026」の運行～西賀茂営業所の職員が市バスを華やかにクリスマス装飾します～ - 京都市](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kYXJCSEd4dGdPaGpvbEFqVWhqNzU2WDNIUFZtSFRXajAzMUVpUC1vYmdNaUdSOGE0OG9yUTE5RlN3OFIwdXVValdjWElTc1IzYTdMSU1ZMlgybU1FcHdONTFkaDkwUQ?oc=5) - 京都市 (Wed, 25 Nov 2026) [score: 0.125]
-  - [都営交通沿線セレクトショップ「とえいろ」にてクリスマスキャンペーン「とえいろ きらきら クリスマス」を開催します！ - 東京都交通局](https://news.google.com/rss/articles/CBMimwFBVV95cUxQTVNpMEJuSzlOTDREOGgzOG5CTk1Odnd4Yjk0R09fb2xCWVZrS3RMTWN6UmRNbnZ4anBOUDNhN005MmRaRTZGWHhuNW5mTXRoRGt6X1ZEYkU3VW5zMzFIU0xwQVBaMFNWaXNIcFZWUjI4ZzI4ekRKOVhST0pnbnY4OG44bFJlcUpSdXByNkN0VG9SQ05JREJRRjRNaw?oc=5) - 東京都交通局 (Fri, 20 Nov 2026) [score: 0.125]
-  - [「立教オープンデー2026 新座キャンパス」を開催！～クリスマスツリーとマーケットが彩るキャンパスで、学生の活躍や特色ある学びを体感 - 立教大学](https://news.google.com/rss/articles/CBMia0FVX3lxTFBzck16d1otWllJbjlkYWZDX0hQblJxQU5vRXBqMG9zTUlSb0RkU1dSZmY2QTJoNERWRFY5OWdlWUJvTUJVQkJHNUgyc2ZhTGEzdEJteER1WVBZenFJWXlhck1ReTJscS05dnRZ?oc=5) - 立教大学 (Wed, 18 Nov 2026) [score: 0.125]
+  - [東海道本線 藤枝駅1番線ホームでクリスマスマーケットを開催します！ - 藤枝市ホームページ](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWkFGZkJVbWZhWkU2ZEF4Nm5BZVpiSjBBdkg1TklISVVaM01SMXg3am9vdm9NeE9GTWN4LTQ4Sk1USXdEZ1I2VkRWUUJTRW1TbXB5V2c2U3NfOUJTQ0VtRmZoUExkbFNHMjNkRlVqY3pkZDR1VnViQTFMSU5UVzNsUGc4LWJYY2xTeU81dlhiWFJ1MmJ4QTNv?oc=5) - 藤枝市ホームページ (Wed, 25 Nov 2026) [score: 0.125]
+  - [クリスマス特製グッズを発売 - 読売巨人軍公式サイト](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5RNHprOGJXTERBZGlNLTJkVGdNenV2V2VDQ20wZUNqc1dvUG1IN2VMVHhVZmxKUnNlWFVsd3lfNDdtZ09WZERLaQ?oc=5) - 読売巨人軍公式サイト (Tue, 01 Dec 2026) [score: 0.125]
+  - [「花と野菜を楽しむクリスマス」の開催について - 本庄市ホームページ](https://news.google.com/rss/articles/CBMifkFVX3lxTE5XaERsZVlxRUxRekQxSW5nczUtYTU5V2I4bGZ1WU9BdnFMcWpXWms4RjYtN2V4SGpWR2txb3FGMDkwcFJPYVEtcFg3dEd1d3ZibXY2SnhxNDBieGlXdlZkMmZWOXppQU5HelVLQndXMGxzODNPM21NQldLRkdXZw?oc=5) - 本庄市ホームページ (Thu, 19 Nov 2026) [score: 0.125]
   - [クリスマスマーケット、音楽: ドイツのクリスマスマーケット - Goethe-Institut](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tb2JUMmo0Z3VIa0JmQmNzc2hRdmpXOGdZQnN2bHk2SjBOVkpJR25SZzRLY3Jhb0FuaTIxZkpWakVfdEJ5QWN5NExvN2IwVkpZaW5kMzZFXzJVd3J1YVMxazExeC1sRlpM?oc=5) - Goethe-Institut (Sun, 29 Nov 2026) [score: 0.125]
   - [ウィング高輪・久里浜にてクリスマスイベントを開催！ - 京急電鉄](https://news.google.com/rss/articles/CBMidEFVX3lxTE5nSWtHRVNVdGtaQlVUVExicjJCdjdnT1ZHeGRqazYxMjZIZUMyVHhVYUdIb0dXdG05NzdveHRHSWw4dlFFdmVnQ3l5ejBxbF9JX3dQWUp4YWwtV3lUbEVQbmFYNlhqU2J6RFNyMF9GUkJ2NmZk?oc=5) - 京急電鉄 (Thu, 26 Nov 2026) [score: 0.125]
-  - [『クリスマスの約束』 2011年、2012年、2013年 Blu-ray発売決定！ | 小田和正 | ソニーミュージックオフィシャルサイト - ソニーミュージックオフィシャルサイト](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yd1NKZ3Bibm9fYmh1NTF2OFBWcU9xSFRNaF9MazZyOURxVW1HQ2hEd01FUTFzR2taS1lOWDlRSXZGLUEtWVZJS0Y3SFFrU2ZwaEFkTXlSbmdObFRtTkpv?oc=5) - ソニーミュージックオフィシャルサイト (Tue, 24 Nov 2026) [score: 0.125]
-  - [クリスマスの魔法：ディズニー・ワールドと運命の恋を配信で見る | Disney+(ディズニープラス) - Disney Plus](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVkU3a3V2T0djRHhfNzNlbFNiQUYxQ3dHdXQ5MGRLdF85T21CZGQ1X2RDVk9CT3FaSjZNT2U5bWMxdVJlZ01XY3YtbF8wd0dUWTk1MDdwQ2lFTGsxTTRmcnRuOTQ3ZkNlN2oweVh2QUFiTktWdFp5YUNYX0h3SVVxUDhuYTZtM3R2WWI4?oc=5) - Disney Plus (Sun, 29 Nov 2026) [score: 0.125]
-  - [【オンラインストア新商品】「クリスマス限定N＆Nグッズ」予約販売開始のお知らせ - ファジアーノ岡山](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfQzYwNWRjVDZSRjRITnhmTXhJc0VjWkdPSVd5djh0WmhGRjFvSDlmcUR5WlZKOFJSbU5LclQ3VFluZmlFY3ZTUHBxR3hvcFRIN0JjZk5weW9Fd0E1Z1E0?oc=5) - ファジアーノ岡山 (Tue, 24 Nov 2026) [score: 0.125]
-  - [【BE:FIRST】ファミリーマート クリスマスタイアップソングの新曲「Dance on Christmas」配信リリース！クリスマス感溢れるLyric Videoも公開！ | ニュース | エイベックス・ポータル - エイベックス・ポータル](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1rMFMybjQyUU9HcWZtX0dQVlp6X2tUVEx2T2g3MnBCblU0TGFuX1NtNWNnZ0Z0Y0c1Zmkxc2xpU0lyVEVMT2c?oc=5) - エイベックス・ポータル (Mon, 30 Nov 2026) [score: 0.125]
+  - [クリスマス特集2026年｜クリスマスディナー、ランチ、アフタヌーンティー、限定グルメほかイベント情報も - オズモール](https://news.google.com/rss/articles/CBMiREFVX3lxTE1SdFZ5eXA3eXhwdzRMNkVXdDNtdmxhT3lJR0s3OHhqcURGWDdmWTR1TWhJVmtmN3JybmVaZzJobjFXNmV5?oc=5) - オズモール (Tue, 24 Nov 2026) [score: 0.125]
+  - [あらかわ遊園クリスマスマーケット2026開催！ - 荒川区公式サイト](https://news.google.com/rss/articles/CBMicEFVX3lxTE1kdUo2aXZGaXQ1YnhjcDVHemsxQ1N3Ym9mT3hYbkRmTUxTemZ3RW41VUh0NTNtN3A0aFNaeFlSVXVTRWVzbEpMRi1UcThYdE9wRjZJdDFfYVFvMTd2OEtGU09ySzRseldNUEdyQktDMHk?oc=5) - 荒川区公式サイト (Fri, 27 Nov 2026) [score: 0.125]
+  - [「立教オープンデー2026 池袋キャンパス」を開催！～伝統のクリスマス行事に加え、学生・卒業生が世代を超えて「繋がり」を創る一日 - 立教大学](https://news.google.com/rss/articles/CBMia0FVX3lxTE9wVTNYT2hLWG96OUlCQ0NvZDVqZEhCV19IOFRsRzQxbVVnV3I0SUs5Z0g0LUJrTFdJNGVHS2FtbE5OQjd3YkJaOE9hUGcweElXRHgtdVY4dUhzZFgyWU5wcjZIREJCai10Y3U0?oc=5) - 立教大学 (Wed, 25 Nov 2026) [score: 0.125]
+  - [〔金森赤レンガ倉庫×函館競馬場〕 2026 はこだてクリスマスファンタジー【函館競馬場】 - JRA日本中央競馬会](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGTGUtN0lVX2JUeUdTMmlNcW0tM0I1dV9UYzRpVDVNNVBRbFNGakc0ZkgxTDUxV0J4RTFnaFNZLUVDODFURENoVFU2VXFfdlNnRTRZd2FERjQ?oc=5) - JRA日本中央競馬会 (Thu, 26 Nov 2026) [score: 0.125]
+  - [2026 年日本の YouTube 年間ランキング発表 - blog.youtube](https://news.google.com/rss/articles/CBMicEFVX3lxTE0tSVVGakdrZ2dJZ01nYkNFa0xTV3J2VlhuNng2VEZqejB3T3lDZ0FWdDBQZS1SVmM0ZUNHZzR5YTd1QlFENE9hRWJicWYwanNyUFc3RUVRS3dBOGRLdkdRekpFWThiUk1mZVh4VVNZang?oc=5) - blog.youtube (Wed, 02 Dec 2026) [score: 0.125]
 - 海外の関連ニュース:
-  - **[ジョニー・デップ主演『クリスマス・キャロル』、365館で上映終了](https://news.google.com/rss/articles/CBMihAFBVV95cUxPYWFMeWZwX2RtNU51aTlVb0dvOWMzTThIYXprVFNMcklXT0I4a2JhR3gxakQ2NkdZNGFMajlqdkNHUm51SWdwZDg2RW9QYXZVeVhfSUlreDZxS3REOFJEa0pBMWNhZUU3Vjg1Q19MejhPSjlMSGZrc1BfWEM2akFBXzdxM2o?oc=5)** - ScreenRant (2026-11-26T13:45) [score: 0.327]
-    - 原題: Johnny Depp’s Christmas Carol Movie Officially Removed From 365 Theaters
-    - 要約: ScreenRantが、ジョニー・デップ出演のクリスマス・キャロル映画が全米365の劇場で正式に上映を打ち切られたと報じている。
-  - **[「人形に話しかける」　パリのクリスマス・ウィンドウ](https://www.france24.com/en/tv-shows/business/20261130-we-talk-to-them-puppet-makers-bring-christmas-windows-to-life)** - France 24 (2026-11-30T22:09) [score: 0.143]
-    - 原題: 'We talk to them' puppet makers bring Christmas windows to life
-    - 要約: フランス24は、5世代にわたり動く装飾ウィンドウの伝統を守る人形師一家が、今年パリのオスマン大通りで手作りのショーを披露していると報じた。エヌビディアのAIチップ輸出規制強化の発表にも触れている。
-  - **[メラニア夫人、ホワイトハウスのクリスマス装飾を公開](https://www.foxnews.com/politics/melania-trump-decks-white-house-christmas-revealing-inspiration-years-display)** - Fox News (2026-11-30T06:44) [score: 0.143]
-    - 原題: Melania Trump decks out White House for Christmas, revealing the inspiration behind this year's display
-    - 要約: メラニア・トランプ大統領夫人が今年のテーマ「アメリカ・イン・ブルーム」を発表。56本のツリーや8800本のつらら飾り、戦死者遺族に捧げる約5.6メートルのツリーが並ぶとFOXが報じた。
-  - **[インドネシア映画ヒットの鍵は宣伝　JAFFマーケットで議論](https://variety.com/2026/film/markets-festivals/ghost-in-the-cell-jangan-buang-ibu-producers-marketing-key-1236961555/)** - Variety (2026-12-01T01:37) [score: 0.143]
-    - 原題: ‘Ghost in the Cell’ and ‘Jangan Buang Ibu’ Producers Tell JAFF Market Why Marketing Is Key to Indonesian Box-Office Success
-    - 要約: 2026年に各330万人を動員したインドネシア映画2作のプロデューサーが、ジョグジャカルタのJAFFマーケットで、宣伝を製作と同等に重視すべきだと訴えたとVarietyが伝えた。
-  - **[ヘンリー王子、チャールズ国王と非公開会談か　ウィリアム皇太子との不和続く](https://thatparkplace.com/prince-harry-reportedly-met-privately-with-king-charles-as-prince-william-rift-continues-ahead-of-christmas/)** - That park place (2026-12-01T01:15) [score: 0.143]
-    - 原題: Prince Harry Reportedly Met Privately With King Charles as Prince William Rift Continues Ahead of Christmas
-    - 要約: ヘンリー王子が2026年10月にバルモラルでチャールズ国王と非公開で面会したと報じられた。兄ウィリアム皇太子との不仲が続く中での動きとして注目されている。
-  - **[独トリーアのクリスマス市襲撃計画か　ヨルダン人を逮捕](https://www.breitbart.com/europe/2026/11/30/jordanian-arrested-in-germany-over-alleged-plot-on-trier-christmas-market/)** - Breitbart (2026-11-30T21:18) [score: 0.143]
-    - 原題: Jordanian Arrested in Germany over Alleged Plot on Trier Christmas Market
-    - 要約: ブライトバートによると、ドイツ・トリーアで22歳のヨルダン人男性が逮捕された。同市のクリスマスマーケットは脅迫を受け月曜に閉鎖されていたという。
-  - **[メラニア夫人、ドルチェ&ガッバーナ姿でクリスマス装飾公開](https://www.breitbart.com/entertainment/2026/11/30/fashion-notes-melania-trump-bundles-up-in-dolce-gabbana-to-unveil-christmas-decor-at-the-white-house/)** - Breitbart (2026-11-30T20:51) [score: 0.143]
-    - 原題: Fashion Notes: Melania Trump Bundles Up in Dolce & Gabbana to Unveil Christmas Decor at the White House
-    - 要約: ブライトバートは、メラニア夫人が月曜朝に今年のテーマ「アメリカ・イン・ブルーム」を公開したと報道。ホログラムのツリーや贈り物の箱を積んだツリー、ホワイトハウスを模したジンジャーブレッドハウスが登場する。
-  - **[GTA6、なぜ巨大バルーンを盗ませてくれないのか](https://kotaku.com/what-the-hell-gta-6-why-wont-you-let-me-steal-the-giant-balloon-2001001945)** - Kotaku (2026-11-30T19:00) [score: 0.143]
-    - 原題: What The Hell, GTA 6, Why Won’t You Let Me Steal The Giant Balloon?
-    - 要約: ゲーム情報サイトKotakuが、『GTA6』で巨大バルーンを盗めないことに不満を述べる記事を掲載している。
-  - **[メラニア夫人、ホワイトハウスのクリスマス「アメリカ・イン・ブルーム」発表](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbkdySnJLVktwMFhBTjZQZmI2T0hqQjFNU2JyYWM5eWxKa2RKb3FmQUFNSWd6Ml8tN2VQSDZJWWgxcW0tQUlyMTJrYXVnNlA2TnZISkg0RkQyb0pWRkFHc00yOXdOSDV5czBEUUQ1bXNWQkx0dF9oQnNuU2Z2RHJxVUZ1Q0hVYzI3R3NEdEF3dlNmempOWm9fbWJuNHBVZmtpUEZ0bWd1WVRSYUVHeG8yZG52eWZkaWRDVzE4bFpVSVlKUG5heTdBek9yMDNEZnNUUzJ0TGtkT1lpdTZ2YUFlMnVwY01MeHk4dDNF?oc=5)** - The White House (.gov) (2026-11-30T14:00) [score: 0.143]
-    - 原題: First Lady Melania Trump Unveils “America in Bloom,” a White House Christmas of American Independence
-    - 要約: ホワイトハウスは、メラニア大統領夫人が今年のクリスマス装飾のテーマ「アメリカ・イン・ブルーム」を公開したと発表。米国の独立を祝う内容だとしている。
-  - **[メラニア夫人、花で彩るホワイトハウスのクリスマス　ホログラムのツリーも](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVTRMU25TTjBJNUlqdWFUcnU0UWFidlhVSmI2WnlFVmRpN3pzalZmUmhQdG5tY0ZDRlFUYnU3VVRTSEVsSThFR2VFYl9pRlljLXZaM0lwaXprZ3BJUGc0cTRyb0EycXZkOTh6WWRKb21lN2Q0R1ZOOTgwQmNCdUNzbVU2SVBGR3FsVlJHNFVJODRaUjM0aXFqQkE0NnUzNzF1Ynd30gGoAUFVX3lxTE5yOU9panpuVlRnZklfTHRHTlhIMV94ZEphVmJBaXZ2UG9OaEU3N2tkRmdrV250SzU4RFFiVU1ua1ZHNVpGRm9JUmFFMExsbDh4SEpDa29EelgyNGItdXlqRk5TYldBdlBfOXdzeW5CMVFfVGl5SUlXMTJSakRLWHZmRktfbTVhdURxRTJrcWk0ZzJvMTBJLWZFUHJTSE5CVFFWWkR6SVdISA?oc=5)** - ABC News - Breaking News, Latest News and Videos (2026-11-30T17:53) [score: 0.143]
-    - 原題: Melania Trump covers the White House in blooms for Christmas — and there's a hologram tree
-    - 要約: ABCニュースは、メラニア夫人がホワイトハウスを花の装飾で飾り付けたクリスマスを公開し、ホログラムのツリーも設置されていると報じた。
+  - [‘The Muppet Christmas Carol’ Director Brian Henson Pays Tribute to Michael Caine, His ‘Delightful’ Ebenezer Scrooge](https://variety.com/2026/film/features/the-muppet-christmas-carol-michael-caine-brian-henson-ebenezer-scrooge-1236962992/) - Variety (2026-12-02T08:02) [score: 0.286]
+  - [Michael Caine, beloved actor from ‘Batman Begins’ and ‘The Muppet Christmas Carol,’ dead at 93](https://news.google.com/rss/articles/CBMivwFBVV95cUxON1QwVG1sZ2tkczM0czRiS0licVh1MWM1LUQ1d3lzVzRqQjYyUWFWZTR6QkZlc1BNcDRlSm5QUzBlaFhMMG10Q3F0TU12NFVjNnJ2SGVHczZzdXp3dWRJQVIzU3QtdzVFZFRPYnhiWkN0X3pIV0EyWXVsdzV0SnphakVPX2pIdEE1a3dFejBPUDB0d0dReHk0MDNCaDhyb1Z5UVFieU9NMDFtOFpXSi1ES0NNN2NFUVhTTDREaEc0bw?oc=5) - New York Post (2026-12-01T20:57) [score: 0.286]
+  - **[英国で「一番好きなクリスマスキャロル」決まる](https://news.google.com/rss/articles/CBMinwFBVV95cUxOWUlITmpCU3hjUTk5anpQVlJqQ0J4WUJLdzNJdlBBQS1xZ2kteFd0VUxnakpEY0V0M1ptZm5MTDBmdmN4SEVwQUdsWW9tZGFEbjViTXpFSktJVTB2Vy1uZnZINm9CUlgzblhadEV6MklQdEdUWkx6NzRKdFJNVl92ejFWRm5wazhiR21tNDdvRDBrajkxQWNmanR5OGRfcFU?oc=5)** - The Independent (2026-11-27T11:28) [score: 0.21]
+    - 原題: Britain has crowned its favourite Christmas carol
+    - 要約: 英国民が最も好むクリスマスキャロルが選ばれたと、英インディペンデント紙が報じている。
+  - **[英ガーディアン評:ゲイティス氏の最高の怪談クリスマス作](https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ1FhRnJZT0JVem1Gc011UzhxSE03M3VvMUdtZm5NenFneFZoNEduZjFXTVVsUHRZTXpGM0ZkV043U3R6SFVQLVhGaE1TcUpLMDVsTmloTmItcWpFRWw1S3pLbnV2SmNmdG5wbXpybmNxVThCa25mSE5uS2FCenUweFB6SnFIMTVoeUJCVHBYbmRFeC1USmlUVWhEeEJrVFZ1SC1VTk1xSklrRDNUNG9GMHdRTmppLTB2UENodDZCaw?oc=5)** - The Guardian (2026-11-27T10:23) [score: 0.209]
+    - 原題: A Ghost Story for Christmas: The Bride’s Chamber review – Mark Gatiss just made his best spooky festive tale yet
+    - 要約: 英BBCの恒例企画「クリスマスの怪談」最新作『The Bride's Chamber』について、ガーディアン紙がマーク・ゲイティス氏の最高傑作だと評している。
+  - [‘Ghastly eyesore’: São Paulo’s Christmas decorations spark public outcry](https://www.theguardian.com/world/2026/dec/01/ghastly-eyesore-sao-paulo-christmas-decorations-spark-public-outcry) - The Guardian (2026-12-01T17:18) [score: 0.143]
+  - [Christmas markets and holiday crowds could be terror targets across Europe, UK officials warn](https://nypost.com/2026/12/02/world-news/christmas-markets-and-holiday-crowds-could-be-terror-targets-across-europe-uk-officials-warn/) - New York Post (2026-12-02T04:14) [score: 0.143]
+  - [Christmas toy exchange cancelled over venue woes](https://www.bbc.co.uk/news/articles/cq99e7rypz3no?at_medium=RSS&at_campaign=rss) - BBC Business (2026-12-02T06:14) [score: 0.143]
+  - [Where to Watch ‘DWTS’ Christmas Special ‘Dancing With the Holidays’ Online](https://www.hollywoodreporter.com/tv/tv-news/watch-dancing-with-the-stars-holiday-special-2026-free-1236766955/) - The Hollywood Reporter (2026-12-02T03:46) [score: 0.143]
+  - [Mike Johnson Open to Keeping House in Session 'Through Christmas'](https://www.breitbart.com/politics/2026/12/01/mike-johnson-open-to-keeping-house-in-session-through-christmas/) - Breitbart (2026-12-01T19:08) [score: 0.143]
+  - **[HBO、ハリポタ配信日程公開 クリスマスに2話同時解禁](https://cosmicbook.news/harry-potter-release-schedule)** - Cosmic Book News (2026-12-01T14:42) [score: 0.143]
+    - 原題: HBO Reveals Harry Potter Episode Schedule, Two-Episode Christmas Premiere
+    - 要約: HBOがドラマ版『ハリー・ポッターと賢者の石』全8話の配信日時を発表し、クリスマスに2話同時プレミアとなると報じられている。
 
 #### 動画: [「工作はやめろ！」世界で絶賛の『ゴジラ-0.0』に、IMDb上で最低点続出！？インドからだけ異常な評価となり、背景にあるインドの大作映画『ラーマーヤナ』の存在が指摘されてしまう・・・](https://www.youtube.com/watch?v=ZRm-CvoVaRg)
-- 公開日: 2026-11-15 / 再生数: 346,036 / 高評価: 7,964 / 視聴者関心度: x1.0
+- 公開日: 2026-11-15 / 再生数: 347,174 / 高評価: 7,971 / 視聴者関心度: x1.0
 - キーワード: インド, ラーマーヤナ, ゴジラ-0.0, 評価, 背景, 指摘, IMDb, 工作はやめろ！
 - 英訳キーワード: India, Ramayana, Godzilla Minus Zero, Evaluation, IMDb
-- 視聴者コメントの頻出語: インド, 評価, 工作, ゴジラ, システム, 自分, 映画, 影響, 中国, 韓国
+- 視聴者コメントの頻出語: インド, 工作, 評価, 映画, 自分, ゴジラ, システム, 影響, 信用, 未来
 - 国内の関連ニュース:
-  - [JR東日本、インド高速鉄道に新幹線「E5」譲渡へ インフラ輸出の決め手に - 日本経済新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE40MFVINDduc210RmZYZTZLamZCS2kwWEZBc2VOMmpkQVpZeGZaSTNncFQxQkMxM1VZeE1rMlR0M1ZWZlRWc0NQNS1hVWR0TUplQUlzZ3lVQnhSN2Jsb18tZ0JDTW5BQk5VTU5HNQ?oc=5) - 日本経済新聞 (Mon, 30 Nov 2026) [score: 0.125]
+  - [佐久間宣行氏、映画『ゴジラ-0.0』を率直レビュー「『-1.0』の良いところとあんま好きじゃなかったところがそれぞれ倍に」 - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBCUk5Fc19INTBoWWhMZVYwUFlCR3U2QlRXeUJlaDJESDdkZld3bmtvUzNRWXhLeVJ6NFpxdUZJVnQxUXlGNjN0RUlmTnN0RG14eGc5MDZyRVpoYkNIa0JyQW9zOWtuNGhOQWl0TWVzX2ZsZ1lrNm5hWTNpMXFJWXM?oc=5) - Yahoo!ニュース (Tue, 24 Nov 2026) [score: 0.125]
   - [「インド太平洋地域向け日米EU産業制御システムサイバーセキュリティウィーク」を実施しました - 経済産業省](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVTUExckMyclBTbjhHTUJpYzRlTmRWUVNyNi1jdkstM0xuZ2hCQXVzcUx5Tkh1MzlqNW96ZFRCTDNyUjNxMG1GbENfUVRnem5lTS1Jc19ocUxzSWVBZWotVTl0aw?oc=5) - 経済産業省 (Tue, 24 Nov 2026) [score: 0.125]
-  - [インドに「Tokyo SMEサポートデスク」を開設！|11月 - 都庁総合ホームページ](https://news.google.com/rss/articles/CBMidEFVX3lxTE9VaU9wY0JhdkU2cnJHOUVsX0Q4MzNQNmdvX2xUam1tNVppczdxQWZreEYxZGpDeC1KTG54MUEtVS15eVdqbENYbFk2U3lSWWhoSGMxT3paeDh6ZkZTbGlVeHhUUU9xR2NQQnhBWWdyRmVEenVm?oc=5) - 都庁総合ホームページ (Mon, 30 Nov 2026) [score: 0.125]
-  - [インド、最大手飲料水ブランドから大腸菌群検出 安全基準違反相次ぐ（ロイター） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFAzTUZ0TGVjajVNeUVybm8zZmctZFBxak5JNDNhb2tXaW1YMS1RUVoxWXg4blk5Vk1fLXhDenFlcURvNlctWmxWTVN3cHBKSTBqX0lmdWUwWEl6OWlqdHFtZmNjLU45M05OMWx2SF9FZVktWUhMNGt0SVNQQ1E0S1E?oc=5) - Yahoo!ニュース (Mon, 30 Nov 2026) [score: 0.125]
-  - [数学を学ぶには宇宙の歴史から インドの教師が届ける「わかる」授業 - 朝日新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KNmEtUzRrSlp1RktoS0RkYkxrNEZtSG83bFdYcE5hNVVHdjh4eDNLQnA2a2FyUzFaSjc3UGx4MEZZWnpPRURTU3Q0LWhSWFk2RkZ6QVdHeENSeUwzbDN0V0o3am1aeE0?oc=5) - 朝日新聞 (Sun, 29 Nov 2026) [score: 0.125]
+  - [2027年日インド国交樹立75周年記念ロゴマークの決定｜外務省 - Ministry of Foreign Affairs of Japan](https://news.google.com/rss/articles/CBMickFVX3lxTE1rNnJHeGRsZW9IVjg5ODNGTHRRaG1qVkpzR3lDem1vS2JRSzV1eXl5LW9hZjJBdHM4VjZIVTV6bXZpYkdRd2gwc0RfWVA4STVkaHlxUHJqRHM0TzNXZ2NQcFBjNnAzb2hFZVVsU0otSE5MQQ?oc=5) - Ministry of Foreign Affairs of Japan (Thu, 19 Nov 2026) [score: 0.125]
+  - [インド、最大手飲料水ブランドから大腸菌群検出 安全基準違反相次ぐ - Reuters](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVG5sX0RnWWxFS0t3bHh4YXBMTXhDV3hnd1RxbDEyWlkwLXNmWFdYV2lidXBMM1Z2SUhWcjNwYjQxWW93ODNVbmxnWE04WnVOckREa1d2cHliTjdWYWtpdzZaNHhjS2p1YnVLUTcxVDNKOVpzQWk4VnlYeDAwNXA1Rnc5TlRfZlBzdTlF?oc=5) - Reuters (Mon, 30 Nov 2026) [score: 0.125]
+  - [JR東日本、インド高速鉄道に新幹線「E5」譲渡へ インフラ輸出の決め手に - 日本経済新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE40MFVINDduc210RmZYZTZLamZCS2kwWEZBc2VOMmpkQVpZeGZaSTNncFQxQkMxM1VZeE1rMlR0M1ZWZlRWc0NQNS1hVWR0TUplQUlzZ3lVQnhSN2Jsb18tZ0JDTW5BQk5VTU5HNQ?oc=5) - 日本経済新聞 (Mon, 30 Nov 2026) [score: 0.125]
   - [映画『ゴジラ-0.0』公開記念 リアル謎解き周遊ゲームを開催！ - 舞鶴市 公式ホームページ](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXbnhrQkRiRExRR2RrcGNuSTluQ0d0S2dyNW5Xc0pSTzR5ZkxmMmhxYWVMS1VSTHVHUElpNjllTHhmdHpGWGFHYVZDbW9sNUd0QlF4WnZ0LU43NHozVzJ1dDJKRy1RTm8?oc=5) - 舞鶴市 公式ホームページ (Fri, 20 Nov 2026) [score: 0.125]
-  - [駐日インド大使ご一行が来訪 - 早稲田大学](https://news.google.com/rss/articles/CBMiTkFVX3lxTE02dDRaTWEzQ1hyRm9Bb0F3a0hpSGdkU09wTEw3T3ZQcHA5WGpzUmFvd0xaNG1lUW9uOFp2WjhnX0o2S2FBMDRWSUlLYmpHQQ?oc=5) - 早稲田大学 (Mon, 30 Nov 2026) [score: 0.125]
-  - [映画「ゴジラ-0.0」ロケ地滋賀を巡ろう！！ - 滋賀県](https://news.google.com/rss/articles/CBMiakFVX3lxTFBZMUNEUXdDY1BoSEpXMVktcGk2LTFBVkVBMkJXYmlEWFlCaHJ0cTlfbmhDcWs2UDlWbFJrd2FRY0x4WS1LcmtTVTNHYXZSMjB0WC1hWXc5LUdHZGxwMmpLZEQyMFotcHM5Q0E?oc=5) - 滋賀県 (Fri, 20 Nov 2026) [score: 0.125]
+  - [インドに「Tokyo SMEサポートデスク」を開設！|11月 - 都庁総合ホームページ](https://news.google.com/rss/articles/CBMidEFVX3lxTE9VaU9wY0JhdkU2cnJHOUVsX0Q4MzNQNmdvX2xUam1tNVppczdxQWZreEYxZGpDeC1KTG54MUEtVS15eVdqbENYbFk2U3lSWWhoSGMxT3paeDh6ZkZTbGlVeHhUUU9xR2NQQnhBWWdyRmVEenVm?oc=5) - 都庁総合ホームページ (Mon, 30 Nov 2026) [score: 0.125]
   - [アジアパワー指数３位のインド～経済的影響力の拡大に向けた課題と展望～ - ニッセイ基礎研究所](https://news.google.com/rss/articles/CBMib0FVX3lxTE9DVWxBUGVQdTNVZUN1SkJaM3k5cGEzVjlBdEJLblhRaU5BTmc2b2lnX3lnMUEwZGFFRU9WWFo4ZVp5bjRXQnhCLUJ4VVlUemhJN3lIWU5ya2RyR1hYSy02azBpcWtwYjVFMWpyRl9kVdIBf0FVX3lxTE1GcExDOWJGekUxVy1SMWFUN0Q0MGI2ai1zN2hkbnNZdkRkN3NCamZvZGplYTEwRkdjSEo3Ykc3VVhCeS1qcGp4bDcxd01YQnBlVDYyYzh6aDRWd2ZPY2RLd2swT0hBR3JxQ2diaWx2MTZGeHJFbGRmUWhSN2gwd1U?oc=5) - ニッセイ基礎研究所 (Sun, 29 Nov 2026) [score: 0.125]
-  - [日米豪印（Quad）｜外務省 - Ministry of Foreign Affairs of Japan](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9KN201QURXcGNaajhqdEdQTjA5endTbjNqSHVMdXBOaUZEYXV6eWhkMVBJZEFleXcwUy0xNzJvUUotQ2FxbmtKV2FwSkNJSTFRR1ZBZGNHS2s4TTFWRmFFdk9tVQ?oc=5) - Ministry of Foreign Affairs of Japan (Tue, 17 Nov 2026) [score: 0.0]
+  - [インド多角的連携外交の逆説 ――BRICSを仕切り、クアッドは仕切れず - 笹川平和財団](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pd2RueDB0VDhzX2FtV3I2Wkt1Q1pYTks4a25yRUU2N0t4ZlFsWEVhZU05REozTGRRMlpYTHJXUXl5Z3ExU042OThvWXR0VGwzb0VSZFVleC04RDROOWl3?oc=5) - 笹川平和財団 (Wed, 02 Dec 2026) [score: 0.125]
+  - [ネパール新首相がインド初訪問、関係再構築を模索　インドは復興支援に16億ドル約束 - BBC](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rM2pIRzBHek4walgzUVB1RFIzTTk4eHVvUmluS3FpUkl1WVRmMkpRTmYtYXViQmJ6bEkyWXUwVzZtaVE4YnNBRHRmY2VBMnJUMnNQbjQ4WjE1SXdqa1NhZNIBZkFVX3lxTFBJdDdiNUdoM1FMdGFCNFRBMERNNWN6MFZyMWRwVlJXS1I1eFE0bFZzeDg2SEFyX3V5WHdaVC1zdF9BSEVyRW54SGkyNXUwRGljbHpsRV90dTFoRXNORkRkSk5fSFhkQQ?oc=5) - BBC (Tue, 24 Nov 2026) [score: 0.125]
 - 海外の関連ニュース:
-  - [India’s Biggest Fantasy Epic Removed From Over 1,000 Theaters](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qVFFGYVF2WWhtNW9BeXh5enhqT0RxRUN6ZVZSOEp2SGt4Mjd6MzlsVTVLMHVuY3ZKS2IxMkZZYjl1TTZjVGQ3Q2RxSl83UDV2TUhkR3pNSTVJLXduMENNNUEzQmlBcEE?oc=5) - IMDb (2026-12-01T01:29) [score: 0.3]
-  - ['Ramayana: Rise of a Legend' box office collection day 26: Ranbir Kapoor, Yash film sees decline on Monda](https://news.google.com/rss/articles/CBMi4gJBVV95cUxONE5lczAzc3ZrcVI2Q2ZreUV5S0w2NmhuZFV1clJCaU5XdE9NOEJ3U05IaUNWTEFEN2N4VVBydEV6a1JtN2RtdHRtbTQ3RS1neTNmZHNzNTU0TENERE53TmU1ejBhWHNVckdFRXg4bHBwRmc3LUNjTU9YU3RTOXhrUXFuSHZYV2hzdzVQdE1NanJHeFN4MU1ra1B4dVlEVDBEOE8yVXNuZm1RRzFmeWdjdE9VYkZCZ1V2eU5DRmNMVzBadjVHcWwybmIzWjd4bXFncEN0dVhSdE90TXhadnVoQlZwN0JKeGs3OUY0V2dJRzFyeG9NNXBPUGpKbnBJYjJQMVVqX3J4ZFNKbkFDMjNMdmNoZ2JLa1FfbVNtbVdhbkpjcWpMd0NfVDl3M28tQXY4YjhodkJCVndyeUNZOFdZVlBQTnpkZ3liUTNkTndTQUxHWEpSYTNBUmxOblE2d1FJZ3fSAecCQVVfeXFMTlhUZUdaZmwtNmFnRUxidlZuRFdUakFwVzRydkNhWWJobHpPT004WjYwRWNCU2dVQXZILUdrOGJlNVFCeVlnRS1lMWM4amFDdk53REpUSE5hZzc2TXpqaVdMM2RNYW5LellZZUZyR0pJY0NBN0VNTmFTb0FKclBVSDRCUVNwQ24zVzAwejBGYjZrUDlKRWV5R0tWX0hSNzU0dVZ0UEhPUzJ3bnhVY3NuWVNyRWFvQ013WHRQMk5FVTMta0EzUG5aVlJlZUZ6ZmZWeml2SmRsSm41TF9RZElCbGtmaGdELUxtdHdjci1aOGZkV1lMd2c0NFZTQ0M4TGwwaHZLMDMzSElVTFlwS2dUN3VTaDU0bmNYSEpScHRRUnQ0VVZMNkZ4VXpRUjVqTkYwcmV4cHpWd28wZElKMjRWZmNPX1kyTzN4aWRBLTcyQktIcGItN3VXQmpGNEFLZGI1NXAxSlNrUU0?oc=5) - The Times of India (2026-12-01T00:13) [score: 0.3]
-  - ['Ramayana' box office collection day 26 Vs 'Gunmaaster G9' and 'Yeh Prem Mol Liya' day 4: The Ranbir Kapo](https://news.google.com/rss/articles/CBMinANBVV95cUxQb0V0NFpaME5QcGVWb0NfajBBTTRvV3FxUWtzX01PYlYxajJlTGlCbFpiVF9LTy13aVRPcFh6OVRuR1lzVHVtMU94SkVXdWZMVkRKQzIyc1BJcFo1ZW5IV3hSNHp6OGNvalVfT1YwOEFYLUVEU3VOZnpfdm1XRkJ5ajJXVzNJaW5rMEFwX1VOaG1zZWducllvWnY0NWhxRlhhalRwQlJTandBaVZHeGx3Y2s1dFJuWE5JS1U1MDNwdXlNc055RVdnZzh1elJ3WTk0NXU1YThlckM5WVJQUTdBVGdTcXF2VUx6cXBJSGJsc3EzVHBzRlE3YlU0U1VIY3RCalBiU0ljSkFWc0d4U1dPcGMwOGNxWlNvbWdVOFBHR1VPc3p0dUJzemQ2amZ1aEU4VlFsMGd2QzBCRTB3S3BsdTZrZzI4ME1BWXQ4MVVadEZoSWgwWFlKSERKd0llRFliOXc3aHIwcm9HVnNwOVhjX2lkRGFfNFVzc2cwUHVnWG1TMFJKWGRiMC1LWUo3R3dadVVGb0xNN09RYW1D0gGiA0FVX3lxTE8yUC03RGRGcWNzQjZabm5feXFfbVZQektiaHF0emdUdzlhT3pvQzdIYk9oSXMxemY3ZEs2QkdzX182M2NiVUlSdTVZX3ZGellSR1JXQy1TdVc2YkhPbkdJT0JqVzdoSUJocXdzcnlfbE9SNjBiYkNvWlFUVWIyYXVzaXlqRVhhTGNNZE9kY3RiYVFRRllnMmthal9NNldKejNUTXZtUzlBMjhTRzhYT2c5cU1CT1BpVy1hYTRCSnl4NmxWREVkU29SdzBoVWNIVzRVd0xqNDVleGFYSnlHTGJRbTFlWFc2akROR2VHNE1sX3lmc1ZfRTBoeTlnb2NZWGhINzdMRHRJbGI2c0dqTGZma2wxaWh1dU9VajdBSzVhQWNYR0FTU1pyM1pMRnJ2VkdvWU1MLUR4VmdVN2xhWFRuUTVCRXFVaW5QcElSaVNYc18xU3NEVi11TnR3TzJYbTdmVDIxajh6RkVwSkNXbXpNc196elNEWjBLSFlFZ0Y0dEthMElpRHdrbFkzTHZvSWE0THpWM3loVzhiSm10X2NsREE?oc=5) - The Times of India (2026-11-30T18:46) [score: 0.3]
-  - ['Ramayana will not be a trilogy,' confirms assistant director of the Ranbir Kapoor, Yash starrer: 'Truth](https://news.google.com/rss/articles/CBMi3wJBVV95cUxOeHB2cXRNaks1Z0hCQ1dSN3V2VkVnb1lBdk4yOE0xSTRaZzM2WElvN3l0NWF3dl9YdFA1cnlDdjktckpET0xlZldReldqRFVEQ3lzelhNb3hiTTJtVE1qQ3VIM0poUXE4MGV5M0FnNzgwc00wRGxZNW4xam1PTHFTOXR4aGpYNEJBSXBJNDlFZ3NQVG5rOHZQTWNJcGg4MXM5dUhjbFpsZ09YYmZieGp4VWlZTEE2ci1DN0E4NHNfSWhoa2Y2cjVIUXBPdy1MSjF4OC1PVjF1RHU0ODJoLW0yZUFSRHNrN19vLVQ3Ynk3R3gzaV9VTFNYbFN1cmFDbnZWYmxablpuZmZOUGtJWDlZTDVGWE53d0J1ZlFMT2RVZ0lqSkVsbkl4SXNCbkIzd1Atc0lxLUQxM0haSXVVbk5TR3pESHVJS2MyR3FZd0ZpNm5iNTE3OHJXSjA1b2Fja2vSAeQCQVVfeXFMTm05Nk1JQUtvamViR1B5VHFzR2drN0ZKTF8xQ2hZYWpMeUd4TW0yZGc1V2Nib2hTTFZmc2Jtc0NRUE9HbVZrSktNOHFSVUpVcEJuLXRodjVHXzQtR2pFNlJWZGxYZ0E5THJSaGh2bm44cjhFSndsVk9kWHpobnFub3NHa3ZrVzE3SVVLMnZNZWtpMXd2X2l4aEVuR29fTWYzNUM2cE9yZzdDdXIzRXVveEJ3V0pzZ3JLZm5kc202Tmd1V2tiTk9JdGctaGdMWXlWME1CY25UVjRuT0tQelNBeUd3Q2tLOWo1T2tzZktIXzRpVVVLMzIyR2MyMko5OGpQQ00ycl92aS1CN0JnRWZvakQ5czQyVDJLSExlNE5pTkE4SmplWlA1c2lvdi16T09JVHVOOG16a1BlZUNiNzdyZ3ZHZUlIVU13VXViTW1CYjFjanVPNmpma2dUakFNM2NHYW1QcEg?oc=5) - The Times of India (2026-11-30T18:51) [score: 0.3]
-  - [Modi revives bill to dramatically redraw India's political map](https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss) - BBC News (2026-11-30T10:07) [score: 0.2]
-  - [Pakistan and India tussle over Netflix programming](https://www.aljazeera.com/news/2026/11/30/pakistan-and-india-tussle-over-netflix-programming?traffic_source=rss) - Al Jazeera (2026-11-30T18:10) [score: 0.2]
-  - [Naga ancestors laid to rest in India after their return from a British museum](https://abcnews.com/International/wireStory/naga-ancestors-laid-rest-india-after-return-british-138538972) - ABC News (US) (2026-11-30T14:02) [score: 0.2]
-  - [A truck slams into a bus in India, killing 26 and injuring 12](https://abcnews.com/International/wireStory/truck-slams-bus-india-killing-26-injuring-12-138526036) - ABC News (US) (2026-11-30T05:58) [score: 0.2]
-  - [India’s economy expands 7.9%, making room for a central bank rate hike](https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html) - CNBC (2026-11-30T11:06) [score: 0.2]
-  - [What Modi's plan for a bigger Parliament could mean for India](https://news.google.com/rss/articles/CBMimwFBVV95cUxOcnZuTkxOSHpPVHVaSEVkWHFqVmpoaHkxSmt0UmdwSFRMaXJ6UHU4MVRLS3o0T2NORUpETmJOMElid3kxd2cweDNFR1JSdXh0WXBoWVctRkItNHJhQ3FBQmo5NjJtZHFjQW9VOERpcXFxODl1WG81eE9MYXZmTjBnUTlHSzJZcHlkRFJPSGJGRFJGSzN5eHUyUXBwa9IBoAFBVV95cUxPME4wWjBZTHVLeGM5UTY4Q3dreGx1c3Y3Q0oxSUplQnBGRDhfbTlqSjhzZGIxRWJCd0M0aEFIb05mUWtTTXhfVzA1ZENpMU5QVS1vMHpXYzRSVHRhcDVTekNVWm1XU0g3eUgycUxsdjVRS21ERmlZeFRBeHdScUZOVnlDcDVQUm50LVk5ejJfRDdVcU1JZjNlbDFMaWZRUGZK?oc=5) - PBS (2026-11-30T19:20) [score: 0.2]
+  - [Shah Rukh Khan Named India’s Top Star In Annual IMDb Ranking](https://news.google.com/rss/articles/CBMilwFBVV95cUxNVUZRRnBMeWtSMi1EeGp0dkRaaXNtcGE5dERRVm9PeVpSeXJTTDhvcHNqRWhFQTJxb1FLdjREbmlZR2FGekhmVEdqQWd2QUxSdjdjTWdfVy1aOU5lcVhCQ2V1SmtSYWY4ei1ieVBueDhxNlY2dVJJV1FCRHBMcUtfbE9BUDh5X29DLVN1Q0J3bVJnMnNSbzRv?oc=5) - Deadline (2026-12-02T04:30) [score: 0.4]
+  - [Shah Rukh Khan is once again India's biggest star, according to IMDb's latest annual ranking. Read more below.](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPODFwcEp3dVpjNkF2SEFpX0RsOEJJd05YOXFuYVpZR2VTNnlaeWJQMUxOYUgycHVOX0IyQ3drRzVIZC1FLWx4Q294M3VkN1E0b1YxZXktZzEtZF84STcwdExOejd6WnB1MlVQMWFjQ25ZTTd6bGRkcnp5UUFtLTZMSGJwWnVyMG9BOFc4YjVxbVp0THJhVU0tdkVKU01nWDMzalE4WjE3TXd5TDFxc2ZDRlVlTGZJNF9KUTZreW5OTnA4eWNoaHVpOFVjanllcWFEcENlcFJR?oc=5) - Facebook (2026-12-02T11:00) [score: 0.4]
+  - [India wants a bigger parliament – but who wins, who loses?](https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss) - BBC News (2026-12-02T01:15) [score: 0.2]
+  - [India’s lower house passes divisive bill to increase number of MPs and redraw political map](https://www.theguardian.com/world/2026/dec/01/india-passes-bill-increase-number-mps-redraw-political-map-modi) - The Guardian (2026-12-01T13:26) [score: 0.2]
+  - [India’s delimitation bill is a blueprint for permanent BJP rule](https://www.aljazeera.com/opinions/2026/12/2/indias-delimitation-bill-is-a-blueprint-for-permanent-bjp-rule?traffic_source=rss) - Al Jazeera (2026-12-02T06:27) [score: 0.2]
+  - [Bulldozer at glacial lake: Kashmiris protest India building Himalayan road](https://www.aljazeera.com/news/2026/12/2/bulldozer-at-glacial-lake-kashmiris-protest-india-building-himalayan-road?traffic_source=rss) - Al Jazeera (2026-12-02T05:37) [score: 0.2]
+  - [How India-Pakistan rivalry now extends to streaming services](https://www.dw.com/en/how-india-pakistan-rivalry-now-extends-to-streaming-services/a-80107562?maca=en-rss-en-world-4025-rdf) - DW (2026-12-01T14:12) [score: 0.2]
+  - [India’s lower house passes landmark legislation to expand Parliament](https://abcnews.com/International/wireStory/indias-lower-house-passes-landmark-legislation-expand-parliament-138562660) - ABC News (US) (2026-12-01T13:28) [score: 0.2]
+  - [Pramila Jayapal Calls Amnesty 'a Down Payment' for Ending Migrant Detention and Ensuring India Monopolizes Green Cards](https://www.breitbart.com/politics/2026/12/01/pramila-jayapal-calls-amnesty-down-payment-ending-migrant-detention-ensuring-india-monopolizes-green-cards/) - Breitbart (2026-12-01T18:55) [score: 0.2]
+  - [Honda plans to export India-made electric SUV to Asia and Europe](https://www.japantimes.co.jp/business/2026/12/02/honda-india-suv-export/) - The Japan Times (2026-12-02T18:44) [score: 0.2]
 
 #### 動画: [「コンコードが道連れに」ソニーの新作ゲーム「フェアゲームズ」が発売前に開発中止へ！買収した多様性、包括性を掲げるスタジオは作品ゼロのまま・・・](https://www.youtube.com/watch?v=l4YTmFVgKp8)
-- 公開日: 2026-11-12 / 再生数: 326,781 / 高評価: 6,975 / 視聴者関心度: x0.94
+- 公開日: 2026-11-12 / 再生数: 327,917 / 高評価: 6,978 / 視聴者関心度: x0.94
 - キーワード: フェアゲームズ, ソニー, スタジオ, 買収, コンコードが道連れに, ゼロ, 新作, 発売前
 - 英訳キーワード: Studio, 0
-- 視聴者コメントの頻出語: ソニー, 多様性, ゲーム, 会社, カナダ, 目覚, コレ, レッテル, ゲーマー, 左派
+- 視聴者コメントの頻出語: 多様性, カナダ, ソニー, 目覚, 会社, ゲーム, ゲーマー, コンコード, コレ, レッテル
 - 国内の関連ニュース:
-  - [「グランド・セフト」最新作、レビューサイトでほぼ満点 ソニーにも追い風 | ロイター - Reuters](https://news.google.com/rss/articles/CBMihgFBVV95cUxPR094eDY3YzlkZlA5WXVfMzRxUGIyUFJUUmVNM3hXQjlrRTc0amEtMjVXcGpGMjd2WVFmcXVBNW5rQTlMWlNoamUwVjZ3R3JYRUR6ZTd1NENYRHQtMDM1OHBVZEpjNER6aXhudUYwaHdPRjFjOEl6dkJtbmg4TXpuUFo2TWt0QQ?oc=5) - Reuters (Thu, 19 Nov 2026) [score: 0.25]
-  - [ソニーストア「PlayStation 5 Black Friday セール」、DualSenseは全色入荷待ち。次の年末年始セールは開始直後の購入がおすすめ？ - ソニーが基本的に好き。](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9WRkx2MzIzR2E4Q3lYXzZZR2lkbVBNNURUNS1ENldYLS1BVHE4S05jR1NUT1kwa0plVVA4QXE5TkRoMkMwUTVTWUFB?oc=5) - ソニーが基本的に好き。 (Wed, 25 Nov 2026) [score: 0.125]
+  - [ソニー田中社長「空間AIプラットフォームで新たな感動体験を創出」 - 日経ビジネス電子版](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kNkI3UGdEM2FUeWpoTmtyY2hyMl9wZkJ4YmxqM3RmT1lwMmc4a21BbGcwUGZpUWhQMUlTZXFVcnlHSjlTQm9CWks1X2ZjUEN2X3Ywb0llU3Njb0UxOFhFVnNR?oc=5) - 日経ビジネス電子版 (Fri, 20 Nov 2026) [score: 0.125]
   - [ソニー生命、契約情報から顧客を営業社員にスカウトリスト 今月停止 - 朝日新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QYXNabEgxT0NJaGNDVVd5SjNzcWpBVl90UXZKb2VtTUJnOUtsSUlPT3Z5ZlFxc01QMzliVzB6UUFEUEtzM01lcUlGdWlQMnNZNkVhaUZiMXEzTTRLTTlQUkozaUJiTU0?oc=5) - 朝日新聞 (Thu, 26 Nov 2026) [score: 0.125]
-  - [ソニー生命、契約者情報から採用リスト、顧客を営業社員に 今月停止（朝日新聞） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9SbnZWeGlzc3ZsTXZ0LVlWSWR2N3pSWUpsZmdYZmEtUmgteFEtTDlkb0hpei0tb2NnZzZaZFd6d3BRMVpZand5aWNvaGNyX2YzUWVSVG9TMEVLM3dCNEpMdlRCS1ZHZ3F3eWQwY2tHYnk2Sm0xdXJJbU5UWkhzcG8?oc=5) - Yahoo!ニュース (Fri, 27 Nov 2026) [score: 0.125]
+  - [Planarは海辺のポートレートでこそ使いたい！ソニー「Planar T* FE 50mm F1.4 ZA」編 | ShaSha - カメラのキタムラ](https://news.google.com/rss/articles/CBMiekFVX3lxTFBsSl84UE9sS2xJNHBCME9kNC1YWTA1c2tva0RaSm9EVG1JMTdFSmR0aGRvc3E5RWk3RERrYUZGTjhMY0NLdno2bWNvSDFSVVpvU1dLMTRjcXRWd1B3QjUyMDg1MndzYnRmRFVOM0piZWw1eGxIU2lrWE9n?oc=5) - カメラのキタムラ (Mon, 23 Nov 2026) [score: 0.125]
   - [カバー「AR専用スタジオ」誕生！リアル×バーチャルで広がる配信の可能性 - COVERedge](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWNUVuMWZIa051YWU4SlRoZFc2bXQxbWlGRFkyNG0wTW5wWng3TDNhSmJCRGxrSHU3QTRMWnM4dE13VzdEVVkxbnF0RzRjdHR1XzdxMA?oc=5) - COVERedge (Fri, 20 Nov 2026) [score: 0.125]
-  - [ソニー FX5 実践レビュー｜式典・ドキュメンタリー現場で見えた、オープンゲートと内部RAWの実力 | ShaSha - カメラのキタムラ](https://news.google.com/rss/articles/CBMiXkFVX3lxTE16R2xnQUVCUXlCV0xuelRwZ2JNWU1YWWRNOHN4Yi1vU0h3bzBkbTdSQ21FaFVQUmY1NjU4RnJnRHlFSmNBOWQyS0JuUmRmcXVZMjFVTzFmcGZwOUFsaXc?oc=5) - カメラのキタムラ (Sun, 22 Nov 2026) [score: 0.125]
-  - [ソニー損保、顧客情報95万件漏洩か 委託先に不正アクセス - 日本経済新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTFBwU0NVNFJYRG5VeklRSEVnb0dXUFBtV0dCZF9nbGNSSGd0R1F6elJhUGxTYTZzdDlWclRqNlVTdGFpZWhyTjR1LWR4MDllRG9ILVpZVnl3U0p6OWJ2N0NRd1R4NjlxZVozYTBEWA?oc=5) - 日本経済新聞 (Tue, 24 Nov 2026) [score: 0.125]
-  - [ソニー“1000XM”イヤフォン低価格。「WF-1000XM5」17% OFF、「WF-1000XM6」10% OFF。Amazonセール - AV Watch](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hOXdxU1JYOXhCOFE4MFlUejBKSDV6UHpxcXZNTmdsbWVnWGhwNXM5WUp6UEV0ZzRmYWxHckFLdEl5ck5aakNWYmM3WWhtOTF3NDd2M2dISHRWX0VhQzh2M3hLTQ?oc=5) - AV Watch (Fri, 27 Nov 2026) [score: 0.125]
-  - [ソニー、カメラ単品最大5万円＋レンズ同時購入も還元「Cinema Line ウィンターキャッシュバックキャンペーン2026」 - kakaku.com](https://news.google.com/rss/articles/CBMib0FVX3lxTE84SXhnRnJjdjRJV1JONmZfcENTTHhlS3VpOEtmcXZ6Zm50Zm1RdHhsMC1HU2JzMG8xYWwtMkhNaU5hNjNnREpnVng1d2ZDQ0NGekFTMXhUZzVJM3NFc0MzUGdPakNjNWdLdEFlckZXSQ?oc=5) - kakaku.com (Wed, 25 Nov 2026) [score: 0.125]
-  - [CSOの御供 俊元が語る、ソニーの事業開発の最前線 〜「コンテンツと体験」を起点に広がるエンタテインメントの未来〜 - Sony](https://news.google.com/rss/articles/CBMiXkFVX3lxTE44V2dZNGxINHBIZmUtYV9HaGZRNEhwajhUZXNqZkJHRElSblkxUkpiTUJ0MkNrWi1raU1tbWw4QmN5ckdlc3F6VUlIYlpyeWRGQnp6eXU4YVFOVklYc1E?oc=5) - Sony (Mon, 30 Nov 2026) [score: 0.125]
+  - [「ソニーの本当の魅力をもっと伝えたい」── 入社1年目社員の思いを形にした、SNSショート動画制作の舞台裏 - Sony](https://news.google.com/rss/articles/CBMidEFVX3lxTE0yRlVvcFRCa21GRVF6NkU1ZWlaaUwxTGhzN2RLbFVGbmdYNWVZdGlLSlRvSExGeVNxLUdtNmpVSHBlX3BfZXc0Ny1lbEVqc1phQXgyQVBlRDZBU0dHSER6S3RMUnp4NGxTLWx0X1NuZWMyenJx?oc=5) - Sony (Thu, 19 Nov 2026) [score: 0.125]
+  - [ソニー生命カップ第48回全国レディースが12月1日に開幕、初日の試合予定（テニスマガジンONLINE） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1za0J4VDVRUllhRTVPanBvU1hrWmNIcVYzaDBOVVJLUFZHdXdVVFdKaHJJbnp3Zi1nbldNdzNtTHRDS0ZoM1I3TWdnMTRxcFM1bnFPRHZ3TU9GWWpCOEg2bWtvdXNEQi1hcWFFNmNTZkNySjk1ZWpiSkNJV3ByTGM?oc=5) - Yahoo!ニュース (Tue, 01 Dec 2026) [score: 0.125]
+  - [ソニー 新ブラビアはまさに今買いたいテレビ。映り込みを感じないって快適! - 家電 Watch](https://news.google.com/rss/articles/CBMic0FVX3lxTFBKZ1lVcnM4ZFRUQXZQWk5DVlpHZW1DSXBBS0NESm5lZVFLTkhwb1lKLWZPTTBYblpEa3dlTkdud09WNURZRDg1aDByZ0d2b0Z3bWxyRGdqSHJ6X3J5SkdyS2JQQ3JFOC1abTNFelZGTTdaSm8?oc=5) - 家電 Watch (Tue, 24 Nov 2026) [score: 0.125]
+  - [佐賀県知事選 2026 討論会 NHK特設スタジオで論戦 新幹線・県立大・教育子育て・物価高対策【再放送決定！】 - NHK](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kZ18za1lkdnF2Uk5sY2xwazhscnBYT2FPZTZ4cXotRGRhZGF4b2pLQ1JpSmotdWVqdG9XNkF1MjFNSms0SmFfSHRjU2M3Ymx1OXJ6R1pKZDZnSDV4bUZvUFNn?oc=5) - NHK (Mon, 30 Nov 2026) [score: 0.125]
+  - [ソニー ステレオヘッドホン「MDR-Z7M2」、ソニーストアで「入荷次第出荷」に。新型ウォークマンとバランス接続できる唯一の選択肢（モニターヘッドホン除く）。 - ソニーが基本的に好き。](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1uRm1tdVhfRWIzUTM2ek5RdmNvUE1oeFE4d3FYbFYyQUJOTzZxUVlQUGhEMWZ5WTlud19EYklfRnJkcWw0cks3eQ?oc=5) - ソニーが基本的に好き。 (Tue, 01 Dec 2026) [score: 0.125]
+  - [「d払いで特別な夜へ！ユニバーサル・スタジオ・ジャパン ～キャッシュレス貸切ナイト 2027～ ご招待キャンペーン」を開催！ - https://www.docomo-fg.com/](https://news.google.com/rss/articles/CBMibkFVX3lxTE5OWTF2RlMyUzdpRGpJd1FkVWdkeUNaVC1tYTdlNFhuVFVuZktDM1FvZE80dFJLeW55R2d4aTkzQmFjMmdLbnR4NEZEX2s2WS05b09Kd3h6ZGRwX3NrMTlFZXhFd2hzTVowbEpFa2ln?oc=5) - https://www.docomo-fg.com/ (Mon, 30 Nov 2026) [score: 0.125]
 - 海外の関連ニュース:
-  - [CJ’s Studio Shortnapse Korean Dramas, AI-Made Chinese Adaptations Join Microdrama Platform FlareFlow (EXCLUSIVE)](https://variety.com/2026/tv/news/cj-studio-shortnapse-k-dramas-ai-chinese-adaptations-flareflow-1236961422/) - Variety (2026-12-01T00:50) [score: 0.5]
-  - [Darling's 20 lifts Lopes to historic 7-0 start](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHZCN2JoRWxiVW03X3U3dzRfR1QwMldyVEV3QXRCbFRiazRFVXRPUzdlWWZxbnNfQUF0WmFHSDFBUTBtdW5GMVpra3lJVGZubnF4akhjRzhjeHBuRU1fMkZ3VGtNamlfQlp1dEpqbHJDMnpHci12ZGp6dEkxdW9fMEpuc21kNFFOeVE?oc=5) - Grand Canyon University Athletics (2026-11-30T05:12) [score: 0.5]
-  - [Grumpy Old Buckeye: Nitpicking Ohio State’s 45-0 win over Michigan](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMU9oVG1DbHlxT19zQm9kMzFPZ2ZxQ2VwOHJpVDl5RWVPQkhBV2lwYllmTmF1eC0tbl9nOFA3RFlkWFFwdENrX244SExnM2h2d0hTcmZiM19pMFpjMEIxNE43VUVHRFJqQlg1SjFjM25pbl9hamlZRy1fbGRfdVVSeHlyM0g5WXE5OUdpMVJ6RmV3UTByZzZnSnFpQU1CNENMMXhCM1B4cV94LVhVNXdvRmV3bUJkSGF1MWhrS0JxNXVCX1U?oc=5) - Land-Grant Holy Land (2026-11-30T16:01) [score: 0.5]
-  - [First Carolina Basketball Live Radio Show Moved To Thursday In Studio](https://news.google.com/rss/articles/CBMiugFBVV95cUxPNmtELWc5MHY2VURsMUlobjNkc0stUkQ1ZXJNbGpfX3puT0pZRk5vX1IyZjJvTDF3eGt5Q3RBVTl5YTBTejVqOWFndlhwaGdjNjR2c1kzcFdyQTZRNDJlTjFhU2JYZkhwWkhLaWQ0ZWhuaVlBdVNUZHZLSFdMTVQ4M1R5eW9rQ0lLVHlxbU1NVFpqM2tXMUVMUEp3R1NUdnY3dW1PeWc5X1BmRXdDUlZxNHItcWF1Mm9WOXc?oc=5) - University of North Carolina Athletics (2026-11-30T15:21) [score: 0.5]
-  - [No. 3 Badgers conquer Chargers, 10-0](https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ2NXQVBhM0J3UTJDMDJKQWdsakFtaVlPdFRlZ3BDWk1BUUtsTDRzcjFHTk8tYzRQaW5WcEpxS1N4TjRCaXozRUdIYnFkb1VvWm9uN2NrZ1lmME1KM2pCcUJIZlQ2azliYy01VTJVWmNDR291dWdhQ21RTGl1cnI1REhQUmlGOE5Rc0VCZ0dtZw?oc=5) - Wisconsin Badgers (2026-11-30T06:03) [score: 0.5]
-  - [Farmer Hat Trick Lifts U.S., 6-0, In Para Hockey Cup Action](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tOXZYQnFITkd5LTVDYmJETnZhTDd5dXZVZThDaDRpcmRWQ1BWTFJsNFZvVHpLRmZDUElPN1ctdkhIZTNrVkcySW9LRU8taFp6OWJhUmktSnhTZ1Q0Y0puQnZVOThDQQ?oc=5) - Team USA Hockey (2026-11-30T18:00) [score: 0.5]
-  - [Diao's Second-Half Score Sends Lindsey Wilson (Ky.) into Quarters, 1-0, over Georgia Gwinnett](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZWx3ZjFwUzJLSVF6bnRyTW1Xb1pSZGhMUnNJVkpsbnFfQkxPbllIcFRqMW11LUM5d0x3ODlQU0wxb2xuNGRoM05OT0x2ZmZqV3ZYNlMwVGw1YjdRaWFYQTA5UnpSTng5Tm9JTGtOdWhqU3FRaTRQel9ZYXMta2c2dDVVUG1KU0NjMlc5SDl3SDFNNHgwZGIyRWxPbjY2alUxZ29nVGtLbTZYQ0hyMjVRVXhwdkVhMzNjSU81QlE3OE1mNXRz?oc=5) - NAIA (2026-11-30T19:15) [score: 0.5]
-  - [49ers Remain 7-0 at Home, Record First Nine-Sack Game Since 1989; Stats and Facts from #SEAvsSF](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZVU1U3JkWlVqZmRYZEoxaXdpUkZqRnJfWDlOdk9OUWxjSXRXQ1lxMlZCOFROaFYweGVENnhEZ2Rkemc1bnp3NDVBZGdiTmxYVjVmRzBFaWVMdXRNTWhhTmozV0Z6eW1FajQ1OThyME1ldWo4djh3dnZ2QXpuTk03NUdJOTFJdFBfdU9rZ0Y3Q3BsaWM1bDZJTUd1ZUJydGd5dklqN00wYWdIaVA2cUFPbFZ0Y1BqbVV0cUhJ?oc=5) - San Francisco 49ers (2026-11-30T22:09) [score: 0.5]
-  - [Chuba Hubbard gives Panthers 10-0 lead](https://news.google.com/rss/articles/CBMiogFBVV95cUxPV1Q4YkpQNVpLakJHLWdoM3RzdlA0V1B3RE1GdlFHUE1uYmVyY0RmbFRMM0RrZi1jUHV6Q2xETmZZNDVjZlUxRWhxQlZYMlZhU1UzSy1MbV9kSzd5RXkzcGQxdkZFYzFjT2ZHcUJvTmFmemhuMGs3UFFZVVUxeV9ERDlNQktybnhnMl9QZlo4TjZVMnd2aVdpbUx6V3VqU0JBT2c?oc=5) - NBC Sports (2026-12-01T02:07) [score: 0.5]
-  - [Men’s Soccer Concedes 1-0 Setback to Three-Seed Kansas City in NCAA Tournament Round of 16](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZmJTNHEtbngxNnB5aXBienM2UDh6TnBwRTJ2a2MxS1drOTBOZ1pKSUg5clB3NTA0MVpJOVhzUzk2VU9qdUVvd2JvRmt1Smx2YVJBSkkybkc2TVNELVlaeFgtTzYxTlZrbDRmQTJILWxOM3dpeVpoX3FpdWRrOFNGVDFVZG1vM3pmWlJjWVZIc25ZbWVreWlDUUdOU1g1dVFGbmlmWXZDNTJrQ0xndnBxYXljenRjanNmYklHSkV0OWk0ZjNHWDZrT05jOFZDaFZ4TFM0MmpYNHQ5U0Y0MWM5UQ?oc=5) - University of Vermont Athletics (2026-11-30T03:24) [score: 0.5]
+  - [Cyber Monday 2.0 makes Visual Studio Professional 2026 just $20](https://news.google.com/rss/articles/CBMifkFVX3lxTE9jTzhSMTlyWWlCOXJYY3EtS2dQZm9JTkdHRkVvQnJEWEhCaUQzWVdrTk9IaW1KeVZRSkhwMldNdlNXbGJ0Z3c4Tjl4S2QxTE5lUlpKeFMtZlFNMEhGVmpfcXdHdnJGbUY1VTl3Yzh2cTN4andhRlVoQ09jNThHdw?oc=5) - Mashable (2026-12-02T09:08) [score: 1.0]
+  - [Strictly and Star Wars studio Elstree ‘could shut if homes plan goes ahead’](https://www.theguardian.com/media/2026/dec/02/strictly-star-wars-studio-elstree-shut-homes-plan-flats) - The Guardian (2026-12-02T07:00) [score: 0.5]
+  - [America’s diplomats paranoid, distrustful 2 years into Trump 2.0: Survey](https://thehill.com/homenews/6252165-afsa-survey-foreign-service-morale/) - The Hill (2026-12-02T11:00) [score: 0.5]
+  - [Sony TV Boss Keith Le Goy Wants Hit Shows Back Faster & Says Studio Isn’t Chasing Mega-Mergers](https://deadline.com/2026/12/sony-keith-le-goy-hit-shows-faster-mega-mergers-1237236892/) - Deadline (2026-12-02T09:18) [score: 0.5]
+  - [Elder Scrolls VI: Sentinel is Bethesda’s main focus, Todd Howard says, with most of the studio on it](https://boundingintocomics.com/video-games/video-game-news/elder-scrolls-vi-sentinel-is-bethesdas-main-focus-todd-howard-says-with-most-of-the-studio-on-it) - Bounding into comics (2026-12-01T23:50) [score: 0.5]
+  - [Marathon Keeps Becoming More Like Destiny As It Builds Toward A Big 2.0 Anniversary In March: ‘We Keep Discovering What The Game Can Be’](https://kotaku.com/marathon-keeps-getting-more-like-destiny-as-it-builds-toward-a-big-2-0-anniversary-in-march-we-keep-discovering-what-the-game-can-be-2001002065) - Kotaku (2026-12-01T16:31) [score: 0.5]
+  - ['The Studio' Season 2 Gets Release Date, Teaser Confirms Emma Stone](https://news.google.com/rss/articles/CBMijAFBVV95cUxObjRvZU9odFJYaG9jUi1nWXJsd3o4MHRleENGUG1tRzRvUE8wbzRrQXcxR0dDNFZuR2ZCQlhIa215cFhrX1ZpTV9CdEoxZHY1U2J3YWpTRFVFVVRfMDBhQWU3QTBSQ2xlaHJBaEtKVjJBTTZOdXhIVU4wZ2d2TVFtNzZZdVpuYW5DeDlHag?oc=5) - Variety (2026-12-01T14:00) [score: 0.5]
+  - [Philip Guston: In the Studio](https://news.google.com/rss/articles/CBMiWkFVX3lxTE11UHNtalZNVjZkNHJ1TjliLThOOFRsUHhTV01wcDhEYlJrZi05cUpFY0FOcWRVZzU2ckd0cG9lT3NPaUtURmRhUWtSRjJPRG82cXQ4Mm9EUldwZw?oc=5) - MoMA (2026-12-02T04:09) [score: 0.5]
+  - [Teen Studio Workshop: Print and Repeat](https://news.google.com/rss/articles/CBMie0FVX3lxTE8tTzZ6VDIyc1ZaYVU4Vnh2VEhCRnJZVlptU0RtMVJITEJYbGpiRGxtZXk3S0NmRllSdXVnQ2JXR3NvR0k0R2J6UTdjSGNFd1gxNGJOd1FhckhscnVDeTBlN1l2bHRacTRKbExGSmxseVlpRloyYUpNNGd2RQ?oc=5) - Art Institute of Chicago (2026-12-02T05:44) [score: 0.5]
+  - [76ers improve to 13-0 in clutch games after double-digit comeback vs. Grizz](https://news.google.com/rss/articles/CBMisgFBVV95cUxNTkpyMElPTmZVV2Nfd0hnQTNUWGlrQlBXUmQ3YnBiQnBZS3h5VlRuNFhFeXpqeV96X1llbDRqMW5DbDlJRW1wbFljTzRpNEVHRmlzSHVHV0dTS2VjaTlDR2pDZzdvYmxPTmpxN0o4RzJtSzBFNHNRU3doMHdXQ3p5WlVPcWV2TjR1RGg2VGdIQ3lZeENmSEYxenV5Y05kYmw5SnpmbHBIclc1dDI1c2l6MTJ3?oc=5) - ESPN (2026-12-02T05:45) [score: 0.5]
 
 #### 動画: [【スウィートベイビーの悪夢】多様性と包括性全開のゲームスタジオ「リフレクターエンターテイメント」が閉鎖へ！「コンコード2」と言われた『アンノウン9：アウェイクニング』の大失敗を受け・・・](https://www.youtube.com/watch?v=7DiP5tNs5VE)
-- 公開日: 2026-11-11 / 再生数: 400,930 / 高評価: 7,304 / 視聴者関心度: x1.16
+- 公開日: 2026-11-11 / 再生数: 402,443 / 高評価: 7,308 / 視聴者関心度: x1.16
 - キーワード: リフレクターエンターテイメント, 多様性, 大失敗, バンダイナムコ, ゲーム, スウィートベイビーの悪夢, コンコード2, アンノウン9：アウェイクニング
 - 英訳キーワード: Diversity, Game
-- 視聴者コメントの頻出語: ゲーム, バンナム, 多様性, カルト, エンタメ, 企業, 会社, 目覚, 寄付, 自分
+- 視聴者コメントの頻出語: ゲーム, バンナム, 会社, 目覚, 多様性, エンタメ, 企業, 寄付, 自分, 時代
 - 国内の関連ニュース:
-  - [【周知】令和8年度啓発学習事業 性の多様性に関する講座について - 糸満市ホームページ](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmdG1kWnVMWkhWVTlaRjhfaElCR005T0hkelVQS1NmWDkyU3I0MkZFQ1gwWWFXazJLQVFHRFZyZWVfcTZsMEdXXy1FbUkyOFBabUZISGE2SkJDMWoxZkEw?oc=5) - 糸満市ホームページ (Tue, 17 Nov 2026) [score: 0.125]
+  - [生物多様性さっぽろ応援宣言 - 札幌市](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Lc1k2NUkxSFFUWlU5UnJpUkNOUkpVbjZBVHNwdk5SaW9OSmJLODhwSjZDQnNXM1UtYl9wX0R6SE5XR2loYlIweUNIYnl6OHN1OU5sbFpIZw?oc=5) - 札幌市 (Fri, 27 Nov 2026) [score: 0.125]
   - [【参加者募集】生物多様性保全担い手研修会を開催します！ - 京都府](https://news.google.com/rss/articles/CBMiXkFVX3lxTE01a3VKWHRLSkpWTHJWQUpnNTNmN1g0LUlkckNxT3U4cUxGOGJmZ1F1dTJvRWdqVTRzQkFMTXNVQnE0THR3WjVlcGxxT3FvWEEwVUhBUzNpaGwtejlkcnc?oc=5) - 京都府 (Fri, 20 Nov 2026) [score: 0.125]
   - [生物多様性条約第17回締約国会議等の概要｜外務省 - Ministry of Foreign Affairs of Japan](https://news.google.com/rss/articles/CBMiakFVX3lxTE5IZGQ1Z3czYzc2ck1jTDdpeFlybHdibzM1SVp6LUZMcGVLQlhQZDNmYWFYc0lZTU83LW1pWHJveVd3UUhKRTNNNndUVUE5bk5hWjlnSEV5TENlOC1LaDVBN29GbTI2YmNSN0E?oc=5) - Ministry of Foreign Affairs of Japan (Fri, 20 Nov 2026) [score: 0.125]
-  - [COP17（生物多様性条約締約国会議）閉幕 - 大和総研](https://news.google.com/rss/articles/CBMif0FVX3lxTE0wR21VRGoxNDlJRGFkN3QyZ2RDa09tbU4tSGhIQlJ6TXY0YXJ2X25fQjFNaWwydFRaSFhGZUhJZFNoRUx5cFltQUk5M0Vka1BvbUNxSGdMX2xHY1JzOVJfbDlMQ1ZvSFlySkpBX2ctSlZkQzFCSnZNQW1LVlVwc0E?oc=5) - 大和総研 (Wed, 18 Nov 2026) [score: 0.125]
-  - [IUFROウェビナー「マングローブ、生物文化多様性と生計:アジアと世界からの比較的視点」のお知らせ - 東京大学](https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zdjRGN3NjODNXVkJfTE9ld0tEbHR4aTJJSmdrY095cDM3c2o5b3NKTGZyMExzUXRsU2pxXzVnTTVfZDRNekdmWV9mVF9MOUlpSUJxcHNYSTE0VGRUQW1nNlhESmV4dw?oc=5) - 東京大学 (Tue, 17 Nov 2026) [score: 0.125]
-  - [大林組、文化的多様性への取り組みを評価する指標「Cultural Diversity Index 2026」でシルバー認証を取得 - 大林組](https://news.google.com/rss/articles/CBMiakFVX3lxTE4xenVjYm05ZmxaSmhhWHRjVHhYUWFROUppVjhfMGJYcUxDWjZsWlU4cGIyenJpRUJkdjJab0pnV1h6d2lEaUtwR3Qyd3RnME1rMVpFUlNYWU5qZXlBdFpocFowNU9ZNHNwV3c?oc=5) - 大林組 (Thu, 26 Nov 2026) [score: 0.125]
-  - [鳥取県・船上山で、生物多様性を学ぶ自然観察会を実施 - ニッスイ公式サイト](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kZXJHelRLQ2FMYVRoNjhmd2ZtVll1aXFlSGRaR29ad1oyS1paRGhENDdFcGtFMjVTeU1NanRLNkR0bmdCZzZQTU51NlhoU1NLNzNGTmdB?oc=5) - ニッスイ公式サイト (Thu, 19 Nov 2026) [score: 0.125]
-  - [生物多様性COP17後のネイチャーポジティブ対応とは ―評価・データ整備・情報開示を企業行動につなぐ - ABeam Consulting](https://news.google.com/rss/articles/CBMiU0FVX3lxTE14YzFjU1F0SG9aQmNhR0JVaTYydjB2QWxRYnZiQ2VnWl9BR3V6NUxiQ2pCRVZ1R2g0RGtVVWVEcC1paDBlX09OZVljMWRTaV9wbTJN?oc=5) - ABeam Consulting (Fri, 20 Nov 2026) [score: 0.125]
-  - [ニュース :: 【研究発表】生物多様性ホットスポットであるインドシナの亜熱帯林における養菌性キクイムシ類と宿主樹木種からなるネットワーク解明― ラオスの留学生が主導した国際共同研究の結実 - 東京都立大学](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5kdFVjSDh5MXowYjBGX0dJZk55NVpFbm5KU0FDTUpzN3h4RnBrN1RZWl9hTHd5a1gxaC1qekh5VHV2OUxFU1pyTTFGWllVSGxtN1BDeDRRTQ?oc=5) - 東京都立大学 (Tue, 24 Nov 2026) [score: 0.125]
+  - [【参加者募集】多様性の視点による防災研修会 - 古河市](https://news.google.com/rss/articles/CBMid0FVX3lxTE9WRkZrQWpkWDFvZHZnREtxSXpEdEMxMU82dzRQOGdsNkg1dFZaVE92eWZDc0lqU3BTUlY1QjhuVVhoUU9VSC1KRUI4SVJ6Ym1SenN0TGkyTW4yZ2JDWl9NNzdRdUNvcHJlcFoxcWNsM1VNV0pfYUc4?oc=5) - 古河市 (Tue, 01 Dec 2026) [score: 0.125]
   - [滋賀県主催「生物多様性セミナー ～知る・考える編～」の開催について - 三菱UFJリサーチ&コンサルティング](https://news.google.com/rss/articles/CBMid0FVX3lxTFBITjFPMGYwRjlETU1mNWZpellFMVVCYXE1NjZBYWY1ZDBDSWxMYTQwSVdaaUJ5N1RISC0yd0FpdnB6UElSZVpKVE9nUnNGSkEyM1NVU25FWjd6bmdQNmI0elhUUThDenhmNTd4MHJRbGQyS0VPOVZB?oc=5) - 三菱UFJリサーチ&コンサルティング (Mon, 30 Nov 2026) [score: 0.125]
+  - [大林組、文化的多様性への取り組みを評価する指標「Cultural Diversity Index 2026」でシルバー認証を取得 - 大林組](https://news.google.com/rss/articles/CBMiakFVX3lxTE4xenVjYm05ZmxaSmhhWHRjVHhYUWFROUppVjhfMGJYcUxDWjZsWlU4cGIyenJpRUJkdjJab0pnV1h6d2lEaUtwR3Qyd3RnME1rMVpFUlNYWU5qZXlBdFpocFowNU9ZNHNwV3c?oc=5) - 大林組 (Thu, 26 Nov 2026) [score: 0.125]
+  - [生物多様性COP17現地リポート 「自然関連の開示」「有害な補助金」が争点 - 日経ビジネス電子版](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRZGQ4R0hzM2RIUkZzcWZHak91SWRjak5uYUVrXzB0dFRFcnJkOHhscTU2Z1BCVEtaQ2E1Z0ZQeFRUT19hYVpZWXFaZl83Y1VGSFhWVG11ajhFekEtU3UwQmlNZlBqNFk?oc=5) - 日経ビジネス電子版 (Wed, 02 Dec 2026) [score: 0.125]
+  - [ニュース :: 【研究発表】生物多様性ホットスポットであるインドシナの亜熱帯林における養菌性キクイムシ類と宿主樹木種からなるネットワーク解明― ラオスの留学生が主導した国際共同研究の結実 - 東京都立大学](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5kdFVjSDh5MXowYjBGX0dJZk55NVpFbm5KU0FDTUpzN3h4RnBrN1RZWl9hTHd5a1gxaC1qekh5VHV2OUxFU1pyTTFGWllVSGxtN1BDeDRRTQ?oc=5) - 東京都立大学 (Tue, 24 Nov 2026) [score: 0.125]
+  - [鳥取県・船上山で、生物多様性を学ぶ自然観察会を実施 - ニッスイ公式サイト](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kZXJHelRLQ2FMYVRoNjhmd2ZtVll1aXFlSGRaR29ad1oyS1paRGhENDdFcGtFMjVTeU1NanRLNkR0bmdCZzZQTU51NlhoU1NLNzNGTmdB?oc=5) - ニッスイ公式サイト (Thu, 19 Nov 2026) [score: 0.125]
+  - [クイズはとっかかりになる 気候変動や生物多様性は身の回りの問題 - 朝日新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rNHdlSi16Z056NmJTMWlXQ2RwakIxemFDTkpCcWNmREVWVkZMcG9aLXBvc29vR3VueGJXcE9Ta1k5Z1VVOWRyS2ZHMkt3N2ZBYWpYWWJHaGlZdFBfRS01Tnk0MUZydEU?oc=5) - 朝日新聞 (Sat, 28 Nov 2026) [score: 0.125]
 - 海外の関連ニュース:
-  - [UCLA’s practice might be an inside job before Big Ten title game](https://nypost.com/2026/11/30/sports/ucla-makes-alternate-plans-as-rain-threatens-big-ten-title-game-prep/) - New York Post (2026-11-30T21:40) [score: 0.5]
-  - [WATCH: Paul Revere Jumps In to Break Up Brawling Women at Chargers-Patriots Game](https://www.breitbart.com/sports/2026/11/30/watch-paul-revere-jumps-in-to-break-up-brawling-women-chargers-patriots-game/) - Breitbart (2026-11-30T22:08) [score: 0.5]
-  - [GTA 6 Is Dominating Console Game Time In A Way Nothing Else Ever Has](https://kotaku.com/gta6-grand-theft-auto-vi-ps5-xbox-charts-console-games-rockstar-2001001915) - Kotaku (2026-11-30T17:00) [score: 0.5]
-  - [Game of Thrones Star's New R-Rated Medieval Fantasy Is a 10/10 Masterpiece](https://www.cbr.com/wicker-r-rated-medieval-fantasy-masterpiece/) - CBR (2026-12-01T02:30) [score: 0.5]
-  - [Raiders 16, Browns 13 | Final Score, Stats & Game Recap](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTEp5OGJNTHJSZFhjRUxwdWtvOG9fTkRlRnBMb1FPZWYyS0M1MTRDOFZfRFNzWmlLLXFvNVMtMjZxWnd3b1pDNVhYLWhDT1kyTjY0akdjMlBnX0JpS3d2S2J6Uko5Zm9qME4weGVUaDMyNW9LMzBZOEdqQ3FFUlhtSXlnNW8yeXVRVFZsLThwUQ?oc=5) - Cleveland Browns (2026-11-30T04:36) [score: 0.5]
-  - [Game Recap: Raiders hang tough in physical road win over Browns](https://news.google.com/rss/articles/CBMilgFBVV95cUxPaDl4c3cxU1ZRTzdxekxpRlRtUXVnTnM0SjRwR21tblhuR0ZFTmQyNUxRYVdBbGRfQXNLM3JpUm9FT01iMkl0ZWtDTm1ybS1UMFlPVXA5WUZDUzJxdnNfYll5cFBlX0RDTE1BTHk2dm1EbXJVLWwwbmxyeHVFSVdyMXJnYWdvcExRa2swdUlwUENKaHBRd3c?oc=5) - Raiders.com (2026-11-30T07:17) [score: 0.5]
-  - [Jets-Dolphins Game Recap | Green & White Turn Takeaways, Explosive Plays into 23-12 Win Over Miami](https://news.google.com/rss/articles/CBMid0FVX3lxTE9wLWMtelhjcDRXWmd1V0xfX01Rb2ZjTEpxSVFOeWpCdzM1ekcySF9xMVRBd1J3VjJWN0Fpa3RzankySndCMDYyVWFnUU1ETlBsTVBESzhNTlZzdHc3TXpHOVBmV3NVblFWcDhpZjBLOEJ6al9HaUhn?oc=5) - New York Jets (2026-11-30T03:40) [score: 0.5]
-  - [Buccaneers to Host Carolina Panthers in Week 12 Salute to Service Game on Monday Night Football](https://news.google.com/rss/articles/CBMiugFBVV95cUxNOTdDbmVGd3JxQ0xLWXBqZFhtWWxEeHlGUlBSd3pnQnpKRDNSMkRGOWtrc0RvZEtuZ0dYNEZpY0dibDFFLURPdnV4dzNPLTFFeVZKcy1LWWdxRWU2dVp5S3JPdU5hTUNHRkNXMnN5OGt5M0hDRmNoaFk4Nk40Z2xzNDdaTmY3NGJ0NW1VdWhnczJtZTJ3WkkyUG9qRWpfSmg2MzRPbkJUTHdoSXAtblhFZFFiNkhPMjd3LXc?oc=5) - Tampa Bay Buccaneers (2026-11-30T23:10) [score: 0.5]
-  - [PETERSON: An Iowa State-Penn State bowl game feels “icky”](https://news.google.com/rss/articles/CBMilAFBVV95cUxNWWx3Q20yYlVOckxaTjF1aVlHY3lPOVdSVGNIS3dDMGRHLXo4RFlVY01Oek96bEVPeGdndjgwTjlBampJRXVqbkduWDF0S3dfUDF4UUd0OUFvYUZ0cS1HMWFXZlZSekdidW5HazZMTXlzdmZSdHEyaFFUU21YbWRTR2R1MnhvU1NFeVJNd3k1bnI1U0pu?oc=5) - Cyclone Fanatic (2026-11-30T19:44) [score: 0.5]
-  - [49ers 20-17 Seahawks (Nov 29, 2026) Game Recap](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NeWhOYlhvZTV1aDlfTzRBZHRaS2M1QVhGZFo4Vl94ZnhNRDJULWx0Vk44YTMzNkdVcWhrT1BzSDA5QXp2TldhV3QyM2JENkVXcVpZRkE0QWY5QkU?oc=5) - ESPN (2026-11-30T05:35) [score: 0.5]
+  - [Itch.io announces indie game festival after Steam cancellation](https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest) - The Verge (2026-12-01T17:30) [score: 0.5]
+  - [Amazon and Best Buy are running ‘buy two get one free’ video game sales](https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale) - The Verge (2026-12-01T14:39) [score: 0.5]
+  - [Dawn Of War IV Has Finally Given Me The Figure Painter Mode I’ve Craved In A Warhammer Game](https://kotaku.com/dawn-of-war-iv-has-finally-given-me-the-figure-painter-mode-ive-craved-in-a-warhammer-game-2001002181) - Kotaku (2026-12-01T22:05) [score: 0.5]
+  - [GTA 6′s Game-Within-A-Game Tenebrae Lux Has A Hilarious, Piss-Themed Easter Egg In Its Final Puzzle](https://kotaku.com/gta-6s-tenebrae-lux-has-a-hilarious-easter-egg-in-its-final-puzzle-2001002068) - Kotaku (2026-12-01T21:00) [score: 0.5]
+  - [Game Pass Is About To Get Steam’s Big Crime Sim Friendslop Hit Of 2025](https://kotaku.com/game-pass-is-about-to-get-steams-big-crime-sim-friendslop-hit-of-2025-2001002149) - Kotaku (2026-12-01T19:00) [score: 0.5]
+  - [Marathon Keeps Becoming More Like Destiny As It Builds Toward A Big 2.0 Anniversary In March: ‘We Keep Discovering What The Game Can Be’](https://kotaku.com/marathon-keeps-getting-more-like-destiny-as-it-builds-toward-a-big-2-0-anniversary-in-march-we-keep-discovering-what-the-game-can-be-2001002065) - Kotaku (2026-12-01T16:31) [score: 0.5]
+  - [Nintendo Once Again Lets Down Fans Of Physical Media With Kirby’s Game Key Card](https://kotaku.com/kirby-and-the-world-beyond-game-key-card-nintendo-games-preservation-2001002077) - Kotaku (2026-12-01T16:00) [score: 0.5]
+  - [Level-5 Announces New Professor Layton Game Set In Japan](https://kotaku.com/level-5-announces-new-professor-layton-game-set-in-japan-2001002073) - Kotaku (2026-12-01T15:30) [score: 0.5]
+  - [Men’s Basketball Cancels Dec. 1 Home Game vs. Oral Roberts](https://news.google.com/rss/articles/CBMisAFBVV95cUxOTjh6TGtyd0VxUS1zdGJLZlljbGJyNEVKLU1hN2UwOHc0d3czVXNUQ2VJemhNMU9paHhGLTE5RnFFbXFENFhabzN0ZmdmSEtxREZOVUIyOUJsUTVKX2RwRjNiazl2aDRmOTZhbGkzdURVV1hvZnE1R21yZ0pycjZFcFNuX05LQzlKQjlHa2tBLUFBSWl5N1JMT0M5OTNpX2NnUTVySzJjazMyUWxMQ1NzVA?oc=5) - Creighton University Athletics (2026-12-02T05:06) [score: 0.5]
+  - [Chiefs vs. Bengals Week 14: New Game Time Announced](https://news.google.com/rss/articles/CBMifkFVX3lxTE1kcDNWYnNzdGljNm1aeVpQV0txdDE3SU43ZVBneXEyQlpmVkExZXBRM050T3N0Rm5aOEM3ZXU0WEVQWE5lUDNHVG9qdVVmMnpMdFh2SHRQeVdYUkw0WmlwSFRhV2dGZXkwVFNfdnI0dXlfZTBXa2Z5Y19HNklZQQ?oc=5) - Cincinnati Bengals (2026-12-01T18:00) [score: 0.5]
 
 #### 動画: [「なぜ警告を聞かないの？」海外で多数のトレパク疑惑のあるアーティスト、なぜか東京コミコンに出展へ。海外からは「絶対に買わないように」と警鐘を鳴らされているにもかかわらず、公式が出展を発表してしまう](https://www.youtube.com/watch?v=P5HmOCdMh2A)
-- 公開日: 2026-11-10 / 再生数: 446,802 / 高評価: 7,239 / 視聴者関心度: x1.29
+- 公開日: 2026-11-10 / 再生数: 449,315 / 高評価: 7,254 / 視聴者関心度: x1.29
 - キーワード: コミコン, 出展, 東京, アーティスト, 警告, 疑惑, 発表, 絶対に買わないように
 - 英訳キーワード: Comic book convention, Tokyo Proper, Artist
-- 視聴者コメントの頻出語: 運営, コミコン, 東京, アーティスト, パクリ, トレース, グループ, イベント, 参加, 自分
+- 視聴者コメントの頻出語: 運営, コミコン, 東京, アーティスト, トレース, パクリ, グループ, イベント, 参加, 自分
 - 国内の関連ニュース:
   - [「東京コミコン2026」全ステージスケジュール発表 大泉洋、城田優、ディーン・フジオカ、堀井雄二ら登壇【スケジュール一覧】 - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE81U1I2aDFFRDg0cU1QeFRWV252RHoxejBEdVVvODZHQW9qc1l4N0RYZzlMN21xcUZnQXhQRS01TEhzZkN2M1RfcXlPZ3VfNzZacS1XVl9tamthQUhBZldqZTF5RnJ4Und6YTZQUlNELTBzbVNpMzlESzNkamRZanc?oc=5) - Yahoo!ニュース (Sun, 29 Nov 2026) [score: 0.375]
-  - [東京コミコンが謝罪 システム不具合でチケット代を過剰請求 「一部手数料」に1万円超誤請求 返金実施へ（スポニチアネックス） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9IVmNLZkZyQzB3T29LeHZMZklzN0JlMmlkejYyanRTRGRRUExvOXZHRzR6RkdwemFDVUtybDkwMkh1YVloTTZDSHRfekFDOGlPaFByVk5HSnVwcHNPSW5fcTBnaEk5MXl6ZEpxQ1pBVXdVVXBlSS1EeFlSdU8wSDg?oc=5) - Yahoo!ニュース (Sun, 29 Nov 2026) [score: 0.25]
-  - [【11/27追記】12/4(金)川崎戦『東京ガス パッチョ Day』 開催のお知らせ - FC東京オフィシャルホームページ](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEV0Nac0hyNDRQNUVONE14eUxUaTl4OHhnaGNNNm9ZTXBFSURTT3MyVlVlaDlLSXpsVjJyZFBYMlJQRGQ1UFJPZFFSWFBVYTlMZ3JSU0M1R1JwZw?oc=5) - FC東京オフィシャルホームページ (Fri, 27 Nov 2026) [score: 0.125]
-  - [東京ポイントから交換できる自治体サービスが追加されました！ - 東京都公式アプリ](https://news.google.com/rss/articles/CBMia0FVX3lxTE5xNlhvc3NzTGlQcXRGQ1FNY0kyZ2dSeWI0SWNEeWtmRnllNlMtbUFIRjcyaEsyLThPTzZjcXZzN2RacE5OSV9BNVJzYXplY2pWZmFBQW9zT0Ezc2ZsQ0ktWEd0LVRvNXNyZWdV?oc=5) - 東京都公式アプリ (Tue, 17 Nov 2026) [score: 0.125]
+  - [【11/27追記】12/4(金)川崎戦『東京ガス パッチョ Day』 開催のお知らせ - FC-Tokyo](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEV0Nac0hyNDRQNUVONE14eUxUaTl4OHhnaGNNNm9ZTXBFSURTT3MyVlVlaDlLSXpsVjJyZFBYMlJQRGQ1UFJPZFFSWFBVYTlMZ3JSU0M1R1JwZw?oc=5) - FC-Tokyo (Fri, 27 Nov 2026) [score: 0.125]
+  - [外部サービスへの不正アクセスによるお客さま情報の流出について - 東京ガス](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLeDRkanV5aHI3RTVDekVkdHFDa3FENUZqZjNlNzlYcDZVVGI4RkljaGVlS3lJaHNBcjZON1VJUEV2VGlaUkRYUHJxQ2NObjNZMm1DbFlhN2RNdlVJQUs0alJFamh5dw?oc=5) - 東京ガス (Fri, 20 Nov 2026) [score: 0.125]
+  - [11/29（日）FC東京戦 マリノススタグル 映えメニュー販売決定！ - 横浜F・マリノス 公式サイト](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FWE1fdlZyMUxvWEQxaG1KUkxuSG9ZWHpsRS1SMHpnN3luXzE1RHgtWkQyWWNYd1RjSDBMTWVnNFBmd1VIYW9vZnZ5dlVLTE9TUTF4Rw?oc=5) - 横浜F・マリノス 公式サイト (Fri, 20 Nov 2026) [score: 0.125]
+  - [東京大賞典当日(12/29)の入場方法および特別入場券抽選のご案内 - 東京シティ競馬](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ScGJYSEVHSnItcnZmZVc3SG85QTNMamV5dldLQUJ6aFlhdXRxSGpQUkRJX011MXY4dWU0Sks3czRxU0I1cXM4MV8tODFjQW9QWFdjcA?oc=5) - 東京シティ競馬 (Tue, 01 Dec 2026) [score: 0.125]
+  - [安藤 周人 選手紹介 - アルバルク東京](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GcTZMRjFjZXF4OTRycU1fU2JSVWs3NlNEdll2OEVNRzZ4ZTNCS0tiWFJ3NGt6b1ROa1c2SGM4SEFfRlZzdWZiVV8wOUFacDZNcEt1TFhLQkktOWZJVGc?oc=5) - アルバルク東京 (Sat, 28 Nov 2026) [score: 0.125]
   - [【チケット情報】東京サンゴリアスホストゲームチケット概要のご案内（11月25日情報更新） ニュース 東京サントリーサンゴリアス - サントリーホールディングス](https://news.google.com/rss/articles/CBMihwFBVV95cUxNMUJFckVnZG1xWmt5c1ZGN0xIZTFlTTlkQjVNUENTVDQxQVc5ZnhyRnhRRnVuT01YWXdEdWFSQThScDJ1Z3psTU4xUE5OeEJtN1RoZVVnTVBCYkFGVmxEeDRwTEVUWUgyRDVGUDg3MGZMT21EWjVCOEhlS1lBU19RR0p1UXhPc2M?oc=5) - サントリーホールディングス (Wed, 25 Nov 2026) [score: 0.125]
-  - [都営交通×フレーベル館 コラボイベントを開催します！ - 東京都交通局](https://news.google.com/rss/articles/CBMilwFBVV95cUxQYmtxTTc5cDRmNjl3OE5tWURhazhfY2NERHBURVYwQzdPVk5IclNBemZDNnlaSncyaXRjTzZBX0l3VTFvNlJ3dVR1N2lzVERuRjF3Umpla29UZ0tEZV9zdXl5aVNOMmRycWNNN2pSeVA3SGVYZk40QnVNOG00R1ZSYzFDYTZPQlRSa1ZUWmZLODN5V21FS3c0?oc=5) - 東京都交通局 (Mon, 30 Nov 2026) [score: 0.125]
-  - [第18回 勝島王冠(SII) | 重賞レース | レースと日程 - 東京シティ競馬](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xeXB4bnRFQkFFVTEzWWhjRG1tYVNDMzFrS3lhU3ZrVUVhSTVucGZ4OEIydXZwMi02WjhjTU1TNnV0NXVyQjZsU2VYaFUxbXlxTVhuNWVSQUd1am8?oc=5) - 東京シティ競馬 (Fri, 27 Nov 2026) [score: 0.125]
-  - [大河ドラマ「逆賊の幕臣」公式楽曲が誕生！ 東京スカパラダイスオーケストラ『残光』 - NHK](https://news.google.com/rss/articles/CBMid0FVX3lxTE03NS1JQ1dxelhVSU5qdS1QOWtXU1Q1MkFucUtQRDRUQVFxY29sMW5TX0g5RnM3U3A4LW1Vc185ZXJ0bDZPOWlHTmwxOWlURGc2MkNXSjZNZ3lKZFhwQmJ4MjdHSDczeEhZNkpLM1VxcDBhRTd1Y0tF?oc=5) - NHK (Mon, 30 Nov 2026) [score: 0.125]
-  - [東京都公立学校臨時的任用教員・時間講師の募集について【令和8・9年度採用名簿登載選考】 - 東京都教育委員会](https://news.google.com/rss/articles/CBMidEFVX3lxTE1oZXdidGpsbTREVWloaTNFZE1Yam1iQkhUNHR0d25SUnE3UGJYY2kzQTlDNXlzblExYURyT3NOY2dPS29DRVlLbmpuUF9XWW5oOS1nME9weHVTQ1o1Mzc4N2dGdndCeFZMZlQ2SEtuTlN3UmJ3?oc=5) - 東京都教育委員会 (Wed, 18 Nov 2026) [score: 0.125]
-  - [なぜFC東京は「多摩川クラシコだから、何かをやる」をやめるのか｜FC TOKYO FANZONE｜FC東京オフィシャルホームページ - FC東京オフィシャルホームページ](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YSzgyaExyQXVhVkc5cFJZT3BtS2t3SktGZVgyUVlzT3dsc3ZqN0JoanBUdzFFZk9kWG5hZDk5dUk3azhtVkFEOEgzN2FkcWZJaGhUUjNTaGh5RVViSm5UaWdR?oc=5) - FC東京オフィシャルホームページ (Mon, 30 Nov 2026) [score: 0.125]
+  - [笑顔と学びの体験活動プロジェクト|教育内容 - 東京都教育委員会](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTGRqVTV4ejEzd2N1ZmM0VThlZ1hfbEt5UVBmRUhBMFZQZ1ZYYUt0X25jUUFfTTc4QV8yTm1CZjBZVUJwS3hxdWxoNVRSNmlTRVZoc1lWQlQ2RHlSb3Q5RmxUMEJUZFB4SmxLcEREbmpNMzVydnI1UUZ3LVJndkZ1RG1DZWxteUt1?oc=5) - 東京都教育委員会 (Thu, 19 Nov 2026) [score: 0.125]
+  - [東京大学とシスコシステムズ、ワット・ビット連携や AIセキュリティなど幅広い分野での連携に合意 - 東京大学](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wR01SaTlGUEppQjRqejdFOGd1bll0NmR0LW9WekJaOUIydWp6QVFqMFRTWFUtdEVQOG1uQjNvUXRoTi1QZUVGQkd0NExzT1FNbWNYX1dMV3JCb2djZzdtRldxQzQySTJ1?oc=5) - 東京大学 (Wed, 02 Dec 2026) [score: 0.125]
+  - [いずみさの鉄道フェスタ出展のお知らせ - ことでんグループ](https://news.google.com/rss/articles/CBMihwFBVV95cUxOc1NNOVFCV0t3NGcweGE2Y1J4RzNZUjJGWmdmbFBtc3pURVBvLXZ2amhxT0NKRm9PYU9ZZ1ZCN2xNR0htZTNLMWRQdktnYUxyNlRPM1BlR3JVZVBPMkswTnhZSHdWT3hjRVJ4UVRJaXZrRFNJZzR4U3NnMl9vb1AyTmQ2MldudnM?oc=5) - ことでんグループ (Wed, 02 Dec 2026) [score: 0.125]
 - 海外の関連ニュース:
-  - [Artist transforms typewriter keystrokes into portraits of beloved authors](https://news.google.com/rss/articles/CBMieEFVX3lxTE91UXVXYmVxZFVpSzZhMWVueldaU2QxZ2s5THdvQ2FOOUpsWmdtRHlxR1VKRmlpLVBvb2ZJLVRfMWJQVFBVSWJjMW14bFJhd0NrLWVZMXJZSmdkYmhyU1NKMGRhTF9pUTA2M3lIbGh2dXNkUXZrYXFEVA?oc=5) - WBUR (2026-11-30T17:08) [score: 0.333]
-  - [Taylor Swift Is the Top Artist of 2026](https://news.google.com/rss/articles/CBMibkFVX3lxTE1EUi14cnowRFhDX2JHbVdzU3M5Q3RiM0R1Y1lzR1VhRlRlOHlEMDRrX0dNTVdqVkFqWk1vTEFOSzlnMGI2aXlnU25BWmJ2UDJRNW5acnJMODFqZFRlNkVyaXFzd2E2WUFRelB4X0FB?oc=5) - Billboard (2026-11-30T15:28) [score: 0.333]
-  - [2027 Community Artist in the Parks Announced](https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwdkpxZlI3YnRmRlRaNFFCa2RGTXM1cWVZcDliSUdjNVF4SFBEUWdLTERqMWM1eTBtUE0yT0hEem5LaFFLN3VCckhsZVJUMEtnZ2hiWTRXTE9CMGRYMnBfdm5n?oc=5) - National Park Service (.gov) (2026-11-30T20:48) [score: 0.333]
-  - [Can Fashion Separate Art From the Artist? Bentley Expert Weighs in on Designer John Galliano, Met Gala.](https://news.google.com/rss/articles/CBMitAFBVV95cUxPcnFjM0lsanhIZDFRSUNuWFFyZ280X3lmMmpoTTlKYkdFeGtCNHhWQllWQ0J1djVXNVh5Z0VOY3AtbHdsem5nZlR2X2Z2SXZFN0FOZGRlOXFqZEJ5eW0zemNRbW9QemtxQ1VZRG1uUWN3aGE0b2Jub3NSblIzSGY4SGFiR1V3Ump1ZG56VHY5MDg4NkFaZEs2eWd2ZVJLYmxqS3ZMYjlKUERzZThFU0NsOW9memQ?oc=5) - Bentley University (2026-11-30T16:55) [score: 0.333]
-  - ["Material and Typographic Translations of Vasily Kamensky's Tango with Cows" with Book Artist Daniel Mellis](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BVnZUOGRJdU5zbng2cGVad2ZHZTctVWNYWGh3ZU00MEhtM0Vtb0FoRnBqbFVyUlplNUtLUWg3OUxxcDNwQ09BUnlFaTNNUF9ydVVhVy01UUlXdnYtY2ZmRnEwSHVuQTg?oc=5) - Amherst College (2026-11-30T20:16) [score: 0.333]
-  - [After 50 Years in Federal Prison, Leonard Peltier’s Career as an Artist Is Just Beginning](https://news.google.com/rss/articles/CBMipwFBVV95cUxPWmtJeVI1d2F0aUhJSU5pelZ4N3VuY21WaGlQZkJYMDdaejQwU1pIZ3pZRzlETGRhdzV4Y01ISnFWS2sxWGlSMHNNSk5FeUk5Si12SWRQR3pjSUE5bkZZTVB1MEdCaFhKSlhzajByVlY5cnp2blI3X2Z0dWFIOThYUWxZNXVqb19YZ3kwTjNQNDB5Z1pvcHVrUzA2dTNEYlRxRXNia1lJbw?oc=5) - ARTnews.com (2026-11-30T19:30) [score: 0.333]
-  - [Funeral held for Philly hip-hop artist who was killed by stray bullet](https://news.google.com/rss/articles/CBMivgFBVV95cUxOa21BWlU0c3A2RzNweEh6SlZrQUhiRkZmbWc3bzBJYnFyS05vWUZpMFlkN1hQcGR6cnpFYUhxbnZMYksyQnJna2RmR1B3QlBPczg1RjhidnV0NDNKZ0lTbHVDdjZSUmZhZXY4RkU4Uy1OWDY3b1NkaVhmT0VDYjUtck9UNFpqY2R4TXIzX01HZVVydUVSRUVSUnhtMVZtZEpzbnoxMHZXSTBscElBcTc2ZVRHdkxfRlB3M1N6QXRR0gHGAUFVX3lxTFB0RktENWJkVmhwVHhvTi1YdlR6ZDFOQjBFNzJMX1ZPZ0Z0RVF1N0tBOUlyYTNIM0NzZmRVQXJhU0ZIVUNpdkg5VzY1SE9wLTF2dVplT0g3ZFkwX1NWRDZKOHl4V3dVRVhqVXZUaE9DSHg0azh0U01Qck1ZekFaRHhVS3RwaEtDaDdRUFRVa1Nha3JkSEpTT3hrMUg5Q2JfRU84QXItazZFd1hkUGJ6eG9rMUZnYTJQaGZKZTZNM3V1bXc2RmFJUQ?oc=5) - NBC10 Philadelphia (2026-11-30T19:21) [score: 0.333]
-  - [This British Artist Uses the Land as His Canvas. His Latest Subject: Big Bend.](https://news.google.com/rss/articles/CBMiakFVX3lxTE9YRl9JWk1jQ1plbnFHb1BIOHdzRDRmZFpuVW9WSmduNTRGZXN6cVdpNXFodkktOU44M3lJcTNRdEZvOGlGSEJGak9KTjd6MUwwbkRUbWRFQllnZEJyUzlvNWRZSV9WQUlYWlE?oc=5) - Texas Monthly (2026-11-30T12:00) [score: 0.333]
-  - [An Artist-Centered Guide to Miami Art Week 2026](https://news.google.com/rss/articles/CBMif0FVX3lxTE1pQmtIeHgySlRnbVhmYUVNc1VsLXkxT1RLdUdkRjh6UGpPcTFzRl9GY193SnQ5WGRFbTNhTlVrZ3FvTHNob1B0MnRzVmtfeGpTUWJ6QzViZnEzZEtPazhsUVFaUGVxaXc5STZFNS1lRkw2YmV2WC1vU0ZKOWVZTzg?oc=5) - Hyperallergic (2026-11-30T23:04) [score: 0.333]
-  - [Remembering David Evan Johnson, botanist, mycologist, artist, hammer enthusiast](https://news.google.com/rss/articles/CBMitgFBVV95cUxOdEJKMGstTTlqd0I4MTdpb3pfRGlIV0ZhbzAxcXY1S1NzNE9iVE9BRVZ0VVBaSUw4UklOYWJYakVLdFhzTmkwWUNqc05KQ0RHeHEwUHpPN0N1VWdqMUNYX2RZNW0yTnRUSGFQMjlXR0pKdm54WUN4dlFKOHdST0JVVnVyX2pydXQ0MXFGXzFIT2RLNWFJQmhhMHB2cEt5clNNajZ3Y29DN3p4RXU3TV81WElpOUJMdw?oc=5) - Berkeleyside (2026-11-30T17:29) [score: 0.333]
+  - [Sabres, Buffalo AKG Art Museum announce return of ‘Community Artist Series’](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbHVJdEdad19jaFdHb2hfWVdOQ1FLcUt3X2RnVWUzdWJROGxIcGE1VmZWWDVndEczVlFtdjBrLUFjVXUtcDhtX0ZETVlsNHRrYktMZWhzcEtaQ0lTdDYtSkdFUldCQVZielJzeHpvMVBKV2I1R2pJOWp0a05CV3NnWW5mbVgybnhRVXBtck8xSTdkMzY1VHpz?oc=5) - NHL.com (2026-12-01T20:37) [score: 0.333]
+  - [Application opens for $50,000 Kresge Artist Fellowships and $5,000 Gilda Awards](https://news.google.com/rss/articles/CBMirAFBVV95cUxPLTYxUlFNNW80RVFZZmJTMVVBV3c4T3h4alpWRVJCNFhXSTJLSFlfSmhpQnZmY0tickVPdF9VSlVHUXJpTFNGb0RYYWxDbnpKdzdVZzR1dkpHSEpHYURZNGJMdWRrWUdRRXRvNmxiSFltMk5FWkQ2bnk2QmQ3aTlqSnFNQ3NELUNYRTRPekRzWGoyNGdZdzVRYnBldlhjSnJZRjdNUk9vdzdLck83?oc=5) - Kresge Foundation (2026-12-01T15:00) [score: 0.333]
+  - [San Antonio artist Bhaswati Sinha takes her work beyond galleries and into spaces where people need it most](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOeDZ6OXRfS0RISlY0NEQ2dmx2QjRTNy1sWV9JMF9vdkhqUlQ3dXhWdkNBOFNRcmxONTNJRDl5cDlrckpOU0l5cmFMWC1HZWhyU1pPVkRQbXFwLUVKQzI5YklTSDduYlNTOG9EbG1RajZIdjdNb1BhNHlNMFFqNGV3UFFQYWpfWmRYS2d4N09vVHl4SUh1UUFvcUIzbDdKTjRKVk5iQ3lGUGw1SVM5aERpZ0NnU0N6R0lGNGQ2TFRySFgwSXZkV0hTaGJnOGVMUTg1Rm9aOE9CMURrMVRWSVdsLV9IQ2JUZw?oc=5) - Texas Public Radio | TPR (2026-12-02T03:17) [score: 0.333]
+  - [Twin Cities Con 2026: Cosplay, voice actors and a weekend in artist alley -](https://news.google.com/rss/articles/CBMisAFBVV95cUxNNlhISmxOd0drV3BRRlJhM0FucEVfaHpNU2xjamFWRklOWXhjV3NqUjdBQVFSQTRCZ05VVDA2TkMyNmJLR3cwYzAwLVVWcFpxNm9ISkZkV29aOVVYNlh4QWxGYjZXYjBFeExyVFprNDc3dWNPd3JpblBVOXRCbnFRQzFEUWxlR0pUWW5FWXh2NXREUVRBc3A0eE05MENCdkp1amFpR3VsY0I4NG9xNmpvcw?oc=5) - Metro State University (2026-12-01T16:47) [score: 0.333]
+  - [Artist Otherwise Known As: Sienna Kelley ’27](https://news.google.com/rss/articles/CBMiigFBVV95cUxQbzVUdXlNZ2RLQkVpNGtOR0JQdnZBenQ2UEN3bl9QY3Nhc2trRkVLRmFEZHV4WHNuZDJRVk9kcXM0OU50LUNXZ1VxMTZoaHdiYXVjdkNZWFoteWduRFlCZWViZURqLXJ3YWtWUFZndHJCQTNRc3JLLUstWFJ6NVlqTnlGdHNSTUJDYkE?oc=5) - The Williams Record (2026-12-02T08:41) [score: 0.333]
+  - [A Meeting With Artist Doug Mahnke and CGC Comics President Matt Nelson at NYCC](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdXRMWXpGVUw4V0FHVmtvX1M3TlVJcTdCWEJNS0h1UmZMR1JXa0pYcGJjU0ZjeE1JTmhZT1kwOGNQN0swN2RKYlZLeUd5RXFodzJqa2dhU3FPbzBENGlUbG1WS3dyLWlPYW8zVnNwelAyUGluYTVCUkhWamlYSVA1RkZjT1ltWDVTbnoxcF9wMDY1Ri1aSjROQmRUXzFoSWF5Uy1UUktTS2kxOEE?oc=5) - Anime Herald (2026-12-02T01:32) [score: 0.333]
+  - [DMA Director's Origin as an 'En Plein Air' Artist](https://news.google.com/rss/articles/CBMigwFBVV95cUxNMTYyd0J5SzBUWkR5OGtuRjdiT3JMa0lLd05SdGMxYmJQTzVWTkNnMlNmT1gyYWwzdnhIQy1aMGk4UmRpR1NzOFdKQ2kwTkt4dXhVOHVjRWlZTFZZd1Q2ZFZBT1RfdDVjNkVrcm91WkF6V2hScWhmc2dtS0pFZHdzQTZMRQ?oc=5) - D Magazine (2026-12-01T14:00) [score: 0.333]
+  - [Miami chronicles a century of the city's artist-run spaces](https://news.google.com/rss/articles/CBMiogFBVV95cUxPU3hhcTVTeHFtZk45WXVWdFZhRkcwb2JzOGo4MzBSVEJoSnpWQlJKYmpPNEZhTWxDU3VIRG9KQjlIVkdJWHc0REdzcVY1OC1NdnQ2VVliMHhXSzFyR1ZGOEhBaXNMdGlVQXVTT3k0UWpsSkdTMjZmLVpwbmsydEliTzFGbm1oLVA5MWdqTlVIQVMyRHRhM3FxWDZ6ajF2ZlVneHc?oc=5) - The Art Newspaper (2026-12-02T00:54) [score: 0.333]
+  - [Gospel Artist Courtney C. Franklin Passes Away](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRElGb2RiVi1ReGRXdnllcUluNmlySU5hbFduUURTanBtcjZrMjZveDZYMFVDbnY2eC1NWXBXajhMbzNlbTk3Q0lsUl92YzlXZzdjUDlSaG1KNk5rU3VxcDZYRERvWXh0VUhyWUNvVG1SN2U1TXBlNXpXd1lNYWN1VA?oc=5) - Gospel Music Association (2026-12-01T18:44) [score: 0.333]
+  - [Artist Keith Lafuente Made a Muppet Waiter With a Six-Pack. It's More Profound Than It Sounds.](https://news.google.com/rss/articles/CBMiigFBVV95cUxQNEg2dTBOMEE3SEZfZUpSMFAxdHZmcTViSG13bmY3aGQ5bTM3aXBlanhaamFPZE4wTXJLVmtYNDdVZy1feGdySWs1a3Atbk9GNUItTWlKVWhWTXczUHBqVUN2ZWRCYy1udkJoUG5hSFE4eVlrUVRLcm1OdVNqQUhiQnVZUmhPWFBEeWc?oc=5) - Cultured Mag (2026-12-01T15:42) [score: 0.333]
 
 #### 動画: [【日本映画の快挙】『ゴジラ-0.0』が全米公開でオープニング1位に！外国語の実写映画としての記録を大幅に更新し、前作の3倍のOP興行収入を叩き出す](https://www.youtube.com/watch?v=pqMUoYisBK4)
-- 公開日: 2026-11-09 / 再生数: 321,505 / 高評価: 6,641 / 視聴者関心度: x0.93
+- 公開日: 2026-11-09 / 再生数: 322,172 / 高評価: 6,651 / 視聴者関心度: x0.93
 - キーワード: ゴジラ, 快挙, 記録, 更新, オープニング, 日本映画, 全米公開, 外国語
 - 英訳キーワード: Godzilla, Recording, Opening, Cinema of Japan, Foreign language
-- 視聴者コメントの頻出語: ゴジラ, 映画, アメリカ, 作品, ハリウッド, 最高, IMAX, アニメ, ハードル, マジ
+- 視聴者コメントの頻出語: ゴジラ, 映画, アメリカ, 作品, 評価, ハリウッド, 最高, IMAX, アニメ, ハードル
 - 国内の関連ニュース:
+  - [『ゴジラ-0.0』世界興収200億円突破 北米で『ゴジラ-1.0』超え、外国語実写歴代2位の快挙（シネマトゥデイ） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1QOC1qS1hPUl9VYXFMQUVLb2trSmNWRV95TnRWMjU1WjgzMGt5dzhveVJDVHFnNkx3eUFmTFFlc2JkQk9pZFgyMGY2U3hnS1FSLVAwTGVCVUtHTFd1UnhQZ3BvUkNBekVqT2xfQ0p4TTBjb3ZmYlVKNUQ5a0FXVkk?oc=5) - Yahoo!ニュース (Mon, 30 Nov 2026) [score: 0.375]
   - [「ゴジラ―0.0」世界興収200億円突破！北米興行収入では外国語実写映画の歴代ランキング2位に（スポニチアネックス） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5zUmZBQTJLVVp2ZWRnLWJaRmZWdW43SGRjdGpJY3pxYlNjb3FNcE16X0Z6Vno5bzVtTVp4aTB0d3luQU42OEtycWpFemZJbFRseG9PYUkxaFdlbURxSUhjYWstYzQ5Z0tqREphUDJOUHZicmlxLXctLXVOSFZLZEU?oc=5) - Yahoo!ニュース (Mon, 30 Nov 2026) [score: 0.25]
-  - [映画「ゴジラ-0.0」ロケ地滋賀を巡ろう！！ - 滋賀県](https://news.google.com/rss/articles/CBMiakFVX3lxTFBZMUNEUXdDY1BoSEpXMVktcGk2LTFBVkVBMkJXYmlEWFlCaHJ0cTlfbmhDcWs2UDlWbFJrd2FRY0x4WS1LcmtTVTNHYXZSMjB0WC1hWXc5LUdHZGxwMmpLZEQyMFotcHM5Q0E?oc=5) - 滋賀県 (Fri, 20 Nov 2026) [score: 0.125]
   - [映画『ゴジラ-0.0』公開記念 リアル謎解き周遊ゲームを開催！ - 舞鶴市 公式ホームページ](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXbnhrQkRiRExRR2RrcGNuSTluQ0d0S2dyNW5Xc0pSTzR5ZkxmMmhxYWVMS1VSTHVHUElpNjllTHhmdHpGWGFHYVZDbW9sNUd0QlF4WnZ0LU43NHozVzJ1dDJKRy1RTm8?oc=5) - 舞鶴市 公式ホームページ (Fri, 20 Nov 2026) [score: 0.125]
-  - [『ゴジラ-0.0』大大大ヒット御礼舞台挨拶 - 東宝株式会社](https://news.google.com/rss/articles/CBMigAFBVV95cUxPbXNtMlJvaGloVDZoUjMtOUVjczR6ZS1lblJxR2R3WnEwOWpOV1dVOHA4eEpwaVR1OGxaWl9UcXlrV0ZWSjJfUnFITW85TmYzZHRKd2Uxd3p6MkU2T3I5WUZPeTFoZ1dMLVAwczVaRHpaaGVZVDljQzRRWnJ0ME5KaQ?oc=5) - 東宝株式会社 (Tue, 17 Nov 2026) [score: 0.125]
-  - [豊川稲荷が映画「ゴジラ0.0」とコラボ第2弾 墨絵師の西元さんが「キングギドラ」描く - 東愛知新聞](https://news.google.com/rss/articles/CBMiXEFVX3lxTE13UTdJYTBDTXZMcjZkY1dyaVpIejNsTUN5eUdqVlBHcDJ4ZXhud1hrMWRJQ1UzZWdTTWJWR05FSmwwdERJNnN3cVJ6WEJFdFdWR2RuWDdFQldleUJs?oc=5) - 東愛知新聞 (Sun, 22 Nov 2026) [score: 0.125]
-  - [「ゴジラ-0.0」前作の約3倍のスピードで興行収入53億円突破！ キングギドラの姿を捉えた新場面写真を披露 - 映画.com](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5GaHRvdl8wOFM5VVdMWmhTVWJPdDI4Qkt4c1V2M2dZbDJNZVJwNnlJaWVaRTlHOE5yM3JxX3NQQXBLcGU4VlQ3OWpB?oc=5) - 映画.com (Tue, 24 Nov 2026) [score: 0.125]
-  - [山崎貴監督、なぜ「ゴジラ」で広島を描いたのか 葛藤とニューヨークに込めた思い - オリコンニュース](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BV283eEtyVE9ybVVieFFQS3B3Q05NenlfU3k4ckRmME5IVm41QmxaTUpGaDE0OXRfNGF1YVk3MWtDX2pwdTdKbldzOUdiNzVDY2FiZVVB?oc=5) - オリコンニュース (Wed, 25 Nov 2026) [score: 0.125]
-  - [紅葉、新作ゴジラ映画とコラボ、茨城・袋田の滝がライトアップで競演 [茨城県] - 朝日新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UcjNTMUFRRXZmT0ZVcWtabnNua1NMdEY2cHZUWGFfSzJ0d2lWelJOOFBhMEVIR01YYXhzT2dnRlJWWXBXWHhmV2E0eFFzcWJuM1F6TEVwVExXN1paZ0x0Ui0wZ3FnNzQ?oc=5) - 朝日新聞 (Fri, 20 Nov 2026) [score: 0.125]
-  - [東宝、カプセルトイ参入「ゴジだま」。「ゴジラ-0.0」やサンリオコラボのチャーム - AV Watch](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xV1VNejRGNk5QMVVQX0R3WFM5VnRYTzFQTncyaUN5Vld0cTRZdGpGcmlUOFc5Mi01blhuRzVuTXRLWFkxazE0RTdYVE40b2hXYXNWMzh6NWR2eFNBa05lcXpXMA?oc=5) - AV Watch (Wed, 25 Nov 2026) [score: 0.125]
+  - [ゴジラ-0.0、北米で大ヒット 前作の「幸運」去った東宝の秘策は - 朝日新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pd3lNUGpWZzU0ZndaMHNhR1Q2cktrSGFqZ1FkcHBBaFRMYzVMSjlyN2Y4UERUblhiUzdSNk4xWlVLT3pocjVhUjQzckI4eTVQQnVzdm9vZElHYjQ5bjAyUG1GQzZ3WjQ?oc=5) - 朝日新聞 (Mon, 30 Nov 2026) [score: 0.125]
+  - [「ゴジラ-0.0」の重厚なシルエットが文具に！ “絵を描く手帳”「ターレンス」スケッチブックがコラボデザインで登場 - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE0wQXVIUVEwQ0N1bjJvT2dyZ3dCMzByTnpyY3J4UTllQm4yZnIzcTVwcmZESmVubGJEYWl4dzNUbS11SDI2NXdJdmhRMnlSaDNYOEY3U0Vhd1VYNmxYYmJOTklFZFdfM0RJSkVrSW5sWU5MTmh0ZFR6UzZXTkIxSEE?oc=5) - Yahoo!ニュース (Tue, 01 Dec 2026) [score: 0.125]
+  - [映画「ゴジラ-0.0」ロケ地滋賀を巡ろう！！ - 滋賀県](https://news.google.com/rss/articles/CBMiakFVX3lxTFBZMUNEUXdDY1BoSEpXMVktcGk2LTFBVkVBMkJXYmlEWFlCaHJ0cTlfbmhDcWs2UDlWbFJrd2FRY0x4WS1LcmtTVTNHYXZSMjB0WC1hWXc5LUdHZGxwMmpLZEQyMFotcHM5Q0E?oc=5) - 滋賀県 (Fri, 20 Nov 2026) [score: 0.125]
+  - [東雲うみ、『ゴジラ-0.0』出演「キングギドラの最初の犠牲者になれたことがうれしかった」 山崎貴監督と模型誌の表紙も飾る - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE95bjByME5ma2JJU2RsbEpWWlJHcGdDR2hpWTQxM2tsaWs4aTUtWGZQYy1xRXdIaHQ5Nk0wWjlrZm9Gdl9LbFluTF9KSU83N2FYWmI5clZOSEJzdDZlSnprb2dTYTdpNGx4cW9BSExuS0syY1NROFVwMFdBMDZYOXc?oc=5) - Yahoo!ニュース (Thu, 26 Nov 2026) [score: 0.125]
 - 海外の関連ニュース:
-  - [Meta glasses thief gave himself away by recording his face, Canadian police say](https://www.theguardian.com/world/2026/nov/30/meta-smart-glasses-theft-canada) - The Guardian (2026-11-30T18:21) [score: 0.2]
-  - [Hexed Officially Bombs With $32 Million Thanksgiving Opening](https://cosmicbook.news/hexed-bomb) - Cosmic Book News (2026-11-30T02:33) [score: 0.2]
-  - [Avengers: Doomsday Director Teases MCU Crossover's Epic Opening Scene](https://www.cbr.com/avengers-doomsday-joe-russo-confirms-opening-scene-first-shot/) - CBR (2026-12-01T03:00) [score: 0.2]
-  - [Pepperdine Announces Grand Opening Weekend Festivities at The Mountain at Mullin Park](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX2xEbk9YQVhfV3ZuMDlpY2tqUzNoMGxhYU9KMjdkUWdKd3hiQmt4ZFNybGNsaXZSWnM2aHBTSnhsVjBPVExzNGdydGgxU181NjNVWldrU2VwalE1dnFFdldYSkRBLXZMNlAxUVYwRUo4cFFDdFhmTjFvWTRSWjFHcDhyMWZkUldQRXRTNGZwOGpuZ3NuaGE2eUp6R2tmZUVJMHZNa2xQQzRRanA5VzgzaERzWVB2Y29fcnlyUXJRa0NUSHNVNnF0eA?oc=5) - Pepperdine University Athletics (2026-11-30T20:01) [score: 0.2]
-  - [Latin America and the "Godzilla" El Niño: Managing Agriculture, Energy, and Migration Risks](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTXpLQ1g3T2tsUFhaSms3R1NTV0F6c0tUVm9jdTRXVjVkXzQwNG16NjZkZ0VBY0FHM3BfMTFhamZZQ3Vsbi1CNy1sejBkdU1tOW1nN0pTQ3k0UDd3TDRqdTdhdEZsTlNNWWozS3ZzaGxGT1FHbmhtYU9DTGR6Zk1zczFHR085RzFja3RzaXYzNTJyNnVyUlNQYm41aUhOem1BSVBtaGNmbzBaQzd3a3FVNGNKdEJXRlZl?oc=5) - Stimson Center (2026-11-30T16:33) [score: 0.2]
-  - [Trailblazers Draw #3 BYU in Opening Round of NCAA Tournament](https://news.google.com/rss/articles/CBMivgFBVV95cUxPd0ZSc2tILTNlVlBiQXRwQkxKdC04TDRqZUtybUlZV1M0bEIwRXNQb1h5T3BNeE8tRTFVLUtackZhTmUyYjE2SU1qSnFOelkzcWc4WmcybEIyS2piZXdBWGp3Y0FlNUlrU3FDMTdGOF8zZGw2Wk1iTURFcUJ2VklRcDFqN0pTajhpYnpya1pBMzJ3OWlubE15bVpRZFc5ZVhGNTVNQm5VRW0xVG5vVHNtY1RKVXFaVk5Zelh0aFRn?oc=5) - Big Sky Conference (2026-11-30T18:08) [score: 0.2]
-  - [Japan Box Office: Godzilla Minus Zero Remains No. 1 in 4th Weekend](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbHVlLTNCVXZfeHRCOXpzT3B1ekR1SHB5TFhfUTdNQjdua1h0cFV2amtsM1Bpb1N5QW03X2JFbkZZVU1MTWZqZ25ieTM1MHhHYTRndU5qZS1PVzdRbEhxMHlXME5oQWdNN3hjMHpOcElrTk41cHZaQUZBME5TelpZQThXcnFUZnFsdXVMNTdRcTlSYVAtbVRfTmlFQU5Nd0FLWWdBZFJHU0x4Sjg?oc=5) - Crunchyroll (2026-12-01T01:36) [score: 0.2]
-  - [New Chick-fil-A Opening in Sugar Land](https://news.google.com/rss/articles/CBMilAFBVV95cUxONnF2aEg4OTBlalBnV0x4MWp2U1NWVzRDTUJrOWpSQXhnRDNFVVJVWW8wNEpFWVdUOWNyOTAyZVNiNmY0SjMwTV9idmtRZUxhVTJYMlhZYk5Vd0lUSGQyTTFhZEl4VjQwVlBQSDM3dEIwZ1hha0tULXU5MzYxYjJVUExDWGFsUVZBMi1RenQ2YUxRZXZM?oc=5) - Chick-fil-A (2026-11-30T13:55) [score: 0.2]
-  - [An expanded enzymatic toolkit for recording RNA interaction and localization history](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBybm1YQktUUnJpN19sWm1lc2d4Y2F4NmFzbk9yUV83UDlfMEcydERZd09rOGtwd2xGWDRONjBiU2owY1VJeEVDNXN3cnVsTjZSM08yRjZLS3hZUmRCSkZR?oc=5) - Nature (2026-11-30T10:55) [score: 0.2]
-  - [First Chick-fil-A Opening in Heath](https://news.google.com/rss/articles/CBMidkFVX3lxTFBGeEl3RGdvQkl2QkRvTS1HdHAyeDEwNXM0UmdkdGQyQ21ZU05GZ211eWthaGtDQmZ0c2dua0tGYlFnMlQyeG1ETllaRFZfUzRTcmp1TUlvQkduMnh1dWxxMlJrN29BcFMxWFgwRFkwRHN4dlVmOHc?oc=5) - Chick-fil-A (2026-11-30T16:25) [score: 0.2]
+  - [Spain’s socialist defeat gives Trump admin opening to push for major global policy shift](https://www.foxnews.com/politics/spain-socialist-defeat-gives-trump-admin-opening-push-major-global-policy-shift) - Fox News (2026-12-01T11:00) [score: 0.2]
+  - [Read Jensen Huang’s Opening Statement To Congress In Full](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMmlqa3o0ZlRTTHUtUFUzSzNRb2pvaUh0Tl9JbjBlUHlQZE04QnFndHBUcEstVkNzdFpJWUVLTVpXQWtuQ3VuZW5heU1JSXRZUGpFUHh2YlBaTkZJUk1GdmdkaU1QenViUEVNN285SFB0VmMyZVBkcUdodC1mRTBuVVpCZC1tU0VaQlJBaXE2ci1jMUl0eUNETjgxeFFjei1nQzd1WXVDV0lvUVdieGc?oc=5) - Forbes (2026-12-01T15:26) [score: 0.2]
+  - [Read: Jensen Huang’s opening statement to Congress](https://news.google.com/rss/articles/CBMimwFBVV95cUxOZFpxRS1DYlY1a0w1QV9uT3kzVUpoTjFEcm9BTmdXZlVrRnZIaEFLY0pmX0hZYldtUGVJNzIxZGs0VU9BSXVuVWl4WFlrMWwtMklwZ2xjeXp3aWNPR1BEUElzTkkwYy16T09VazltUGlNSW5CZGNNN2dyN1ZYOTlqS2xrTG9HcVQ0VVp4WWhNZjFoQzN2anFDVTZVRdIBoAFBVV95cUxOTE5Dbmp2WVhvMUZSWmRUUTFuVUtNamxRZU8xZGswd0c0OFNneFRNbXY1X1JTcVU5a3hnRDlmUzZEanpfRk5JZHB6QTZaQmh0ajRiSl84aFByakFEZlpXTzE4WkVZc1hmeVNTLXZhOHJpV0hNOWg2X2dnTWJDeFp0elpxV1lLSGxSQk5CUUZ3Q29MaWpaZ05MTlAtVXNtSTBu?oc=5) - The Hill (2026-12-01T14:48) [score: 0.2]
+  - [HELPS is opening enrollment for the spring cohort of the Heart Health Program](https://news.google.com/rss/articles/CBMirgFBVV95cUxNM2NxSVhJUW40bFhVVERnc2pyVU5teVdJYkR4SmczZ3FzNjlmSlJXeXBJd0ExMDlGSUlRMjhCUTAxQjdxc0J1cjdZeWEwd0ZNVkJfOVFGZmxsaXdnVm5lTm51QkVwbE9JaGZUWDVjeDQ3amxsU1hYYVctLWpBLWtnUUZwdGNWdGhhWnJQQ0FiTGZXNE1ZemdVS0g3blUweWRPdTc5cWg0QVlrdnJZUmc?oc=5) - Inside WFU (2026-12-01T17:52) [score: 0.2]
+  - [‘Godzilla Minus Zero’ fights to balance emotional weight and explosive action](https://news.google.com/rss/articles/CBMitwFBVV95cUxPWUtXN1B1UE5IWFFWTi1wQXlCbEx1UVZYc1ZSbW5zYTF1MlB5YmxyU1ctVlg0aXNIWWluTFpsa1RjVWJYcTR2cmRpeURJb1ctOEJwbUxzbVVDSFc5VHlUWU1CQVFVcUQ4NjdNSjFjMG5DdEhvQkJEdGk2YkVlOWpHMUV4M25VdmZYdnJDZDY2TlVoNFM0a0lIcHd0TUo3SDJxZ0w1b1Fyb3diYl9hVW9jdExOOTEwSkk?oc=5) - The Michigan Daily (2026-12-02T06:00) [score: 0.2]
+  - [Anthropic shakes off post-IPO slump to surpass debut opening price](https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzhBOUdfbTNUTWdNWW9hanpQRXZrVjk5TEh4LTdaSXRmMTRjRWY0MFpDUkhWV0JhQnhlS2tPdHFOMzVPajNQSEU5QTJ3SWhmbkIzc3h3eF9IUFpLcnlSLXVCenh5YmlrWEQ4TmNiUGoyNndob3NMbEpsVFBqSVQyRTBWdkNGbFV1MXpZTU5UM3FjRlhzdkx6b1JobFZ4WV8xcm1EX1VseUpKNm90TUVZc0dzNklBRnRYYmJPQ0Y3dTlLamd1aFE?oc=5) - Reuters (2026-12-01T20:09) [score: 0.2]
+  - [Alicia Keys Will Kick Off Super Bowl LXI With Opening Ceremony Performance](https://news.google.com/rss/articles/CBMiowFBVV95cUxOcWk2SE9nRkJ2MU5sMFVSQUZZUjhBMThJMjdkbjZMM0dlandITUlWeDFIcENQNDJfcUdmRlhjVW9Eam5IVVJCQTh3ZTNSVDRNUjVvS1ljNXExUGJpYk1LMUlPaHhhVjBtU2ppYmFZZnR3LWxJR3U0QUNJTGdsWnVMYnRxQkdVMHRycjZwTmtFV19LUDBnbjFCSzhpdVZhYzc0bkIw?oc=5) - Rolling Stone (2026-12-01T17:53) [score: 0.2]
+  - [The Florida Highway Patrol Announces the Opening of its FHP Pursuit Operations Training Facility](https://news.google.com/rss/articles/CBMiywFBVV95cUxOSzJUNkdkWjQzeWVpZDRkeXJyRktsdzkxNVlmWEZFWTdKNnBMYzg3eVhuNWoxZm1qNUxIYmQyV19aUEViQi1MeDRSbW1ZWW16X09LX2dZX1VYQzlmZGtTM19kbjlqRHQwSHl0bTViUGRmOURSaDREREhBa1lIRGhnaWRiRjU3RkRFOXFyUnc4RXZaZ2VLdThrV2Fod21XNm9rUHQ0SnJ0S1JZZFljVzkzd09EWjBnNzNaeWdOSE9vNVlFMDdwZEFYV2ljcw?oc=5) - Florida Highway Safety and Motor Vehicles (.gov) (2026-12-01T19:08) [score: 0.2]
+  - [WTVA to air recording of Tupelo Christmas parade](https://news.google.com/rss/articles/CBMigAFBVV95cUxNb1podEFaMlBMS1NaUk8wR3BCZUxfSVhKbUhwbmw4T2FyMFkwaGdVMWVxSkQzc0FYNnk1Sms5Q3U3YkdiWjFPU1ZGbkRMa1ozemdlWFFZc28tbERrWklOY3NpSUgxNEw0VHdya0JWbFVrbWpTbW1qT18yazY4b2RUMdIBlAFBVV95cUxPVFc0RExoVFRORC16RnNJT2FPUnlFT3U1T2RNOHB3aVNJeXBPU0tjRHJjdlVnbkQ1dTdMZ19xVmZHQ0lPS28zRkM2R1A1c0o1MHUyVjZ2azVjUnFFdUxaeTg5enE3U051Z25tT19jQ3I1TEdoVDlLckNpWHZybmU2aUNFZFN0SnlRaDF3dGNkZ0RCRm9n?oc=5) - WTVA (2026-12-01T19:22) [score: 0.2]
+  - [Family, attorneys of slain honor student release FaceTime call recording](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVm05NmZEVFVlWTVMbEJKZjh1LWtpNVBJNlRUX2RXQzV3UlNMQ0VEY1JnSTVWTTJUNk9Ddm45QUVaVGczaGg4MVNaRmxnUkFwbDV1MlNVbUZXdHl4ZEdlbzRwQksxV2lJYU9PbC1KV2c1TllCU2tnT0ZDd241a191b09rVVZYTEptVDJPbU9FX194NkNGOWc?oc=5) - FOX 5 Atlanta (2026-12-01T17:01) [score: 0.2]
 
 #### 動画: [「Wokeが戻ってきた！」米中間選挙の結果を受けて配信された人気ポッドキャスト番組が大炎上！チャーリーカーク事件を揶揄する投稿に司会者が30秒近く笑い続けた結果、スポンサーが撤退を発表してしまう](https://www.youtube.com/watch?v=ETPNuG-Ig7g)
-- 公開日: 2026-11-08 / 再生数: 436,754 / 高評価: 8,721 / 視聴者関心度: x1.26
+- 公開日: 2026-11-08 / 再生数: 437,673 / 高評価: 8,726 / 視聴者関心度: x1.26
 - キーワード: 結果, チャーリーカーク, ポッドキャスト, 揶揄, 投稿, 司会者, Wokeが戻ってきた！, スポンサー
 - 英訳キーワード: Result, Charlie Kirk, Podcast, Insult, Media presenter, Sponsor
-- 視聴者コメントの頻出語: 左派, 邪悪, ダメ, トランプ, 思想, イメージ, オバマ, ヤバ, 共和党, 自分
+- 視聴者コメントの頻出語: 左派, 邪悪, ダメ, 思想, トランプ, ヤバ, 共和党, 自分, 左翼, 本気
 - 国内の関連ニュース:
-  - [献立表、放射能検査結果、産地、レシピ - 川崎市](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9XVEVWX01TMU1RT0RSZHd4U2tBdHJMSGJaZ1NoYzZYak5sSDdzeTRpODN3YURZa0c2Z3ZEQmt0aEVOU1FSNG9ibHJnZUNQQVpERjRjZTJQTTJqbF9hQmt3OENjaw?oc=5) - 川崎市 (Wed, 25 Nov 2026) [score: 0.125]
-  - [水戸ホーリーホックジュニア試合結果 - 水戸ホーリーホック公式サイト](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9aU2l4UUhWQVNpUDZoTms4cV9TSUp0QnhhVUVWbEpKZWE3OHkxNy1nNHJ0T2FIRmdvNWRqSURzNmczM05NSWxobnI5SEFpelNmb2Yyd3k4MA?oc=5) - 水戸ホーリーホック公式サイト (Mon, 30 Nov 2026) [score: 0.125]
-  - [卓球 混合団体ワールドカップ2026丨結果速報・日本代表・順位・成績一覧 - Olympics](https://news.google.com/rss/articles/CBMijAFBVV95cUxObmdramlTTmZnTm9fbGQ5QmlmcXlsbHk2N3hRU01salB4dERtNnFIRUtoN19MV0R0QVJRQ2ZkQ2VCckZSd1p6bHRVWWxUcng4dEI0aHZUSHVCMGlZNEVCaHVLbXJ2M01CWUltdXNRQUJmcnhXQjFrYkptWTIzRS10T293NmcwN251aE1YNA?oc=5) - Olympics (Sat, 28 Nov 2026) [score: 0.125]
-  - [神奈川県毎月勤労統計調査地方調査結果報告 令和８年９月分・夏季賞与の集計結果 - 神奈川県](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oeTJ6X09MS0Jhbjl2eHNTajRMbmNfT3hvM2F0VFBNYkZrMHVRWHJ0N2JEUE1DMnZaRk5ZZ1VjN1p3b1RQT1Z4RGZVcUM3U1VzN29tMzJVbUplRkZEQ0R5LXBGV0VqUQ?oc=5) - 神奈川県 (Mon, 30 Nov 2026) [score: 0.125]
-  - [【11/29(日)ミネベア戦】試合結果について - https://www.azul-claro.jp/](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qMzJkVjBjNE9mczl5dlhWSC1lNVpwcXBwSGVzUVFRTHlZX1NCVzRid0ZSOU0yYnZLTE1JbEQ5ZTBwTGJ0d1M3ZVE2bGRWQVJMcnd2UmNuX19GcmgwMHlTckRlYw?oc=5) - https://www.azul-claro.jp/ (Sun, 29 Nov 2026) [score: 0.125]
-  - [11.30(月)トレーニングマッチ vs.ベガルタ仙台 試合結果のお知らせ - モンテディオ山形 オフィシャルサイト](https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2ODNjMy15N0EweWRTNFFjcFJfZzdheVdTRXo0cDRBREkzXzN1aHZpbG9XMEx0bjBBZUU2ZXZvWXZlX2lfOUw4TzhfclMxeHZRU0lVYXRKVlU?oc=5) - モンテディオ山形 オフィシャルサイト (Mon, 30 Nov 2026) [score: 0.125]
-  - [レース結果 - JRA日本中央競馬会](https://news.google.com/rss/articles/CBMifEFVX3lxTE1SRENURGR2RDY3ZzVKSjZxczZKTURBNHZCTnpsZVBFNEZSaFc1dWpuTXA4TjhKVnUxZENzMFhleHNONjVZTkd5WFM1ejB0cTlwS0c0RTktRFVnb0ExdDI3N1FiZHB5cFRvdG1QYU5wdTdyYTJ4Y3F2OHBib3Y?oc=5) - JRA日本中央競馬会 (Sun, 29 Nov 2026) [score: 0.125]
-  - [アイアンマン70.3 （2026/バルディビア）プロカテゴリー結果 - 公益社団法人トライアスロンジャパン](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zWFBOeGRETFJuclVJX2h5OEd4NDU3VExZNU5KQ1lXdnQtRXZ2QVpSZUdnTXhSMmVzV0piZENya1pULXh5Z1dRbE9LWnk5RVIyVUN3bEg2aw?oc=5) - 公益社団法人トライアスロンジャパン (Tue, 01 Dec 2026) [score: 0.125]
+  - [川崎市教育委員会 : 令和8年度実施川崎市立学校教員採用候補者選考試験（秋期選考）の結果について - 川崎市](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xdEhJTkNBWWQ1Q2oyUnZwUUpzR0syWnJQMmJlV3FVTnRhY3VicjRHeUc4NE1EdWdsSmpXYjAxQkktUXVhTzhzYXpabTcwc2U5M3ZWMWRESU1QSjZFWDRLUWs1OA?oc=5) - 川崎市 (Wed, 02 Dec 2026) [score: 0.125]
+  - [アカデミー試合結果(11月28日、11月29日) - 大宮アルディージャ](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkelY3OXlHemZDWWpzc0lQY3pVOTFHaHMxSWcwZDhqUzNxeFVOd1d0MnM2dnByaWJSWEJmYTd3eEh4TXpmdXdnWk1vdTg3YUJZZHExT0xVM0JVdw?oc=5) - 大宮アルディージャ (Tue, 01 Dec 2026) [score: 0.125]
+  - [カブトガニ環境フェスティバル・土産物コンテストの結果発表 - 笠岡市ホームページ](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XTlk2TjFvMVhCRk1NY2JVVlE4YndJMTZxNTdkdVI2QzBsWkw4NEFkQXlGMTBwdUFoVi1zZGh4VzhLbVEwcTVVN2IwTTYwM21KTDJUZVZGZGlGQVJjdlJOWDdabG9kVi1w?oc=5) - 笠岡市ホームページ (Wed, 02 Dec 2026) [score: 0.125]
+  - [【全試合 速報結果＆写真ギャラリー】「ONE SAMURAI 6」メインは和島大海vsシアサラニ、RISE2階級制覇・白鳥大珠が初参戦で現SB王者・手塚翔太と激突、奥脇竜哉、箕輪ひろば、MISAKIが参戦 - ONE Championship](https://news.google.com/rss/articles/CBMi0wJBVV95cUxQM0xRSHhVaTZVMXNpeXVHS2FuM2VKQWZEdEk2a1FuTDFTX2pIMUVjTE83VUw0UUxWQ0dMMnBzOEtHNklmSFVZY2tUeUlJT0daQ0o5TnlxbXJPS29GUVFpcVMxZjV2LThjZ3MteFFIeW1jNENXQkFzUm1GSEcwTnlKSnFnQmFUcEFwZ0J5Y1dOWmRreTdoOEdld3lwSVQwLXVhR2dWOUJEMXJ2Z1dBQ3N6eHN1Rjk1WXZFT2xZSnpteFVUTThoSmRGQ0pjVnFWOHpiODVVeDF6WVF0N1Rzd3Fkb1hPYWo3Wk95TVJ4cm1uVUExS015Y0toOFU3QlU3a0lJU2MxZnZiMkNqRnlYc1dubFhxTmQ4a2p6cmJYcVltaFRmdE1mZVYwOFlFN1FZdkQ3bVg4TlNpUGNMYU9qM1IyU0YyLTZtVEI4amh4YzBGWDdSdWc?oc=5) - ONE Championship (Wed, 02 Dec 2026) [score: 0.125]
+  - [競泳・世界短水路選手権2026丨結果速報・日本代表・メダル・成績一覧 - Olympic Channel](https://news.google.com/rss/articles/CBMivgFBVV95cUxPNnczRDN4OTg0MERjOGNEdlBURERXN3pHR3RLREpidWxhZC1TNE5yZ0Q5YlNyaHhJY3Bwb3JmZ1hhdmJaRzJGRW15X3RIWXJrR21QOUVRc1BSamtiX3RhZkRTRzhrcHAxR3QyR0tJYnBqbzJtMHdwdkdJVV90bEE3dXlaWnU0X3EwTjVMR2FGSV9RYUZjNS00ZjlUS29kZVNlTnc5LXo4SDdJdXJFVW8zTkhyODllWE45LWEtUkN3?oc=5) - Olympic Channel (Tue, 01 Dec 2026) [score: 0.125]
+  - [【タイム結果】MotoGPバレンシア公式テスト 走行2回目 - autosport web](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5fUHFvd1RoTnZBN0x3Rk4tdlJUQ05VMnR0LUFxUm5uU0xGX2N1RmxzUWhvME9sZlBEOTlTa1J6ZFpxa1Y2ekZDQ0ZR?oc=5) - autosport web (Tue, 01 Dec 2026) [score: 0.125]
   - [11/29（日）福岡戦｜フードドライブ結果ご報告 - 名古屋グランパス公式サイト](https://news.google.com/rss/articles/CBMif0FVX3lxTFBqVEtnQzFBSnBUQlBCRFhlVG15LXNDcUJ3UVE0NkdKelM3cG9PaktpYTA3eTRhU0tLRkdYTExIUnVZUy1nenlMV1lDQV9FSkhJZzZDOEFYeHNPanJINWNLU0dqLXJWUkpiZ1hUNmt1YmY4UkhFUmQwbzZwOXdzYlE?oc=5) - 名古屋グランパス公式サイト (Tue, 01 Dec 2026) [score: 0.125]
-  - [練習試合 モンテディオ山形戦の結果について - ベガルタ仙台オフィシャルサイト](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2bU95ZUNpenBwRE5oWklaMWtXODBpb2RJdnBOZlc0eWdMYVl3TVh1eVdGV21oWkpETmdWbmpabmNkVWE5cEJsOTBSak02X3F2TUk3WGltNGg0Ung3Ni02TnBiQ1poOG5N?oc=5) - ベガルタ仙台オフィシャルサイト (Mon, 30 Nov 2026) [score: 0.125]
+  - [アイアンマン70.3 （2026/バルディビア）プロカテゴリー結果 - 公益社団法人トライアスロンジャパン](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zWFBOeGRETFJuclVJX2h5OEd4NDU3VExZNU5KQ1lXdnQtRXZ2QVpSZUdnTXhSMmVzV0piZENya1pULXh5Z1dRbE9LWnk5RVIyVUN3bEg2aw?oc=5) - 公益社団法人トライアスロンジャパン (Tue, 01 Dec 2026) [score: 0.125]
+  - [【タイム結果】MotoGPバレンシア公式テスト 走行2回目（オートスポーツweb） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5fN1F2S2JPTDE2aFZ6UHZsS19ScFoxdVJCZkl1eGVxem1UelVlWE5uRmk5SnZPODRiZFNVWmhrVEZKNnBMRGEtUmFsel9FMW12X0xGM0x3bEwzenBPT1NjXzhaLUV6LVZ6cFVZQTluWlNfYmgtNlNiOWlpdFNzanM?oc=5) - Yahoo!ニュース (Tue, 01 Dec 2026) [score: 0.125]
+  - [お米・食味コンクール - 菊池市公式ウェブサイト](https://news.google.com/rss/articles/CBMia0FVX3lxTE8zeE1XYUt4THZoVHh0a1c3OVRZZHJ0amlIakFZbnR4cERacXhtWmVQdFRZSkx1bEhqNkozMDNHdWQ2cXpPSWJCQTNPWW82WENGTmRtZjZlNnpaYjNhUFVvMEdwYmdDRkY1MVRz?oc=5) - 菊池市公式ウェブサイト (Wed, 02 Dec 2026) [score: 0.0]
 - 海外の関連ニュース:
-  - [The Next Hire Podcast: How Valero is investing in UT San Antonio’s next generation workforce](https://news.google.com/rss/articles/CBMivgFBVV95cUxQWlU2QzlCTUNzaEo3Q2xLTE9pTWUtZ0xzVjVsWUdZaXlaZEQ3NXVJc2tvZU1tRUxKWWNDbkUxeWtmMlV2UTVXc0lUVEZ2U3dYaUxkTkg2OWg0dnZNV0RaYkI0ZDEycVU4NzF1cHFFMUkzNlpNVDJ5cDB6RDJrSU1XYjVBamlJVDVVMkJJM1BfbmFSaXVrSmo5T0dXN1FEY0w3d1BJUkFQV0RBN0o2RkFhcnZKaGtyNmM1UlhpeXVR?oc=5) - UT San Antonio Today (2026-11-30T17:30) [score: 0.167]
-  - [November 30, 2026: Part 3 in 4-Part Educational Podcast Series Encourages Uptake of Hybrid Trial Designs](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNnAzNUd0OFNLbXl3UjZLSTc1cENPbGliSUN0NmdHT2JEVUZEY3prU1VzaGdyQUdpV3VZN1NIODRIRmhkOElIWHZIWm9EVURNTE1GM0RtQk1RSUhSOG1vY09hZ0YxenlycjQ0dldvNjRxSF9vNnhvQXN3UUoyUzkyU0NHeUs3SU9YVUFnTWpFS2RPVzU5MGp2ekZRaHJIRXZRVnVyZ21lTzlpdlBCYzZlQ2FGeUh2TVRHS1pkTTkyaTRrSk9TWjBLX0pETDFTRTVycnhDMVhpLXFRLTZnNjcyREZvZmR5Ujg?oc=5) - Rethinking Clinical Trials (2026-11-30T09:00) [score: 0.167]
-  - [New MTSU Overlay District featured on city’s ‘The Insider’ podcast](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLUNZeGlOQVBpUWhzY1NRNTlXQlJMb0hSZFJTWmt3WTV6MzhONy1wQlJJMFJjd3R3OFY5WHd1VHQyQnZwMGJSNTRkS2txWjlzb0YtbGgxaHV2QmozRE5YczlCWWZLblJqQ0ZCdTMtTWRNTG9FdWxjem1xcGl0UWdQRFd4d0xWdHBK?oc=5) - MTSU News (2026-11-30T14:09) [score: 0.167]
-  - [LISTEN: Deifel Joins Out of the Box Podcast for SEC Media Days](https://news.google.com/rss/articles/CBMimAFBVV95cUxNWUUyYXBMRlJNVVFlUUZvMTdUc0ZfYXBYTEVQZjhNZllGMm5UdGRLVFNJRjRCZWl1NnFHSkxvcllCQnRjRzJvbDlqTDhhQklFMVJYN19YcWZQVlZVcVp3S0JWZHB3MFliMDduZjR6UW5oUUtpRThueWlYMVZ3eURTaWw0anRJekk5SUkzdjBQZVBTOXdFaVRKeA?oc=5) - Arkansas Razorbacks (2026-11-30T20:41) [score: 0.167]
-  - [What is a podcast? A plain-English guide for beginners and businesses](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlZXdwbHVJUzVLTDJMSEt3bUNVcENqZjJQajc2LTFFWTNKeGxEWUtmUzl1Yl9udG96N2g1MENKTUJLMmtxQ0pYZFE1QXpLcWFPeXRZVW1uR1h3QVE?oc=5) - Zoom (2026-11-30T21:33) [score: 0.167]
-  - [Toledo, OH, Firefighter Terminated for Charlie Kirk Comment to be Reinstated](https://news.google.com/rss/articles/CBMizgFBVV95cUxNTzlWOXZTX1I1ZDRVZUpYaGRqQ0UtOWRYamhaeWJnb0x4eVBnSWFnczZGcFdiZzZBbS1qVkR6Vk1Ic01BRl9VTG5xNUxDQWdlM0tySHA4b21pTlV2T0c0eXl2MHdadGFlcU1sNjVZOFExdC10LXRRU091eUtPQlR5MUkyaDVlVTZienFaVVJKeHJNUEg0TGU5QlBkOGFfd2hUX3NQVDhsaGxTa2h3RTJDYjhVLUdFMVJEYktIVEUtNjM0c0dWcnMxTmF4NGxMUQ?oc=5) - Firehouse.com (2026-11-30T16:24) [score: 0.167]
-  - [The Next Hire Podcast: How USAA and UT San Antonio are building tomorrow’s talent](https://news.google.com/rss/articles/CBMirwFBVV95cUxORkxVNFZDVzl3cFNvbDZzeUNvZVBWS2NFaU1zV1VleHlXaF9fd0RKQUxxQno0RUpiYjhZVTFLenNNUWtQSUhrRlN6Z2swemdoZ0xqUDk1VVl4eHdjSVozWmYwcmhnUmg2RTlYdnFobUI3cWd2Q20xRlFkeUVnYWEwQzN2cHNTZW5Ua3ZLUGZUUFlzLW5fVlFzVXA2TUtwalBHRHp2M1l2TU9rWUMzbDZZ?oc=5) - UT San Antonio Today (2026-11-30T17:30) [score: 0.167]
-  - [Coming Tuesday: MPR News debuts We Had Whistles podcast](https://news.google.com/rss/articles/CBMingFBVV95cUxNeDJmQ19fOTVXb1RBY0NHQ25sdjk0S1hxTjd2SC1LaG42czhadzVXX0I5djNVYkc4bGNCTTJHbkVoaUlOaXFVN0Y4cWcxRllQQV9XTnB6TF9Jak9odTZTczZOZzFyM21JUHJmdnF1SnV6ZHczTHBnWGFyTm9IaGdjdUJTd3BHaHFGQVpoa3VDSnlzYW1oaGhXTlE3X2dCdw?oc=5) - MPR News (2026-11-30T19:29) [score: 0.167]
-  - [WSU’s ‘Wheat Beat’ podcast returns](https://news.google.com/rss/articles/CBMid0FVX3lxTE5kY2FNTGttSXVwNmlNaEFCdk9OY3JMWHdZTnBPYVJBekxYcFFTbjlYUWo1UndRSmZJUjIzM1dKY1A0NDJ5NlNpNkluYldTMFZWb3AwZmliUGNTNWZ5b2g1UzhJQnJPZDhUcXBfdHRLRXNxTnkwS19N?oc=5) - Capital Press (2026-11-30T21:35) [score: 0.167]
-  - [Athena Strand's mother to launch podcast about daughter's 2022 murder in 2027](https://news.google.com/rss/articles/CBMipwFBVV95cUxNeFpkeFh0Tl9HdXpFQU1fb2Q2Vi1XU2pRTFB1UzR3MU1RZGctdFhJNlpWdnowalF2dmRTOVFZNmdWcHFla01vck9zSDktakg3TVRVOGp2RGdYdktBWEplOWJuSGtwSXJrUC14YVJSbzJ4RXpKX0txTWx6SlNqSnpFeTExTlRYRnNIQzJLUkdrSGR3Qmg1aWpZc3d3N2VMUzFJUGR4V29fTdIBrwFBVV95cUxOSXU2VllvN0R1WE1SUUZxa2p0QTVrcWxOZU4wVnRzWFVTNzRaMUZ2cHRBcnc1Uk81a09TX1FmTjZiZ0w4UWZ5OWU4VFpjU1UzTUEySDBpT1pZN0RzZWZLRmdhdTNySnRWVkpnZElqZFdGOFRVc3ZRQy1BZDR4NDBocEQxcjNNMFVCZ1V5VzBkX3cyOEFNSnVabVY1VWtHeXZMT0NGaEhoM3d6NGFyd3lV?oc=5) - NBC 5 Dallas-Fort Worth (2026-11-30T19:30) [score: 0.167]
+  - [The hospital bombed in a ceasefire – podcast](https://www.theguardian.com/news/audio/2026/dec/02/the-hospital-bombed-in-a-ceasefire-podcast) - The Guardian (2026-12-02T03:00) [score: 0.167]
+  - [‘My Favorite Murder’ Review: Karen Kilgariff and Georgia Hardstark’s Podcast Gets an HBO Showcase That’s Mostly for Murderinos](https://www.hollywoodreporter.com/tv/tv-reviews/my-favorite-murder-review-hbo-podcast-1236766644/) - The Hollywood Reporter (2026-12-02T04:12) [score: 0.167]
+  - [Thai court upholds acquittal of Thaksin Shinawatra in royal insult case](https://www.scmp.com/news/asia/southeast-asia/article/3376508/thai-court-upholds-acquittal-thaksin-shinawatra-royal-insult-case) - South China Morning Post (2026-12-02T02:48) [score: 0.167]
+  - [Privacy's Defenders Podcast: Privacy's Relay Race](https://news.google.com/rss/articles/CBMijAFBVV95cUxPckZ6X1lRQUFYU0dFN1BTSmswWWl6WUt4bng0cGdmLVd1cXpMbmQ4ZkhJajVnUndlWEJTNkYzTnBieHZ5cjdrNU1mdDJ0ODFVdEhGZjNCeGEwallsTFhUNk1PblFxOTRoZG1lUEQySkVEaUVPcVlhZ0dtUmdHTWItX1NqbnExLWVuTVNYZQ?oc=5) - Electronic Frontier Foundation (2026-12-01T16:00) [score: 0.167]
+  - [Today's top news: DiCarlo on the Awake at Night podcast, Central Asia, Yemen and Libya](https://news.google.com/rss/articles/CBMirwFBVV95cUxQUkxtSjA1dl9vTVEzU25DX09qMnhvYVdud0tEVXZOanBPX3REQTBPazBWVDYzZXlTeFgtazVzSkozSGZMUUZoOEFxOS1rQlNvWm1QVjJSU01qc3hDZWVvTE5CTE5ZQmJvaDZkdzhYajJfTklOdzNsYWFXc0xDT3B0NFpWVW5sa2ZSbW9yLTZZZkhUMUpOVGh4V3JvWWhLQTNfZy1JdmEyUUJGbGxOU1pB?oc=5) - DPPA (2026-12-01T20:42) [score: 0.167]
+  - [A Boom Era in Headache Medicine (Podcast)](https://news.google.com/rss/articles/CBMigwFBVV95cUxOOFo1c3dxOHNfQkZScGNVWl9UOC1HWnhnc19Qd3dBM29qQzQ2MXJ1QTF4U1pzdlZRSGtvdHF1bDIwci1aOUlZbmR0TTdwdi1ZSzRJLUJoUlpFcjlKamQtMUlvalg0d3JCaGs1Z3htU2tuOTNuVzVEY1k1QUhNWEZ0aHRsTQ?oc=5) - Cleveland Clinic (2026-12-02T08:15) [score: 0.167]
+  - [Hannah Shell Joins the Podcast](https://news.google.com/rss/articles/CBMic0FVX3lxTFB3MDc0QVpjTG1IZHNmSkRhQU84dXJzai1hMzNmRWlmUGM5REoxTUdjNzlVUl9iQUVWd1drNk5oNXJYN0Z4dU5ha29HU195cU5lYUI0U3VEeXo5dGxxVVQ0aDdSakN0VmkwcFQ4N1ZiYXhwOW8?oc=5) - Slowtwitch News (2026-12-01T16:05) [score: 0.167]
+  - [Rowan On podcast spotlights nationally recognized music industry program](https://news.google.com/rss/articles/CBMilwFBVV95cUxQX3pkRFFTR0h6WDE4UmoyeHBQdm52TkpqN0RaZHdiZmowNkJ3M3MyZGR2OXNTaEI3NVR2NjJwbmVKTVJJQ2VZTkpabE91WG1xVEx1dzFGRzk4ekF1Z25WMHdRdGgyYy1tdVF6WGdxdmZIWXhicmFBYlIzVzV3U2tObXVmcHNRY21TZ2ZUVjE3X0Utajhia2hF?oc=5) - Rowan Today (2026-12-01T18:15) [score: 0.167]
+  - [Penn State Altoona faculty's podcast explores witches in media](https://news.google.com/rss/articles/CBMingFBVV95cUxOclRobnhONVBtQXJsLXdISDBCdzBjdjZEc1ZHMWpRZXlhcGJDRVpwR3V1c1FDZkptZzZ3OFRqWVNHVkl0X0ktak9LcEVRbEpwY0xqS21qbHB2TjRITDN1UHVWOVd6UGNUMVdFemlsUXBpeGM4WGdaQ3BQQ0ViVS0yQllOUlIyS2J5aUVtTjZJSThUVVlPSldMMFRlbWo4QQ?oc=5) - The Pennsylvania State University (2026-12-01T18:04) [score: 0.167]
+  - [Toledo firefighter fired over Charlie Kirk comment to be reinstated in settlement](https://news.google.com/rss/articles/CBMitgFBVV95cUxQWnBlZlpDbWZLNkZPY0JERXNtcDJNcjhWX2psNUk2NUxCVDFFbVNPZHMtUXktQkgwQmpFSHdNZFo4ZE5oVW91RzFDUGRVcFJzQ29obWJyMnRNczNQX3gzMzRsQ2paX1FqYmZGNmxNUlM0OTF1dHg3NFFrNFVNandPSjdVOWp4cXRCS0t4TEJCRDFZeU1UTGZ2VUFxVTJrcXdvMWNVVjZDNm5xNGdUbnhqRFdhekZkdw?oc=5) - FireRescue1 (2026-12-01T16:15) [score: 0.167]
 
 #### 動画: [【満を持して登場し大コケ】ネットで人気を博したSFが、中国初の生成AI長編映画「三星堆：未来往事」として公開！劇場には誰も足を運ばず、中国全土の劇場がほぼ1人の貸切状態になってしまう](https://www.youtube.com/watch?v=OOexIfOD9OE)
-- 公開日: 2026-11-05 / 再生数: 541,492 / 高評価: 6,637 / 視聴者関心度: x1.56
+- 公開日: 2026-11-05 / 再生数: 543,611 / 高評価: 6,652 / 視聴者関心度: x1.57
 - キーワード: 三星堆, 劇場, 未来往事, 中国初, 生成, 長編映画, 公開, 中国全土
 - 英訳キーワード: Theater, Generating, Feature film
-- 視聴者コメントの頻出語: AI, 牛来, ショートドラマ, フル, 生成, 人間, 中国, ウゴウゴルーガ, ウシ, クリエイター
+- 視聴者コメントの頻出語: AI, 牛来, 生成, 人間, 凡庸, フル, 広告, 金払, 映像, ウゴウゴルーガ
 - 国内の関連ニュース:
-  - [『劇場版ウルトラマンテオ 逆襲のメネシアス』来年2月公開 急逝の中田乃愛さんも出演 円谷プロ「ご遺族様のご理解をいただき」 - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBsdExFNURnV3FVb2FyWG42STZDZGFWV2w3dHoxeXhQYWJ3NnhKYUIxcTRQa0F5S0FqMzUxUF9YdWswRFlUTHIzcnlKcnFxWWc4dDF1UC05dF9jTHZpU3N4TC1qQ0lGYlJveWVjYUhZeGpyQVVHRXY5M1M1V2JHRTQ?oc=5) - Yahoo!ニュース (Fri, 27 Nov 2026) [score: 0.25]
-  - [『ビリーと魔法のはじまり』 劇場販売商品のご案内 - 東宝株式会社](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBkX0FMYjh1bUk3SDFWNkZUVEdEbGZHNkQ1d3RXWkNVemxkRXphUklMaHd0bTFxNS1CSHNQVHFQNlBGWl9qM2R1RWY3QUEzd0dJLUpMeXd6aHhRNmtXUWtDSHhR?oc=5) - 東宝株式会社 (Fri, 27 Nov 2026) [score: 0.125]
   - [木曜ドラマ『アンガー0～怒曜ワイド劇場～』 - テレビ朝日](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBISWpMblNVYU1GT1RDcUN5cHBXMWpIWDhyQlg4UVE1YzNtTF9Xa3k0Nk43eGtVZUpUTjlUNXVlT0MySm0waDBpZkRhaTkzclE?oc=5) - テレビ朝日 (Fri, 27 Nov 2026) [score: 0.125]
-  - [新国立劇場2026/2027シーズンオペラ ベンジャミン・ブリテン「ピーター・グライムズ」（新制作） - 毎日クラシックナビ](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5xTW52eHhURVNCajd0THYyS2wtelpUMmJBNzhuMUVxUUVzV2ZxS2tmRno0UFQxS2RzSzA5NENCMVlQVkx3YWNrMUFEbEFqYkV5SHl3Ty1MVQ?oc=5) - 毎日クラシックナビ (Tue, 24 Nov 2026) [score: 0.125]
   - [映画『お姉ちゃんの翠くん』劇場グッズおよびパンフレット 発売決定！ - 松竹株式会社](https://news.google.com/rss/articles/CBMib0FVX3lxTE1USDFGSkxYMF91OE1fS0R4Yzdja3kwTHpnNWVqLVNsYUJld1hxVG1oS25LQUxHN1pQdGpkWS1iTXhwdXpuR2dMT3RqdTJtVG5scnVZLUl0cks4NS1ObldrXzhNRzZXZ3NlSDdyQ2ZtOA?oc=5) - 松竹株式会社 (Fri, 27 Nov 2026) [score: 0.125]
-  - [大野和士・新国立劇場オペラ芸術監督が語る開場30周年記念演目《アイーダ》《ローエングリン》―― 2028年には世界のオペラ関係者が東京に集結 - ぶらあぼONLINE | クラシック音楽情報ポータル](https://news.google.com/rss/articles/CBMiSEFVX3lxTE8zQXRidEF2c3NFZS0xYWxTNGNGM0RJak05Z0ZxX2R1TEp6aUM0TXIyYkhkc2htay1Bc2d1bHExY1VoRkx6OTFRNw?oc=5) - ぶらあぼONLINE | クラシック音楽情報ポータル (Thu, 26 Nov 2026) [score: 0.125]
-  - [【イベントレポート】劇場版『遊☆戯☆王 THE DARK SIDE OF DIMENSIONS』リバイバル上映 - yu-gi-oh.jp](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIZUtTSk9LbjR6YUJqRmJtSVhJUkVBVDFKLW9HNlJtakFRRm8wUFdIRFBmR3BZbk5VNEZEel82SjNOUXluUTl5M2VsUGJlem8?oc=5) - yu-gi-oh.jp (Thu, 26 Nov 2026) [score: 0.125]
-  - [風間俊介×庄司浩平“恋人でいるための10のリスト”で胸キュン「劇場版 40までにしたい10のこと」 - テレビ東京](https://news.google.com/rss/articles/CBMibkFVX3lxTE8teU9SREoyaFVqTktYZnIzNGlOaWotMlJKdHE3a2pGdEJ1NGpiSDNObjkwbXB2U2lzc1VuS3FpZjF2UWdfa0ZxVm8zdEZtNEl1RkZld1Z0LUh0djFSSjJzTHR0S3FteDhoVHNZSmZR?oc=5) - テレビ東京 (Wed, 25 Nov 2026) [score: 0.125]
-  - [【本ポスター&予告編解禁、上映劇場決定】 『ミスト』4K 2027年1月8日（金）より、＜2週間限定＞で全国リバイバル上映決定！ - FILMAGA](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HMDFhV08zNk9uZm9ud1pOSkxPdzd5LVAydlpTeFZnWG5melRzMVh3emdLZWM4VjA2OXEwRm1FOW43M3djRGRicEprVkt6TmhGcGUxNEpkS00?oc=5) - FILMAGA (Fri, 27 Nov 2026) [score: 0.125]
-  - [みやもと三百人劇場「光と影のパフォーマンスショー」 - 船橋市公式ホームページ](https://news.google.com/rss/articles/CBMijwFBVV95cUxNSXRHc08tRWtEUEJzcVV2X3NXZzc3WXVKR29LTFZVMzhuWlNsalA4Nlp1Z2U3Y3lPcUhVQldvZmdhcTF4QVNZY0N6SGowS3FSZFQ4aDJ3V2IxaHRyblJhU1I4UTJJdmptbzNpUmZkU09UVTQyVVo0bi1qbDZ4bXRtc1o2NnBVQnNFNTZzbE1PTQ?oc=5) - 船橋市公式ホームページ (Mon, 30 Nov 2026) [score: 0.125]
+  - [劇場版『名探偵コナン』最新作は「ふたりの名探偵（シャーロック）」 コナン＆新一がビジュアルに並ぶのは『漆黒の追跡者』以来 - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE43NXR1QW1ud0dvUDEwQno5LXlfMXhFdU4yaGZrWTdiSmhlengzbVFWUjF5MXVyY0tWeGc4UXBPakRHc2RUS28yZTJjdTljVklmUmRZN25IQjA4RV9YRHJlZjR4azNfaDBKb0hsaW9HSUpnZmNNbHZYRzMxLWFCeGs?oc=5) - Yahoo!ニュース (Tue, 01 Dec 2026) [score: 0.125]
+  - [ミッドランドスクエア シネマ・ミッドランドシネマ 名古屋空港 共通劇場招待券 - 中日新聞Web](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kUnhZdE9zY2w1dDRzU3RHejJ6UHpLZVBlcXA2VlBIUGQ3czFEU0x4eVJ3TGgxWlRMUXZsMk5BbWcxYW9nMHBRTUNTeFdvVjdMaEI4cEVOa3U5d1dsMTdDQnIyaw?oc=5) - 中日新聞Web (Tue, 01 Dec 2026) [score: 0.125]
+  - [私と演劇と劇場が出会う4日間 - 柏市](https://news.google.com/rss/articles/CBMickFVX3lxTE1NQkJkTWg4aUxqal9HZnBmRms2RUVsZGtHMENYMFIzSnpSdHRKQ2JETXFMSG9ZYXU4ZUlYTTlpRl9mN2NzRzdUTDlYc195Vzk0dmNwOC1ZRG0yU0ZSWTBTc3hqZFlZR0d4QXItOXNlSDl0UQ?oc=5) - 柏市 (Fri, 20 Nov 2026) [score: 0.125]
+  - [【埼玉・東京】ナポリ サン・カルロ歌劇場 ヴェルディ「アイーダ」｜ぴあクラシック公式サイト〜poco a poco〜 - fan.pia.jp](https://news.google.com/rss/articles/CBMiXEFVX3lxTE83eHhXS1BHRTJxWnVVM1Rld21rM29NUndvUmNuY3NOcjhPeHRrbTR0VXl3dFVlWmo3S2FfQktqOXQtT1FQZWNycjUyQ0FGclc0ZnFjMGhCRXh6SlYy?oc=5) - fan.pia.jp (Thu, 19 Nov 2026) [score: 0.125]
+  - [劇場版「名探偵コナン」30周年記念作は「ふたりの名探偵（シャーロック）」監督は立川譲（コメントあり） - ナタリー](https://news.google.com/rss/articles/CBMiTEFVX3lxTE43c1hDOXFXZE9OQ3hwTVNQX21XVnNaQzNtZWg4bm1yVFhYTmFKTXJrbHFFZkd5bDdzOGN6anpVOTlrSmt3Mk8wN1ZpbEw?oc=5) - ナタリー (Tue, 01 Dec 2026) [score: 0.125]
+  - [『エヴァ』新劇場版の序・破・Q・シンエヴァが12月18日より見放題独占配信。TVシリーズから劇場版までNetflixで一気見できる - ファミ通](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBxdUdiOUhiS2Y3MFZuUndHSTRJYThaRThNNTgyTk9WYmJ2MUhldUw4M245X2dZX014b3RjZFU2SkdiWjZwZXNrSU9Ld2NUVVpSMEM0clVYYw?oc=5) - ファミ通 (Mon, 30 Nov 2026) [score: 0.125]
+  - [劇場版「Fate/stay night [Heaven's Feel]」Ⅰ.presage flowerを配信で見る | Disney+(ディズニープラス) - Disney Plus](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUWQzRUU1QmYzT09jSGJyb0t2a2hILU40amhHS1N1N3ludU1iTnItTzJWYzZFWFhQakd0amhwZ3RwejNGWHVrcDA2dzlaNmszUy1ZYmRhQmxTUWp4dk9EUFhwMFZOUWJlY0xNbzV6SGN2YUNnQVRQRGE4cVdVc20tY3J0bHRiZzZqeVBZ?oc=5) - Disney Plus (Fri, 20 Nov 2026) [score: 0.125]
+  - [新国立劇場、リヒャルト・シュトラウスの官能と倒錯の衝撃作　オペラ『サロメ』を上演 - エンタメ特化型情報メディア スパイス](https://news.google.com/rss/articles/CBMiT0FVX3lxTE94NldoS2JnOUQwTXBObXFZQ2E5UC1jWThKTnRsNk9CY2I4dTU2VFZaQVViYjZxVl9TeU9BWVN5bkZjNnpTRFNhOGd1empjQ0nSAVRBVV95cUxQanpNR0Vkb2Fid3NyQXVMT2dXV3JVZ1ZWQ19IMVBqRWRhZ01EV2hjZjlHLTdReFhBbDFtMzhRSHhhNEtJaVhEd1poY0tNN2lUY1RMb2Q?oc=5) - エンタメ特化型情報メディア スパイス (Tue, 01 Dec 2026) [score: 0.125]
 - 海外の関連ニュース:
-  - [Family theater and small town magic](https://news.google.com/rss/articles/CBMihAFBVV95cUxPTGJ4blZtcFplMzIwcU1NUGtMaTctajF2c2VhS0NjUHR0OGMta0pvcWd5MVZBOTV3WkZxY0JmaEdpSlFqVGFvM2EtVkdidlpfMjB1SmtLZDgycjB4R0s3RGpnRmNPeWtQV3J2QU5MeVZyM3UxOW9VOU1zMXRvUHNWMGg0X1A?oc=5) - The Journal of the San Juan Islands (2026-11-30T20:58) [score: 0.333]
-  - [Blue Moon Dine-in Theater Is Leaving the Minnesota State Fair](https://news.google.com/rss/articles/CBMipgFBVV95cUxNNlQxbGR1MTRoZzRFMnNmSjRLQlpFY2tyMXlWNHlvSUZZT242OUNvWmJaR2otQnJ3NUo1d0Q1a1Rfc1d6WGJucEg5NVB6alg4R3A5cFFkdTdBZ0Q4cUNnSVJ2N0JfcV9vNVpRSTNHeEdRbk45U0dyNGpMdzB3OFlkOXZCMHh4U25HZ3AyT0EzOVNJb05yNlctZXJqOUswSzVha3oyeWdB?oc=5) - Minnesota Monthly (2026-11-30T15:44) [score: 0.333]
-  - [Latino theater is having a moment in Los Angeles. Why now? And can it last?](https://news.google.com/rss/articles/CBMingFBVV95cUxOdll6aWJOeVVyaXppTktFSVFMNjJlYUd0YW00eHc3N010dy12MjJMRUo1NXBPYTdnMm5qVUJUX0Vva2tCTzRvbk9WS0d5Z0tOSUgxQlF1X3AxV0RITGZoOG1KRGNmZWZXZnVCcmoxWWNHTXB1ZllGbjFUa1Q0MHJ5aVYtTC1RS0hCbnNyOThnQXNHNFp2Z0RlZjlaZ0JCdw?oc=5) - Los Angeles Times (2026-11-30T11:00) [score: 0.333]
-  - [Notable Clevelanders play themselves in new theater production, ‘Cleveland Vs. The Winter’](https://news.google.com/rss/articles/CBMitgFBVV95cUxOeVNRVlpfSzFsMDFEZGNRaVNzeS1RWTZycl82ZGZ6SG9UTk1lV2RIRnIzaElHWFEzd0pwMHpDXzlFQ25ZYlVrYm1JNmhBeHBwOU9URHNmOXlsbE9xZUYtVUpqQWR1YnNha1VfZ3lkeDZyVFI2eTNmbTVNWi00MDNlUWhYTGJmSmRpbjFIX3Z1WmNKVU5jeFJmbFM0T3N4WDFlbGRKYkNQczhtQzluVW53UzVEV1JmUQ?oc=5) - Signal Cleveland (2026-11-30T05:02) [score: 0.333]
-  - [News - 7th MSC Soldiers build readiness for theater protection efforts](https://news.google.com/rss/articles/CBMinAFBVV95cUxQRzRnWHdWLUhVUU9EMVpjWXdqelR1MTRUV3I3Szl0N0lHbzhjMHNRWkZNbTNSeFd4YXhFc2ZsdDl5a3VYYzY3S2g0M2xneGpMbzFUaWgzWGIzajlNUzVUYVhydlByZnItRThMNUFEWVFIZEF1TmxHYjl1UjFsMjNQY2dUNnAxQzg3c1VlNW4ybGRfRzg2ZlF4X1FBVS0?oc=5) - DVIDS (2026-11-30T14:20) [score: 0.333]
-  - [Young Performers Theater presents ‘world of pure imagination’ with Willy Wonka](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNVJpZVRQVnFxZ0pSOWJhOVhpenV0bW5WRDItQzljbW5IWWZzOTBjTGRpREJsRGpuQ3l4bDMxWVEtcWRjVExWczJEV2d0SThsQUlDQVNlanc2ajFtYkVpMlFpc0E0SlJGYjhaOGF4SVlXSE9QQzNucVZZUGEtZExYTlU1RnlQVkd5MEtyeS15RnYzVEN4TzUxZ3ZuS2RmalplVHVLQ0NiU0xXNHJLLXc?oc=5) - KCAW (2026-11-30T20:55) [score: 0.333]
-  - [A movie theater has plans to reopen at this mall near downtown Columbia](https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwQzRVTDRGX1VibGw3cS1GeWJCR2lfV1pxcHlBa1NORmRycDk2ZVg4MEhhVUhWQm0xeHJqcGJCc25pZDBsQm9LVkdoSnA3TUhFZEI2R0ZWSmt5ZGZVWTRSNjI2elpIZ2pk0gFoQVVfeXFMTWUwRVZaaXYtU1BGckZabGhjWl9RcjE0OEd3RUlmMVZjUFFsdGp0RXhwUU1kZW1vUDg4TDliQnFvcWxRNUNhYUtacDJ3TjIyMjNwQjU1WmxyelNmelBWX1JhYzhwYWotT2o?oc=5) - The State (2026-11-30T15:14) [score: 0.333]
-  - [12/6: The Bicycle Film Festival helps reopen the Egyptian Theater, includes some Seattle connections](https://news.google.com/rss/articles/CBMi2gFBVV95cUxONGt2dlJMa01mS2hRQ1BJOEswbjNJUmppbjZrLS0wamtNSnZ0WWhxLTFjcEhzSWtTRnN0T2p6MUMyVnY5SWNrVTlUSlZnZDlCLWxsMk1fZWpLVXBzWkFOamplc2RxczRYQ2Y1bTFwc3F5TzFfanhheG9aaFA4aU5MVjJ5TlBNbnI3a0x1eXNhUFY1cngzNk1jUVRkWEJIWENDNHkzSEcwUDJiQW42bEJaM1lHU3VaMXFkcThNc1pIN01tdHlZUmxXWW9lWkMxbHBwY1MxUnlLczVJdw?oc=5) - Seattle Bike Blog (2026-11-30T18:05) [score: 0.333]
-  - [December 2026 New York Theater Openings](https://news.google.com/rss/articles/CBMigwFBVV95cUxOR1A1YUNObExVYWMtcFRhbzZwckcxaXpfbjE4dmR2azJLaXZ6dDc1bXJXb0t4OVlERGFJUVJyNFZPbF9NQ01SLURfWFp2TjlEcTBfZW5Qa2FwT05QbzJvdVVPck5saFAyZkxlV2IzSGpmR0loemw3SENrSlhaSjZWUVhycw?oc=5) - newyorktheater.me (2026-12-01T00:31) [score: 0.333]
-  - [Garden Theater ushered the magic of the silent movie into Charleston](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUTltbWYyekd4ZkNtSnhSRVNjcnk2QzZhMy1YSzNDWVI1SFg2bEdrUjJKR210YjZRbkp0YlkyMy12TmpFMFMzSWE0c0FFTktkQ3FBOWpoaFZUSzdjaEFJXzhNWFFMbFlndXd5TVdFNlQ0SzR6SnBRZHA1eU56YnBHUWhZbU1UMDJ2VjNTZzVLR1JNRFVKWVpORGdLNFZubHpuR09jUXMwODBNMlNXMGJEbFhLQWMweDdaMThpOXRVVmNuVXYzMTY4bk9ZV3FtR29sbmc?oc=5) - Post and Courier (2026-11-30T10:00) [score: 0.333]
-
-#### 動画: [【海外の反応】日本のアイドルによる「ひつじのショーン」のハロウィン仮装が騒動に！？そんな中、アメリカのバーガーキングでは顔を黒塗りにした従業員が現れネット騒然...果たして世論はどう動いたのか](https://www.youtube.com/watch?v=N7FaZibHZmM)
-- 公開日: 2026-11-04 / 再生数: 381,884 / 高評価: 6,540 / 視聴者関心度: x1.1
-- キーワード: バーガーキング, ひつじのショーン, ハロウィン, 仮装, 海外の反応, アイドル, アメリカ, ネット
-- 英訳キーワード: Burger King, Shaun the Sheep, Halloween, Stage clothes, Japanese idol, United States, Net
-- 視聴者コメントの頻出語: 黒人, 差別, アジア, 日本人, 侮辱, コスプレ, キャラ, 黒塗, ホワイトウォッシュ, 批判
-- 国内の関連ニュース:
-  - [【コスプレ・イラストコンテスト投票結果発表！】今年もやります！進化し続ける とみおかハロウィンフェスタ！ - 所沢市](https://news.google.com/rss/articles/CBMikwFBVV95cUxNSlZqdUF1cTJReXdBVDJFOWxMajlkbl9PU2xXOXFYQnl2VUtEZWdCMTZRRGZybFEtN3Rvdm5VZnpBSGNKMXMzZDU1aVhQMEphYVZOZExuVUI1OHZid2toU1NlVVc4S1hCYVhnX2JZMjliVWhHQm44bEcxQXRXZ202b1d3S1c5dnRQamNwRW5uRWlaUm8?oc=5) - 所沢市 (Thu, 19 Nov 2026) [score: 0.125]
-  - [大阪府大東市にて学生主体の子ども向けハロウィンイベント実施｜学部・大学院｜DAIKEI Topics - 大阪経済大学](https://news.google.com/rss/articles/CBMicEFVX3lxTE1rX25SSnZnRnd0RVYyS1d5NTVGR2NYcTFoX0pONVJZZ3VTNW9obm9lR0xkOHNXN3kzdnVjeVlLZzVQZTdUc3p0WGdfSDVadzFyRnliVk5xOFNOWWNoUTM5UFdvZUJ4djRnU3BqaVV1aW4?oc=5) - 大阪経済大学 (Fri, 20 Nov 2026) [score: 0.125]
-  - [【バーガーキング】大容量パック「ビッグバーレル」冬限定2種発売、骨付きチキン24ピース入りも - 食品産業新聞社ニュースWEB](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YdkU3U0o0RnZkc3VxcER5dzlWYVBmNnBnQXRsTVlUeWx1amJDU3BaTmtDbW1zSGszZUpHN2YxbHRuZ2xNT0UyTVZiSndQTTJGbVByLQ?oc=5) - 食品産業新聞社ニュースWEB (Tue, 24 Nov 2026) [score: 0.125]
-  - [「お得ですごい」「安くて驚いた」バーガーキングの『550円セット』財布に優しい“コスパ抜群メニュー”を3つご紹介！ - Yahoo!ニュース](https://news.google.com/rss/articles/CBMijgFBVV95cUxOblllcDRUT195cjYzalU3TDQ1Z1dlYXlMc3VaZ29qdVdmbTM0U3pxX2hMdS1pb1l3My1kMkh3R09LTTJpaDhwU1BnWlZmT1kyYzlzQXN5eUVpZFliR1NDRmhja0xfZ2VxNURIbThqcGZWWC1NMnFPT3FqWThZY1FaaGF3elU2ajRjTGZGdWhB?oc=5) - Yahoo!ニュース (Wed, 25 Nov 2026) [score: 0.125]
-  - [バーガーキング「衝撃のワッパー」バンズも具材も全部スイーツ、韓国1店舗で限定発売 - ハフポスト](https://news.google.com/rss/articles/CBMieEFVX3lxTFBneFFFcWxyUU1fM1lhT1c1YmFSYnQ3b01SdEhWUDBDUHlMSlRTMU5HMHU5aThzNFFVMlZ4SVZzeDV6SnF5RGUybjdpS2VCT1dGZDVRd1gxUzVvQnRtSUJaTjVteHRyZFFEYTQ1bjVJT1BqUC1oQk5IeA?oc=5) - ハフポスト (Fri, 20 Nov 2026) [score: 0.125]
-  - [パナマからノンアル新市場開拓 ハイネケン、バーガーキングとタッグ - 日本経済新聞](https://news.google.com/rss/articles/CBMibEFVX3lxTE9tbUxmaHo3S2F4ZUdFRVpLWnFweF9LZXc2S3RJcFBBUVdoUnpqdzdjWV82TDhya3hyR0RuYlNoZ0tqR25HVmc0ak5YaUxYZUl1OUo1NU9WRFB2UWNNZnR0ZkF3X1ptMVczN3M2UA?oc=5) - 日本経済新聞 (Sat, 28 Nov 2026) [score: 0.125]
-  - [華麗なる魔法の宴へようこそ！2026年10月9日(金)よりSHIBUYA TSUTAYA 6階 IP書店にてコナミアミューズメントの大人気タイトル「マジカルハロウィン POP UP SHOP2026」が開催決定！豪華絢爛な衣装をまとった描き下ろしイラストのグッズが登場！ - SHIBUYA TSUTAYA](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzOHc3b0J4NXdlMWRjMEFFUlR3R1Yybk5DWHM5QmhNNFBMbnl3WmVKdzNFRjQ5WTNHNlNDS0tYeHRsQTBJelU2Y19INXRUMGhNUXljTGpYMjU2QUJtR3c?oc=5) - SHIBUYA TSUTAYA (Wed, 25 Nov 2026) [score: 0.125]
-  - [にんにく好き必見！ バーガーキングが「にんにく・ガーリックチーズバーガー」3種を期間限定発売 - OVO [オーヴォ]](https://news.google.com/rss/articles/CBMiWkFVX3lxTE52bmtrQUc5RlRDUDE3TmxlWFcxc1k5OGJIaHZPQXA5YzhHQkFvS0VJMHVTX2l5WllhaV9Ib1E5M3lWV2pUdWdSYzJfb3E0SGhfNzg5MUpoNExnUQ?oc=5) - OVO [オーヴォ] (Sun, 29 Nov 2026) [score: 0.125]
-  - [「カロリーの過剰摂取」バーガーキング『大容量パック』11/27発売！ 1500円〜ポテトやチキンを思う存分食べられる - 朝日新聞](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HaXg2eXlCTWZfUWhhQkF6TVBtZWJRc2U4MDQyLWtVa2VhaGNWZ2xNdmVHMWtQS0hGaEs4UVNiU0JQdm1xaDlCclg1TlNLTmxGN0ZSSUs4LUtpSG1MX2F0eG9Gdw?oc=5) - 朝日新聞 (Fri, 27 Nov 2026) [score: 0.125]
-  - [味の素、バーガーキングのビーケー・ジャパンが語る「経営の隣にマーケターを」 マーケティングアジェンダ東京2026が開幕 - Agenda note (アジェンダノート)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5R2JVUVVpMVE2N1NPMmx0WUNKNWtFZDdXNHBZN0RoeHktblRzV3JobWFSY0dBOXB2QU93TjRsR1RBVHlmS2gtUmNfanJ2RnI4UlZ6RWFaVmhoV1dRYnc?oc=5) - Agenda note (アジェンダノート) (Wed, 25 Nov 2026) [score: 0.125]
-- 海外の関連ニュース:
-  - [COLUMN: Original Burger King has the best burgers around](https://news.google.com/rss/articles/CBMiogFBVV95cUxNTlc4OXVnWktGbnBUYnBkY1FJZGhJMVVVSklZR0ZRTWJlbUZTRWxVM29JNDQ5YVo0NmJ4ZkFHNGxVT2ZMRXhtVXNFQ3psanV3VnM5LThFeDlzSlgtYWd2VWt3X3pVV3JJc0s2Ujc0aGtYN3htbWxaX1VYaE5pMEFKVjZGYzJsbVVhRTViWFZRNWNpZjVkUkRjYS1IMzFQcFRNM2c?oc=5) - The Daily Eastern News (2026-11-30T17:13) [score: 0.143]
-  - [Spokane man arrested for Halloween crash that killed teen](https://news.google.com/rss/articles/CBMizgFBVV95cUxORUZPbkE0bzV4NjZoWUYxMU9GX1lJaU40MkJBNm02XzNJaVpaTldXRTNzWHRuTGpaV0JzNFZGVlFfWktjcVRPSWs1Skt6NFJnRVZzWHhSNmFJYWljdnBOX0Y2NUxURHU0UVdtdFFNRV9Pb3J0bGlhbEp2clIwcEtBY3JGNWZ3Q1ZzVWZGYjhaaFpzVFhGY1JBOTdRLUswX0Zvd01ObEVnYm5TN0QxRUJ6MHVfZ0M3bjJVQk9FRTVGMjFKRUUwUnBPSTBZb01tUQ?oc=5) - KXLY.com (2026-11-30T22:49) [score: 0.143]
-  - [Police: Waynesville woman missing since Halloween may be with unknown man](https://news.google.com/rss/articles/CBMisgFBVV95cUxNTU5ZZlBRZUdDaDVXakZtRW1aQWdxYkhsYks3Y3l2ZmZ6YS1Kbldmc2RTQURYVmdDSm5FRkYxd00ya0Jma0k0OHJybjVkZlNua3V4LXpKb21zTHZZR3BRbmVpNjVwdlFmeDQxWXVDZ19sai1jZEFBcERZS0t3dWE3cktFalhfTDdLNDlnR25wZmNGY21ITkhHSEo4ZENUSEVMUVU4azc1eElOZ1VpYURpbVh30gHGAUFVX3lxTFA5aHZsSU1pVUx6VjJVbXdiUmk0cE90ZG4zUWJTRDgtdHlMZG1Wbk0xamNiM0lyODloRDZTN1ZCenEyU1hxXzJ3dG1XbzZ1anVJNjU0S0dxUktIZ0x6WjNuemx2TmZMeUxfNmo2bHBJZ2RiTWpaSTRCdDNKWS1NNzh0d2VtS2NKNng4Uk16LVk2bWtUV0hUd3Mya2daOVhxaVVjZUZCcGZxNHBjT0cyM3lBbzk5TjBtcDJCaE5Cc2V1dVFNM0FYdw?oc=5) - FOX Carolina News (2026-11-30T20:30) [score: 0.143]
-  - [Burger King and ‘Peanuts’ holiday collaboration welcomes Snoopy & the gang](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTWhKZndtaTFRYXRWOF9TMG9OVnB3b0hRTnBvYWxSVWpibi1ybUY2N0Y5YWtMQUVyVkZfYXVrVE9EbzFLb3NRLU1wMm1kZ052QWtLMGNlMEZRbUNoOWZIb00yOXpQbUlaOEhXV2dVTk92ajVfM3JfRGdGLTFrU3JFQkFwUWloeV9xWGFHdVR1Q056Z1dfOWF4UWRaYk9WaUJzekg1bWhPQmJtLXZONkE?oc=5) - Orange County Register (2026-11-30T21:05) [score: 0.143]
-  - [Man charged for Halloween crash that killed teen boy, injured three others](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaF9QY1BpbmxLTnoyRlVSY1FWejhKY05NeXMzdGV6M200Qkg2TVlqOC04Yi14VkM2WUhGNEpFRFl3S3dJeTVUak9PMEdoZjl4ZzJKdFpzMFJGa1czaVprM19Ld2ZFRXJXWVlaMFFUMUZ5bEtCdUUxR2xQSmNRd0djLUhIaHBCaTVOcEY0RmpOZnRhbU9UWGJrcHJSSWtUZ3Y1TU9MemVSMGlCUkZHSlRQZFNUaVZvWWZtRFBNY1VfNDRqUnFUMndRemcyOWJjVGlqdmJvYVhKMHhQSTI3Z2FHUnJpekhwcW92WFE?oc=5) - KREM (2026-11-30T23:12) [score: 0.143]
-  - [Mother faces man accused of killing her 13-year-old on Halloween night in court on Monday](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZ21UZHJXSFRDMkVuZENOUUJwekI0c3p1eEpxNVF2bTNzV1pIMTM4VGx5VldoNTlMbi15ZHFaSmJuWktJclNPSDFNVWFNQ3FPaFJaUGNiNU5OZ1NWYk1KelBCM3psZ3h6RG52WlJ0a1A0ODFZaUlLLTRxSFhjYXlFeVE3LTJHME1yWGp6aXNnSVBBR1MwSGNlOG54UTNFOE0xZ0lGOGE3Yk5uY2NsOHQtVEYwQUVpTm9hcWZHbmtoQVE4MzN1aFJqRGJENWluVV94VmxzNEIzVjM4UThBcTVQZEw4dGpfODExQlRj?oc=5) - KXLY.com (2026-12-01T01:49) [score: 0.143]
-  - [Maine State Police investigate man missing since Halloween](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOcF9SQnN4dmo2S2NtUjROTmpYRmJ0YVJZeG9TQlpCcDRHc21WaGZPZDFLVmZjcEVvS3E3LVN5SzQ3Ml9vMjJ6VW1tWm9SZ3dfZkRoUmdJVGF5c0JoOUQ4ZjBuRlhUdDBhZlVfUzVpWDhRSkptdjh3TXczUmVXd09DN1NWSGJHVm5sWmlHZjlWcF82elRyUWgxZTBqUXJxRldNUlowRVZCNFhLMjdGUnNxLVpTN0tEQkZERGkta0JHNGtWM0lMRVc3dnhBakwzX2UzVndELUItT0g2TTlvaldFb092cENqVkttbFZIMGlFaWFUQkU?oc=5) - newscentermaine.com (2026-11-30T21:33) [score: 0.143]
-  - [Upstate New York Man Charged After Fatal Halloween Crash](https://news.google.com/rss/articles/CBMingFBVV95cUxOZ3hLcmM5aWpZYm5ZS2gxZUwwX0xXbVNVbDlIMWk1NFlyVVZ5cld6cXlvb2NJSjJQNWJRUFlSWnFyQlllNFNZWXV4OWpCZmhvNnNmOVRhMWhBMWJDNjAwY043U296Q25rTHZDZVBLc09YcndjYlA4RVAtdklQdDBQTzlZdW9SUFZaWmljY3l0Uk1Lbm4zT2I4YXFjbGRwZw?oc=5) - Hudson Valley Post (2026-11-30T14:00) [score: 0.143]
-  - [Spook Alley brings Halloween fun to Hoodland Shopping Center](https://news.google.com/rss/articles/CBMingFBVV95cUxNOUhoMGdSTGZEU3VjaUdxb0gtQXJkQ3ZQOUs3bEZxRVZPTmJSOHNIR21KTDFYNXNkamNEZWEyZjNzVUVkT0tyX3JzOTJIQUtNUVFucjRZQkVPUmV1WW9ZMEowcFRJZ0RmQnNiSnFQeG5fMmVxcG9sWjV6bnFjWk9NZU56ajNrclRWLUlQVmRZaUFQTmZiNVJLQTN0elEyZw?oc=5) - The Mountain Times (2026-11-30T21:56) [score: 0.143]
-  - [Red Lake Treat Street held at Oshkiimaajitahdah in Redby on Halloween evening - P15](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPM3Q5bE5XZVMwOVdvZnQ0S2ozQi1BRUlYZUN0UzBGc1MxUktkTHM5VVp5VGVhdnZuZTZwd1owZnlHN0xJdUd5X3BOM29IdU9HWTBtMWdXdTBrSTY0S3hIZzlDUHlyZm5Mdk5VMlRhQXlCRmpHbThkUXIyT3pYRGZ2TVNqV045YjlmcW40WG1qTGVwT0puRTdaRGczdm93Z2d2N3JNeTRVeGlqOVdZU2JrVlB0LU0tMVN3cFowYlVrZXFPRTBfRzdtWDBvV0dXMzAxanh0R3QtV3NwYTlhSThLWnBJSQ?oc=5) - Red Lake Nation News (2026-11-30T05:54) [score: 0.143]
+  - ['Movies under the stars': New drive-in theater opening in Orlando this December](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ2pnOVpmNHZrUGhURzBmYnctQnNkUjcwMTJIWHYxcXFpZ3dCQXV1R1FhanVGTEVPR3hnd1ZiZDNCQTZTTDRja2xPdWZTRVFwMy1mUnpSWGdGeEtMVUltc2VSX2ZFbEJuQVp1eUdlaFo0aEtQOS02eHkxUE9Tdk5oaVR2VTJSOHIx?oc=5) - WESH (2026-12-01T19:27) [score: 0.333]
+  - [Dream Theater Announce Massive 2027 Tour Plans](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jMWNIS0cwVHEzY1lOaFRmUk1weWJOM2hnbldXNXdXVk9EemNWMXJXZlM1N1F0b2hDNVJBeTVuaTEtM1BZbFA5WEUtM1kxdlhHN09qSzNsNkxndTRCWUtoUHd4Tk1lazQ?oc=5) - Ultimate Classic Rock (2026-12-01T14:30) [score: 0.333]
+  - [New Orlando drive-in movie theater opens Dec. 11](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZlhlcldlVHk4VUlaQU02M2tYZXVhRkJxVFJSbGNBejVJT3ZBcWRIcHJMMnFrZFJ0MnFfeGp4bzVzRkxfMmFycWRjSlp2Q2p4WFlVSk9rZjFkRG9UY3NqaURYcVZyUm1IVUVXTjJNRGtJdElwXzBwSGw3UEIzMG41THV2cFpuRXctYVJRNmVuLWMyNmYxczRia0ZFRzJyV2NETk9nWEFqRndLbVXSAb8BQVVfeXFMUHUxRll6UFJrci0yc0ZtQllZbDFGcFRTWURQWDdmUU92cGhYeHFJcURid3FKZDRMSUVxUTJDcGgzUHFQejBvX0szVmZ0M3cwQndRdlZjMURxQlUxX2MtZExVVGw3RjlPekZJaGhoZnY2NDA3YTFjUExVZjNZZUdsUHFTNmZZaHlOTnVDdzRhV2d6SjMtd09PeDNRR0MybTA5Qmc5MnBTX2w4NFk0Mlg0anFyRGVzaGUtVnc5dG10dnM?oc=5) - WFTV (2026-12-01T20:06) [score: 0.333]
+  - [New Drive-In Movie Theater Opening on West Colonial Drive](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTkdHNE5rdnM4Y093bk1GeUJuTC04dVRTS1NUSDhJTWNWWnUxY2dLWUtMcEZrUUFfWTZOODFjUmFGbzVJTXd0aWF0YmpMWGM0TzlDRV9fZmV6dUh0ZmIzZlpNS2MzT3pPRVI1WjdfTHhDU0NUZkRzWE5tS2RLdUxHVEh4N2daT05nY1MwTFpfeXhDeEUtX3M4?oc=5) - Bungalower (2026-12-01T17:38) [score: 0.333]
+  - [Musical Theater Songwriting Challenge Online Workshop: Where Does Your Song Live?](https://news.google.com/rss/articles/CBMisgFBVV95cUxQZGJrLW9MQmkxZlJoNVRnRWxpWnZ5eXFEVks2YXd4U1NVeE4yR1A1UG1RN2VIQ1c4ZFZEYzdnLXVVS0hYQzlwSWJsYUpKcUVycVl1WUw2R1RQMFlBSmNwNWtqblUtUlpJRzhFRC1vQUUyWDdkQ3NxZ243ZjE2UGpQWC1nQnFhMlVVWjdJUHd2TVN1aHRwWUtDUEF6NWRGZkl0VmU3QVl3YVZNRWxoZWF3N3pR?oc=5) - National Endowment for the Arts (.gov) (2026-12-02T00:12) [score: 0.333]
+  - [The Roxy Theater in Muskogee](https://news.google.com/rss/articles/CBMibkFVX3lxTE53cm84dENnRnFOX2xwRzhkNEZmY0hBdS1xR3h0NU9yWTVOSXU5YnR6UXhoU29iSGQ0REg1RG1pYVJ3TnJsVzBQbjh1aWs1MWk2Wm5kaVB3ZWFFdXBNSFRVdWVZSVFoM1BpQkpnbXNR?oc=5) - Atlas Obscura (2026-12-01T21:01) [score: 0.333]
+  - [More than a spoonful of sugar: What youth theater really builds](https://news.google.com/rss/articles/CBMirAFBVV95cUxPeWY5RWNwVFdyUTRueDFHNV9ZNkdXOUFXRjNyWVVuNW11NEEwU1drYzFCdTA1SmhMZThKRFoyYmhFeGQ1WU9RUXJkbzhnejNzVmcwSTFpdDdaNjgxVFRJcEdVSUpOSVhFNXNNVjFyWU1Wa1JLOUNQOGs2TWFlamt6WkUxTEVrdGdTMkU5UjU5ZDF0V0JEMUxDU1c1UzBtRzBaVzl3blJPeGEwcU9f?oc=5) - Vashon-Maury Island Beachcomber (2026-12-01T21:25) [score: 0.333]
+  - [Tower Theater Miami Names Alberto Sigarroa as Director](https://news.google.com/rss/articles/CBMikwFBVV95cUxQU00wQUNFU1I0SGtYQUdjR2NEYnpseHVCaTE3YlZTUDNuNzZsM0FCVHByRmphX3gtQlJfN1R4RzJuM1F6ZHRWcTFPdDROdlpqcFAtSzktZmJ2a0x5Yzd2X2Jnc1VXN3JIUnhOanZHdDJOcXcxLW1UcWZsbnlESVJ5bS1qUXNabGNabnpfMnZwWXZBa3c?oc=5) - MDC News (2026-12-01T21:27) [score: 0.333]
+  - [December live theater productions](https://news.google.com/rss/articles/CBMicEFVX3lxTE9rRV9mNFlEOHBDenE5cEJBZDMyODBHb2JQZ0hlbk41SUpIMXR4WTdmTGFFaWpDZzg1c1lZZndDSGo2Q3FqbTBmQVFaUmtNRW1VckFHX20zbnhoVS1jbjhRamdyRjNFZ0o1MU5vSm1naDQ?oc=5) - Lansing City Pulse (2026-12-02T02:18) [score: 0.333]
+  - [December 2026 New York Theater Openings](https://news.google.com/rss/articles/CBMigwFBVV95cUxOR1A1YUNObExVYWMtcFRhbzZwckcxaXpfbjE4dmR2azJLaXZ6dDc1bXJXb0t4OVlERGFJUVJyNFZPbF9NQ01SLURfWFp2TjlEcTBfZW5Qa2FwT05QbzJvdVVPck5saFAyZkxlV2IzSGpmR0loemw3SENrSlhaSjZWUVhycw?oc=5) - newyorktheater.me (2026-12-01T11:01) [score: 0.333]
 
 ## 2. 海外で話題 × 視聴者が興味を持ちそうなニュース
 
 海外ニュースサイトの最新記事を「両チャンネルの視聴者の関心 (再生数で重み付けした動画テーマ・コメント・定番テーマ)」「何媒体が同時に報じているか」「鮮度」でスコアリングしています。
 
-- **[北朝鮮の金正恩氏が訪中、習近平氏と会談へ](https://news.google.com/rss/articles/CBMicEFVX3lxTE9VaVJwV3BpRHRGT2gzS0hqX2Q5NHVvVVM0eFpVOWhlbkdTcEdLZVo5VlVEWlM5TXRRTXNQbWl4N21ZZlNmOWJoVk1KZlNYOXpDVXRMY25KU25iSVNxWXlFRFBpcG5rRFliRFNMZU5nVmM?oc=5)** - Financial Times (2026-12-01T00:50) [score: 4.863] _[国際 / 7媒体が報道 / 関心語: Trump, China, Xi Jinping, North Korea]_
-  - 原題: North Korea’s Kim Jong Un in China for talks with Xi Jinping
-  - 要約: 北朝鮮の金正恩朝鮮労働党総書記が中国を訪問し、習近平国家主席と会談すると各社が報じている。トランプ米大統領との会談提案に応じないまま、列車で中国に向かったとされる。
-- **[習近平氏、金正恩氏を国賓として迎えへ](https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit)** - NPR (2026-11-30T03:40) [score: 4.721] _[国際 / 9媒体が報道 / 関心語: China, Xi Jinping, North Korea]_
-  - 原題: China's Xi Jinping to host North Korea's Kim Jong Un in state visit
-  - 要約: 北朝鮮の金正恩氏が習近平国家主席の招請で中国を訪問すると、両国が月曜に発表したとNPRが報じた。協力関係のさらなる拡大が議題になるとみられる。
-- **[金正恩氏、国賓訪問で中国へ](https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss)** - BBC News (2026-12-01T01:11) [score: 4.18] _[国際 / 8媒体が報道 / 関心語: China, Xi Jinping, North Korea]_
-  - 原題: North Korea's Kim Jong Un heads to China for state visit
-  - 要約: BBCによると、金正恩氏の中国訪問は今年2度目となる習近平氏との会談で、6月の習氏の平壌訪問に続くものだとしている。
-- **[習近平氏、金正恩氏を国賓として招請](https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping)** - The Guardian (2026-11-30T15:10) [score: 4.18] _[国際 / 8媒体が報道 / 関心語: Trump, China, Xi Jinping]_
+- **[ベルリン映画祭、AI題材の法廷劇『Zoma』で開幕へ](https://variety.com/2026/film/global/berlin-film-festival-zoma-leonie-benesch-barbara-sukowa-1236962433/)** - Variety (2026-12-02T10:15) [score: 3.811] _[エンタメ / 2媒体が報道 / 関心語: Film, Drama, AI]_
+  - 原題: Berlin Film Festival to Open With ‘Zoma,’ a Courtroom Drama With an AI Twist
+  - 要約: アリレザ・ゴラフシャン監督の法廷ドラマ『Zoma』が2月10日開幕の第77回ベルリン国際映画祭のオープニング作品に決まったと報じられた。レオニー・ベネシュとバルバラ・スコヴァが出演し、脚本はオスカー候補のモリッツ・ビンダーらが共同執筆。コンペ外のベルリナーレ特別ガラ上映となる。
+- **[ベネシュ主演『Zoma』、2027年ベルリン映画祭の開幕作に](https://www.hollywoodreporter.com/movies/movie-news/zoma-with-leonie-benesch-to-open-2027-berlin-film-festival-1236764703/)** - The Hollywood Reporter (2026-12-02T10:15) [score: 3.52] _[エンタメ / 3媒体が報道 / 関心語: Film, Drama]_
+  - 原題: ‘Zoma,’ Starring Leonie Benesch, to Open the 2027 Berlin Film Festival
+  - 要約: アリレザ・ゴラフシャン監督の法廷ドラマ『Zoma』が2月10日開幕の第77回ベルリナーレのオープニング作品になるとされる。レオニー・ベネシュが主演し、バルバラ・スコヴァが共演する。
+- **[タランティーノ、「10本で引退」撤回示唆](https://boundingintocomics.com/movies/movie-news/quentin-tarantino-says-he-doesnt-know-when-therell-be-an-11th-film-loosening-his-10-movie-limit)** - Bounding into comics (2026-12-01T13:42) [score: 3.289] _[エンタメ / 2媒体が報道 / 関心語: Film, Hollywood]_
+  - 原題: Quentin Tarantino says he doesn’t know ‘when there’ll be an 11th’ film, loosening his 10-movie limit
+  - 要約: 『パルプ・フィクション』のクエンティン・タランティーノ監督は長年、10作目で引退すると語ってきたが、「11作目がいつになるか分からない」と述べ、方針を緩めたと報じられている。9作目『ワンス・アポン・ア・タイム・イン・ハリウッド』から7年が経過している。
+- **[タランティーノ、10本ルール見直し 11作目に含み](https://thatparkplace.com/quentin-tarantino-rethinks-his-10-movie-rule-opens-door-to-an-11th-film/)** - That park place (2026-12-01T13:42) [score: 3.289] _[エンタメ / 2媒体が報道 / 関心語: Film, Hollywood]_
+  - 原題: Quentin Tarantino Rethinks His 10-Movie Rule, Opens Door to an 11th Film
+  - 要約: タランティーノ監督が、10作で引退するとしてきた自身のルールを再考し、11作目の可能性に扉を開いたと報じられた。9作目『ワンス・アポン・ア・タイム・イン・ハリウッド』から7年が経つ。
+- **[北朝鮮と中国、金正恩氏の初の国賓訪問で関係強化を確認](https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss)** - BBC News (2026-12-02T05:04) [score: 3.246] _[国際 / 3媒体が報道 / 関心語: Trump, China, North Korea]_
+  - 原題: North Korea and China pledged closer ties in Kim's first state visit
+  - 要約: 金正恩朝鮮労働党総書記の初の国賓訪中で、中朝両国が関係強化を約束したと報じられた。トランプ米大統領は金氏との会談を望んでいるとされるが、金氏はこれまで働きかけに応じていない。
+- **[習近平氏「重要な合意」 金正恩氏の国賓訪中で](https://www.france24.com/en/asia-pacific/20261202-xi-says-china-and-north-korea-reached-important-agreements-during-kim-s-state-visit)** - © KCNA via KNS/AFP (2026-12-02T04:15) [score: 3.246] _[国際 / 3媒体が報道 / 関心語: China, Xi Jinping, North Korea]_
+  - 原題: Xi says China and North Korea reached 'important' agreements during Kim's state visit
+  - 要約: 中国の習近平国家主席は水曜、金正恩氏の北京への国賓訪問中に「重要な」合意に達したと述べたと報じられた。中国は核開発への懸念を抱えつつも、長く北朝鮮の主要な経済的支援国となってきた。
+- **[習近平氏、北朝鮮との党間交流強化を表明](https://www.scmp.com/news/china/diplomacy/article/3376544/xi-jinping-pledges-closer-party-ties-north-korea-during-kim-jong-uns-historic-visit)** - South China Morning Post (2026-12-02T06:32) [score: 3.246] _[アジア / 3媒体が報道 / 関心語: China, Xi Jinping, North Korea]_
+  - 原題: Xi Jinping pledges closer party ties with North Korea during Kim Jong-un’s historic visit
+  - 要約: 習近平国家主席は水曜朝、北京・中南海で金正恩氏とお茶を交えた会談を行い、両党間の交流を強化すると表明したと報じられた。習氏の妻・彭麗媛氏と金氏の妻・李雪主氏も同席したという。
+- **[ガーディアン、ガザ記録映画『NAZA』を12月7日無料公開](https://deadline.com/2026/12/guardian-naza-december-7-release-free-1237238150/)** - Deadline (2026-12-02T10:00) [score: 3.224] _[エンタメ / 3媒体が報道 / 関心語: Film, Gaza]_
+  - 原題: Guardian Sets December 7 Free Release Date For Gaza Documentary ‘NAZA’
+  - 要約: 英ガーディアン紙は、イスラエル軍によるガザの民間施設攻撃を描いた受賞ドキュメンタリー『NAZA』を12月7日から自社サイトで20以上の言語で無料公開すると発表した。同紙は制作にも参加しているとされる。
+- **[金正恩氏、歴史的な国賓訪中で習近平氏と会談](https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html)** - CNBC (2026-12-01T14:10) [score: 3.2] _[経済 / 4媒体が報道 / 関心語: China, Xi Jinping, North Korea]_
+  - 原題: North Korea’s Kim Jong Un holds talks with China’s Xi in historic state visit
+  - 要約: 北朝鮮の金正恩総書記が初の国賓訪問として北京を訪れ、習近平国家主席と会談したと報じられた。北朝鮮指導者の国賓訪中は1982年の金日成主席以来とされる。
+- **[金正恩氏の訪中、トランプ氏の会談実現のハードル上げる](https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/politics/north-korea-china-kim-xi-trump/)** - The Japan Times (2026-12-02T15:00) [score: 3.12] _[日本 / 2媒体が報道 / 関心語: Trump, China, Xi Jinping]_
+  - 原題: Kim’s state visit to China ups price for Trump to have coveted meeting
+  - 要約: 金正恩氏と習近平氏の会談により、北朝鮮の核保有国としての地位が固定化されると専門家は見ていると報じられた。トランプ米大統領が望む首脳会談の「代価」が上がったとの見方を伝えている。
+- **[習近平氏、金正恩氏を国賓として招請](https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping)** - The Guardian (2026-11-30T15:10) [score: 3.063] _[国際 / 3媒体が報道 / 関心語: Trump, China, Xi Jinping]_
   - 原題: Xi Jinping invites Kim Jong-un to China for state visit
   - 要約: ガーディアンは、金正恩氏が習近平氏の招きで訪中すると両国の国営メディアが伝えたと報道。月曜にも列車で出発する可能性があり、トランプ氏との会談観測も再燃しているとしている。
-- **[金正恩氏、夜行列車で初の国賓訪中へ](https://www.scmp.com/news/china/diplomacy/article/3376362/north-koreas-kim-jong-un-takes-overnight-train-china-first-state-visit)** - South China Morning Post (2026-12-01T02:09) [score: 4.18] _[アジア / 8媒体が報道 / 関心語: China, Xi Jinping, North Korea]_
-  - 原題: North Korea’s Kim Jong-un takes overnight train to China for first state visit
-  - 要約: 朝鮮中央通信によると、金正恩氏は月曜夜に列車で平壌を出発し訪中。側近の趙甬元氏や崔善姫外相が同行したと南華早報が報じている。
-- **[金正恩氏、初の国賓として訪中](https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit)** - NPR (2026-11-30T20:47) [score: 3.863] _[国際 / 9媒体が報道 / 関心語: China, North Korea]_
-  - 原題: North Korea's Kim Jong Un heads to China for first state visit
-  - 要約: NPRによると、金正恩氏の訪中は1カ月で2度目。専門家は、金氏の列車が火曜に北京に到着する見通しだとしている。
-- **[金正恩氏が習近平氏の招請で訪中へ　国営メディア報道](https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html)** - CNBC (2026-11-30T05:28) [score: 3.684] _[経済 / 7媒体が報道 / 関心語: China, Xi Jinping, North Korea]_
-  - 原題: North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report
-  - 要約: 北朝鮮の金正恩氏が習近平国家主席の招きで中国を国賓訪問すると、国営メディアの報道を引用してCNBCが伝えた。
-- **[イスラエルが多国籍部隊の展開承認、「平和評議会」がトランプ氏に説明](https://www.france24.com/en/middle-east/20261130-board-of-peace-officials-brief-trump-as-israel-approves-international-stabilisation-force-in-gaza)** - © Mark Schiefelbein, AP Photo (2026-11-30T20:59) [score: 3.571] _[国際 / 3媒体が報道 / 関心語: Trump, Israel, Gaza]_
-  - 原題: Board of Peace officials brief Trump as Israel approves deployment of foreign peacekeepers to Gaza
-  - 要約: イスラエルがガザへの国際安定化部隊の初展開を認めたことを受け、「平和評議会」高官が月曜にワシントンでトランプ大統領に最新情勢を説明したと報じられた。米国主導の停戦案はハマスの武装解除などを巡り停滞しているとされる。
-- **[金正恩氏、関係強化へ初の国賓訪中](https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-world-4025-rdf)** - DW (2026-11-30T09:54) [score: 3.52] _[国際 / 4媒体が報道 / 関心語: China, Xi Jinping, North Korea]_
-  - 原題: Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties
-  - 要約: DWによると、金正恩氏の訪中はここ数カ月で2度目だが、国賓としての訪問は初めてとなる。中朝関係の強化が狙いとされる。
-- **[金正恩氏、初の国賓訪問で中国へ出発](https://abcnews.com/International/wireStory/north-koreas-kim-heads-china-state-visit-138547654)** - ABC News (US) (2026-11-30T21:21) [score: 3.359] _[国際 / 5媒体が報道 / 関心語: China, North Korea]_
-  - 原題: North Korea's Kim heads to China for first state visit
-  - 要約: 北朝鮮は、金正恩氏が専用列車で中国に向けて出発したと発表したとABCニュースが報じている。
-- **[ヴィルヌーヴ監督、次期007は「伝統的」路線と明言](https://www.breitbart.com/entertainment/2026/11/30/director-denis-villeneuve-pledges-a-traditional-unapologetic-james-bond-film-not-here-to-change-the-dna/)** - Breitbart (2026-11-30T13:43) [score: 3.289] _[エンタメ / 2媒体が報道 / 関心語: Film, woke]_
-  - 原題: Director Denis Villeneuve Pledges a Traditional, 'Unapologetic' James Bond Film: 'Not Here to Change the DNA'
-  - 要約: 次回作「007」の監督に決まった『デューン』のドゥニ・ヴィルヌーヴ氏が、「DNAを変えるつもりはない」として、伝統的で妥協しないボンド像を目指すと語ったとブライトバートが報じた。
-- **[金正恩氏、習近平氏の招きで国賓訪中へ](https://www.japantimes.co.jp/news/2026/12/01/asia-pacific/politics/kim-jong-un-china-xi-visit/)** - The Japan Times (2026-12-01T11:28) [score: 3.278] _[日本 / 9媒体が報道 / 関心語: China]_
-  - 原題: Kim Jong Un heads to China for state visit at Xi’s invite
-  - 要約: ジャパンタイムズによると、金正恩氏は列車で中国へ向かい、1カ月余りで2度目の隣国訪問となる。
-- **[「平和評議会」、ガザ安定化部隊でトランプ氏に説明](https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss)** - Al Jazeera (2026-11-30T18:13) [score: 3.246] _[国際 / 3媒体が報道 / 関心語: Trump, Israel, Gaza]_
-  - 原題: Board of Peace officials brief Trump on Gaza stabilization force
-  - 要約: アルジャジーラによると、平和評議会のムラデノフ特使は、イスラエルが国際安定化部隊の初期展開を承認したと述べた。同評議会高官がトランプ大統領に説明した。
-- **[「平和評議会」、トランプ氏と国連にガザ計画を説明](https://www.scmp.com/news/world/united-states-canada/article/3376349/board-peace-officials-are-briefing-trump-and-un-gaza-developments)** - South China Morning Post (2026-11-30T19:33) [score: 3.246] _[アジア / 3媒体が報道 / 関心語: Trump, Israel, Gaza]_
-  - 原題: ‘Board of Peace’ officials brief Trump and UN on Gaza plan
-  - 要約: 米仲介のガザ停戦を監督する「平和評議会」の高官が月曜、国連とトランプ大統領に個別に最新情勢を説明したと南華早報が報道。イスラエルが国際安定化部隊の初展開を認めたことを受けた動き。
-- **[『アベンジャーズ／ドゥームズデイ』冒頭は「想像しうる最高の緊迫感」](https://variety.com/2026/film/news/avengers-doomsday-opening-scene-highest-stakes-secret-war-1236961587/)** - Variety (2026-12-01T02:17) [score: 3.224] _[エンタメ / 3媒体が報道 / 関心語: Film, Marvel]_
-  - 原題: ‘Avengers: Doomsday’ Starts With the ‘Highest Stakes You Could Possibly Imagine’ in First Scene and ‘There’s a Reason’ There Are No Marvel Movies After Until ‘Secret Wars’
-  - 要約: ルッソ兄弟監督が英SFX誌に対し、新作の冒頭を「推進力のあるもの」にしたかったと語ったとVarietyが報道。『シークレット・ウォーズ』までマーベル作品がない理由にも触れたとしている。
+- **[ガザ記録映画『NAZA』、12月7日にガーディアンで無料配信](https://www.theguardian.com/film/2026/dec/02/gaza-documentary-naza-stream-on-guardian-for-free-7-december)** - The Guardian (2026-12-02T10:00) [score: 3.003] _[国際 / 2媒体が報道 / 関心語: Film, Israel, Gaza]_
+  - 原題: Gaza documentary NAZA to stream on the Guardian for free on 7 December
+  - 要約: イスラエルによるガザでのパレスチナ民間人殺害を支える技術システムを追った受賞作『NAZA』が、12月7日から英ガーディアンのサイトで世界に無料公開されると報じられた。監督はユヴァル・アブラハム氏とレイチェル・ソー氏。
+- **[ベルリナーレ開幕作はAI法廷スリラー『Zoma』](https://deadline.com/2026/12/berlin-film-festival-ai-themed-thriller-zoma-leonie-benesch-1237237196/)** - Deadline (2026-12-02T10:16) [score: 2.952] _[エンタメ / 2媒体が報道 / 関心語: Film, Drama, AI]_
+  - 原題: Berlinale: AI-Themed Courtroom Thriller ‘Zoma’ Starring Leonie Benesch Set To Open Festival
+  - 要約: ドイツのアリレザ・ゴラフシャン監督によるAIを題材にした法廷スリラー『Zoma』が、来年2月の第77回ベルリン映画祭のオープニング作品に決まったと報じられた。AIが自律的に動き始めた時に何が起きるかを描き、レオニー・ベネシュが若手弁護士役で主演する。
+- **[中朝が接近 習近平氏と金正恩氏が協力深化で一致](https://nypost.com/2026/12/02/world-news/china-and-north-korea-draw-even-closer-as-xi-and-kim-jong-un-agree-to-deepen-cooperation/)** - New York Post (2026-12-02T05:20) [score: 2.951] _[米国政治・社会 / 3媒体が報道 / 関心語: China, Xi Jinping, North Korea]_
+  - 原題: China and North Korea draw even closer as Xi and Kim agree to deepen cooperation
+  - 要約: 北京での首脳会談で、習近平国家主席と金正恩総書記が協力を深めることで合意し、戦略的な関係を強化したと報じられている。
+- **[金正恩氏、初の国賓訪中で習近平氏と会談](https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china)** - The Guardian (2026-12-01T14:50) [score: 2.921] _[国際 / 3媒体が報道 / 関心語: China, Xi Jinping]_
+  - 原題: Kim Jong-un holds talks with Xi Jinping during first state visit to China
+  - 要約: 金正恩氏が専用の防弾列車で現地時間午後2時ごろ北京に到着し、同日中に習近平氏と会談したと報じられた。突然の国賓訪問で、両首脳は「共通の関心事」を協議したとされ、中朝関係の重要性が浮き彫りになったという。
 
 ## 3. 海外メディアが報じる日本
 
-- **[東京・馬喰町駅で女性が電車にはねられ死亡、中国人留学生を逮捕](https://www.scmp.com/news/asia/east-asia/article/3376333/japan-woman-killed-train-chinese-student-arrested-pushing-her)** - South China Morning Post (2026-11-30T14:23) [score: 1.3] _[アジア / 2媒体が報道]_
-  - 原題: Japan woman killed by train, Chinese student arrested for pushing her
-  - 要約: 警察によると、月曜に東京・中央区のJR馬喰町駅で女性が進入してきた電車にはねられ、その場で死亡した。線路に突き落とした疑いで20代の中国人男子大学生が逮捕されたと報じられている。
-- **[米サッカー協会、女子代表の「シービリーブス杯」を改称 2027年は日本など招待](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaDVxMFc1dktXaG1JenNhWWRQaGdGMVJhQjlCMURMUWt5akVxb3dKSkhCaEdRekJwZWdoNDVNczg1T3FBZVp5SXM3N2ZzNmQ2UlZ6RlE5b3NHUThMWG9KVVotZXlfQ1lCWmlOMjUyYjhaaTgyS3dGWEZaWjZoeXphZktpYmY4WUdGcExVVVI2OWpGY2RhamhtRQ?oc=5)** - The New York Times (2026-11-30T15:00) [score: 1.3] _[検索 / 2媒体が報道]_
-  - 原題: U.S. Soccer rebrands USWNT’s SheBelieves Cup; Canada, Japan, South Korea invited for 2027
-  - 要約: 米国サッカー協会が女子代表の国際大会「シービリーブス・カップ」を改称すると報じられた。2027年大会にはカナダ、日本、韓国が招待されるという。
-- **[日本の製造業、11月は成長加速 PMI示す](https://news.google.com/rss/articles/CBMioAFBVV95cUxNbGoxZWtkeXlBUWNDR1NWWUVZVzFZZUdpUFNPanFrUjJEZVpSME94dG1JeFRkQmVacVdZTUVLWjRIRkxKdjE4OC1hd2VGUGNwa21zdnRYSUJpT1lvOU5FaUxaaThhVEFzcWdxX2FtN0xkeXlLOG5wNTVjMmZXdlRoQ3lEN3NDbHEzVlR3eVQxbW1MNkJfYmV2eDhOWHo2cVRf?oc=5)** - Reuters (2026-12-01T00:33) [score: 1.3] _[検索 / 2媒体が報道]_
-  - 原題: Japan manufacturing growth picks up in November, PMI shows
-  - 要約: ロイターによると、11月の日本の製造業購買担当者景気指数(PMI)は、生産活動の伸びが加速したことを示した。
-- **[米女子代表、改称の「HerLENSカップ」でカナダ・日本・韓国と対戦へ](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQakxYYVVGYS0zOUIwQnAyb0lnUk1fd3ZoVjZlQVphVmZFU0RDMUp1U0tMUEV2WnJMS1V5S0tuYmVsUWNTNHFuUUNJQklyNGdWQ2xDTlNvb0p5b2NDUUlPX2NMdk51dFpoTFEwd0ViNVRiZGtzQVphNS1WMVFwclVpUnhYc05pQklFeFlXZUE5b2E0WVdQUzlxakI1d012WUxFUmZsTEtUTmU?oc=5)** - ESPN (2026-11-30T15:58) [score: 1.3] _[検索 / 2媒体が報道]_
-  - 原題: USWNT to host Canada, Japan, South Korea in rebranded HerLENS Cup
-  - 要約: ESPNによると、米国女子代表が名称を改めた「HerLENSカップ」を主催し、カナダ、日本、韓国を迎えて戦うと報じられている。
-- **[秋篠宮さま、皇族の「定年制」に理解示す](https://news.google.com/rss/articles/CBMiogFBVV95cUxORDVtNXE1NElmSUxLV2lKcS1TbUFDQ0pWbHgyS1h4OGcwQzNIcXpDSWVTWXJSd3VmQmhtaUVfMWx1S1VTelc4T0xreFhWUFNYQkRPQmlwT0R5LTItSHRXUWRlR09tV1diWmc1ajVqdl9MUnMydGxJNXdxTF91ZkJLNnl6akFFdEVjX0tXMFdleVVzLVZibGhycVRXN3BSRHR1dWc?oc=5)** - Japan Today (2026-11-30T13:34) [score: 1.3] _[検索 / 2媒体が報道]_
-  - 原題: Japan's crown prince backs retirement age for imperial family
-  - 要約: 日本の皇嗣である秋篠宮さまが、皇族に定年(退任)の仕組みを設けることに前向きな考えを示したと報じられている。
-- **[日本の7〜9月期設備投資は5.4%増 財務省](https://news.google.com/rss/articles/CBMikgFBVV95cUxNT1VMYmhkVnp3UDJYSEdYbEZad0JnU3NyRVU3NGpMUFd0LUJtOFlDM2dwSTMtSEkwLUNoQ1hYUVlxdG5ybmFrZ3o0R0Y0N282MWRMVm05MFRlLUR0V2M4MTZQbXJNX1FhWGJKWXBUZS1lZlVxckdfZzZKR0E4Vm9jSlpSTjJEclFYNnFyWTVpcFN1dw?oc=5)** - WTVB (2026-12-01T00:16) [score: 1.3] _[検索 / 2媒体が報道]_
-  - 原題: Japan Q3 corporate capex up 5.4% y/y, finance ministry says
-  - 要約: 財務省の統計で、日本の第3四半期の企業の設備投資が前年同期比5.4%増となったと報じられた。
-- **[日本企業が投資拡大、高市政権の投資推進を背景に](https://news.google.com/rss/articles/CBMitgFBVV95cUxQYXcyaldqV2k4YUprT3ZCN184NEdkSkJJZk9sRC11NDJnU1UyWTc5eUdHRDIyQ0M4enVjTHgzZ3dfNHRQb0s4bC04S1lTOF82TkRSc3oyLXYxTEFuZnJacENESVlnUE5fMHZhMDJFb2FjTXJRaFF2WHhURXZGb05vQ0l1QkV0WklyVXlFOGNoMFRBdG1FMDVnVjM5dHhFQV9OcHlESkZtV0J3N0w4anI0RFItcloyQQ?oc=5)** - Bloomberg.com (2026-12-01T00:34) [score: 1.3] _[検索 / 2媒体が報道]_
-  - 原題: Japan’s Firms Boost Spending as Takaichi Pushes Investment Drive
-  - 要約: ブルームバーグは、高市首相が投資拡大を推し進める中、日本企業が設備投資を増やしていると報じている。
-- **[高市首相の投資推進で日本企業の支出拡大](https://news.google.com/rss/articles/CBMikAFBVV95cUxQZmFnY2s0LXlyb3NpSXM5YkVFb1V3TnctcmVuVmdwb0UyZ3YyVEFNeUp1ZjlPQ296WGl4SjJDWWcyazFkcklVTHl4UTJvRXNMeVlKUjcyNnROOE5Id1BRUzhvV1NzNTZoMVltbjlEY0cyd0ttZGwweERIODcyaWc3dkVRSlhDR2RMeFNHUmxleUg?oc=5)** - The Japan Times (2026-12-01T01:29) [score: 1.3] _[検索 / 2媒体が報道]_
-  - 原題: Japan’s firms boost spending as Takaichi pushes investment
-  - 要約: ジャパンタイムズは、高市首相が投資を促す中、日本企業が支出を増やしていると伝えている。
-- **[秋篠宮さま61歳に 高齢化する皇室に「定年制」を提案](https://news.google.com/rss/articles/CBMitwFBVV95cUxON2NLZm1WM0ZMd1R0Vmd4aldkS3Y4VUU1aUp0Sko1a0FIQXhkSURoMXQ2ZzlUZHRZZHczdUJLNVVXTXF6Qmo2RFg4cmxVSmVqUHcyVUZhTnF2Rm5EZzdOQTFEUTY3UmhzUzJSRS1PVmFUVEJoSUh4NUtYa0ZtZ2NZanBaT25GM0hvYXh6aE94cjQ5YVduUWlpX0R5Z09jeG82TUsyMFhqY2Y0a2xjN1h5bHU2X01YYmc?oc=5)** - AP News (2026-11-30T13:35) [score: 1.3] _[検索 / 2媒体が報道]_
-  - 原題: Japan’s crown prince suggests a retirement system for aging Imperial family as he turns 61
-  - 要約: AP通信によると、61歳の誕生日を迎えた日本の皇嗣・秋篠宮さまが、高齢化が進む皇室について退任(定年)の仕組みを設ける案に言及したと報じられている。
-- **[日本の製造業活動、11月に加速 輸出受注が急増](https://news.google.com/rss/articles/CBMipwFBVV95cUxQdVlUYVd0ckFWMmYwdVVOYVJfT2JMRVY3bl96QTBCaGlpRy04NXY4SnFscjlwejVReXZWMVhrTjJkX0RkZUxpUEJkLVNhcWNveXFQS0FnS3lLM1hTRlhkQmY3LUFPS3U0bHBMNmR1bWJHZ1JuMXB1d3o3bTZzTml0QTZkRWlnSjY3YjM5TV9QcDlNQVhQcHA4RGdlUFNwcEFZRGNXYld0Zw?oc=5)** - investingLive (2026-12-01T00:45) [score: 1.3] _[検索 / 2媒体が報道]_
-  - 原題: Japan manufacturing activity picks up in November as export orders surge
-  - 要約: 11月の日本の製造業活動が上向き、輸出向け新規受注が大きく伸びたと報じられている。
-- **[ヘッジファンド「有明」、日本の銀行株に賭け19億ドル規模に](https://news.google.com/rss/articles/CBMiswFBVV95cUxPdFFVR0JHN1FEblNwaXFxZXNmU20yV3RUcGppU3hvZzlxRHFJaE9fNFZpODU3N1NLV3JzMkVHbUNlM3JlTnhXblBJTVllNHJZVElLZkhINmU2N0JscEtxbEtGbWRTYkN6LXgyU2M0Vk9NbW1jRVBndFJKNjE2cERsSDNvcnNwQWowZFNscUl3UUpDTjZHRDQ1c1Bhai1pcWduSGU4NTQwT09pLUNKcDZEaHpUQQ?oc=5)** - Bloomberg.com (2026-11-30T21:00) [score: 1.3] _[検索 / 2媒体が報道]_
-  - 原題: Hedge Fund Ariake Grows to $1.9 Billion With Bet on Japan Banks
-  - 要約: ブルームバーグによると、ヘッジファンドのアリアケが日本の銀行株への投資で運用資産を19億ドル規模まで拡大したと報じられている。
-- **[日本の7〜9月期設備投資5.4%増、内需の底堅さ示す](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaDJhcWxLLThUM3dEaVFDU2VYdkx6NHJRa1huTHljNHNGSGZKTWtPd1h6RUtUeFJpbHRjM19zN0VCbUR5cVRyWjc3cENqTHpkZ2JtNmtWWFF3YjlDV1FGOXZTc09LVVQ2bXpmNlpuYlZmMFhtaEhLRVZFQXB4ajViaFJuSzJXYUtTLTI0Y21tTQ?oc=5)** - WKZO (2026-12-01T01:22) [score: 1.3] _[検索 / 2媒体が報道]_
-  - 原題: Japan Q3 corporate capex up 5.4% yr/yr, points to solid domestic demand
-  - 要約: 第3四半期の日本企業の設備投資が前年同期比5.4%増となり、国内需要の堅調さを示す内容だと報じられている。
-- **[ヘッジファンド「有明」、地銀への投資で運用3000億円に](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdkdKTHQtTkRuU0ltUXU5UlhRZUozTUs0N2ZSV1liRGRlQmNOUW9QYjhQNDNYd2U5amFVWjZCR2ptNTlWSGhjT1VYUmYxWURjRG96VVY2RF9fVUVNTk9VSG5ubk95d29Pd3VjeUc0d3g4ZjlpREZtYUdjTXUzc01OakxxR1N4cnlLR2dpc0xfM0tmTkVCYjBxN3pkbVN1ZzZwZlVNZ3dYVGtNQQ?oc=5)** - The Japan Times (2026-12-01T01:26) [score: 1.3] _[検索 / 2媒体が報道]_
-  - 原題: Hedge fund Ariake grows to ¥300 billion with bets on Japan’s regional banks
-  - 要約: ジャパンタイムズによると、ヘッジファンドのアリアケが日本の地方銀行株への投資で運用資産を3000億円規模に拡大したと報じられている。
-- **[女性が線路に突き落とされ、中国籍の男を逮捕](https://news.google.com/rss/articles/CBMiY0FVX3lxTE80d3luOXhXYTY1ZGtXdXZ3eUdSOFhwbGpfeXFFcDR2WHZ1THFHM1cyMHMzaUd5aFJmRDdjVnlEbHBzbWV1bXhmYmpZUE5QY3ExYnVqYVFjZDNUQ2V0aExhZUtCVQ?oc=5)** - NHKニュース (2026-11-30T14:33) [score: 1.3] _[検索 / 2媒体が報道]_
-  - 原題: Chinese man arrested after woman pushed to train tracks | NHK WORLD-JAPAN News
-  - 要約: NHKによると、女性が線路に突き落とされた事件で、中国籍の男が逮捕されたと報じられている。
-- **[日本のデータセンター建設ラッシュ、都市住民の反発拡大](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT1hOZGZDTVo1M1lfU0N0WTdIanNla3RjWUJJNGxPT0taaURTRDZzckhBUkJRS1MwTG5KU085MDFIRWhackJaUzA5eDQ0SzNvdDVaWVVMQkFSZ0NsZGRETjU0VFRHZjB4dkw2aEp0N3I0dXhDOEJsOFBQeTdPeXZOamlxT25RVHJCVUhPN2YtVzJYdUZGWjhpbWNmME1sZ2tRNXdYZndCUGhhdEU?oc=5)** - Japan Today (2026-11-29T21:30) [score: 1.279] _[検索 / 2媒体が報道]_
-  - 原題: Japan's data center boom faces growing revolt from urban residents
-  - 要約: ジャパン・トゥデイは、日本で進むデータセンター建設の急増に対し、都市部の住民からの反対の動きが強まっていると報じている。
+- **[MMA選手、投げ技によるKO後に死亡](https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c962p34yymg6o?at_medium=RSS&at_campaign=rss)** - BBC Sport (2026-12-01T16:12) [score: 1.6] _[スポーツ / 4媒体が報道]_
+  - 原題: MMA fighter dies after slam knockout
+  - 要約: 日本での試合中に頭から叩きつけられた総合格闘技選手の関原翔さんが死亡したと報じられている。
+- **[日本の格闘家・関原翔さん35歳、スラム式KOによる頭部負傷で死去](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzk1a3prRTBnLTE5c0U0S1JnSGYyc2ZaR1RGM0NJV0NPam5HLW83cnNTRlpSVkVBckRIdzNqaFBnVjBETzJraUV6OEUwemtQaFl3VmQ5bmZVQ0FkVDhyV0Y1c05IOG9wRXZJVzdOOFcwRjFkX1RlVUJaUWV3dEhsaEdyS3FnR3NWcy1Qci1rdC11LThwdGZ4cDVvalA?oc=5)** - ESPN (2026-12-01T18:06) [score: 1.6] _[検索 / 4媒体が報道]_
+  - 原題: Japanese MMA fighter Sho Sekihara, 35, dies from head injuries in slam knockout
+  - 要約: ESPNは、日本のMMA選手・関原翔さん（35）が試合中のスラム（叩きつけ）によるKOで頭部に負傷を負い、死亡したと報じている。
+- **[関原翔さん、スラムでKOされ死去　日本のMMA選手](https://news.google.com/rss/articles/CBMidkFVX3lxTE9VSU5lRFRSZTZfUmpjTXI4Vm1NS1MxbXdtSHEzdHlmQkRxZHQxU0IwNzE4aUxVTEFWOHJSSzBkMThqalB4QlJ6NGx5dFRpcm01QzRyVEM3b25HajBUNWRWbnJyb0JkNGJSRFFJd0NzcmFuRkl4bXc?oc=5)** - BBC (2026-12-01T16:12) [score: 1.6] _[検索 / 4媒体が報道]_
+  - 原題: Sho Sekihara: Japanese MMA fighter dies after suffering slam knockout
+  - 要約: BBCは、日本の総合格闘技選手・関原翔さんが試合でスラム（叩きつけ）によるKOを受けた後に死亡したと伝えている。
+- **[RIZINの試合でスラムKO、日本の格闘家が死亡](https://news.google.com/rss/articles/CBMikwFBVV95cUxQUE53cWt0cG1NTEZ1QnRBdlNqTUg5VnNNVUJjenNBOWtGUkkzaHNDYlFiZUZ4UE9PSkR5OWJ5clJDeFFGNWdTM0RrcDA0Sm1wNkdaV0haT0toQ1ZvdkJ2clg0OXBvbG9MMlhvdzVqbVJod2JONHdMZ1VSX1NUVjlBZVI1ampqb0ZpOVFncm5sbjNlX0E?oc=5)** - The New York Times (2026-12-01T20:40) [score: 1.6] _[検索 / 4媒体が報道]_
+  - 原題: Japanese MMA fighter dies after suffering injuries from slam knockout in Rizin bout
+  - 要約: ニューヨーク・タイムズは、日本のMMA選手がRIZINの試合中にスラム（叩きつけ）によるKOで負傷し、その後死亡したと報じている。
+- **[「書道」、ユネスコ無形文化遺産に登録決定](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZDVmMEZ6V1RvOUs2LVRGeXZLT29JM1FNZmhHQzVvSEdWSHdpb014elNBNkR4MkRXTjV0ZVFmdy1JY3c0aDFTTDBZazJMMnJrd1IwVXJRMzRuVERJaklKWFpRYnp3VWNqMXcxaHpGZTRmRG90Vl9aVFFySXZOQzVyLWVRaDRqZll2SUtPWU1oSlA4RzN6dGNkTkdHQVRNN2NUWGlOMkEzeUpDOWN0TXc?oc=5)** - Japan Today (2026-12-02T06:55) [score: 1.475] _[検索 / 3媒体が報道]_
+  - 原題: Japanese calligraphy approved as UNESCO intangible cultural heritage
+  - 要約: ジャパン・トゥデイは、日本の書道がユネスコの無形文化遺産として登録が承認されたと報じている。
+- **[書道がユネスコ無形文化遺産リストに追加](https://news.google.com/rss/articles/CBMiekFVX3lxTE1LRzl3bmZ5ZmV6LWdZbFBBQ1Q0Z0FLV1NqVlBRSUFMVklmZEV4M1ZaUGlQNE9aYW1iWmk4VmJqYTdVeVdyODBfaUFUZnA2ekhVMURMSUtfek4yYm1PY0k3bXg0eEt3V1NnekZycnZSVW1qMnhMNVJNVDd3?oc=5)** - The Japan Times (2026-12-01T08:57) [score: 1.465] _[検索 / 3媒体が報道]_
+  - 原題: Japanese calligraphy added to UNESCO cultural heritage list
+  - 要約: ジャパン・タイムズは、日本の書道がユネスコの無形文化遺産リストに加えられたと伝えている。
+- **[書道、ユネスコ無形文化遺産に登録](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QdGR6VG5hdjJ5eXdUZ0J3ZGxTWUZ2R1lkaTAxZTNMWnBnZ25jeVpXZ2R4NTRoMURHd0tkWHVaWWdqbVBkT19od2gyWXZKQVRqcndqWXVraklneUUxMjd3OHlOOA?oc=5)** - NHKニュース (2026-11-30T23:21) [score: 1.426] _[検索 / 3媒体が報道]_
+  - 原題: Japanese calligraphy joins UNESCO Intangible Heritage list | NHK WORLD-JAPAN News
+  - 要約: NHKは、日本の書道がユネスコの無形文化遺産リストに登録されたと報じている。
+- **[東京で女性を線路に突き落とし、中国人男性を殺人罪で起訴へ](https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo?at_medium=RSS&at_campaign=rss)** - BBC News (2026-12-02T07:19) [score: 1.3] _[国際 / 2媒体が報道]_
+  - 原題: Chinese man to be charged with murder after pushing woman onto Tokyo train tracks
+  - 要約: BBCは、東京で女性を電車の線路に突き落としたとされる中国人の男が殺人罪で起訴される見通しだと報じている。男は死刑になりたくて女性を狙ったと供述しているという。
+- **[バフェット氏の日本商社への大型投資、世界最高水準の日経平均上昇の起点に](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVGxnWEMxZmQ0eGlxbEtDZTcyOTFDT0pBYzdhNnhUNDN6VVdXbWl2TEJuYVpVYjdFMFh3REwzN3U2bzVuYUlsazh4ZlVRaFNwLUpwN01ZQnhNOGZRV1lnd2JITzBPNTU3Vm1mWmxrMi12UzhzNzhzWjdUSW5weEFFMlozc2ExdERNS2pSUS1lSFpUNFlyR0ljeU5RUTRVOWpfRV8tdDJFQzZ4bHhhSG03bjFxZmdSRkVxUUxWOG9XSXMzNWlvbTlBQjVaSXZISDMydEE?oc=5)** - Reuters (2026-12-02T01:45) [score: 1.3] _[検索 / 2媒体が報道]_
+  - 原題: Buffett's big bet on Japan trading companies helped launch world-beating Nikkei rally
+  - 要約: ロイターは、ウォーレン・バフェット氏による日本の総合商社株への大規模な投資が、世界で突出した日経平均の上昇相場のきっかけになったと伝えている。
+- **[日本の投資家、バフェット氏を悼む　株式投資は継続と見方](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc3FxLTZwZUR4a1NlMVNPdXVVNmROYjlGX2hPMFA3NHkzLUcyREd2WTQ3ZVZuT1pKaHJlZHJQM3BCMDEzVWJ4MHdtNXB2Uzh0VkV2NktSLUNpeVlEc3VwS0Q2Wnc0amxuZ3lqUzlVTXB6R05BRkt0ZkdLLVFXZGdQNlMtbGVWelNMZWNIdVlqODR5RGFVSWNSY2NoYmlOS3FERTFtOWhnV3VBbUk?oc=5)** - Bloomberg.com (2026-12-02T06:16) [score: 1.3] _[検索 / 2媒体が報道]_
+  - 原題: Japanese Investors Mourn Buffett, See Stock Bets Enduring
+  - 要約: ブルームバーグは、日本の投資家がバフェット氏の死を悼む一方、同氏による日本株への投資は今後も続くとみていると報じている。
+- **[日本の投資家がバフェット氏を追悼、日本株投資は続くと予想](https://news.google.com/rss/articles/CBMihgFBVV95cUxOT0NKZWlxWVBvUXZEN1RieDV1WVFua0RaY0huR285RENTdkFrTHZMUm42TlBSN3BLN0ZySEYtRXJlNFI0T2RwUTF6dDYxeTJCVVg1b1pqSE9RVTdad01YbzZ0cm5tbEg4WjNYd3YyQlBJQlBJNUxaMWw0OXlpSlhVVWlkWTVydw?oc=5)** - The Japan Times (2026-12-02T08:07) [score: 1.3] _[検索 / 2媒体が報道]_
+  - 原題: Japanese investors mourn Buffett, but see stock bets enduring
+  - 要約: ジャパン・タイムズは、日本の投資家がバフェット氏を悼みつつ、同氏の日本株への賭けは今後も維持されるとみていると伝えている。
+- **[円、対ドルで下落　日本の介入観測が強まる](https://news.google.com/rss/articles/CBMivgFBVV95cUxNNy1lRDJNaWtaX0VIeDF1MWdqSFZQbUVWcjZ5Nnd0dWtBRTIzc0xXWWpOSWhra21QNk1uRG1IZll2Mlh3SjFWa2kzU1ktTWFUOEN3dVI2Q213d2Z3OXZueEdjUU5HZHpXWDlpOGVuNEk5Y2dxVkU3YmVoMFlPTkNOQjJTNi12ZDNuTV9zQTJrUWlyMVlIekdsQUQ0cWZSWDZ2aDB0TzR4bnhlZUlRTk8wUDRrWG5LZldNZ09ZTGxn?oc=5)** - FXStreet (2026-12-02T07:39) [score: 1.3] _[検索 / 2媒体が報道]_
+  - 原題: Japanese Yen weakens against US Dollar, reinforces fears of Japan’s intervention
+  - 要約: FXStreetは、円が米ドルに対して下落し、日本当局による為替介入への警戒感が強まっていると報じている。
+- **[バフェット氏の日本商社投資が日経平均の世界最高の上昇を後押し](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeFl3bGRvR2V2VjNxRHVqVWR0a24zUm9IbU4ydDQxM0hkNV9hbGxvdWlvaVpKNTRwbkNZQVUxYkdGWmtzZVp1eU9kV1pvY2hGLUhrckFGeERoNDF2RlJNR2xaTG1lLXpCcjlwcUFIdTZUN003T3ZFTGQ2aklwT1Nvc3FnUC13dW8zVkZxdjBJWGg0aDNRQzFFR0UwYUFtTTc3RUhfeG5ELTZJQzh1MTRDMm1paW9vOEd0ZHl2TU9DbmZzZ2tqcEc4VDQteTdNcTRyc1dYVHQ5bw?oc=5)** - Investing.com (2026-12-02T07:47) [score: 1.3] _[検索 / 2媒体が報道]_
+  - 原題: Buffett’s big bet on Japan trading companies helped launch world-beating Nikkei rally By Reuters
+  - 要約: Investing.comがロイター記事として、バフェット氏の日本の商社株への大型投資が、世界で突出した日経平均の上昇相場の起点になったと伝えている。
+- **[東京株式市場、日経平均0.62%高で取引終了](https://news.google.com/rss/articles/CBMisgFBVV95cUxOckRyZEdWWFh3czFNYk9uQzVHMG9QMTFRXzBTUFFSNjZyOGxvRUZaVmJPN2xRM1VLLVVxdnBqV3F3V0NsZzVSR2x1QTAtS2Q4TE5Qd0EwVGpJbkpWMUlyMWlUYy1WY0Q3UHFZSUozSDdHNGpmc0NtbmdjcXZhcW10X3QxckJFOW4zOHNyQjBfRDQ3SEZMTE81M0NCMDNPMmJRZzJYQ29QWU5PWXluRlVweV93?oc=5)** - Investing.com (2026-12-02T07:12) [score: 1.3] _[検索 / 2媒体が報道]_
+  - 原題: Japan stocks higher at close of trade; Nikkei 225 up 0.62%
+  - 要約: Investing.comは、日本株が上昇して取引を終え、日経平均株価が0.62%高となったと伝えている。
+- **[BYDから日本株まで　バフェット氏の遺産を形づくった投資](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNOHNaS2ZRRDZMNVoyZDJNWVYzTGxfQkJmSjVuNGd4dURrR3ZQZ0plUDMyeTVfc0RFNWx1WHd6eTY5bGRnMnl2VDFYc1pNM1NoQmc3d2NodUlwUFl0aDlIRE9CcnAxd3c?oc=5)** - Reuters (2026-12-02T09:12) [score: 1.3] _[検索 / 2媒体が報道]_
+  - 原題: From BYD to Japan: the bets that defined Warren Buffett's legacy
+  - 要約: ロイターは、中国BYDや日本企業への投資など、ウォーレン・バフェット氏の功績を特徴づけた投資判断を振り返る記事を掲載している。
 
 ## 4. 国内で話題 × 視聴者が興味を持ちそうなニュース
 
-- [映画『マッシュル』実写キャスト16人が解禁 ジャンル超えた“魔法使いたち”が大集合ビジュアル&予告も公開 - オリコンニュース](https://news.google.com/rss/articles/CBMiVkFVX3lxTE83Mk50d01VLU1YY0xaaUFiVlBkQ2RMLVRjMnN5aXRGNlRXS1hGR3BPdXU2VExQNU9Ed2ZsMlNjUlNqR1dQUWRFNXVNQWxuREU4SzI1TjlR?oc=5) - オリコンニュース (Mon, 30 Nov 2026) [score: 1.36] _[ENTERTAINMENT]_
-- [日向坂46メンバー2人が悶絶「アイドルがしちゃいけない口臭してる」 (2026年12月1日掲載) - ライブドアニュース](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FNlJNdG9HQkh5LUNXdVJZemJ2UmtoakRCbmc4VU03ZUtHQXhaZUxrOFcxenJSamdPX25yNlN1dFkwc0NlU1IxZFZkb3R5R0x4MzZDQ0JNMkRJblN6dUE?oc=5) - ライブドアニュース (Mon, 30 Nov 2026) [score: 1.28] _[ENTERTAINMENT]_
-- [【報知映画賞】ＳｉｘＴＯＮＥＳ・松村北斗が主演男優賞「心折れた」苦悩の時期も「今が理想型」…“静の演技”で栄冠つかむ - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5YenJGZkRaZkg2VnhXaFd1M1I3ZGc5Z1RxVk1nMEFwTnF1bDM5bzF1TzlOc0hlVmtNWTRSVElDS1Z3MGNqT3dsTGVlVUw3NmpQVTBad3h6VTBSOWZGN1VZTWJZcmdrcVlfaUVhOFluQXJRWEtEMFNzUHdrUjAwRGc?oc=5) - Yahoo!ニュース (Mon, 30 Nov 2026) [score: 1.28] _[ENTERTAINMENT]_
-- [エストニア、ロシア国境を閉鎖 内相、長期化示唆（ＡＦＰ＝時事） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE8zZGU5YTRSRUFZYUtxMllocEZadzZRZHpJeG45Y2hObm53dDFoN05FeFh1aTB2eWkzSWJwWGNrMDB1V1loS1FRVkJqbHNYcnFLZ3RZUDNJNTVGVXJzZlVET3RRU2dyU1JBUUJZNzVneTVsRDV5OG40TVVaNXRuZEk?oc=5) - Yahoo!ニュース (Mon, 30 Nov 2026) [score: 1.227] _[トップストーリー]_
-- [ドイツ首相、ウクライナに戦域拡大の自制要請（ＡＦＰ＝時事） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9uWElrVlUwRnJWaUVtUVl5dEJiM3J6U0EwakhDUmM2MjEyT3BSQ0lSVDc1aEhjU2dYOHh4dWx4SVNqWkNSS2pPVTFqWW5fQ2oxbDhLdFJyRG5kd0phUWh0aDZkV09GV2FRZGxGSWNmSE5vYk9hdFR3NkJKTGFkZDA?oc=5) - Yahoo!ニュース (Tue, 01 Dec 2026) [score: 1.227] _[トップストーリー]_
-- [日産、メキシコ合弁工場を売却 ベトナムEV大手に590億円で（時事通信） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE43WWZwR3N5VjU5elBiQTU4U0dRZ24tNlFhbHJMWlF6Nk53dVBpTUo3MFltMVBBWk1ZbmRUTEJuOGM3aE84UjB0UkY4QkVsaXpOQU53MzNTMTA0d3AtODZ0RzJBXzhTZXpEaWhVZVJGbVdsUGozR3VMbnpyOXlSd2s?oc=5) - Yahoo!ニュース (Mon, 30 Nov 2026) [score: 1.227] _[トップストーリー]_
-- [高市首相のメーク費用に批判も…欧米韓の男性政治家に支出例 年間収入99％超は個人献金（産経新聞） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1YX2ZBOU5iYmZSLU1CZDhEWkNLY1R3TlJxbldpWVRjNGYwUWlxMGJIU1YyeERUTm5IcnpXT0hjRzdIbGY4N0RDOXB3YUcwLXRiTDNTSnhTYVVFSjFWMDNDdVI3SmlpODlrZWhCR3dueVpibWJZQ2QwcFJBdlhPQXc?oc=5) - Yahoo!ニュース (Tue, 01 Dec 2026) [score: 1.227] _[トップストーリー]_
-- [『ドラゴンクエストモンスターズ４』スイッチ2/スイッチ版の必要容量が判明。スイッチ版は特にコンパクトサイズに - Game*Spark](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aZVVfNzQza29sLTdSTHhfRFBjWTlVSmZWdHZEbDlvNXhTZkM2OUxRajlUR1U5MnE4U210cnhfc3dIRkdHR0tJS3VsUVZXNXRJM3AwWlVqSDFuVnloX1hDeDB4ZXF4Zw?oc=5) - Game*Spark (Mon, 30 Nov 2026) [score: 1.2] _[ENTERTAINMENT]_
-- [リカちゃん好きだった平成女児、25年ぶりに本気で「リカ活」したら…「ほとんどアート！」「共感多くてエモすぎる！」「はちゃめちゃ可愛い」（オリコン） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9abHNral9HRGNLeng4dFJjRFhQMm1reE12SWRaTHIxMjR6aEZFS1QtZk5ORnJMLUZjZkVyM0M3MnZkRUpxczhPa3FBa211ck1YZ25rSjVXbVpUWUNqX0lDYXh6QmQ5M3lSZkNMRUktbU14TXlOYjJDOG90a0JCS1E?oc=5) - Yahoo!ニュース (Mon, 30 Nov 2026) [score: 1.2] _[ENTERTAINMENT]_
-- [SEVENTEEN・HOSHI、早期除隊へ 右膝前十字靭帯完全断裂負傷で手術・リハビリ【報告全文】（オリコン） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5rZ0lvVnl0Y1NJWVNFY0FvOXd6WDJSU3E3LWNlZHNnRDlzSXhmLUhmYWtzM1QxbkhRUVA3c09waE01cmxMT0daN0RueGc1ZzgwWTZLeFRINWtvb0lfWTF5ZTVRWmRjLWxYeFg1dW5VOUt1VzUyOVBXeDF6RHItWms?oc=5) - Yahoo!ニュース (Tue, 01 Dec 2026) [score: 1.2] _[ENTERTAINMENT]_
-- [3児の母・藤本美貴、朝食は「作らない」「ほぼセルフ」 独自の“食卓事情”に瀬戸朝香「嘘でしょ!?」 - オリコンニュース](https://news.google.com/rss/articles/CBMiT0FVX3lxTE02V01RS3ZhanQtR0EtMWx6bHpHc3hSX3FVYldxWmRYTVVoYS04cFpzN3dhdHNTOWdXSjRYMVJpN1BpMllEdjZGWlh5NE1WLUk?oc=5) - オリコンニュース (Mon, 30 Nov 2026) [score: 1.2] _[ENTERTAINMENT]_
-- [玉川徹氏、同い年の宮根誠司と話した話題を明かす 「時間がない、時間が足りない」もうすぐ前期高齢者（デイリースポーツ） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5pQ2dBNU4zczN5WmdZUldqWGNJMmlUSzMxWUJiYzF4SGp2VjA4X2xiUHBvT0ZIUXdXdjVCbG5femVDUGFwTkZQUWY5M3FwUkU4NlowR3lVT2s3WWU5dXpDVTA4OUIzOGs3dDZqSTd3SFo5WVhoOG1tX0M4WFpwRDQ?oc=5) - Yahoo!ニュース (Tue, 01 Dec 2026) [score: 1.2] _[ENTERTAINMENT]_
-- [神田愛花、夫・日村勇紀について言及 4月から休養中「夫から元気をいただいてます」【「ぽかぽか」放送1000回記念・囲み取材】 - モデルプレス](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBsV3h6VEVUbFIxVlhmVGZLSzFRaXkwM1lrWVpjZHVaNE0waVlmazdNZVpybFNCeWhQenVnUHVEaDY1c3BnREFIRTZ1c9IBR0FVX3lxTFBCcEl1OUtUb0F2bGJEdkl3UFBLREtpU1FtajFWOU9HbnBuXzJyS2NQSmJFYlB0T0RNcy1GUWlqVFZJeFJPS0g4?oc=5) - モデルプレス (Mon, 30 Nov 2026) [score: 1.2] _[ENTERTAINMENT]_
-- [「ラップか？ってくらいの薄さなのにしっかり防風」 モンベルの“超軽量ジャケット”が話題 「畳んだらスマホよりちっちゃくなる」「素材と形が好きすぎて2代目」（ねとらぼ） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5SbWt1RDFaZWtKR1JVMXk1bER0OU9qbnE4WlN2b0RZUFZBY01jNDNyaXdZX0dtZEdhalYyd2RxeURXQTlUVjBzTERPUmxSaHZueXFYWEVLNjZEU2dCbi0zX1dpeVdHMy11bjlHYzB0WHJqMkxvYUo5dHpudkZETG8?oc=5) - Yahoo!ニュース (Tue, 01 Dec 2026) [score: 1.2] _[ENTERTAINMENT]_
-- [宮内庁次長「慎重な検討必要」 秋篠宮さま「リタイア」発言受け - 毎日新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uWm5kTjRjbVR2SjN0R3hPTFVUYzJiMlc5Q2E2RkxUNldCMXBZR3pJNm80c2pDTnU0MGdMRlF1U3FERm1oUWNPY25ScGR6UFctWjRBblV5SlVjajFKNURZMmVfMUJ2T3hi?oc=5) - 毎日新聞 (Mon, 30 Nov 2026) [score: 1.2] _[ENTERTAINMENT]_
-- [「ホームドアの設置がない駅を選んだ」「女性なら誰でもよかった」JR馬喰町駅で女性突き落とされ死亡 中国籍の張雨軒容疑者（20）を逮捕 警視庁 - TBS NEWS DIG](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnOXVhNnVxRXo2MlowOXFLcEJYVFpVNkhELTNqTm9HdUI2NkRWZ1FkcVBJWm9OcmhSZHlkNlYza0JTcm5CUkdrZzgxX2JEUXJ3SC1DNDktMA?oc=5) - TBS NEWS DIG (Tue, 01 Dec 2026) [score: 1.15] _[トップストーリー]_
-- [脆弱性発覚の日本版DBS改修困難、新規開発へ 当面は書面対応 - Yahoo!ニュース](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1fQVE0TjR1RDZMZlNWRTZxYXY5MWtvSVlBOTFGeko3LUlrQlVackVVUURvRDB0RXdoYTk5TjJTZWJKSkxTTFdXb0gzNHA4RGJw?oc=5) - Yahoo!ニュース (Tue, 01 Dec 2026) [score: 1.15] _[トップストーリー]_
-- [金正恩氏 中国に向けて平壌を出発 - Yahoo!ニュース](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5GbV9Pa1daeDlOTHVkZURocVA2NUd0QXpFb0hEOG5URHdybnY1YnA3ZWJMZDVBbGt1NTFyZzN1bkc2dUp2bExTdFplZkpqRHA1?oc=5) - Yahoo!ニュース (Mon, 30 Nov 2026) [score: 1.15] _[トップストーリー]_
-- [スペイン「移民で少子化克服」に選挙で逆風 家賃高騰や国境不安…「外国人問題」が浮上 - 産経ニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTE1PSjFzbTdtUk41V2c0aTRDa3pBZG9RQ2d1QkJPS0tYOGEzRHNLc05GUURoaFYwOHVSY29YcVNmaXdNNlB4eHMtVzlfangteDdOV2JlRklWTmRiV0xSSFJOTDJZdm5ocDFnUWRYcWFBZWxZVVpSTVE?oc=5) - 産経ニュース (Mon, 30 Nov 2026) [score: 1.15] _[トップストーリー]_
-- [今日1日 季節外れの暖かさ 西～東日本で20℃以上が続出 九州では夏日に迫る所も(気象予報士 久保 智子) - tenki.jp](https://news.google.com/rss/articles/CBMibkFVX3lxTE56RFA4X3FxYUpjMGF0NVR4cTBZaU8xVVp4aFE5SGlKS2kxckc0eEV5YUtTRjhCVERYT2F6bXpkdDRsX3BVQjhfRTBuNHZVVUJtSldoNWtXaEJSQ25wckYyeEFSWVNpRjFuMmhIOFZB?oc=5) - tenki.jp (Mon, 30 Nov 2026) [score: 1.15] _[トップストーリー]_
-- [宮城 2人の遺体 女子高校生の死亡経緯捜査 もう1人の関連も - NHKニュース](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TdmlWYW9oUzRXYzRHc1pmUTNtb1lSZEFSR1JieS1WZndvX2ZKODhZU1lVMGE0aUZaeThRdmZyZmpzSE9pUDF6dFhSRHRBbUtzMWl5a0FOSFY4MEFTOFZR?oc=5) - NHKニュース (Mon, 30 Nov 2026) [score: 1.15] _[トップストーリー]_
-- [【速報・更新あり】竜巻発生か 電柱が折れて通行止め 住宅の屋根飛ぶ 青森県中泊町・つがる市（ＡＴＶ青森テレビ） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTFBCWlNxMHgzMVRibUdYRW5jYTd3MXVqQ1BrUThSZ0x2OHlURUpIOVgwVUROQUo4XzlSU1lldXlBTkVRYWdaY0NOaURNYU11eEFMc2tZLURzb2xnbnkybHB2UlQ5eDRhcFg5dUs2eXFjU2c3ajNGUW1PNXZ4VVNZM28?oc=5) - Yahoo!ニュース (Tue, 01 Dec 2026) [score: 1.15] _[トップストーリー]_
-- [核兵器禁止条約 初の再検討会議始まる アメリカ・ロシアなどの核保有国や日本が不参加 日本被団協など被爆者らは個別参加へ（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1IVGpTWEs4dC02TUN1ZUg2RFZ3cE8tWUp0NXJlMC1qOGEwLVBLWWlPNURQTDhFdXNYb0lsRm1HNUNYNGVvbEp0S0NaOUFOQmNtbXVnUEw0azVkY0tPRFVrSnd0NVVjTmUzN2tNc2NqVzUxVl8wN3V5aWh1MnBtdGc?oc=5) - Yahoo!ニュース (Mon, 30 Nov 2026) [score: 1.15] _[トップストーリー]_
-- [参考人4人全員に否定された衆院定数削減法案、特別委員会で可決…国民民主以外の野党は反対 - 東京新聞](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lbHNsR2tKaHdvU1FuOVNRc21WWUJneURXLS02RVRJaEQwTUdHem00bTA1WmpxSGwxSkgwTjhtaHp5TXd1UzJfT0MwZzNWei1JeWJN?oc=5) - 東京新聞 (Mon, 30 Nov 2026) [score: 1.15] _[トップストーリー]_
-- [防衛費増「私は高市首相の判断を信じる」 小泉防衛相、阿比留論説委員との対談で - 産経ニュース](https://news.google.com/rss/articles/CBMijAFBVV95cUxOdUJZZXg4VElhLW5KU2c3ZWlmb01WR2Z1dXdveVZHanUyMFJWeEtqNjNKeXZMaGRuaHVLT29NWjE5ellLR2VSRXB2WklDa2l3cmxqUFk0dTR2WTBIeDBSQ2xKM191M2RFUE4yZ1F3NkRBWE41eF8yVkxPVmhqcU5SMVRjLXdRZVhkVk9MVQ?oc=5) - 産経ニュース (Mon, 30 Nov 2026) [score: 1.15] _[トップストーリー]_
+- [高市首相、芋煮写真を無断投稿 「広報スタッフ」が釈明 - 時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HeWVab2Nqams4blNvNW5qWWNoeW85UmFNV0RZeXluRTQzckJqMUZrU05HUFlpdHdIV1EtUVBQdWhVbXFaUnBJVlZSbmZPS0pxd2Y4UkpQaXdTUWI0Q0t6R1p5Yw?oc=5) - 時事ドットコム (Wed, 02 Dec 2026) [score: 1.303] _[トップストーリー]_
+- [捜査機関のデータ抽出は「違法」 スマホ記録の提供命令取り消し―改正刑訴法で初判断・最高裁 - 時事ドットコム](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xYnFYVFVfanBXWGpFXzNfWWZLMWFQV2NHWXU4WldKbGVZTTJlUHFsUUg1UTdxeTNVUG15V0cxNlZTSm1IMEctbF9Ec183QWRrXzUwT3M0RDlfZTBYZHR0RW1fWQ?oc=5) - 時事ドットコム (Wed, 02 Dec 2026) [score: 1.227] _[トップストーリー]_
+- [円安進行 1ドル＝161円 日米協調介入以来4か月ぶり水準 「断固たる措置含めて立場変わらない」片山さつき財務大臣が市場をけん制（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE84VXBfUFFtMGtuMmFDb3F6UjBXVG5tN3JQQWhHc1N4cXhVSXpUeC16RUhwZDZDTFhvN3ZOa2c2X1VQYUtWa2hHRm14dEtDbXFVUHg1ZWVienMxYU5nMmt4V1gzSWdxRTdNbEs3cXNDeVQ0U29xVnlLZzdZUUQ0a0U?oc=5) - Yahoo!ニュース (Wed, 02 Dec 2026) [score: 1.227] _[トップストーリー]_
+- [太田光「センスが川崎球場とは違う」エスコンフィールドのネーミング絶賛「日本の野球を変えた」 - 日刊スポーツ](https://news.google.com/rss/articles/CBMid0FVX3lxTE1mNjEzYmRBTHZmaWpyRmlEblktRi1Jd2JEMm1XZGNMbV8xd0FtRmNnVXBBQnBkN1Z1R2k4U08yZUZqVU15WnhTeF9WVFBOamp0N1Zwd2RFLUtGZnc3MWJuVnpOYTAyamMxMEgyQTVxV25ldEJtWFJz?oc=5) - 日刊スポーツ (Wed, 02 Dec 2026) [score: 1.227] _[トップストーリー]_
+- [ＮＨＫドラマ【会社員】最終回のクレジット騒然 大物俳優の名前が！「どこ出てた？」「しれっと出演してた」「ビビったｗ」「小栗社長」 - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE1zMUJZTzQ1RnBZaFJxWlFSbmx3Y0J2enE2RDNQemgxTExNVjdFWWpzNHVCQ1FoaXNFOGxmSFBqU2lsLUVaZkhEekNHWS1ZRnBlOTRUdmFCRVA2UzkyNEZCdkx5MmtEMnpIdlp1NUYyY3RmOERudmdnZmVoWWEtY3M?oc=5) - Yahoo!ニュース (Wed, 02 Dec 2026) [score: 1.227] _[トップストーリー]_
+- [中村悠は１億５０００万円 プロ野球（時事通信） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5EbV9fMFNiX1hHbDV5TmtFbjkxb2M4eElrWlg4RENZZ2xCZVRyTGdPUHpwU0ZPQm43MXVlR2d1eHkwdTlvRUxWYnF3d2MteGdfd2Z5QzlvWDFtNkVGMUVEeDBGeUZuaENoaGhrSnFBRDNqX0kzbUR1ODRzTlFYYVU?oc=5) - Yahoo!ニュース (Wed, 02 Dec 2026) [score: 1.227] _[トップストーリー]_
+- [【レコ大表彰式】Mrs. GREEN APPLE、受賞に喜び「感無量です」 “4連覇”期待の声に心境も【コメント全文】 - オリコンニュース](https://news.google.com/rss/articles/CBMiVkFVX3lxTE53OWhDc1Frenp5RzRLQjh3M3FuRzVMcUFseGpEYzc5SmhKNFlfOVM0TEdPQnJyX0Y4YWRpQ016Skhpbnd3VHhjU3JhaFB1VUtVZ09kV1hn?oc=5) - オリコンニュース (Wed, 02 Dec 2026) [score: 1.2] _[ENTERTAINMENT]_
+- [ふぉ～ゆ～、ＦＮＳ歌謡祭トップバッターで熱唱…サプライズ・コーラスで登場の大先輩にネット沸騰「ほんと最高」（スポーツ報知） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5BWVJBVUxDa3RpS0dnWUU3WTMwMHpvMmV0Y1Q3VU5nOE1sdlkzQzhpNHpiSXB4cTlEVkx3OE9VZHJnbTN6RWE4R21mcTVPSzdRb2lPWXhjeU9mT3NUTlRwMHQxak5hUVFmMHVueEpOZkt0dks5Um04WTVyQ1VSVlU?oc=5) - Yahoo!ニュース (Wed, 02 Dec 2026) [score: 1.2] _[ENTERTAINMENT]_
+- [【訃報】「ミラクル☆ガールズ」作者・秋元奈美さん、58歳 外耳道がんのため - テレ朝NEWS](https://news.google.com/rss/articles/CBMicEFVX3lxTE1SemFUbUc1YzVNRVV4NWJWSE5WYnVWaThGNGcydTc5WDlXcWUyTmRCR0ctSnNtejJyTEIzTTdRekxCSkFPc01hcm5pdGJLTTNBSDZFbzlMOXE1bVZuVkZxZEs5bEZEQVNFVmpfXzhlYjY?oc=5) - テレ朝NEWS (Wed, 02 Dec 2026) [score: 1.2] _[ENTERTAINMENT]_
+- [ワークマン、1日2000着売れる…990円フリースカーディガンが人気 「WORKMANフェア」でも販売、12月4日から - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5vRGxwM21lcHlVUXM4b0lWN3g0Z3FuVE1vSnMxMWpmaV9jeG5WaFBPVnhVazNRcmxqUzJCMFFQRGNLN2ZxMlpYT2VIeVVvSUhQQmxsMFdqOUVUSjc3VDR0U1Utb3A2ZlI3VFFsVDNRaXY0NmVhUFp0TnFtTDJucGs?oc=5) - Yahoo!ニュース (Wed, 02 Dec 2026) [score: 1.2] _[ENTERTAINMENT]_
+- [日テレ『笑ってはいけない』に言及「チャレンジしてみたい一つの選択肢」（オリコン） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE14ZmN3aW5mWnR3MDc2S2k2R3U2amVNSEJCVHdKY3R2M3M0TnY3b2V5M0V3SEdXV1Q1azRKbWVpemhwbGY3Q1JrYUE5LVU4NTJETE5KRjFmR0RRSWRibHJrakNGanZXbUVLQ2xvaldJZ1AyZEFISklMYW4xY2s0V2c?oc=5) - Yahoo!ニュース (Wed, 02 Dec 2026) [score: 1.2] _[ENTERTAINMENT]_
+- [小学館「マンガワン」性加害訴訟で和解成立 原作者と学校側、女性に1100万円支払い - 産経ニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTE1WTHVkenVQUGhaUk9OUC1YVkkyMkhZQXEzcFExSWhvX2Fib2VBUzJvWm5nMzVCZUREcEM1cGVUazU3Sms0S0x3ZjRLN1VJSXpldlplT2VhUGxpOUpMYUhZVUN4c2Z5SElNOERZUF82Vno0eHg3NWc?oc=5) - 産経ニュース (Wed, 02 Dec 2026) [score: 1.2] _[ENTERTAINMENT]_
+- [「冬の必需品」 ユニクロの“あったかスマートパンツ”が好評 「伸縮自在でとにかく暖かい」「スラッと綺麗に見えます」 - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5tX0lRU2JNb3FiVDNKcjlBaEdOdC1DTG55cVh1QmJGNVVJSE4zMldpejgxTU1XNXNvakxYQnExVzRJRHZHNVFTTG1CZ1dyRHlJaldEem9qX2pQUW1ZamUyVEZ6aEYzaUtRRkdoVEdZVWozS0V1aWJOOUZjRDBEWDA?oc=5) - Yahoo!ニュース (Wed, 02 Dec 2026) [score: 1.2] _[ENTERTAINMENT]_
+- [本日放送！『2026 FNS歌謡祭』第1夜タイムテーブル発表 - THE FIRST TIMES](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EQ2JXXzBWbms4OUNiMF90TU1FMjVIbDZ5czRoWGxYa1YtLVp3NHl6SlltSEtRNzJXRXhUYUctUDI2RGdHSWdtYmFoUzdiZGJLQVgzWXRPcy0?oc=5) - THE FIRST TIMES (Tue, 01 Dec 2026) [score: 1.2] _[ENTERTAINMENT]_
+- [カレーは飲み物…ではなく浸かるもの!? 全身スパイス臭くなる覚悟で華麗に「カレー風呂」に入ってみた - ロケットニュース24](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FZ0xTOEZCNXNqQVJNb0lGWGtZS3hXdGxrdkxyME9QejI0ekV0VWUxcTVoSnBzMEdNWDlIbVBZOXFmZ3BEekFzNG9aajJGUzBkdVdQc0RSd9IBXEFVX3lxTE05MTNfeG1XUEttUDFSdk52TE1zM0p2YS1kd1lIRFNoUTUxaVNkTVdrbzRRTm5KcFhZTDB4eWVwcVVPWWlSOC12OUJvY0J5VWsxTU5HRzRlQ25WWmNt?oc=5) - ロケットニュース24 (Wed, 02 Dec 2026) [score: 1.2] _[ENTERTAINMENT]_
+- [『テレフォン人生相談』加藤諦三さん死去 ニッポン放送が伝える【報告全文】 - オリコンニュース](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3QU85aWp4RV9PWGxfbzYzZklCeXJEbVhINnNIM0lqSklZT3lPR0FXYU93UE5nTGg0ajY4X3RfMDdVa1FxVks0NVlFbEJ1UVptLS0zXzJ3?oc=5) - オリコンニュース (Wed, 02 Dec 2026) [score: 1.2] _[ENTERTAINMENT]_
+- [【2026新語・流行語大賞】年間大賞は「りくりゅう」|選出の10語、受賞者や選考委員選評も掲載 - テレ朝NEWS](https://news.google.com/rss/articles/CBMicEFVX3lxTE5MSlFrZHFSZlZTd0E4N1FFbURFc0FOTENkSXNmWkMtMENFY0tVT0w2ZFhCcEJrYzN5c09Vb2RUS09qeDFrS0t4ZmNGYXFmVlp6VC1OY3UySHpRT1dwbzFyZ2Y4R1MwaW1FR2lTZnNFSXQ?oc=5) - テレ朝NEWS (Tue, 01 Dec 2026) [score: 1.2] _[ENTERTAINMENT]_
+- [在英中国大使館の違法スタンガン所持疑惑、中国が英の対応に猛反発（ＡＦＰ＝時事） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE5Wb1BxcGFRbGNyM21EeWFobmxQWlBYN0JIUlhBVW1KaWZsRlNiQlRjSGhfdGpMd2s5R0lYdmFUY2VFd3dGYWhBLXlKVElmTEZKWld4dWI4ZlRINWlLMEhMaG1RTlJOWkRHU25Xa2J0eU1PdnBEWEwtMTZSemhoVE0?oc=5) - Yahoo!ニュース (Wed, 02 Dec 2026) [score: 1.173] _[WORLD]_
+- [イスラエル人入植者が西岸の教会に放火 米大使「テロリスト」と非難（ＡＦＰ＝時事） - Yahoo!ニュース](https://news.google.com/rss/articles/CBMif0FVX3lxTE9TZTVfX2Y2NXZYR0tGS0RXdHV4R0ZVMTlZaUZWc2QxX21ZbFFTTjYwMV9WYWZLN1lnV3diQ0xNa0NfdURUNEJqYUI0YWVLTkxOWHR0SnNNLU8wWXJGZURDWEQzUTMxX0JJSWdJRGl2MWlGYTZIN2picEc4VW9DRGs?oc=5) - Yahoo!ニュース (Tue, 01 Dec 2026) [score: 1.173] _[WORLD]_
+- [国連安保理、グテーレス事務総長の“後任”内定者出ず 10回目の非公開投票も…常任理事国の反対票などで選出は難航 - ｄメニューニュース](https://news.google.com/rss/articles/CBMijAFBVV95cUxQTEdneVdpNjlkQll4Uks2T2dVdDdtN0lCYnpVUE5ocWs2VGZNZGVCTW53dmdBNEJ5d1dfYi0xcXBJQXFGZnZuak0wR3piM3B3OXVTdnJXYTEzTnJjMUFYQ1Rwel9kazVXaWFGaXRnZlFiTXNoOU5sSnRwY0lJR2VJQW5TeG5EbzNkTHY3RQ?oc=5) - ｄメニューニュース (Tue, 01 Dec 2026) [score: 1.173] _[WORLD]_
+- [「二度と会えなくなるよ」男から母へ最後の言葉 馬喰町駅突き落とし - 朝日新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlTFBabFBiNTUzOW9EZk9udjd4YmhiXzJRRDBCdk5ibENqM3g0ZUh4bFRXZldGRks5WTlBNWtXczR1TDRlX3RTb2dqdHlZNXpzRWFvbVE2eHExeE0yTm14SDBvS2ZwUmM?oc=5) - 朝日新聞 (Wed, 02 Dec 2026) [score: 1.15] _[トップストーリー]_
+- [【速報】「ルフィ事件」 リーダー格・渡辺優樹被告に検察側が死刑求刑 東京・狛江市で90歳女性が死亡した事件などで強盗致死などの罪に問われる 東京地裁 - TBS NEWS DIG](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HQ3B3ZTMxZ0poeXNiYkladUZRMnRRVXZMbHlqdWlEd3lDWndmOUQ1SEthVndwY2pEQzZwTHZEaGRiTHMwekw3MzVYQVJ4SzNjMksxM3pTRQ?oc=5) - TBS NEWS DIG (Wed, 02 Dec 2026) [score: 1.15] _[トップストーリー]_
+- [関文科相パーティー問題、維新・吉村氏「高額のパーティーに官僚呼ぶのはおかしい」…与党からなおも苦言 - 読売新聞](https://news.google.com/rss/articles/CBMiZkFVX3lxTE45TktSWnV0enIxNHRXcFloR1Yxc0ZDX2ZUdmZUMmt5OGlpQkRaVU1LVzZnTkswQzJYUkZQanFNc1NIUmRYLTJUMmg0Qi1SbU9weEEybGNucHpWRlJ5UDZvRnlCaWdnUQ?oc=5) - 読売新聞 (Tue, 01 Dec 2026) [score: 1.15] _[トップストーリー]_
+- [金正恩総書記、初の国賓訪中 中国が制裁も非核化も気にしなくなったワケ #エキスパートトピ（高口康太） - エキスパート - Yahoo!ニュース](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS3JUVEpteGdmTmZXTG1ZMk9jMllrdlhrMzFpQTgxRE1YcUt2Tkh0OC1WeEpTb2RCcHRxdVI1RGR4YVIxVU4xaGhRNmM4bWV3a196Y3pQdndlUllzTGRjc2JfN0VRa0ZwWFBEbVRjRlpTWW52bFFzbkdsVDkxejV6RXZnZnhJYmRN?oc=5) - Yahoo!ニュース (Wed, 02 Dec 2026) [score: 1.15] _[トップストーリー]_
+- [維新・藤田氏、防衛費「70兆円規模が最低ライン」 増税は「するとしても最後のお願い」 - 産経ニュース](https://news.google.com/rss/articles/CBMijAFBVV95cUxOZUVMRkpIRm16N0J2SE9VY1VKWGNEVHFEd1BIX3RuelBvdDlCY2t3cUV5TnE2RTVnRTBtLVJFRkxMN3o1eEN1UzVyZUdJb0ItTVk0bklVLWg1UkNOTTdKSzhtUlZvbmIya2RzN0IyYU9fVjVYNmhWeUNfdEtpWXVORXEtbVlGWVJVODFGRQ?oc=5) - 産経ニュース (Wed, 02 Dec 2026) [score: 1.15] _[トップストーリー]_
 
 ## 5. 視聴者の関心キーワードプロファイル
 
-- 日本語: 映画(1.0), すみあお時事(0.717), ゴジラ(0.361), ディズニー(0.322), ドラマ(0.268), 時事(0.267), IMDb(0.226), ローリング(0.193), 公開(0.179), 投稿(0.174), ファン(0.173), Hexed(0.17), Disney(0.17), ドル(0.17), 製作費(0.17), 引用(0.17), インド(0.17), 絶賛(0.169), 北米(0.169), 週目(0.169), 低評価攻撃(0.169), 自分(0.169), 批判(0.154), 作品(0.148), ゲーム(0.146), スネイプ(0.145), 多様性(0.14), JK(0.139), 声優(0.139), インフルエンサー(0.139)
-- 英語 (海外ニュース照合用): Film(1.0), Godzilla(0.361), Disney(0.322), Drama(0.268), IMDb(0.226), Fan(0.173), Hexed(0.17), Dollar(0.17), Quotation(0.17), India(0.17), North America(0.169), Criticism(0.154), Game(0.146), Severus Snape(0.145), Diversity(0.14), JK(0.139), Voice acting in Japan(0.139), Influencer(0.139), Trump(0.4), White House(0.4), election(0.4), immigration(0.4), border(0.4), China(0.4), Xi Jinping(0.4), Taiwan(0.4), Russia(0.4), Ukraine(0.4), Putin(0.4), Israel(0.4), Gaza(0.4), Iran(0.4), North Korea(0.4), South Korea(0.4), Japan(0.4), tariff(0.4), inflation(0.4), Hollywood(0.4), Marvel(0.4), Netflix(0.4), box office(0.4), Oscars(0.4), woke(0.4), DEI(0.4), transgender(0.4), free speech(0.4), cancel culture(0.4), boycott(0.4), Elon Musk(0.4), AI(0.4), Olympics(0.4)
+- 日本語: 映画(1.0), すみあお時事(0.613), ディズニー(0.341), ゴジラ(0.323), 時事(0.245), IMDb(0.202), 公開(0.197), 自分(0.183), 作品(0.181), ローリング(0.177), 投稿(0.157), 批判(0.155), Hexed(0.152), Disney(0.152), ドル(0.152), 製作費(0.152), 引用(0.152), 絶賛(0.152), 北米(0.152), 週目(0.152), 低評価攻撃(0.152), インド(0.152), ドラマ(0.149), 多様性(0.139), ゲーム(0.13), JK(0.127), 声優(0.126), インフルエンサー(0.126), ファン(0.126), 反論(0.123)
+- 英語 (海外ニュース照合用): Film(1.0), Disney(0.341), Godzilla(0.323), IMDb(0.202), Criticism(0.155), Hexed(0.152), Dollar(0.152), Quotation(0.152), North America(0.152), India(0.152), Drama(0.149), Diversity(0.139), Game(0.13), JK(0.127), Voice acting in Japan(0.126), Influencer(0.126), Fan(0.126), Rebuttal(0.123), Trump(0.4), White House(0.4), election(0.4), immigration(0.4), border(0.4), China(0.4), Xi Jinping(0.4), Taiwan(0.4), Russia(0.4), Ukraine(0.4), Putin(0.4), Israel(0.4), Gaza(0.4), Iran(0.4), North Korea(0.4), South Korea(0.4), Japan(0.4), tariff(0.4), inflation(0.4), Hollywood(0.4), Marvel(0.4), Netflix(0.4), box office(0.4), Oscars(0.4), woke(0.4), DEI(0.4), transgender(0.4), free speech(0.4), cancel culture(0.4), boycott(0.4), Elon Musk(0.4), AI(0.4), Olympics(0.4)
