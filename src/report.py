@@ -114,17 +114,20 @@ def build_markdown_report(result: dict) -> str:
         add("(データなし)")
     add("")
 
-    # --- 4. 国内トレンド ---
-    add("## 4. 国内で話題 × 視聴者が興味を持ちそうなニュース")
-    add("")
-    for a in result.get("general_trends", []):
-        add(_fmt_article_line(a, "interest_score") + f" _[{a.get('category', '')}]_")
-    if not result.get("general_trends"):
-        add("(データなし)")
-    add("")
+    # --- 4. 国内トレンド (--no-domestic で収集しなかった場合は章ごと省く) ---
+    section = 4
+    if result.get("domestic_enabled", True):
+        add(f"## {section}. 国内で話題 × 視聴者が興味を持ちそうなニュース")
+        add("")
+        for a in result.get("general_trends", []):
+            add(_fmt_article_line(a, "interest_score") + f" _[{a.get('category', '')}]_")
+        if not result.get("general_trends"):
+            add("(データなし)")
+        add("")
+        section += 1
 
-    # --- 5. プロファイル ---
-    add("## 5. 視聴者の関心キーワードプロファイル")
+    # --- プロファイル ---
+    add(f"## {section}. 視聴者の関心キーワードプロファイル")
     add("")
     profile = result.get("keyword_profile") or {}
     add("- 日本語: " + (", ".join(f"{k}({w})" for k, w in profile.items()) or "(データなし)"))

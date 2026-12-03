@@ -189,6 +189,7 @@ def main() -> None:
         "by_channel": by_channel,
         "keyword_profile": profile_ja,
         "keyword_profile_en": profile_en,
+        "domestic_enabled": not args.no_domestic,
         "general_trends": general_trends,
         "overseas_trends": overseas_trends,
         "japan_in_overseas": japan_in_overseas,

@@ -109,8 +109,8 @@ python collect_news.py --no-ja-summary # 海外記事の日本語訳・要約を
 1. 動画に関連する最新ニュース (海外ニュースサイト)
 2. 海外で話題 × 視聴者が興味を持ちそうなニュース
 3. 海外メディアが報じる日本
-4. 国内で話題 × 視聴者が興味を持ちそうなニュース
-5. 視聴者の関心キーワードプロファイル (日本語 / 英語)
+4. 国内で話題 × 視聴者が興味を持ちそうなニュース (`--no-domestic` を付けた場合は出力されません)
+5. 視聴者の関心キーワードプロファイル (日本語 / 英語。4章を省いた場合は4章になります)
 
 ## 対象チャンネル・パラメータの変更
 
@@ -135,7 +135,7 @@ python collect_news.py --no-ja-summary # 海外記事の日本語訳・要約を
 
 ## 定期自動実行 (GitHub Actions)
 
-`.github/workflows/collect_news.yml` で毎日1回 (JST 22:00) 自動実行するワークフローを用意しています。
+`.github/workflows/collect_news.yml` で毎日1回 (JST 22:00) 自動実行するワークフローを用意しています。国内トレンドは不要なため、自動実行では `--no-domestic` を付けて海外ニュースだけを収集しています。
 
 1. リポジトリの Settings → Secrets and variables → Actions に `YOUTUBE_API_KEY` と `ANTHROPIC_API_KEY` を登録 (どちらも任意)
 2. ワークフローが自動実行され、`output/latest.md` / `latest.json` がリポジトリにコミットされます (キーワード英訳・日本語要約のキャッシュは Actions のキャッシュに保存) (手動実行は `workflow_dispatch` から可能)
@@ -143,7 +143,7 @@ python collect_news.py --no-ja-summary # 海外記事の日本語訳・要約を
 ローカルの cron で動かす場合は以下のようなエントリでも実行できます。
 
 ```
-0 22 * * * cd /path/to/news_collection && /usr/bin/python3 collect_news.py >> collect.log 2>&1
+0 22 * * * cd /path/to/news_collection && /usr/bin/python3 collect_news.py --no-domestic >> collect.log 2>&1
 ```
 
 ## ディレクトリ構成

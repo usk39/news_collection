@@ -149,5 +149,21 @@ class ReportJapaneseTest(unittest.TestCase):
         self.assertIn("  - 要約: 米ホワイトハウスは", md)
 
 
+class ReportDomesticSectionTest(unittest.TestCase):
+    def _headings(self, **extra):
+        result = {"generated_at": "now", "channels": [], "by_channel": [], **extra}
+        return [l for l in build_markdown_report(result).splitlines() if l.startswith("## ")]
+
+    def test_domestic_section_omitted_when_disabled(self):
+        headings = self._headings(domestic_enabled=False)
+        self.assertFalse(any("国内" in h for h in headings))
+        self.assertEqual(headings[-1], "## 4. 視聴者の関心キーワードプロファイル")
+
+    def test_domestic_section_shown_by_default(self):
+        headings = self._headings()
+        self.assertIn("## 4. 国内で話題 × 視聴者が興味を持ちそうなニュース", headings)
+        self.assertEqual(headings[-1], "## 5. 視聴者の関心キーワードプロファイル")
+
+
 if __name__ == "__main__":
     unittest.main()
