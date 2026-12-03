@@ -15,9 +15,11 @@ except ImportError:  # pragma: no cover
 # channel_id が分かっていれば指定しておくと、APIキーなしでもRSSで動画を取得できる。
 # 空の場合はチャンネルページから自動解決を試みる。
 # name はAPI/RSSで取得したチャンネル名があればそちらで上書きされる。
+# related_news: True のチャンネルだけ、動画ごとに「同じ話題・関連する海外ニュース」を探す
+# (False のチャンネルも動画は取得し、視聴者の関心の推定に使う)。
 CHANNELS = [
-    {"name": "すみれ＆あおいの時事ニュース", "handle": "@sumiaojiji", "channel_id": "UCU0RzfCCmIsWa0iVpbzExFQ"},
-    {"name": "プク太の世界時事ニュース", "handle": "@pukujiji", "channel_id": "UCe3SZWQT_t4fgf6CrsAf_ow"},
+    {"name": "すみれ＆あおいの時事ニュース", "handle": "@sumiaojiji", "channel_id": "UCU0RzfCCmIsWa0iVpbzExFQ", "related_news": False},
+    {"name": "プク太の世界時事ニュース", "handle": "@pukujiji", "channel_id": "UCe3SZWQT_t4fgf6CrsAf_ow", "related_news": True},
 ]
 
 # ------------------------------------------------------------------
@@ -137,6 +139,12 @@ OVERSEAS_CATEGORY_WEIGHTS = {
 # 動画1本あたり保持する海外関連ニュースの最大件数
 MAX_OVERSEAS_NEWS_PER_VIDEO = 5
 
+# 動画と同じ話題の記事を探すとき、動画公開日の何日前〜何日後までの記事を検索するか
+VIDEO_MATCH_DAYS_BEFORE = 14
+VIDEO_MATCH_DAYS_AFTER = 7
+# 動画1本あたり、判定にかける候補記事の最大数
+VIDEO_MATCH_MAX_CANDIDATES = 25
+
 # 「海外で話題・視聴者が興味を持ちそうなニュース」の保持件数
 MAX_OVERSEAS_TRENDS = 15
 
@@ -201,9 +209,9 @@ KEYWORD_TRANSLATIONS = {
 # ------------------------------------------------------------------
 # 設定されている場合のみ、海外記事の見出しを日本語訳し、日本語の要約を付ける
 ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
-CLAUDE_MODEL = os.environ.get("NEWS_CLAUDE_MODEL", "claude-opus-5")
+CLAUDE_MODEL = os.environ.get("NEWS_CLAUDE_MODEL") or "claude-opus-5"
 # 思考の深さ (low / medium / high / xhigh / max)。翻訳・要約は low で十分な品質になる
-CLAUDE_EFFORT = os.environ.get("NEWS_CLAUDE_EFFORT", "low")
+CLAUDE_EFFORT = os.environ.get("NEWS_CLAUDE_EFFORT") or "low"
 # 1リクエストでまとめて処理する記事数
 JA_SUMMARY_BATCH_SIZE = 15
 # 1回の実行で新たに翻訳する記事数の上限 (費用の上限。キャッシュ済みの記事は数えない)

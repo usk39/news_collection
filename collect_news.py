@@ -3,8 +3,8 @@
 
 やること:
 1. 両チャンネルの直近動画 (と再生数・人気コメント) を取得
-2. 各動画のタイトル・概要欄からキーワードを抽出し、英訳して
-   海外ニュースサイト (海外各社RSS + 英語版 Google News) から関連ニュースを収集
+2. related_news を有効にしたチャンネル (プク太の世界時事ニュース) の動画ごとに、
+   同じ話題・関連する海外ニュースを探す (src/video_matcher.py)
 3. 再生数で重み付けした動画テーマ + 視聴者コメントから「視聴者の関心プロファイル」を作成
 4. そのプロファイルを使って、視聴者が関心を持ちそうなニュースを国内・海外それぞれ収集
    さらに「海外メディアが報じる日本」も収集
@@ -13,7 +13,7 @@
 
 使い方:
     export YOUTUBE_API_KEY=xxxxx   # 任意。未設定でもRSSで動画取得できる (コメント分析は不可)
-    export ANTHROPIC_API_KEY=xxxxx # 任意。海外記事の見出しの日本語訳・要約を付ける
+    export ANTHROPIC_API_KEY=xxxxx # 任意。動画と記事の照合の精度向上と、海外記事の日本語訳・要約
     python collect_news.py
 """
 
@@ -29,11 +29,10 @@ from config import (
     MAX_VIDEOS_PER_CHANNEL,
     OUTPUT_DIR,
 )
-from src import ja_summarizer, translator
+from src import ja_summarizer, translator, video_matcher
 from src.keyword_extractor import extract_keywords
 from src.overseas_news import (
     collect_japan_in_overseas,
-    collect_overseas_for_video,
     collect_overseas_trends,
     fetch_overseas_feeds,
 )
@@ -86,10 +85,11 @@ def collect_for_channel(
             weighted_keywords.append((comment_keywords, 0.5 * weight))
 
         en_keywords: list[str] = []
+        plan: dict = {}
         overseas_news = []
-        if not args.no_overseas:
+        if channel.get("related_news") and not args.no_overseas:
             en_keywords = translator.translate_keywords(keywords)
-            overseas_news = collect_overseas_for_video(en_keywords, feed_pool)
+            plan, overseas_news = video_matcher.find_news_for_video(video, en_keywords, feed_pool)
 
         video_results.append(
             {
@@ -104,22 +104,27 @@ def collect_for_channel(
                 "keywords": keywords,
                 "keywords_en": en_keywords,
                 "comment_keywords": comment_keywords,
+                "story_en": plan.get("story_en", ""),
+                "search_entities": plan.get("entities", []),
+                "source_links": video_matcher.extract_source_links(video.get("description", "")),
                 "overseas_news": overseas_news,
             }
         )
-        logger.info(
-            "  「%s」: KW=%s / EN=%s / 海外%d件",
-            video["title"][:25],
-            keywords[:4],
-            en_keywords[:4],
-            len(overseas_news),
-        )
+        if channel.get("related_news"):
+            logger.info(
+                "  「%s」: 固有名詞=%s / 同じ話題%d件・関連%d件",
+                video["title"][:25],
+                plan.get("entities", [])[:4],
+                sum(1 for a in overseas_news if a["relation"] == "same"),
+                sum(1 for a in overseas_news if a["relation"] == "related"),
+            )
 
     return (
         {
             "name": name,
             "handle": channel["handle"],
             "channel_id": channel_info.get("channel_id", channel.get("channel_id", "")),
+            "related_news": bool(channel.get("related_news")),
             "videos": video_results,
         },
         weighted_keywords,
@@ -171,6 +176,7 @@ def main() -> None:
         overseas_trends = collect_overseas_trends(feed_pool, profile_en)
         japan_in_overseas = collect_japan_in_overseas(feed_pool)
         translator.save_cache()
+        video_matcher.save_cache()
 
         if ja_summarizer.is_enabled() and not args.no_ja_summary:
             logger.info("海外記事の日本語訳・要約を作成中 (Claude API)...")

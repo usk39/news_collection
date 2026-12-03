@@ -10,7 +10,8 @@ from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from src import ja_summarizer
+from src import claude_client, ja_summarizer
+from src.json_cache import JsonCache
 from src.report import build_markdown_report
 
 
@@ -44,11 +45,10 @@ class FakeClient:
 class JaSummarizerTest(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
+        self.cache_path = os.path.join(self.tmp.name, "c.json")
         patches = [
-            mock.patch.object(ja_summarizer, "ANTHROPIC_API_KEY", "sk-test"),
-            mock.patch.object(ja_summarizer, "_CACHE_PATH", os.path.join(self.tmp.name, "c.json")),
-            mock.patch.object(ja_summarizer, "CACHE_DIR", self.tmp.name),
-            mock.patch.object(ja_summarizer, "_cache", None),
+            mock.patch.object(claude_client, "ANTHROPIC_API_KEY", "sk-test"),
+            mock.patch.object(ja_summarizer, "_cache", JsonCache(self.cache_path)),
             mock.patch.object(ja_summarizer, "JA_SUMMARY_BATCH_SIZE", 2),
         ]
         for p in patches:
@@ -60,14 +60,14 @@ class JaSummarizerTest(unittest.TestCase):
         return [{"title": n, "link": f"https://x/{n}", "source": "BBC", "summary": ""} for n in names]
 
     def test_disabled_without_api_key(self):
-        with mock.patch.object(ja_summarizer, "ANTHROPIC_API_KEY", ""):
+        with mock.patch.object(claude_client, "ANTHROPIC_API_KEY", ""):
             self.assertEqual(ja_summarizer.annotate_japanese([self._articles("A")]), 0)
 
     def test_translates_in_batches_and_dedupes_across_lists(self):
         trends = self._articles("A", "B", "C")
         video = [dict(trends[0])]  # 同じ記事が別リストにも出てくる
         fake = FakeClient()
-        with mock.patch.object(ja_summarizer, "_client", fake):
+        with mock.patch.object(claude_client, "_client", fake):
             count = ja_summarizer.annotate_japanese([trends, video])
         self.assertEqual(count, 3)
         self.assertEqual(len(fake.calls), 2)  # 3件 / バッチ2件 = 2リクエスト
@@ -81,9 +81,9 @@ class JaSummarizerTest(unittest.TestCase):
 
     def test_uses_cache_on_second_run(self):
         fake = FakeClient()
-        with mock.patch.object(ja_summarizer, "_client", fake):
+        with mock.patch.object(claude_client, "_client", fake):
             ja_summarizer.annotate_japanese([self._articles("A")])
-            ja_summarizer._cache = None  # キャッシュファイルから読み直させる
+            ja_summarizer._cache = JsonCache(self.cache_path)  # キャッシュファイルから読み直させる
             again = self._articles("A")
             count = ja_summarizer.annotate_japanese([again])
         self.assertEqual(count, 0)
@@ -92,7 +92,7 @@ class JaSummarizerTest(unittest.TestCase):
 
     def test_max_articles_limit(self):
         fake = FakeClient()
-        with mock.patch.object(ja_summarizer, "_client", fake), mock.patch.object(
+        with mock.patch.object(claude_client, "_client", fake), mock.patch.object(
             ja_summarizer, "JA_SUMMARY_MAX_ARTICLES", 1
         ):
             arts = self._articles("A", "B")
@@ -103,7 +103,7 @@ class JaSummarizerTest(unittest.TestCase):
     def test_refusal_leaves_articles_untranslated(self):
         fake = FakeClient(stop_reason="refusal")
         arts = self._articles("A")
-        with mock.patch.object(ja_summarizer, "_client", fake):
+        with mock.patch.object(claude_client, "_client", fake):
             self.assertEqual(ja_summarizer.annotate_japanese([arts]), 0)
         self.assertNotIn("title_ja", arts[0])
 
@@ -113,7 +113,7 @@ class JaSummarizerTest(unittest.TestCase):
             [{"id": 5, "title_ja": "x", "summary_ja": "y"}, {"id": 0, "title_ja": "訳", "summary_ja": "要"}]
         )
         arts = self._articles("A")
-        with mock.patch.object(ja_summarizer, "_client", fake):
+        with mock.patch.object(claude_client, "_client", fake):
             self.assertEqual(ja_summarizer.annotate_japanese([arts]), 1)
         self.assertEqual(arts[0]["title_ja"], "訳")
 

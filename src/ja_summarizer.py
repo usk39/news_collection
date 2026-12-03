@@ -13,18 +13,13 @@ import json
 import logging
 import os
 
-from config import (
-    ANTHROPIC_API_KEY,
-    CACHE_DIR,
-    CLAUDE_EFFORT,
-    CLAUDE_MODEL,
-    JA_SUMMARY_BATCH_SIZE,
-    JA_SUMMARY_MAX_ARTICLES,
-)
+from config import CACHE_DIR, JA_SUMMARY_BATCH_SIZE, JA_SUMMARY_MAX_ARTICLES
+from src import claude_client
+from src.json_cache import JsonCache
 
 logger = logging.getLogger(__name__)
 
-_CACHE_PATH = os.path.join(CACHE_DIR, "ja_summaries.json")
+_cache = JsonCache(os.path.join(CACHE_DIR, "ja_summaries.json"))
 
 SYSTEM_PROMPT = """\
 あなたは海外ニュースを日本の視聴者向けに紹介する、プロの翻訳者兼ニュース編集者です。
@@ -64,40 +59,12 @@ _OUTPUT_SCHEMA = {
     "additionalProperties": False,
 }
 
-_client = None
-_cache: dict[str, dict] | None = None
-
-
 def is_enabled() -> bool:
-    return bool(ANTHROPIC_API_KEY)
-
-
-def _get_client():
-    global _client
-    if _client is None:
-        import anthropic
-
-        _client = anthropic.Anthropic(api_key=ANTHROPIC_API_KEY)
-    return _client
-
-
-def _load_cache() -> dict[str, dict]:
-    global _cache
-    if _cache is None:
-        try:
-            with open(_CACHE_PATH, encoding="utf-8") as f:
-                _cache = json.load(f)
-        except (OSError, ValueError):
-            _cache = {}
-    return _cache
+    return claude_client.is_enabled()
 
 
 def save_cache() -> None:
-    if _cache is None:
-        return
-    os.makedirs(CACHE_DIR, exist_ok=True)
-    with open(_CACHE_PATH, "w", encoding="utf-8") as f:
-        json.dump(_cache, f, ensure_ascii=False, indent=1, sort_keys=True)
+    _cache.save()
 
 
 def build_user_message(batch: list[dict]) -> str:
@@ -117,50 +84,9 @@ def build_user_message(batch: list[dict]) -> str:
 
 
 def _translate_batch(batch: list[dict]) -> dict[int, dict]:
-    """1バッチ分を Claude に送り、{id: {title_ja, summary_ja}} を返す。"""
-    import anthropic
-
-    client = _get_client()
-    try:
-        response = client.beta.messages.create(
-            model=CLAUDE_MODEL,
-            max_tokens=16000,
-            system=SYSTEM_PROMPT,
-            messages=[{"role": "user", "content": build_user_message(batch)}],
-            output_config={
-                "effort": CLAUDE_EFFORT,
-                "format": {"type": "json_schema", "schema": _OUTPUT_SCHEMA},
-            },
-            # 安全分類器による拒否時は、サーバー側で自動的に別モデルへフォールバックさせる
-            betas=["server-side-fallback-2026-07-01"],
-            fallbacks="default",
-        )
-    except anthropic.AuthenticationError:
-        logger.error("ANTHROPIC_API_KEY が無効です。日本語要約をスキップします。")
-        raise
-    except anthropic.RateLimitError as exc:
-        logger.warning("Claude API のレート制限に達しました: %s", exc)
-        return {}
-    except anthropic.APIStatusError as exc:
-        logger.warning("Claude API エラー (%s): %s", exc.status_code, exc.message)
-        return {}
-    except anthropic.APIConnectionError as exc:
-        logger.warning("Claude API に接続できませんでした: %s", exc)
-        return {}
-
-    if response.stop_reason == "refusal":
-        logger.warning("このバッチは翻訳を拒否されました (request_id=%s)", response._request_id)
-        return {}
-    if response.stop_reason == "max_tokens":
-        logger.warning("出力が上限で途切れました。JA_SUMMARY_BATCH_SIZE を小さくしてください。")
-        return {}
-
-    text = next((b.text for b in response.content if b.type == "text"), "")
-    try:
-        items = json.loads(text)["items"]
-    except (ValueError, KeyError, TypeError) as exc:
-        logger.warning("Claude の出力を解析できませんでした: %s", exc)
-        return {}
+    """1バッチ分を Claude に送り、{id: {title_ja, summary_ja}} を返す。失敗時は空 dict。"""
+    data = claude_client.create_json(SYSTEM_PROMPT, build_user_message(batch), _OUTPUT_SCHEMA, "日本語要約")
+    items = (data or {}).get("items") or []
     return {
         item["id"]: {"title_ja": item["title_ja"].strip(), "summary_ja": item["summary_ja"].strip()}
         for item in items
@@ -176,7 +102,7 @@ def annotate_japanese(article_lists: list[list[dict]]) -> int:
     if not is_enabled():
         return 0
 
-    cache = _load_cache()
+    cache = _cache.data
 
     # 翻訳が必要な記事を、先頭 (スコア上位) から重複なく集める
     pending: dict[str, dict] = {}
@@ -194,7 +120,7 @@ def annotate_japanese(article_lists: list[list[dict]]) -> int:
         batch = targets[start : start + JA_SUMMARY_BATCH_SIZE]
         try:
             results = _translate_batch(batch)
-        except Exception as exc:  # 認証エラー等: 以降のバッチも失敗するので打ち切る
+        except claude_client.ClaudeAuthError as exc:  # 以降のバッチも失敗するので打ち切る
             logger.warning("日本語要約を中断しました: %s", exc)
             break
         for i, a in enumerate(batch):

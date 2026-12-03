@@ -19,20 +19,23 @@ _CATEGORY_LABELS = {
 }
 
 
-def _fmt_article_line(article: dict, score_key: str | None = None, indent: str = "") -> str:
+def _fmt_article_line(
+    article: dict, score_key: str | None = None, indent: str = "", label: str | None = None
+) -> str:
     source = f" - {article['source']}" if article.get("source") else ""
     date = f" ({article['published_at'][:16]})" if article.get("published_at") else ""
     score = ""
     if score_key and article.get(score_key) is not None:
         score = f" [score: {article[score_key]}]"
+    tag = f"【{label}】" if label else ""
     # 日本語訳がある海外記事は、日本語見出しをリンクにし原題と要約を添える
     if article.get("title_ja"):
-        line = f"{indent}- **[{article['title_ja']}]({article['link']})**{source}{date}{score}"
+        line = f"{indent}- {tag}**[{article['title_ja']}]({article['link']})**{source}{date}{score}"
         line += f"\n{indent}  - 原題: {article['title']}"
         if article.get("summary_ja"):
             line += f"\n{indent}  - 要約: {article['summary_ja']}"
         return line
-    return f"{indent}- [{article['title']}]({article['link']}){source}{date}{score}"
+    return f"{indent}- {tag}[{article['title']}]({article['link']}){source}{date}{score}"
 
 
 def _fmt_overseas_line(article: dict, score_key: str) -> str:
@@ -62,10 +65,17 @@ def build_markdown_report(result: dict) -> str:
     add("対象チャンネル: " + ", ".join(f"{c['name']} ({c['handle']})" for c in result["channels"]))
     add("")
 
-    # --- 1. 動画関連 ---
-    add("## 1. 動画に関連する最新ニュース (海外ニュースサイト)")
+    # --- 1. 動画関連 (related_news を有効にしたチャンネルのみ) ---
+    add("## 1. 動画と同じ話題・関連する海外ニュース")
+    add("")
+    add(
+        "動画で取り上げている話題について、海外ニュースサイトの記事を探しています。"
+        "【同じ話題】は動画と同じ出来事を報じた記事、【関連】は同じ人物・作品・騒動の続報や背景の記事です。"
+    )
     add("")
     for ch in result["by_channel"]:
+        if not ch.get("related_news", True):
+            continue
         add(f"### {ch['name']} ({ch['handle']})")
         add("")
         if not ch["videos"]:
@@ -78,17 +88,23 @@ def build_markdown_report(result: dict) -> str:
                 f"- 公開日: {v['published_at'][:10]} / 再生数: {_fmt_count(v.get('view_count'))}"
                 f" / 高評価: {_fmt_count(v.get('like_count'))} / 視聴者関心度: x{v.get('interest_weight', 1)}"
             )
-            add(f"- キーワード: {', '.join(v['keywords']) or '(なし)'}")
-            if v.get("keywords_en"):
-                add(f"- 英訳キーワード: {', '.join(v['keywords_en'])}")
+            if v.get("story_en"):
+                add(f"- 話題 (英語): {v['story_en']}")
+            entities = v.get("search_entities") or v.get("keywords_en") or []
+            if entities:
+                add(f"- 検索した固有名詞: {', '.join(entities)}")
             if v.get("comment_keywords"):
                 add(f"- 視聴者コメントの頻出語: {', '.join(v['comment_keywords'])}")
+            if v.get("source_links"):
+                add("- 概要欄に記載のリンク (参照元の可能性):")
+                for url in v["source_links"]:
+                    add(f"  - <{url}>")
             if v.get("overseas_news"):
-                add("- 海外の関連ニュース:")
+                add("- 海外ニュース:")
                 for a in v["overseas_news"]:
-                    add(_fmt_article_line(a, "relevance_score", indent="  "))
+                    add(_fmt_article_line(a, "relevance_score", indent="  ", label=a.get("relation_label")))
             else:
-                add("- 海外の関連ニュース: 見つかりませんでした")
+                add("- 海外ニュース: 同じ話題・関連する記事は見つかりませんでした")
             add("")
 
     # --- 2. 海外トレンド ---
