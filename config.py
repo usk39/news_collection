@@ -44,10 +44,10 @@ GOOGLE_NEWS_TOP_URL = "https://news.google.com/rss"
 GOOGLE_NEWS_TOPIC_URL = "https://news.google.com/rss/headlines/section/topic/{topic}"
 
 # 動画に紐づけるニュースを検索する際、何日以内の記事を対象にするか
-NEWS_LOOKBACK_DAYS = 14
+NEWS_LOOKBACK_DAYS = 7
 
 # 1動画あたり保持する関連ニュースの最大件数
-MAX_NEWS_PER_VIDEO = 10
+MAX_NEWS_PER_VIDEO = 5
 
 # 一般トレンドニュースとして保持する最大件数
 MAX_GENERAL_TRENDS = 25
@@ -137,7 +137,7 @@ OVERSEAS_CATEGORY_WEIGHTS = {
 }
 
 # 動画1本あたり保持する海外関連ニュースの最大件数
-MAX_OVERSEAS_NEWS_PER_VIDEO = 10
+MAX_OVERSEAS_NEWS_PER_VIDEO = 5
 
 # 「海外で話題・視聴者が興味を持ちそうなニュース」の保持件数
 MAX_OVERSEAS_TRENDS = 15
