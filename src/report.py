@@ -63,7 +63,7 @@ def build_markdown_report(result: dict) -> str:
     add("")
 
     # --- 1. 動画関連 ---
-    add("## 1. 動画に関連する最新ニュース (国内・海外)")
+    add("## 1. 動画に関連する最新ニュース (海外ニュースサイト)")
     add("")
     for ch in result["by_channel"]:
         add(f"### {ch['name']} ({ch['handle']})")
@@ -83,16 +83,12 @@ def build_markdown_report(result: dict) -> str:
                 add(f"- 英訳キーワード: {', '.join(v['keywords_en'])}")
             if v.get("comment_keywords"):
                 add(f"- 視聴者コメントの頻出語: {', '.join(v['comment_keywords'])}")
-            if v.get("related_news"):
-                add("- 国内の関連ニュース:")
-                for a in v["related_news"]:
-                    add(_fmt_article_line(a, "relevance_score", indent="  "))
             if v.get("overseas_news"):
                 add("- 海外の関連ニュース:")
                 for a in v["overseas_news"]:
                     add(_fmt_article_line(a, "relevance_score", indent="  "))
-            if not v.get("related_news") and not v.get("overseas_news"):
-                add("- 関連ニュース: 見つかりませんでした")
+            else:
+                add("- 海外の関連ニュース: 見つかりませんでした")
             add("")
 
     # --- 2. 海外トレンド ---

@@ -2,7 +2,7 @@
 
 「すみれ＆あおいの時事ニュース」(`@sumiaojiji`) と「プク太の世界時事ニュース」(`@pukujiji`) の2つのYouTubeチャンネルを対象に、
 
-1. **各チャンネルの動画で取り上げているテーマに関連するニュース** (国内 + **海外ニュースサイト**)
+1. **各チャンネルの動画で取り上げているテーマに関連するニュース** (**海外ニュースサイト**のみ)
 2. **両チャンネルの視聴者が興味を持ちそうな / 実際に興味を持っているニュース** (海外で話題のニュース・海外メディアが報じる日本・国内トレンド)
 
 を自動で収集し、Markdown / JSON のレポートとして出力するツールです。台本作成 (すみれ・あおいの時事ニュース解説動画) のネタ探しを効率化することを目的としています。
@@ -13,7 +13,7 @@
  YouTube (Data API v3 / APIキー無しならチャンネルRSS)
    │ 直近動画・再生数・高評価数・人気コメント
    ▼
- [キーワード抽出] ── 日本語キーワード ──▶ 日本語 Google News ──▶ 国内の関連ニュース
+ [キーワード抽出]
    │
    ├─ 英訳 (手動辞書 → Wikipedia言語間リンク) ──▶ 海外各社RSS + 英語版Google News(US/GB)
    │                                                 ──▶ 海外の関連ニュース
@@ -31,8 +31,7 @@
 
 ### 動画に関連するニュース
 - 各動画のタイトル・概要欄からキーワードを抽出 (カタカナ語/漢字連続語/「」内フレーズなど。`janome` があれば形態素解析を優先)。
-- **国内**: 日本語版 Google News RSS で直近1週間の記事を検索。
-- **海外**: キーワードを英訳し、海外ニュースサイトのRSSと英語版 Google News (米国版・英国版) から関連記事を収集。
+- キーワードを英訳し、海外ニュースサイトのRSSと英語版 Google News (米国版・英国版) から関連記事を収集します (国内ニュースサイトは検索しません)。
   - 英訳は ① `config.KEYWORD_TRANSLATIONS` (手動辞書) ② 英数字語はそのまま ③ 日本語版Wikipediaの言語間リンク の順で行います。人名・国名・組織名・事件名などニュースで重要な固有名詞に強く、APIキーも不要です。結果は `cache/translations.json` にキャッシュされます。
 
 ### 視聴者が興味を持ちそうな / 持っているニュース
@@ -97,8 +96,7 @@ YouTube Data API v3 のキーは [Google Cloud Console](https://console.cloud.go
 python collect_news.py
 # または
 python collect_news.py --max-videos 10 --output-dir output
-python collect_news.py --no-domestic   # 海外ニュースだけ収集
-python collect_news.py --no-overseas   # 国内ニュースだけ収集
+python collect_news.py --no-domestic   # 国内トレンド (レポート4章) を省略して海外ニュースだけ収集
 python collect_news.py --no-ja-summary # 海外記事の日本語訳・要約を省略
 ```
 
@@ -108,7 +106,7 @@ python collect_news.py --no-ja-summary # 海外記事の日本語訳・要約を
 - `latest.md` / `latest.json`: 最新レポートへの固定パス (Botや他ツールからの参照用)
 
 レポートの構成:
-1. 動画に関連する最新ニュース (国内・海外)
+1. 動画に関連する最新ニュース (海外ニュースサイト)
 2. 海外で話題 × 視聴者が興味を持ちそうなニュース
 3. 海外メディアが報じる日本
 4. 国内で話題 × 視聴者が興味を持ちそうなニュース
@@ -123,7 +121,6 @@ python collect_news.py --no-ja-summary # 海外記事の日本語訳・要約を
 | `CHANNELS` | 対象チャンネルのハンドル・チャンネルID一覧 |
 | `MAX_VIDEOS_PER_CHANNEL` | チャンネルごとに遡る動画数 |
 | `NEWS_LOOKBACK_DAYS` | 動画関連ニュースの検索期間 (日) |
-| `MAX_NEWS_PER_VIDEO` | 動画1本あたりの関連ニュース保持数 |
 | `MAX_GENERAL_TRENDS` | 一般トレンドニュースの保持件数 |
 | `TREND_TOPIC_WEIGHTS` | ニュースカテゴリごとの重み |
 | `STOPWORDS` | キーワード抽出から除外する一般語 |

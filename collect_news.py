@@ -1,12 +1,10 @@
 #!/usr/bin/env python3
-"""@sumiaojiji / @pukujiji の関連ニュース自動収集ツール (国内 + 海外ニュースサイト)。
+"""@sumiaojiji / @pukujiji の関連ニュース自動収集ツール (海外ニュースサイト中心)。
 
 やること:
 1. 両チャンネルの直近動画 (と再生数・人気コメント) を取得
-2. 各動画のタイトル・概要欄からキーワードを抽出し、
-   - 国内ニュース (日本語版 Google News)
-   - 海外ニュース (キーワードを英訳 → 海外各社RSS + 英語版 Google News)
-   から関連ニュースを収集
+2. 各動画のタイトル・概要欄からキーワードを抽出し、英訳して
+   海外ニュースサイト (海外各社RSS + 英語版 Google News) から関連ニュースを収集
 3. 再生数で重み付けした動画テーマ + 視聴者コメントから「視聴者の関心プロファイル」を作成
 4. そのプロファイルを使って、視聴者が関心を持ちそうなニュースを国内・海外それぞれ収集
    さらに「海外メディアが報じる日本」も収集
@@ -28,13 +26,11 @@ from datetime import datetime, timezone
 from config import (
     CHANNELS,
     INTEREST_SEED_KEYWORDS_EN,
-    MAX_NEWS_PER_VIDEO,
     MAX_VIDEOS_PER_CHANNEL,
     OUTPUT_DIR,
 )
 from src import ja_summarizer, translator
-from src.keyword_extractor import build_query, extract_keywords
-from src.news_search import search_news
+from src.keyword_extractor import extract_keywords
 from src.overseas_news import (
     collect_japan_in_overseas,
     collect_overseas_for_video,
@@ -43,8 +39,6 @@ from src.overseas_news import (
 )
 from src.relevance import (
     build_weighted_profile,
-    dedupe_articles,
-    rank_articles_by_keywords,
     video_weights,
 )
 from src.report import write_report
@@ -61,7 +55,7 @@ def parse_args() -> argparse.Namespace:
         "--max-videos", type=int, default=MAX_VIDEOS_PER_CHANNEL, help="チャンネルごとに取得する動画数"
     )
     parser.add_argument("--output-dir", type=str, default=OUTPUT_DIR, help="レポート出力先ディレクトリ")
-    parser.add_argument("--no-domestic", action="store_true", help="国内ニュース (日本語Google News) の収集を省略")
+    parser.add_argument("--no-domestic", action="store_true", help="国内トレンドニュース (日本語Google News) の収集を省略")
     parser.add_argument("--no-overseas", action="store_true", help="海外ニュースの収集を省略")
     parser.add_argument(
         "--no-ja-summary", action="store_true", help="Claude API による海外記事の日本語訳・要約を省略"
@@ -91,12 +85,6 @@ def collect_for_channel(
             comment_keywords = extract_keywords("", "\n".join(video["top_comments"]), max_keywords=10)
             weighted_keywords.append((comment_keywords, 0.5 * weight))
 
-        related_news = []
-        if not args.no_domestic:
-            query = build_query(keywords)
-            raw = dedupe_articles(search_news(query)) if query else []
-            related_news = rank_articles_by_keywords(raw, keywords, MAX_NEWS_PER_VIDEO)
-
         en_keywords: list[str] = []
         overseas_news = []
         if not args.no_overseas:
@@ -116,16 +104,14 @@ def collect_for_channel(
                 "keywords": keywords,
                 "keywords_en": en_keywords,
                 "comment_keywords": comment_keywords,
-                "related_news": related_news,
                 "overseas_news": overseas_news,
             }
         )
         logger.info(
-            "  「%s」: KW=%s / EN=%s / 国内%d件 / 海外%d件",
+            "  「%s」: KW=%s / EN=%s / 海外%d件",
             video["title"][:25],
             keywords[:4],
             en_keywords[:4],
-            len(related_news),
             len(overseas_news),
         )
 
