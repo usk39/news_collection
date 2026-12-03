@@ -157,12 +157,20 @@ class ReportDomesticSectionTest(unittest.TestCase):
     def test_domestic_section_omitted_when_disabled(self):
         headings = self._headings(domestic_enabled=False)
         self.assertFalse(any("国内" in h for h in headings))
-        self.assertEqual(headings[-1], "## 4. 視聴者の関心キーワードプロファイル")
+        self.assertEqual(headings[-1], "## 3. 海外メディアが報じる日本")
 
     def test_domestic_section_shown_by_default(self):
         headings = self._headings()
-        self.assertIn("## 4. 国内で話題 × 視聴者が興味を持ちそうなニュース", headings)
-        self.assertEqual(headings[-1], "## 5. 視聴者の関心キーワードプロファイル")
+        self.assertEqual(headings[-1], "## 4. 国内で話題 × 視聴者が興味を持ちそうなニュース")
+
+    def test_keyword_profile_not_in_markdown(self):
+        result = {
+            "generated_at": "now", "channels": [], "by_channel": [],
+            "keyword_profile": {"ディズニー": 1.0}, "keyword_profile_en": {"Disney": 1.0},
+        }
+        md = build_markdown_report(result)
+        self.assertNotIn("プロファイル", md)
+        self.assertNotIn("Disney(1.0)", md)
 
 
 if __name__ == "__main__":
