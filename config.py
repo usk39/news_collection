@@ -115,6 +115,7 @@ OVERSEAS_FEEDS = [
     {"name": "New York Post", "url": "https://nypost.com/feed/", "category": "entertainment"},
     {"name": "Kotaku", "url": "https://kotaku.com/feed", "category": "entertainment"},
     {"name": "Cosmic Book News", "url": "https://cosmicbook.news/feed", "category": "entertainment"},
+    {"name": "pagesix", "url": "https://pagesix.com/feed/", "category": "entertainment"},
     {"name": "CBR", "url": "https://www.cbr.com/feed/", "category": "entertainment"},
     {"name": "BBC Sport", "url": "https://feeds.bbci.co.uk/sport/rss.xml", "category": "sports"},
     # --- アジア・日本 (海外メディアから見た日本) ---
