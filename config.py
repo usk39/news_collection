@@ -32,7 +32,7 @@ YOUTUBE_FEED_URL = "https://www.youtube.com/feeds/videos.xml"
 
 # 1チャンネルあたり直近何本の動画を対象にするか
 # (APIキーなしのRSSフォールバックでは最大15本)
-MAX_VIDEOS_PER_CHANNEL = 15
+MAX_VIDEOS_PER_CHANNEL = 20
 
 # 視聴者コメントを取得する動画数・1動画あたりのコメント数 (APIキー必須)
 COMMENT_VIDEOS_PER_CHANNEL = 15
@@ -137,11 +137,11 @@ OVERSEAS_CATEGORY_WEIGHTS = {
 }
 
 # 動画1本あたり保持する海外関連ニュースの最大件数
-MAX_OVERSEAS_NEWS_PER_VIDEO = 5
+MAX_OVERSEAS_NEWS_PER_VIDEO = 10
 
 # 動画と同じ話題の記事を探すとき、動画公開日の何日前〜何日後までの記事を検索するか
-VIDEO_MATCH_DAYS_BEFORE = 14
-VIDEO_MATCH_DAYS_AFTER = 7
+VIDEO_MATCH_DAYS_BEFORE = 7
+VIDEO_MATCH_DAYS_AFTER = 1
 # 動画1本あたり、判定にかける候補記事の最大数
 VIDEO_MATCH_MAX_CANDIDATES = 25
 
