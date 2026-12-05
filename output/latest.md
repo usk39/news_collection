@@ -1,4 +1,4 @@
-# ニュース自動収集レポート (2026-12-04T21:22:02+00:00)
+# ニュース自動収集レポート (2026-12-05T21:05:28+00:00)
 
 対象チャンネル: すみれ&あおいの時事ニュース【すみあお時事】 (@sumiaojiji), プク太の世界時事ニュース (@pukujiji)
 
@@ -9,7 +9,7 @@
 ### プク太の世界時事ニュース (@pukujiji)
 
 #### 動画: [【イタリア激怒】Netflixが映画で世界的な文化遺産をネタにした結果、莫大な賠償金の支払い命令が下る！？さらに新作ドラマでは配信停止を求める署名が20万件以上集まり大騒動に・・・](https://www.youtube.com/watch?v=HQFj_LY6fTQ)
-- 公開日: 2026-12-03 / 再生数: 187,201 / 高評価: 4,771 / 視聴者関心度: x0.54
+- 公開日: 2026-12-03 / 再生数: 212,374 / 高評価: 5,041 / 視聴者関心度: x0.6
 - 話題 (英語): An Italian court ordered Netflix to pay damages for using Michelangelo's statue of David commercially without authorisation in the film 6 Underground, while a new Netflix series called The Body faces a boycott petition with over 200,000 signatures.
 - 検索した固有名詞: Netflix, 6 Underground, Michelangelo's David, Galleria dell'Accademia, Florence, The Body
 - 概要欄に記載のリンク (参照元の可能性):
@@ -28,9 +28,6 @@
   - 【同じ話題】**[フィレンツェ裁判所、ネットフリックスに罰金 ダビデ像の描写めぐり](https://news.google.com/rss/articles/CBMidkFVX3lxTE5EdFVDQ19RWm1ZZzJLRFlWd3h0eFVKREhsaFRoUkFaWmhySTltSUVtbTUzZ2xhRHpTYU1BcHJGTE1qbm9KVFczU05ocENGV2Jydzk5TVdmYWdPb0h5cW10Y19MbzlvWndyNkxpLVBFcmMwLVB6cHc?oc=5)** - www.suaralandak.co.id (2026-12-03T03:04)
     - 原題: Florence Court Fines Netflix Over Michelangelo David Film Scene
     - 要約: イタリア・フィレンツェの裁判所が、ミケランジェロのダビデ像を扱った映画シーンをめぐりネットフリックスに制裁金を科したと報じられている。
-  - 【同じ話題】**[ダビデ像の股間ネタでネットフリックスに罰金](https://news.google.com/rss/articles/CBMinwFBVV95cUxOQXA3eldHWW9JVGd5UmVQbHRFbXd1VTA3bTVudHl0SGJ3SGVVVFZoa2hnSVNoM1U5V1laQ0JrTG1oN0dkQVJOM2JJY3d6OVUyU1JhSkJwb0xPVnlKbkhtNE5iUWhmRVF3U2RsRklOX3JnWFZMQTgtaUVOTFZUQjhQQkdERy16cWtqQ2V4WWZ3czg1RUZPV21tNTJoWjh2T3M?oc=5)** - Bunbury Mail (2026-12-02T22:32)
-    - 原題: Netflix fined over Michelangelo's David genitals joke
-    - 要約: ミケランジェロのダビデ像の性器に関するジョークをめぐり、ネットフリックスが罰金を科されたと報じられている。
   - 【同じ話題】**[フィレンツェ裁判所、ネトフリに42万ユーロの賠償命令](https://news.google.com/rss/articles/CBMimwFBVV95cUxNNGlERkphWmNjNlltSjhOQUxRRkJWVG9ZeFdjZ1BGRWtUQjZ2RzhCeUFYNndyeXd2YkV6aDMyRGtqaDdoTE1vQzdjOXRqcVRrV042T0MwODhBSmprN2ZvVE9VWk1Rcm5pS011S2F4UzJqMGw0OXRYZmMxa3VPdG1HLXFFUzA5OFNONTBZM3VFeHl3Rm9lb045WWEyVQ?oc=5)** - https://streamlinefeed.co.ke/ (2026-12-02T15:37)
     - 原題: Florence court orders €420,000 in damages over Netflix’s David scenes
     - 要約: フィレンツェの裁判所が、ネットフリックス作品のダビデ像を扱った場面について42万ユーロの損害賠償を命じたと報じられている。
@@ -46,12 +43,15 @@
   - 【同じ話題】**[ネットフリックス、伊で42万ユーロの罰金 ダビデ像の場面で](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNGM5NDJfMWE1YnJKMTY3RzlDSll6WU5MbThyRHlNRUZrblUxV1JPbUtzZ3duSG5uRUlldzgzdnEtY1hSRzhfTEw4cEk2N2hZMVlmTUV6SmRPaHpBb0FrWmRUOFRlajdoVVZoUjl6MEtlT3M4czFsdlI0eXpJRGhiVkRGWXgwS00yS09lbDYxVG9kb1dDRUtsZlY4VHZldW9BRFdNZXY0MERYV0RtcXltSmZZQmFhU0gySUdTWkY3M1VMRllOYl9jdk96ZmYxZU5pMi1jRS130gHWAUFVX3lxTE00Yzk0Ml8xYTVickoxNjdHOUNKWXpZTkxtOHJEeU1FRmtuVTFXUk9tS3Nnd25Ibm5FSWV3ODN2cS1jWFJHOF9MTDhwSTY3aFkxWWZNRXpKZE9oekFvQWtaZFQ4VGVqN2hVVmhSOXowS2VPczhzMWx2UjR5eklEaGJWREZZeDBLTTJLT2VsNjFUb2RvV0NFS2xmVjhUdmV1b0FEV01ldjQwRFhXRG1xeW1KZllCYWFTSDJJR1NaRjczVUxGWU5iX2N2T3pmZjFlTmkyLWNFLXc?oc=5)** - The Pioneer (2026-12-02T06:47)
     - 原題: Netflix fined 420,000 euros in Italy over '6 Underground' scene featuring Michelangelo's David
     - 要約: 映画『6アンダーグラウンド』でミケランジェロのダビデ像が登場する場面をめぐり、イタリアでネットフリックスに42万ユーロの罰金が科されたと報じられている。
+  - 【同じ話題】**[伊裁判所、ダビデ像めぐるジョークでNetflixに約45万ドル賠償命令](https://news.google.com/rss/articles/CBMitwFBVV95cUxOSGwxZXB5TFJPczBrQm8wRWpCNFFHY1FjODNXaG5aakgxT0U4XzdvSHVrbFNlZnotV3pQM19rNnBndGRaTWt3WmJjQlM4b0hxejVaZFVhNENpZUZqSDc0RFBIVU5CNXBfWWM0MWJKZ1FKTk9IdFd3ZW1wS2MyU0NKWC1QT1ZMcld3TkUwMG9HZWxNVXktTjlFejZrcmNOcWRRVEhHdFFnQmVBT09selJlZEJkeG9vb28?oc=5)** - Anadolu Ajansı (2026-12-01T19:25)
+    - 原題: Italian court orders Netflix to pay $458,000 over joke on Michelangelo's David
+    - 要約: イタリアの裁判所が、ミケランジェロのダビデ像に関するジョークをめぐりNetflixに45万8000ドルの支払いを命じたと報じられている。
 
 #### 動画: [【ポリコレ騒動】Amazonが日本のアニメ「百獣王ゴライオン」を実写映画化！そのトレーラーが公開されるとオリジナルとかけ離れたキャスティングやデザインに批判が殺到！長年待ちわびたファンたちが落胆へ](https://www.youtube.com/watch?v=TuBLjysjsq0)
-- 公開日: 2026-12-02 / 再生数: 311,969 / 高評価: 5,428 / 視聴者関心度: x0.89
+- 公開日: 2026-12-02 / 再生数: 324,423 / 高評価: 5,526 / 視聴者関心度: x0.91
 - 話題 (英語): The teaser trailer for Amazon Prime Video's live-action Voltron film starring Henry Cavill, based on the Japanese anime Beast King GoLion, drew fan backlash over its diverse DEI-minded casting, character redesigns and streaming-only release.
 - 検索した固有名詞: Voltron, Henry Cavill, Amazon Prime Video, Beast King GoLion
-- 視聴者コメントの頻出語: ボルトロン, ゴライオン, 作品, アニメ, ボルテス, ポリコレ, 実写化, 目覚, パシフィックリム, ハリウッド
+- 視聴者コメントの頻出語: ボルトロン, ゴライオン, アニメ, ボルテス, 作品, 原作, 日本人, 実写化, パシフィックリム, フィリピン
 - 概要欄に記載のリンク (参照元の可能性):
   - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
   - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
@@ -62,21 +62,21 @@
   - 【同じ話題】**[『ボルトロン』ティーザー公開、カヴィル出演を披露](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qVzRSZFdodUNWTUpXRGxhTzJiYXZCN2c3SHB3UFltV1lKb09NWk1qeGZRRUFvSFV0b2NSdHN3X05PdWNKRVNZWFlzUkRWT3d2c0JuMk9EdHVNNFZhQm51NGxR?oc=5)** - IMDb (2026-12-02T00:11)
     - 原題: ‘Voltron’ Teaser Reveals Henry Cavill in Prime Video’s Live-Action Movie
     - 要約: IMDbによると、Prime Videoの実写映画『ボルトロン』のティーザー映像が公開され、ヘンリー・カヴィルの姿が明らかになった。
-  - 【同じ話題】**[『ボルトロン』初予告公開、公開日も判明](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPU3VUbVlkUC0xY2ZIeDRwTFBTODdRNlQzeWY0eXdXYllQMV83NFJ1VW5qSDBOX1BqamFVTWJmcC1kaW5wZHVHdnUtUzNCUXdxNmdHSV9qdmhXZlBROF92aTVhXzhYS09YNW1lbjlKd2lrVkdMTmV6OWdVeFhSWDFJTDh2N2twN0lXXzR0d1dETVBVNVpBb1JuNkZjUUdPRnd5UmtKSnZEVUdxNUVXSEx5Y09BS2l0YXJKVGZqR3pIV24xeTMxXzgzU1MzUzJzWF9mS2NWZ3B3?oc=5)** - Facebook (2026-12-01T22:00)
+  - 【同じ話題】**[『ボルトロン』初予告公開、ヘンリー・カビル出演　公開日も発表](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNWlxTDVHdFlBRmNxcWpmMHpxSnAybG4tbU50QzZRdlRnMDUwUTJxdlRrTmZWcWxvMXVhOXRBNU40SnI1RnozWE8tMHhPOHZCekRSQnZCUlUyYVBOamdwa2VhT1VDdXc5T2QzMkxCV3REd3NzUzNBWC1VRmhSMnVERDNhdThPcE1uNVBZbktIeHA5dDFNVDBYd1FFTzNaOVRfWEI5amV1UXVaMXFUZ3RXVWh0VkhwMm4tVEYwZFMwMG5CR0kwMnlIdWNfNWItWUlTTzFkQQ?oc=5)** - Facebook (2026-12-01T22:00)
     - 原題: 'Voltron': Henry Cavill Stars In First Trailer For Amazon's Live Action Sci-Fi Movie, Release Date Revealed Read more below.
-    - 要約: Amazonの実写SF映画『ボルトロン』の初予告編が公開され、ヘンリー・カヴィルが主演を務めること、公開日も明らかになったと伝えられている。
+    - 要約: アマゾンの実写SF映画『ボルトロン』の初予告編が公開され、ヘンリー・カビルの出演と公開日が明らかになったと伝えられている。
   - 【同じ話題】**[実写版『ボルトロン』、初予告編が到着](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV1VFa3hDNWk0YzFVOG5wdGpBZmZVdkJETEhZMlA1ckE3V3FacjVadXQzM2xmMkdDRDFraHkwaVRtUDItcENEclQ5LVVJYjZTdjFacHRENm5xYlBIUWtWRWE5UHZCNEl5dF9fVDU1VTNDODNRR3VsdUVrb1hDNFViVjIzQkhUbkIzbzFr?oc=5)** - The Main Street Mouse (2026-12-01T19:04)
     - 原題: Form Blazing Sword! Henry Cavill's Live Action Voltron Movie Just Got Its First Trailer
     - 要約: The Main Street Mouseによると、ヘンリー・カヴィル主演の実写映画『ボルトロン』の最初の予告編が公開された。
   - 【同じ話題】**[『ボルトロン』予告公開 カヴィル&ブラウン初披露](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUlBxRWptMnZMN0VRa1dQYjh1aU5tSmZVWFVlM241SXFMZWNKUWVGejNfSVpHTXRqQ3UxWUFwM0lvMHF0eEZvejFTeGpwMXNBTnl3VUR1QWk5VzgzSEJjaEtrcmpwUHhGS2ZGb0I4TmRGZ01IenZzdTJfcmpBT21ndnRjRHpaOHpvQk5wOEoxVGpSUm13eDRxSEJzakxJZERiT29GUG1SVi1PX1puR1NkYlRRdDlocFNFd2V5UHd4c0s3cENJdy1LNlQ4a3o4b01NLTBtSExGMWZoRFYxd25DRG1YZUVtWnk4T2VZWnlmNA?oc=5)** - Yahoo (2026-12-01T18:00)
     - 原題: 'Voltron' trailer offers first look at Henry Cavill, Sterling K. Brown in live-action '80s reboot
     - 要約: 1980年代アニメの実写リブート版『ボルトロン』の予告編が公開され、ヘンリー・カヴィルとスターリング・K・ブラウンの姿が初めて明らかになったと報じられている。
+  - 【同じ話題】**[『ボルトロン』予告、カビルの意外な役どころ判明](https://news.google.com/rss/articles/CBMimwFBVV95cUxOWkdSV1NvcTR5Mk5BbkxUU0E1NlNhY1JLVUdpTjZpZ2toM2lGUnBzeUd1eWlnSER6bG10VVlmdFRaNW1yMVMyYzJ3Rmw3c1NaNm0zc2RwaU02dGhJZmNNQXhXVUFFdC03dmxkMGRxZzZ4TmZVV3NJWnJuVlp6VlZQSnRFd1o0d3RvU3c4Zl83bjZlSTB2M29MVzVTZw?oc=5)** - Den of Geek (2026-12-01T17:17)
+    - 原題: The Voltron Trailer Finally Reveals Henry Cavill’s Surprising Role
+    - 要約: 公開された『ボルトロン』の予告編で、ヘンリー・カビルが演じる意外な役柄がついて明らかになったと報じられている。
   - 【同じ話題】**[実写『ボルトロン』初予告と配信日発表 カヴィル出演](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVUQ2bWZwcm5UaUpENGlWeTJhZTB3UmNiT2ZPUWMtWi00dnJ1bENpWC1wM2pndWlYVjc5UW5SeTQ5VjhUdWZlaUVhaVlXQTJMbjFtSE9acVVDbXByTVVPamNBa1pyNWJMSnpZMkNuMWJ0cmRQVGdkR1ZUc21NUlpHaDhnZ2tuTWR4dnBjVlkwQVVKNGRRdkFZb2dwUndOajFJVjlCVS16ajd5Q1VQWm9UX3hudkt2WmNXQmpibUNIcXdMd0Vxczd6REI4SHhNYzVBUDNDM2dFVdIB6wFBVV95cUxQSW5tUDZuZ3FvSnc4R0x1NmdGd1JjaE81UUkxZ0huSjFxVHpwdUdrNnVmWGlpdFNiLTVOeFI0alZNNEVqTkxHMHlwNEU0QlhTdG5jRHZtUDRNNzhQdFMwOUFyRnJRMW44aVhRRF92Yl91VW41V2hEZG1zT05uUXpSNXZWblE2MlhoaEUyTjJHX1IxNS1lZ2h5TDg2TlNLckFMWjd0TXk2aFpXU2UtbGNhQkJ1NE85bU5rSjdKbkdEaTFXcUxDQlNSQ0tXSzVjZ3NMSmliN09faTIxMG5XREpvQktqVTdYQWlVa1ZV?oc=5)** - Diario AS (2026-12-01T16:32)
     - 原題: ‘Voltron’ live-action movie reveals first trailer and Prime Video release date with Henry Cavill
     - 要約: ヘンリー・カヴィルが出演する実写映画『ボルトロン』の初の予告編と、Prime Videoでの公開日が発表されたと報じられている。
-  - 【同じ話題】**[『ボルトロン』予告でブレイジングソード 公開日も判明](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TOWE3Mm1iTkJlUXpSSld5THFkN0loM2docDNFMXFxcFZHM3ctUTVJZFlIam1YUi1uWU9tSGVmazA4TmpPUlF0bGtPRzM4aWxvNDdiNUVJMFVidGthYXozWElR?oc=5)** - IMDb (2026-12-01T15:52)
-    - 原題: ‘Voltron’ Trailer Finally Forms the Blazing Sword as Henry Cavill Leads Prime Video’s Live-Action Epic – Release Date Revealed
-    - 要約: ヘンリー・カヴィル主演のPrime Video実写大作『ボルトロン』の予告編が公開され、ついに合体剣の場面が登場。公開日も明らかにされたとされる。
   - 【同じ話題】**[カヴィル版『ボルトロン』、初公開画像に早くも批判](https://news.google.com/rss/articles/CBMilwFBVV95cUxQaWFqZEhpdFZZQ0VqbktfZVdDaVFtYWlOMG5MeHMtNk8yVDhZS0pNUjBmVVZQODBNbkwtOWhVVHNEUUpEUDQyaWFvdGhQNXFaVjlDMXlTRldlNUdDV3BVeTZjUVNUNWwxMzZ3bm56Y0FYQnZ0XzVVX2JTcktMSmpsRlZ6ODRPMXY5MEt6aDhxTWhCbjBpMXhz?oc=5)** - Complex (2026-12-01T15:41)
     - 原題: Henry Cavill’s ‘Voltron’ Is Already Catching Heat Over Its First-Look Images
     - 要約: ヘンリー・カヴィル出演の実写『ボルトロン』が、公開された初の場面写真をめぐり早くも批判を浴びていると報じられている。
@@ -88,19 +88,19 @@
     - 要約: 実写SFとしてよみがえる『ボルトロン』の初予告編が公開され、ヘンリー・カヴィルが主演を務める姿が示されたと報じられている。
 
 #### 動画: [【全米で論争】家族向けパレードにR指定映画のミュージカルが登場し、批判が殺到！出演俳優がこれに逆ギレし実態が悪化してしまう・・・](https://www.youtube.com/watch?v=U-3gyVMnEFE)
-- 公開日: 2026-12-01 / 再生数: 296,789 / 高評価: 5,719 / 視聴者関心度: x0.85
+- 公開日: 2026-12-01 / 再生数: 308,295 / 高評価: 5,794 / 視聴者関心度: x0.87
 - 話題 (英語): The Rocky Horror Show cast's racy performance at the Macy's Thanksgiving Day Parade drew backlash as inappropriate for a family event, and actor Kevin McHale hit back at critics, calling them losers and dismissing the outrage as conservative performative anger.
 - 検索した固有名詞: Rocky Horror Show, Macy's Thanksgiving Day Parade, Kevin McHale
 - 概要欄に記載のリンク (参照元の可能性):
   - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
   - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
 - 海外ニュース:
-  - 【同じ話題】**[メイシーズ・パレードの『ロッキー・ホラー』にMAGA反発](https://news.google.com/rss/articles/CBMinwFBVV95cUxOemE2eFlELUl3dzU2c0I4STlfUkg2bC1GSG5iVTZiVlprQkl2b3dfNXpfUTJESmpwXzQ1Z04zbkxjcnF4VDg4R1MzRTlDbW1fQl94cU85VDBIVkFzdlp6djJ2c2ZkSkxDNTRlenc1dmQtVHFXNWR5eWZFR3BmcDV0a2pVaUtNeWMzWkZOYjZ2ZlZXNFVQWkJxMEwyM09sYzQ?oc=5)** - Wisevoter (2026-11-30T17:33)
-    - 原題: Macy's Parade Rocky Horror Act Sparks MAGA Backlash
-    - 要約: 米メイシーズの感謝祭パレードで披露された『ロッキー・ホラー・ショー』の演目に、トランプ支持層(MAGA)から反発が起きていると報じられている。
-  - 【同じ話題】**[俳優マクヘイル、MAGAの「偽りの怒り」を批判](https://news.google.com/rss/articles/CBMinwFBVV95cUxQMFV0RFNPVjB4ZXV3REVhMkdUNEYxUUY3cVRXa1VOaHAzbEl6Q2tzLWxlVlFIRmJYY0NHZHgwUUlWNmc3ODhid3Y0b2QtbGh6X2Z1eWFfY3hBTmNSQWhyQnRIajNXUWhqVlRfQndLVlM1Wmp6QXZCTUgtOTdlVUNTM0JaYmJ0NTNJSzk2UVJEQnNDbjlTcElDcHV3cTZYRDA?oc=5)** - Yahoo (2026-11-30T01:43)
-    - 原題: Kevin McHale Calls Out MAGA ‘Faux Outrage’ Over ‘Rocky Horror’ Macy’s Parade Performance
-    - 要約: 俳優ケビン・マクヘイルが、メイシーズ・パレードでの『ロッキー・ホラー』の演目をめぐるMAGA支持層の反発を「偽りの怒り」だと批判したと報じられている。
+  - 【同じ話題】**[マクヘイル、『ロッキー・ホラー』衣装批判を一蹴](https://news.google.com/rss/articles/CBMihAFBVV95cUxNT1RPNzl6cnpJVVk2VVVFaWNYQVcwX244VnJjeTlqNVlLUU1KSm5zZHlnRjR2UjlhRVNubDNqbXB0aUE4WkRyV21wRUJRVTMycVFld21aN05oUFNLckExQk1sT1ZyeEU3dzV2U2l2MGs1VVp2NS13UFRReTdZamxXZGV3VVE?oc=5)** - PinkNews (2026-11-30T12:10)
+    - 原題: Kevin McHale slams Rocky Horror Macy’s parade backlash after outfit outrage
+    - 要約: PinkNewsによると、ケビン・マクヘイルがメイシーズ・パレードでの『ロッキー・ホラー』出演と衣装に対する反発を強く批判したとしている。
+  - 【同じ話題】**[ケビン・マクヘイル、「ロッキー・ホラー」演出へのMAGA側の「偽りの怒り」を批判](https://news.google.com/rss/articles/CBMipAFBVV95cUxPSUdCYlRYR1VlWTFEZ0tSamhVTWMzcURwTXZobHg4Z2FhTFAyWFR3UkpxVXlxelBja2lJR1lzYnNIVWlITVhqLXJ4Yjdmc2pDcXdqcGFjUW1vdWV4bGVVS0hFdUI2aUdPYm1qWWhQTEF2MTJSUFdld1VsbE51MGxfSndLNS14UGFFSUxQeG1obGRrZjhRMUppZFhaMFFjUWdvdDVnSA?oc=5)** - TheWrap (2026-11-30T01:43)
+    - 原題: Kevin McHale Calls Out MAGA 'Faux Outrage' Over 'Rocky Horror' Macy's Parade Performance
+    - 要約: 米TheWrapによると、俳優ケビン・マクヘイルが、メイシーズ感謝祭パレードでの『ロッキー・ホラー・ショー』のパフォーマンスに対するMAGA支持層の反発を「偽りの怒り」だと批判したと報じられている。
   - 【同じ話題】**[「ロッキー・ホラー」出演者、MAGAの「怒りの連鎖」を嘲笑](https://news.google.com/rss/articles/CBMisAFBVV95cUxPODlxc2ZmRTg5emo4d0s0aEhOSGdORVdhZ3pIUUFyNW9iT1EtNU9GWThmemFrSnpuUlB2WUhxbExZYjB6TldlamY3WFQwVEI1eGlLZjk1T3FZVUVxX0pmU2oxUGJkbG1QX28tbWZhMkczVFpyQmZYaDFKVnhTbzdmNjR2VWFhYVJacEpRTlRxTTF2aENCaWt0WFpBTkFwSmlibk45UlBWTFZfdy1UZFljStIBtgFBVV95cUxPSnNFbjFxTkRwaHdDOWZ6d3dZcU9fVlAxb2hMRVdOWHRZeHN6UUtiTlk1N1BVdkxrWE1CN1lOUGxnY0NCQmRIMzN2YVh3eDg5WjhEUTV6UDlXYm10R3RWUlpGa1VySHpVdnBZaUVnaTR1Wl9FQ0ZfU1c1dHhEa0o2NWtBcElCXzIxOElFd0UwSnh0Zzd4VU1lOEZ2U1NrRTJBdzNlRndVMzJRZFpqMHo5QlpkWExmZw?oc=5)** - Fox News (2026-11-30T01:22)
     - 原題: 'Rocky Horror' star mocks MAGA 'outrage spiral' after Thanksgiving Parade performance
     - 要約: FOXニュースは、感謝祭パレードでの『ロッキー・ホラー・ショー』の上演後、出演者がMAGA支持層の「怒りのスパイラル」を揶揄したと伝えている。
@@ -127,10 +127,10 @@
     - 要約: ケビン・マクヘイルが、メイシーズ感謝祭パレードでの『ロッキー・ホラー・ショー』公演に寄せられた批判に対し反応したと、ブロードウェイ専門メディアが報じている。
 
 #### 動画: [いよいよ公開！ディズニー最新作「ビリーと魔法のはじまり」の興行収入が壊滅...水準はあの悪夢「ウィッシュ」と同等で絶望的なスタートとなってしまう・・・](https://www.youtube.com/watch?v=D1kE_hRzfxg)
-- 公開日: 2026-11-30 / 再生数: 581,589 / 高評価: 6,446 / 視聴者関心度: x1.67
+- 公開日: 2026-11-30 / 再生数: 641,262 / 高評価: 6,593 / 視聴者関心度: x1.8
 - 話題 (英語): Disney's new original animated film Hexed opened to about $32 million over the five-day Thanksgiving weekend against a $200 million budget, a debut on par with the flop Wish.
 - 検索した固有名詞: Hexed, Disney, Wish, Thanksgiving
-- 視聴者コメントの頻出語: ディズニー, プリンセス, 映画, ジャングル, 自分, 大帝, 予告編, 可愛, 思想, アラジン
+- 視聴者コメントの頻出語: ディズニー, プリンセス, 自分, 面白, 映画, 可愛, アラジン, 攻撃的, 他責的, ルール
 - 概要欄に記載のリンク (参照元の可能性):
   - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
   - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
@@ -144,9 +144,6 @@
   - 【同じ話題】**[ディズニー、感謝祭興行で苦戦 『Hexed』の成績が明らかに](https://news.google.com/rss/articles/CBMikwFBVV95cUxNWHY5Tk1rZ2lieDBNajlZOFMwSTJWN2JSTlcwZTFjTzM5Z1BoY2xwS0tCVk96Tk5IcXY5MDM5YUVJQmNvSVJzUVk4Mmh1b0Y2Zk9qbHV6aTBiTFVQZ0M4c05HLXFKT3BzMnBzdk13OXdpNnJZNnlqaEV4ZDVNZGpHMlRmcS1jZDJHOHhKYU5jOE8zYkE?oc=5)** - Disney Fanatic (2026-11-30T15:19)
     - 原題: Disney Struggles at the Thanksgiving Box Office as ‘Hexed’ Performance Revealed
     - 要約: Disney Fanaticは、感謝祭の興行成績が公表され、ディズニーの『Hexed』が苦戦していると伝えている。
-  - 【同じ話題】**[ディズニー『Hexed』、感謝祭興行で3位](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeFpSaWltYTNhZW1mWXhiNUgwMzFJd2xYZ1JvaEt1cGV0Ni1KbGxZZXozSnBGTF9sOHBmTy12YS1MMWpVYzR3OGdJS19ocFlabFZsOEQ2VlBKOXNsN3ZvQXh0YmloSVl6YkFvaUFONGxCWDJ2M3E4RUFUWldJU0EwZC10a1h6UWRQSUNuUWZTNXRQUW1vTXFJbklRMk5BWjdxTXBoYkl4REZPZEpNSVZEUzQ2d0hRZTBQRTNOd3ZsRzVvZw?oc=5)** - KarloBag.eu (2026-12-01T04:46)
-    - 原題: Disney's Hexed ranks third in the Thanksgiving box office
-    - 要約: KarloBag.euは、ディズニーの『Hexed』が感謝祭期間の興行ランキングで3位にとどまったと報じている。
   - 【同じ話題】**[ディズニー新作『Hexed』、感謝祭興行3200万ドル](https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2xoWVBwRXcyQURTc0t5R0ZsNTdIMmlqUmk5Z2J4MUprVktLM0JZeExMZmdjcmNrYThsUlNaMFU3WFlmQTZvbkNBSlBWTXFLVE9vZ0FNRWVfRFBiQjFWRzNmZF81dXh0RC00S1lTaGw2LXFaUlM3RkliWjhnQ0VhbWtGcTd1TjlrdzZKbTM5Yi1iZmFxYlZzOEM3V2E?oc=5)** - Cartoon Brew (2026-11-30T14:15)
     - 原題: ‘Hexed’ Extends Disney’s Original Animation Curse With $32 Million Thanksgiving Debut
     - 要約: ディズニーのオリジナルアニメ『Hexed』が感謝祭に3200万ドルで初登場し、同社のオリジナル作品の苦戦が続いているとCartoon Brewが報じた。
@@ -162,54 +159,18 @@
   - 【同じ話題】**[ディズニー『Hexed』、感謝祭興行で魔法かけられず](https://news.google.com/rss/articles/CBMipgFBVV95cUxNVlFzdThINkgtcWtUZ25xOTdRQm9CQkZXTDI1eWt5Q0lyRGpIN2pCRWNUbmpmSVV0R0c1eGNCYzNkWWNDRWh3SFowSlI2aWpzYmxJSUhWNS1fRnhYaG4xMnc2bmJzNWxiYWhBRl9IbjJ5Nzk1M2hENk9FZnczYWNuLU1TOWk5WHctMjBQUUpCN2VFWGRZN0ZjOXNMZmZ6MUJ3VmlUUG1B0gGrAUFVX3lxTE9LU2R5RFcyaDJ6Z090ekRMc1VNZHM1WUkyOG4zUFNXYzF5NGppakR5S3h3RVpJOHJKcUc4eW1TNUpzbzJ2S1R0ZHlJTXBvZWkyWFc1eERRenFtMFV4Q2JKOVdxNTRpblZxVl9US1VWZU1kUWZnRzE0aVY2LTd6ZHZyLXNCeHRSLTZ0cDRJY1M0Q05lNlFjUUxCVTQ1ZERSQkxzZGx4N042TjlDUQ?oc=5)** - ComingSoon.net (2026-11-30T05:20)
     - 原題: Hexed Fails To Conjure Box Office Magic for Disney Over Thanksgiving
     - 要約: ディズニーの新作『Hexed』が感謝祭期間の北米興行で期待された成績を残せなかったと報じられている。
-  - 【同じ話題】**[北米興行で『ハンガー・ゲーム』が首位、『Hexed』は不振](https://news.google.com/rss/articles/CBMitAFBVV95cUxNa1VjanNxZ2ZXN3NGQnpKWXJjRmVnV2dEMzdPdzhmUTNjVTAxOWIzWmtRb0doY3h5ZFh1TUtnTHgySXdPb3Z0TGtfLU1LTnBjR3NFWEZtN0xlZzhTaFhmUHpvVVAwWUNPMDlleGdMWm9iaFoxclIxTDFyeHQ2cDhZUVlzOFg4ZU4xTTVfT0pxeHZvZjJwT0lhdWhYY0hyUlRBWE0wbEc5LWFVcUQyc2RLN0JxUE0?oc=5)** - CNA Lifestyle (2026-11-30T01:03)
-    - 原題: The Hunger Games dominates Thanksgiving box office in North America while Disney's Hexed starts slow
-    - 要約: 感謝祭期間の北米興行収入で『ハンガー・ゲーム』が圧倒的な成績を収め、ディズニーの『Hexed』は出足が鈍かったと報じられている。
-
-#### 動画: [この同僚怖すぎる...英マンチェスター市議会が、JKローリングの投稿にいいねをしたなどでDEI部署の職員を解雇。そのエグすぎる実態が暴かれる！裁判所の出した結論は！？](https://www.youtube.com/watch?v=aGRsEbzO248)
-- 公開日: 2026-11-29 / 再生数: 174,718 / 高評価: 6,205 / 視聴者関心度: x0.5
-- 話題 (英語): A Manchester City Council diversity and inclusion manager, Lorna Young, was dismissed after liking gender-critical social media posts by J.K. Rowling, and an employment tribunal ruled on her claim.
-- 検索した固有名詞: Manchester City Council, Lorna Young, J.K. Rowling, employment tribunal
-- 概要欄に記載のリンク (参照元の可能性):
-  - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
-  - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
-- 海外ニュース:
-  - 【同じ話題】**[マンチェスター市議会、カトリック職員を違法に差別 審判所が認定](https://news.google.com/rss/articles/CBMixgFBVV95cUxNZjExSldHTHotYWxqeFdScW5WaVZqTDJmVFBKd3hWWWxoVkc1N3Zud0sxdW9uM2E1NFQ4TkNDYmEtb3BQTlozTEt5bktIblNETUNoQ3p0ekhOQkl5a01kS1d4NjhSaWc1bk5MNzRKR3loR05fSS0wT0ZYTE15ajBzTlVoTFpIbkJXSjZPb0xjRFI3Y3RFR0FPVUFSMzhncGJ2OFBxd0xsSGJmTVZIRVZEVlZ2ek93LVZlaDdjdkJjaEhCTV9pa3c?oc=5)** - The Catholic Herald (2026-11-27T13:00)
-    - 原題: Manchester City Council unlawfully discriminated against Catholic employee, tribunal rules
-    - 要約: 英カトリック・ヘラルドによると、雇用審判所はマンチェスター市議会がカトリック信者の職員を違法に差別したと認定したと報じられている。
-  - 【同じ話題】**[ローリング氏投稿に「いいね」で解雇、ローナ・ヤング氏が勝訴](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUGtxVXFrSTZzR1RzVXhvRnJvRWFmYXhOUVRJOXZWb3F1REI3U1BCM3Z3dkk4aEsxdEtJRGtJd0ZMNmctNVFEMmtmbXZIQTBlaDdkR1FWa1N5Q2FLNnNCQWJ2WHhQTjFDSFNBT2xOTndtSHBxQ3pFV0ZxVXVMQ3RIZEZvOWlMRDBTUFZuRkFFdWRhSW1EbUNOa0lBSWgzeDN2VzVuYU84Z28weFFQMGlmcFhZT256eVAwbnFKcDk0SFRRNnc3M0tBck5PSE5OWlYxbDNldGY3bmZCUQ?oc=5)** - FeministPost (2026-11-26T06:11)
-    - 原題: Vittoria per Lorna Young, licenziata ingiustamente per dei "like" a J.K. Rowling dal Manchester City Council
-    - 要約: 伊FeministPostは、J.K.ローリング氏の投稿に「いいね」を押して英マンチェスター市議会に不当解雇されたローナ・ヤング氏が勝訴したと報じている。
-  - 【同じ話題】**[ローリング氏の投稿に「いいね」、多様性担当者の解雇は不当と裁定](https://news.google.com/rss/articles/CBMimgFBVV95cUxPQkxHV1FOTXVmV1BpVVBOVlkyVC1GR1lwUG9BcU9iREdEdy1IaWVaVy1jSml6Q1R5VkJxWklSb09KLWJxVTBCN2JlOFdlVWg5eGJhdXhDLXVBTWpaaTRpX1RuNnFkOTdDZXNpUlJDMWtaN1hpbzdDTlFud1FzamNfNFZEU0tENkVlOFZtVGZDMW1MVnBGR3cwUHBB?oc=5)** - PinkNews (2026-11-25T08:00)
-    - 原題: Council diversity manager unfairly sacked for ‘liking’ JK Rowling tweets, tribunal rules
-    - 要約: PinkNewsによると、雇用審判所は、J.K.ローリング氏のツイートに「いいね」をしたことで解雇された市議会の多様性担当マネージャーについて、不当解雇だと判断したと報じている。
-  - 【同じ話題】**[ジェンダー批判的見解の平等担当職員、不当解雇と認定](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5INmQ4YzZpSnZMdlZnOVZ5VFdaN1dsUjNxaFNIc1FxbEMyUHV0ZVhfTXV4RzRQeXdZa2hKamZxRzFTOFVRVEp5R3ZmVWdLRDhFUDR2Zll4ZGlFQkU?oc=5)** - BBC (2026-11-25T08:00)
-    - 原題: Gender-critical equality officer unfairly sacked by council
-    - 要約: 英国で、ジェンダークリティカルな信条を持つ自治体の平等担当職員が不当に解雇されたと判断されたとBBCが報じている。
-  - 【同じ話題】**[SNSの「いいね」で解雇、審判所が不当と認定](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZVo2Z0xFaGJFNFhtb19seW03NFVBQkp0LTF6NTRRNGktUjJnR0U2SHVaTE5OVFROdmRzR2pKOXM5eW1OZVo4VHY1QmQwVTQzOE0tby1KeWpNb1Ywanp4TWp1eG40ajlDeUJlY2Z5aHgzXzdPRzVySmIxWnl4b0lLVlQ0bWozSTdQN2xpSGwwT1o1bThLbWsxXzF1X2EtWWZuQTJqREdkQkxTQQ?oc=5)** - LocalGov (2026-11-25T08:00)
-    - 原題: Tribunal finds council unfairly sacked manager over gender-critical 'likes'
-    - 要約: 英国の雇用審判所が、ジェンダークリティカルな投稿への「いいね」を理由に自治体が管理職を解雇したのは不当だと認定したと報じられている。
-  - 【同じ話題】**[「合法な信条を持っただけで追われた」マンチェスター市議会元職員](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUV8xQjItcWFwOENnNnNFSGRhaTFIay1qMkgyUHNjVlhOeUJwN0J4NVlaOWI0V0l0WlJvRUFRX2lFMC1RUndmdC1tNEpRX0VjUTFwbENvVXR5OUJxMWxwR0dBclUxUzVoUDU0TmNqTER6QURYdTRkeVZYUGhOMUl6bUIwUENESmNocllaS0VtV2FjcGxMWVFnUENXajZvYlNCY3hzUHRVZU1rMFBXYlJVMGtkMmhPa3My0gG-AUFVX3lxTE9TMkdyVTdOMGQyMEVHdHRXaXA4MmZ0R2pMd2F4ckJKRUJXQzlGZW9Cd2tSWWg2c3c3T3M0VzBfazVndm8ybE80ZVphemE3SDB1ZXlQV2xiY2I3U0dGSVVsdjU2UGZoR1ZHR1RTRXZPSU0zeVlEUzJSdUVpbEJUS2dzQzhpQlJXQkVfeHJJWWppWkZENXF1dWZPaWhJZFVkUUxTWHpReWlvTUk0ZmJKcVk2dkpWUkVaellRdWRLQkE?oc=5)** - Manchester Evening News (2026-11-25T08:00)
-    - 原題: 'Manchester council forced me out of my career simply for holding lawful beliefs - I have seen justice done'
-    - 要約: マンチェスター市議会の元職員が、合法的な信条を持っていただけでキャリアを奪われたと訴え、「正義が示された」と語ったと地元紙が伝えている。
-  - 【同じ話題】**[ローリング氏投稿に「いいね」で解雇、不当と裁定](https://news.google.com/rss/articles/CBMipgFBVV95cUxNRmNFeHZadjlyc3VGcXZjQlNHU3VzOEl1eUFVWGNpdmQwQWktVVhEXzNmWVpCUjFULUwyNDRyeERoVmxMLVVaWS1wa24wb25qZjFpemlOVlZPdWNvS0lHRWZJMTBLVk5EZnNBNmlGQ1ZkdFlQbmZNdzE4bWhFMFhDd3ZDaWRjUFBiMU1aY0FTRGl6MEx0NlBNcy15NndnWmRfdjEzdXdn?oc=5)** - GB News (2026-11-25T01:27)
-    - 原題: Catholic sacked for liking JK Rowling's gender-critical tweets 'unfairly dismissed' by council, tribunal rules
-    - 要約: GBニュースによると、J・K・ローリング氏のジェンダーに批判的な投稿に「いいね」をしたことで解雇されたカトリック教徒の女性について、雇用審判所が自治体による「不当解雇」だったと認定したと報じている。
-  - 【同じ話題】**[労働党系自治体の平等推進担当、不当解雇と認定](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPanRJUGUxVTBzUHdDMi1SWW9Qa1psSElXa1l1VWxmSnJ1bjJVeTliYVQ3Rno5bzNEakxhcnZZdmVRY2tpN2ZqbFF1TUQyOEw4RElSR3hoNXByckZPdVdZZ1Fza0FTdHRudlFFTDh6aF84NlNSY01sdXJmcXRFODd3a2ZUREUtcnZ2cmlqTjZfSENiTnFad0xWV3RNLTYwOERVV0p3TnNld2k1cDVtc2FfRDVSTnRWMXhEVTVR0gHAAUFVX3lxTE9QWl9aQWY0UFlBblEzTUExU2Q3dTc0MXBseUFIYzAxRHY3Y3ZCWWlkbDJ1RHpXU3RqV08wZ0lWZG9WZm1rLWFhSlhMVVBfYlU0X2lDVVJLSmRCdVNKRVVneE1DRGQ5LU9lMGFNMlZCMEY0NTh6STlucE9UN1ZTN2ZlbU9Ucm5EVFRPV29PRnhuY1R1S05HcjZvb2pnODg0RG95QXhoel9GdlBGTlNjeGpUNmdHdG5Sakl6NUlUSGNVbg?oc=5)** - Daily Mail (2026-11-24T13:42)
-    - 原題: Labour council's equality manager was unfairly sacked after she 'liked' gender-critical tweets by JK Rowling, tribunal rules
-    - 要約: デイリー・メールによると、労働党が主導する自治体で平等推進担当マネージャーを務めていた女性が、ローリング氏のジェンダー批判的な投稿に「いいね」をして解雇され、審判所が不当解雇と判断したという。
-  - 【同じ話題】**[審判所、自治体が信条理由に女性を解雇と認定](https://news.google.com/rss/articles/CBMi-gFBVV95cUxONFRaT1YtbUZSMDk1VGFEZkZ0ZTF6eWFyemNfeURPTmFhOURSZUY4SDFXZkczY3RmNzJtazZLX2RJaTZmdFBPaUo2bkxOUHRDTy1EZTVmdzVTY3QwcXBueUtOMGY2NXl5bG1yNlhPb0VXcDNjYTBqU1NOaWF2YTRPTFR5Z2NpSDE0c2VMdFg0RVNHTVY5eW8tQ2VqYmExcnh2WEptSkhvZ1V1dnh2WTljMHZWVm1Sd1VYLXF1d3dEblN4aGNEVUpRcHdqekpYb2RocHVNOE5JR3JPdm9zZU1JSlM0eTlCVjAxUkJkQjNWU3BHQVJzVWg0ZFJR?oc=5)** - Leigh Day (2026-11-24T08:00)
-    - 原題: Tribunal finds council sacked woman over her beliefs
-    - 要約: 法律事務所リー・デイによると、雇用審判所は自治体が女性を彼女の信条を理由に解雇したと認定したとしている。
-  - 【同じ話題】**[労働党系自治体、多様性担当者を「いいね」で解雇](https://news.google.com/rss/articles/CBMipwFBVV95cUxOM252Ql9CTUJibHM0SUxjMkZZd1E4YWFSZkRqa3VEcVVzMEhNdGZsVm1Sb1FIeUs4LUxiM1ZPYURKWFctOVN0TzVSV2tHeVN0VmVjSjRnT1JFZHBKVUNzYWdKZV9COHFlMHJxWDBKQTctTXo0NDRCNC1YTnpSb2FOWlRERFlFWnh3RjN5NFF4Ujd1QmRMVjdtQV9IUkZaeTB3UHlqUXVwVQ?oc=5)** - The Telegraph (2026-11-24T08:00)
-    - 原題: Labour council sacked diversity manager for liking Rowling trans tweets
-    - 要約: テレグラフは、労働党が主導する自治体が、ローリング氏のトランスジェンダーに関する投稿に「いいね」をしたことを理由に多様性担当マネージャーを解雇したと報じている。
+  - 【同じ話題】**[ディズニー『Hexed』、5700万ドルで興行失敗](https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ3ZINWJERXRQdnJqSkF5dEdCeGxFZW4tVTVlUUZlZWVFVnVjaTVfRl94czE4a3p1aF9kblVTem95ajY4RWRXcmdrMldxSkxIVFVfWmNaaXctV0R3SlRvemNYbXBxbnhfb3hncVcxdTE3M05fNjc0eUE2eHhPcFdqY1VyaXp6MV9xWVFiekhiTVdsM2RUbFZUaA?oc=5)** - IGN (2026-11-29T21:44)
+    - 原題: Disney's Hexed Bombs in Theaters With $57 Million Box Office Debut
+    - 要約: ディズニーの新作『Hexed』が公開時興行収入5700万ドルにとどまり、興行的に振るわなかったとIGNが報じている。
+  - 【同じ話題】**[ディズニー『Hexed』、感謝祭興行で3位](https://news.google.com/rss/articles/CBMid0FVX3lxTE45b3l5TDZqSHlJU2xTYkhUUFVXV01tYjVHQm5vbGw4Mi1Zd2QzeUpycXRaOXh3ekN6U0x1Wmdxa0FjX0E1Z3FKRUN2UmZsYkJjMEFOcVlfckhWbGRwaWhUVkRLVEJ6cDBENTJsR3RNZm5XU2ZkM1Zr?oc=5)** - LaughingPlace.com (2026-11-29T20:43)
+    - 原題: Disney's "Hexed" Lands Third at the Thanksgiving Box Office
+    - 要約: LaughingPlace.comは、ディズニーの新作『Hexed』が感謝祭期間の北米興行収入ランキングで3位につけたと報じている。
 
 #### 動画: [「よく言ってくれた！」ハリーポッターの原作者JKローリングが国連の投稿に反論！新スネイプの主張や新店舗への妨害など、完膚なきまでに叩きのめす正論をぶつけてしまう](https://www.youtube.com/watch?v=doP2x120STM)
-- 公開日: 2026-11-26 / 再生数: 480,913 / 高評価: 8,663 / 視聴者関心度: x1.38
+- 公開日: 2026-11-26 / 再生数: 484,688 / 高評価: 8,703 / 視聴者関心度: x1.36
 - 話題 (英語): J.K. Rowling publicly rebuked a UN Women post about gender, insisting women are a biological rather than social category, amid ongoing controversy including HBO's Harry Potter series star Paapa Essiedu, who plays Snape, defending trans rights in a Vanity Fair interview.
 - 検索した固有名詞: J.K. Rowling, UN Women, Harry Potter, Paapa Essiedu, Severus Snape, Vanity Fair
-- 視聴者コメントの頻出語: ローリング, JK, 女性, 権利, スネイプ, トランス, 国連, 原作者, 思想, 差別
+- 視聴者コメントの頻出語: JK, 女性, ローリング, スネイプ, トランス, 権利, 国連, 馬鹿, 自分, 差別
 - 概要欄に記載のリンク (参照元の可能性):
   - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
   - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
@@ -217,30 +178,36 @@
   - 【同じ話題】**[ローリング氏、「女性」の生物学的定義を堅持](https://news.google.com/rss/articles/CBMizwFBVV95cUxPSmhkSXlGMTU1eGljVEJRM1JmOVdVSFRMeE5OcTVObjNwVUxLN0twRjF4MlBUaTJiSmJJVWNpYVZUZG90aFM4Mm1Rekw3ZVpuYzZkWWVidEtQOGZYT1ZTVl9PVXJwLURDb2s3dFBBNGVlRkN0SkRoWERjb3VST19GR1NYTnFqX3hQUHR6NVkxNnZkUEdKV2tObDNwT3Z3b0VhM2o4dFpLVW1FbGxEYUsxUzZDQy1USmZiT1M1VGlEYUcxaFRFQU40RW9zNWNYUEk?oc=5)** - primetimer.com (2026-11-23T16:31)
     - 原題: J.K. Rowling stands by biological definition of womanhood amid transgender rights debate
     - 要約: primetimer.comは、トランスジェンダーの権利を巡る議論の中で、J.K.ローリング氏が女性を生物学的に定義する立場を改めて示したと伝えている。
-  - 【同じ話題】**[ローリング氏「女性であることは生物学。アイデンティティではない」](https://news.google.com/rss/articles/CBMinwFBVV95cUxPLVNxcE9uYnczbVA1LVd0WkNWRC1DaGJZVGt4WU94MGNqUzBWLV9CcHpjOHhUNFphNlVVMnEwak1FZ3Awbi1fQ3E5emJnX2RUb1JaQ1NHd3FDTFlSTTF0a0diQ294aE1oLUpOdXNhT29nLXNlRzNrcFpERmdNOGlaa1U1d1FvNEZkbW1YOHBSaHh5bHVjUFE1QzhfMF92aDQ?oc=5)** - Where Is The Buzz (2026-11-23T08:00)
+  - 【同じ話題】**[J・K・ローリング「女性とは生物学であり自認ではない」](https://news.google.com/rss/articles/CBMilwFBVV95cUxQR2M1WE1OanBLbXZzcUFNR2FaYldaRWdBNERjbE1HNjlzbXZZWmF3UGtQTnhGNGRxR1BUaHVRcWNWX2xUdzVBbEFYYldNRnZBdG9NN2dfckVyUHZoVzFQNWFocjdJeWtrRk1QZF9FUzZfaVdGZ2lwcFFHcFFkWnFtcGNSdFl5NW1UN1hnTzFNMUhnSE1DdjBn?oc=5)** - Yahoo (2026-11-23T08:00)
     - 原題: J.K. Rowling Says Being a Woman Is Biology, Not Identity: “They Simply Are”
-    - 要約: J.K.ローリング氏が、女性であることはアイデンティティではなく生物学の問題であり「ただそうであるだけ」と述べたと報じられている。
+    - 要約: 作家J・K・ローリングが、女性であることは生物学上の事実でありアイデンティティではないとの考えを示したと報じられている。
+  - 【同じ話題】**[ローリング氏、国連に反論「女性は社会的構築物ではない」](https://news.google.com/rss/articles/CBMikwFBVV95cUxPczhnOXNrYXZPMjVIRVZaazdWSlV1cUhnZllBTkh5STFhRzVDMHRWNDBUeVo3c2pOemFVa3ZLMkQzbTRJRWFQU3BObDBJbmtTN2c0UzlZQTZtWVlGbTZhWFh5b2YtS1otOGtMb2QtbGNJNlJKSVNSM3RIWGpSV3R3SFFvQUJ3c3Rjc091Y3Y3bnZIRVXSAZgBQVVfeXFMTmlQNlZYZ0FiVml3WW5WVjVvaXAxY0hGYUdTekt1TWVRdjdyS093N3hra0VVTWtLbnhuUXdhcm92M3daNXJLT0ZHN0ZEeVhUTkdRSWRPV1R6b3hpaVBNNk1jQ3Vmc1FkOXloeE11QlAxc2EzR041YWZyLTlUekZJUGg4bUhzbF9YT1c4V1NoSHdkVUVhMTN6Ymo?oc=5)** - Scottish Daily Express (2026-11-23T08:00)
+    - 原題: JK Rowling fumes 'women is not a social construct' as she challenges United Nations
+    - 要約: J・K・ローリング氏が「女性は社会的構築物ではない」と強く主張し、国連の見解に異議を唱えたと報じられている。
   - 【関連】**[スネイプ役を受けたパーパ・エシエドゥ、賛否の渦中に](https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1dVl3Ukh3VDVWcWs2SnlCSUJRWU0zcnVBd01DbDV2VktTX0lWUHR0WTFodVdEczJLNzlsUDdLb25leFozV1FiZzlueHJxeDRZNXRobFBEcVhGS2M?oc=5)** - Martin Cid Magazine (2026-11-27T04:17)
     - 原題: Paapa Essiedu, the Actor Who Said Yes to Snape While Part of the Fandom Said No
     - 要約: マーティン・シッド誌は、HBO版ハリー・ポッターでスネイプ役を引き受けた俳優パーパ・エシエドゥについて、ファンの一部が起用に反発したと伝えている。
-  - 【関連】**[「国連は女性を何度も裏切っている」と批評](https://news.google.com/rss/articles/CBMibEFVX3lxTE5uU2Q3bXRkQVBFdUVEcXlQOVlPQUNOMTVLNjlxcU9HelNTT01qY2lwcGlZM0tqTERidmxCTkJ0TlhQNHpyQm1KeTM2cGhKRmI5MDF2QVJmaWdBd09WakkxUmtCU2FPalpValdjRg?oc=5)** - Joanna Williams | Substack (2026-11-26T09:24)
-    - 原題: The United Nations betrays women time and again
-    - 要約: ジョアンナ・ウィリアムズ氏がSubstackに寄せた論考で、国連が女性を繰り返し裏切っていると批判している。
   - 【関連】**[ローリング氏、HBO版ハリポタを放送前に称賛](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pMl90cklySmxERnZwV2tvYjh6OHdXYUl1QVhUY3BlTm5KSzludTVsRlpDTHRfQkZqN1JSNWpSTThoSnNYVlM3M01hVXdRRS0xbGxmZWhQT2lxUUc5dGV4MEdHTk9MZw?oc=5)** - cwibc.co.id (2026-11-28T00:01)
     - 原題: Rowling Praises HBO Harry Potter Series Ahead of Premiere
     - 要約: 海外メディアによると、J・K・ローリング氏がHBOのハリー・ポッター新シリーズを、放送開始を前に称賛したと報じられている。
   - 【関連】**[出版社、ハリポタ関連本からローリング氏の序文削除](https://news.google.com/rss/articles/CBMidkFVX3lxTE1Iamw4by1KbjNKVDNCUzRBbGN6LU9nREl6clhGQUZEZ3VMbDdJNTgyWW9Xd3dibTFOeXRnTG5vN0t2ajZCa1RwZ3dJZ0hhU3VaVVdFa2xkQVEwRUZydmZLemlLYmlKLVNVWDd0cV9Vdk8zQVZpRmc?oc=5)** - www.suaralandak.co.id (2026-11-28T02:55)
     - 原題: Publisher Removes Rowling Foreword From Harry Potter Companion Book
     - 要約: 海外メディアは、出版社がハリー・ポッターの関連書籍からJ・K・ローリング氏による序文を削除したと伝えている。
-  - 【関連】**[コロンバス監督「ハリポタの遺産は少し汚された」](https://cosmicbook.news/chris-columbus-rowling)** - Cosmic Book News (2026-12-03T23:40)
-    - 原題: Chris Columbus Says Harry Potter Legacy Is ‘Slightly Tainted’ Over J.K. Rowling’s Trans Views
-    - 要約: 映画版ハリー・ポッターを手がけたクリス・コロンバス監督が、J・K・ローリング氏のトランスジェンダーをめぐる発言と論争により、作品の遺産が「わずかに傷ついた」と語ったと報じられている。
   - 【関連】**[ローリング氏の過去発言再燃、俳優らHBO版を敬遠](https://news.google.com/rss/articles/CBMikgFBVV95cUxNZjZaWGVGT19UZ3ZGLUNlanF3eHRTRXNVZ1QwcDhBbzJXYUlaUS1SVFpwZXpUd3R6ZzRQZ0xkcHU2dDZlU012UGs5X01QSGRqMUhab3hISTFIZ3JmQ2syUzFPSE5BQkprODVKVlg3dzR0NGs3Z2ZueUZhckw1SkhkV050SjhGRUprb3dnUWsySVdodw?oc=5)** - Fashion Times UK (2026-11-19T08:00)
     - 原題: 'Demanding Women Give Up Their Rights': JK Rowling's Past Trans Comments Resurface as Actors Snub HBO's Harry Potter Series
     - 要約: ファッション・タイムズUKによると、HBOのハリー・ポッター新シリーズ出演を敬遠する俳優が出る中、「女性に権利の放棄を求めている」などとされるローリング氏の過去のトランスジェンダー関連発言が再び注目されているという。
+  - 【関連】**[『ハリポタ』制作陣、ワーナー事務所にトランス旗を掲示](https://www.breitbart.com/entertainment/2026/12/05/harry-potter-crew-hangs-transgender-pride-flag-in-warner-production-office/)** - Breitbart (2026-12-05T11:14)
+    - 原題: 'Harry Potter' Crew Hangs Transgender Pride Flag in Warner Production Office
+    - 要約: HBOのドラマ版『ハリー・ポッター』の制作スタッフが、ワーナー・ブラザース・スタジオの制作事務所にトランスジェンダーのプライド旗を掲げたと報じられている。
+  - 【関連】**[『ハリポタ』初代監督「ローリング氏の発言が遺産を汚した」](https://www.breitbart.com/entertainment/2026/12/05/original-harry-potter-director-claims-j-k-rowlings-views-on-transgenderism-have-slightly-tainted-franchises-legacy/)** - Breitbart (2026-12-05T12:13)
+    - 原題: Original 'Harry Potter' Director Claims J.K. Rowling's Views on Transgenderism Have 'Slightly Tainted' Franchise's Legacy
+    - 要約: 映画『ハリー・ポッター』の最初の2作を監督したクリス・コロンバス氏が、J・K・ローリング氏のトランスジェンダーをめぐる見解がシリーズの遺産を「わずかに汚した」と述べ、「心が痛む」と語ったと報じられている。
+  - 【関連】**[『ハリポタ』新作に落選の子役、ローリング氏を批判](https://www.breitbart.com/entertainment/2026/12/05/child-actor-who-didnt-get-cast-in-harry-potter-reboot-rips-jk-rowling-at-film-premiere/)** - Breitbart (2026-12-05T15:52)
+    - 原題: Child Actor Who Didn't Get Cast in 'Harry Potter' Reboot Rips JK Rowling at Film Premiere
+    - 要約: 英国の14歳の子役が、新ドラマ版『ハリー・ポッター』の主役を逃した後、フランスでの映画プレミアでJ・K・ローリング氏を批判したと報じられている。
 
 #### 動画: [【GTA6】大人気でミーム化したキャラクター“マンディ”の女優が炎上！発売からわずか3日で栄光から一転、そのやばすぎるSNSに批判が殺到してしまう](https://www.youtube.com/watch?v=UfmG4P-W8io)
-- 公開日: 2026-11-25 / 再生数: 259,990 / 高評価: 5,591 / 視聴者関心度: x0.74
+- 公開日: 2026-11-25 / 再生数: 261,337 / 高評価: 5,595 / 視聴者関心度: x0.73
 - 話題 (英語): The actress who plays Mandy in Grand Theft Auto VI, Lexi Shoaibi, faced backlash over past social media posts and an appearance on Hasan Piker's stream days after the game's launch.
 - 検索した固有名詞: Grand Theft Auto VI, Rockstar Games, Lexi Shoaibi, Hasan Piker, Mandy
 - 概要欄に記載のリンク (参照元の可能性):
@@ -253,9 +220,6 @@
   - 【同じ話題】**[GTA6マンディ役女優、過去発言で炎上](https://news.google.com/rss/articles/CBMinwJBVV95cUxPbnVldTJFVTRUejhlWUdSZlp6V19LR0xibjdEWjFwaDlGYkE1SllmNG1qZnJFZm9LcWtUUnBqdlJodVlneGtsakl2S3U4Y1hSNHZkaTVxbmdVMVJpRnRiVHIyNTF1Ty1oVzNKdGFUVXJTWFlZTTREdEJoUU5aNG5XMTI1VzNUWUZaVG5uQUVyWFUzWVZ5WlV6akRvVjRoTXM5ckVxZjNpNlJGV1hwcG0tTS1wVkFneDdremhkVTk5SGlBUlY2OXNncklJSGxJbGRMWnA2Vy1RVXR6Z3VJTllFTDgwZFVCX1QxQ2E3RXhKX1Fib05UeWJHbFBWeFh6ZVdoNEVjbjRqeTdrVW1zcWl4QjhlVGFBSWdITnJ2YTJPa9IBpAJBVV95cUxQa0lUaU4wMHR2dWlhLWhpc3pOcE82ZVFJTmlvVVZubk40OXdxQjdKaVdBQ0xZSm13blhvQUpGUThDbVRGWk9abjJQVTBILVhuLWRDazB6dDE3NTNyc1psbGhOTzBTUy15ZWRfSm55RHplQnBNMUx0alpFeklfM1JDZkgtakxzMEpzbGVjSmhFdm1CenRfdjhYNWpsZUVIenJMWHNlU2lERWdQdS1RVURvUk0wc3lZY1ZHYzl6UkM1aHhZTVdkTTVBcmtRZlJDeXN0MjBSak93V1owM0Y3b0hfV3BjZ2VvbTcwa1dkM0VEaXFiVDdNSi02V3ZpVEhuZEhJSlNVb3QtSExMOTBsSnhmOWkxdDBuYVVjeGhkQnRCLVFVemVl?oc=5)** - Indiatimes (2026-11-26T17:53)
     - 原題: GTA 6 Mandy actress Lexie Sohaibi sparks outrage over past ‘I want the male loneliness epidemic to be real’ remark amid newfound fame
     - 要約: 『GTA6』でマンディ役を演じ注目を集める女優レクシー・ショアイビ氏が、「男性の孤独の流行が本当であってほしい」とした過去の発言をめぐり批判を浴びていると、インド紙などが伝えている。
-  - 【同じ話題】**[GTA6マンディ役女優、配信で「超ウォーク」と発言](https://news.google.com/rss/articles/CBMid0FVX3lxTE03aVVyTm1OaTR0Vm5lVzRyM095b2lQV25nTU1mUHp3aFRVQ3AxaXFtZndXM1ZIbkpveFI0NDQtTXIyc3hYRFlqTDhSX0JIMmxvSlh1RENnR0NiNTg5dEZ3Q1FxYmdJSUNfNlkyWlYwTWlSd1lKMzJV?oc=5)** - X (2026-11-23T13:50)
-    - 原題: 🇺🇸 The actress who plays Mandy in GTA VI says she's SUPER WOKE on Hasan Piker's stream! 😅 Lexie Shoaibi also stated that she was a fan of the streamer and that she had never played any games, not even GTA VI. Writer: Samuel
-    - 要約: X上の投稿によると、GTA VIでマンディを演じるレクシー・ショアイビ氏が、配信者ハサン・パイカー氏の番組で自身を「超ウォーク(意識高い)」と語り、ゲームはGTA VIも含め未プレイだと述べたとされる。
   - 【同じ話題】**[GTA6マンディ役女優、配信で「超ウォーク」と認める](https://news.google.com/rss/articles/CBMirgFBVV95cUxQQU5LeldfVGpQeDVIYVVqckdxMlNmMFFQclNaLWJZa1hlekxUUWRhRko4cWxrX05QdzFNMnhsbDloUmRwWnpZQ1NJOXFTOXY0dy1nVWN6VU5OVGxtX0pfNXVPSXVqNDlnT0o3Wk92VlYwUHFOa2Z4NlNpVHp5S1IxaDkxT3QzUkVhakVPQTVwYmpnX0VobVZ0dkltM3I0S2UzNGhlUGl5TE45VmJlWGc?oc=5)** - Yahoo (2026-11-23T08:00)
     - 原題: GTA 6’s Mandy Actress Confirms She’s ‘Super Woke’ On Hasan Piker’s Stream
     - 要約: 『GTA6』のマンディ役女優が、配信者ハサン・パイカー氏のストリームに出演し、自身が「超ウォーク(進歩派)」だと認めたと報じられている。
@@ -274,12 +238,15 @@
   - 【関連】**[『GTA6』マンディ役の女優レキシー・ショアイビとは](https://news.google.com/rss/articles/CBMikwFBVV95cUxQTjRWVGFwY1NEZ25ZaE1YYy1za0ZjcTkwT1c3RkRoaFFVVVBldko4MjRoaGMtQWM5TUtSemkxX191djA1WjJ2Y2kta3VvU2VQVGl0bTczQnJWVE9iWTIwdnNhWGNFZ0lHcjZnNnhoeVhiNjU2ZlZsMzRHOW1fVXNWNk56cTZ2bGx6NmhHWm81R3E5dFU?oc=5)** - LAmag (2026-11-25T08:00)
     - 原題: GTA 6: Meet Lexie Shoaibi, the Actress Behind Mandy
     - 要約: 米LAmagが、『GTA6』の話題キャラクター「マンディ」を演じた女優レキシー・ショアイビ氏を紹介している。
+  - 【関連】**[GTA6の影響力、端役の女優までスターに](https://news.google.com/rss/articles/CBMitwFBVV95cUxNM01ZT0RGTnFtLVZpWEdnZVVBckY2dDFjOThzOGxxNlFEa1FnU2tQTXNuV3JzNDlhR1VURVdhNHVuTkZxSGNpUTVSNGhmSWEySC1IbFdKVF9jQWF2aDhYaFRReHlBMndQa2l1czlCMGpUdjZaUHIxSFZFQkppYjQ4YjdkTm5iVjFQQndIekgxdkFwaTROSDZ2SGJEV1RPdFY2MF94dERIOFNfZ3RxaENYLXJUMEE2YUXSAbwBQVVfeXFMUFhPMFhTcHJZWEQ0OWFYamtUcVJfc1FEcktDN2dvNXhBV3U5RXlCVlBIMzNmUXNrczBzRThWM2pRUUxHUGVHeFFmSEdaYkdiMzBEYlNfNndhUlRfeWZfd2dIODhDM0tmWTgwVE1iQTdxRU1ZSXRHVEZ5UTNGYTNuS2xEczg0UHRrWEl4cEVMTFplQl9teE80dWlaa0VKangtZ3FxVEY3RDF4ZUVJeC1OZ3pTRFdCMFNGbmtOR28?oc=5)** - Daily Mail (2026-11-25T08:00)
+    - 原題: Incredible celebrity power of Grand Theft Auto 6 - as even actress who plays (scantily-clad) minor character becomes a star
+    - 要約: 『グランド・セフト・オート6』の話題性は絶大で、露出度の高い端役を演じた女優までが注目を集め有名になっていると報じている。
   - 【関連】**[GTA6マンディ役、急な注目は「ほろ苦い」](https://news.google.com/rss/articles/CBMigAFBVV95cUxNeEZka3I5bVJwaWJzYjhtaHU5a1lvUVhCdHRiazhLeFFSUFhzUnE3MWFKWElhMS1jZ0Zpd3phMWpKUVZBWVBhQ1BnaV9NbGg1el9rbEV0YXdrUklHQkZ5a0hSR3VrZDdxWkxYSjZFUXl0c0RFM29YanVYcmRSVHNmbw?oc=5)** - IGN (2026-11-24T08:00)
     - 原題: GTA 6 Mandy Actor Calls Viral Fame 'Bittersweet' Because People Keep Pretending to Be Her on Social Media
     - 要約: IGNによると、GTA6のマンディ役俳優は、SNSで本人になりすます人が相次いでいるため、バイラルな人気を「ほろ苦い」と感じていると語った。
 
 #### 動画: [【白雪姫のゼグラー激怒】ジョージフロイドの風刺ミュージカルが大炎上！歌手募集の広告に批判が殺到し、会社は一発バンへ！その立案者は反DEIを掲げるあの人物だった・・・](https://www.youtube.com/watch?v=4VL3iDMN7-c)
-- 公開日: 2026-11-24 / 再生数: 307,575 / 高評価: 5,699 / 視聴者関心度: x0.88
+- 公開日: 2026-11-24 / 再生数: 311,253 / 高評価: 5,716 / 視聴者関心度: x0.87
 - 話題 (英語): A satirical musical album about George Floyd sparked outrage after a casting ad ran in Playbill, which apologized and permanently banned the production company, while Rachel Zegler and other stars condemned it and the project's creator was noted for past anti-DEI lawsuits against the theater industry.
 - 検索した固有名詞: Rachel Zegler, Playbill, George Floyd, Broadway
 - 概要欄に記載のリンク (参照元の可能性):
@@ -318,10 +285,9 @@
     - 要約: 俳優のヴィオラ・デイヴィスが、「ジョージ・フロイド・ザ・ミュージカル」の告知を掲載したPlaybillを公然と批判したと報じられている。
 
 #### 動画: [「有名人枠やめろ！」映画『WILDWOOD』スペイン語吹き替えが大炎上！インフルエンサー起用に批判が殺到し、声優3人を“本物の”声優へ交代へ！](https://www.youtube.com/watch?v=mjt8UBDnk6I)
-- 公開日: 2026-11-17 / 再生数: 315,592 / 高評価: 5,419 / 視聴者関心度: x0.9
+- 公開日: 2026-11-17 / 再生数: 316,094 / 高評価: 5,420 / 視聴者関心度: x0.89
 - 話題 (英語): Backlash over the Mexican Spanish dub of Laika's animated film Wildwood, where influencer and celebrity casting drew a 14,000-signature petition and led the distributor to replace three main characters' voices with professional voice actors for a new version released November 12.
 - 検索した固有名詞: Wildwood, Laika, Mexico
-- 視聴者コメントの頻出語: 声優, プロ, 起用, タレント, インフルエンサー, 仕事, 演技, 映画, 芸能人, 素人
 - 概要欄に記載のリンク (参照元の可能性):
   - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
   - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
@@ -340,23 +306,20 @@
     - 要約: ライカのアニメ『ワイルドウッド』が興行成績で『KUBO/クボ 二本の弦の秘密』を上回り、『キャット・イン・ザ・ハット』は2位を維持していると報じられている。
 
 #### 動画: [地獄の裁判から7年...ジョニーデップが興行収入ランキング1位に返り咲き！新作映画「クリスマス・キャロル 3人のゴーストたち」の評価が観客と批評家で完全に割れてしまう](https://www.youtube.com/watch?v=pKAFC2zFU00)
-- 公開日: 2026-11-16 / 再生数: 355,293 / 高評価: 5,681 / 視聴者関心度: x1.02
+- 公開日: 2026-11-16 / 再生数: 356,408 / 高評価: 5,685 / 視聴者関心度: x1.0
 - 話題 (英語): Johnny Depp's Christmas Carol adaptation Ebenezer: A Christmas Carol opened at No. 1 at the North American box office with about $19 million domestic and $42 million worldwide, marking his first box office chart-topper in years after his defamation trial with Amber Heard, while audience and critic reviews sharply diverged.
 - 検索した固有名詞: Johnny Depp, Ebenezer: A Christmas Carol, Amber Heard, A Christmas Carol
-- 視聴者コメントの頻出語: ジョニー, デップ, アンバー, 映画, 人権団体, リメイク, 作品, キャリア, クリスマス, キャロル
+- 視聴者コメントの頻出語: ジョニー, デップ, 人権団体, アンバー, 映画, 批評家, ハード, クリスマス, キャロル, キャリア
 - 概要欄に記載のリンク (参照元の可能性):
   - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
   - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
 - 海外ニュース:
-  - 【同じ話題】**[ジョニー・デップ、8年ぶり興行収入首位に『エベニーザ』で返り咲き](https://news.google.com/rss/articles/CBMieEFVX3lxTE9pZnlnaERuOU93M2Fuc3VZaUp4X09vcVdrcXQwVF84dk5rNjJGWXl5ZjN6bmVfbEZlT05nWHByYXI1blpMVmUzY2pqcVRjTm1NZXBmWDBnN0hBUkJZc1Q5ejRQT1NFVzM1YzQwbDU0eUhFVnNPb3ZVZg?oc=5)** - GreekReporter.com (2026-11-17T08:00)
-    - 原題: Johnny Depp Returns to Box Office No. 1 With ‘Ebenezer’ After Eight Years
-    - 要約: 俳優ジョニー・デップの出演作『エベニーザ』が興行収入1位となり、8年ぶりの首位返り咲きとなったと報じられている。
-  - 【同じ話題】**[『エベニーザー』好調、デップ復活は順調な滑り出しか](https://news.google.com/rss/articles/CBMikAFBVV95cUxORVpLWGpleENhZGIzZ2J0Yl8yWFdGZFdIOXF2M0hTdkxQdk1rUlB5RlowM2pfYlRqSk9hRXhiR1dwaGs1UEowNWFlYnI0aEZvN21idk1Ga2RTSzdSNlI5YXpBdmFWRFNJcGhBUmtsS3RRVjUzTGt0TnU2WmNId2JPeW9oaHpVQjBfYUhzdzdydTk?oc=5)** - Business Insider (2026-11-16T08:00)
-    - 原題: 'Ebenezer' Box-Office Numbers Prove Johnny Depp's Comeback Is Starting Strong
-    - 要約: ビジネス・インサイダーは、『Ebenezer』の興行成績がジョニー・デップの復帰が好調なスタートを切ったことを示していると伝えている。
   - 【同じ話題】**[ジョニー・デップ主演『エベニーザー』、1900万ドルで初登場首位](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUUt5bThZWjJMaWZVSHh4LUwyOHNtY2ttdzZGZzZKeTQ4cDJWdnRkMHpLTWJjeGt4b0JLMmlILTRJbEdLNE5ITVlXXzlMUG00SENzUXBUcUhkTC1YVjN6cGRzb05lU3pBM3B6bTZZMWhxRS1SZ2NTa2VscEdCN3BCS0Q4Mm9oaWcteTZUMjc4UWhaeThjSzcxQWp1dVIzNFNWSEJjMlQ4N3ZSY2xWZmpPMWNLYWdjYXFCSmpTVlp5TWdLQWlwTWFYWnNGT2o4bERRVWlOMUNZRTBpZw?oc=5)** - Facebook (2026-11-16T08:00)
     - 原題: What We’re Watching: ‘Ebenezer’ Brings Christmas Cheer to Box Office with $19 Million Opening Johnny Depp is back atop the box office, as “Ebenezer” opened with $19 million this weekend to lead all movies in North America, according to industry estimates
     - 要約: 業界推計によると、ジョニー・デップ主演の『Ebenezer』が週末の北米興行収入で約1900万ドルを稼ぎ初登場1位となったと報じられている。
+  - 【同じ話題】**[『エベニーザー』好調、デップ復活は順調な滑り出しか](https://news.google.com/rss/articles/CBMikAFBVV95cUxORVpLWGpleENhZGIzZ2J0Yl8yWFdGZFdIOXF2M0hTdkxQdk1rUlB5RlowM2pfYlRqSk9hRXhiR1dwaGs1UEowNWFlYnI0aEZvN21idk1Ga2RTSzdSNlI5YXpBdmFWRFNJcGhBUmtsS3RRVjUzTGt0TnU2WmNId2JPeW9oaHpVQjBfYUhzdzdydTk?oc=5)** - Business Insider (2026-11-16T08:00)
+    - 原題: 'Ebenezer' Box-Office Numbers Prove Johnny Depp's Comeback Is Starting Strong
+    - 要約: ビジネス・インサイダーは、『Ebenezer』の興行成績がジョニー・デップの復帰が好調なスタートを切ったことを示していると伝えている。
   - 【同じ話題】**[デップ再び首位、『エベニーザー』が初登場週末トップ](https://news.google.com/rss/articles/CBMifEFVX3lxTE1LUzRGWXpzVmZvZ1llSTRYUW4yU1EzT0Nqdk1DZ21CdVZpT0ZMbUFDcEthWnFQeENuWGo5TElabTJKNmszWjZUV0N4Zkg3YTZFd1FvdmRNNG1QN2VxSmRuMUZCVUtxem1yNi1fc1k3UGt2d0FVbmtkYTFyalE?oc=5)** - Polygon.com (2026-11-16T08:00)
     - 原題: Johnny Depp Tops the Box Office Again With Ebenezer's Opening Weekend
     - 要約: Polygonは、ジョニー・デップ主演の『Ebenezer』が公開初週末の興行ランキングで首位に立ったと報じている。
@@ -366,24 +329,27 @@
   - 【同じ話題】**[デップ作品、135分のSFスリラー大作に興行で勝利](https://news.google.com/rss/articles/CBMibEFVX3lxTE4yR3YtSnAybzFoR2dvVEctYnYzWHI0MGlTQ2F5SFZDT0NlNzJNdVJGQThqOXlvakdCUlQ5YUxvZVZzM0U3Ry02Z2FOUmZueElLUDNfMkp4Wi1kQXRCZGpmVncxc2RUNkRZdm9Oeg?oc=5)** - MovieWeb (2026-11-16T08:00)
     - 原題: Johnny Depp Officially Scores Big Against New 135-Minute Sci-Fi Thriller Masterpiece at the Box Office
     - 要約: ジョニー・デップの新作が、新公開の135分のSFスリラー作品を抑えて興行成績で大きな結果を残したと伝えられている。
+  - 【同じ話題】**[デップ復帰作『Ebenezer』が興行収入首位](https://news.google.com/rss/articles/CBMioAFBVV95cUxOeU10LWs3a0Fuc2YzME5Ca19Pc1RUTjlnTXJ6VzBlOEZmejlMa1A5dVVWUGVyS3hwT2VBVkhGckx5RHdMdG96Wl9rcWxuemhiYW1fYlRsOVJIejc1WlBVaXMzeEhCeXg2T200WnJ5ZWtkR3pZNF8zeTJsMkhabFBlMjh2c0tacGJhMzVzaWF1bXB0T0xWX2tHMDhpNFhqTHZQ?oc=5)** - NME (2026-11-16T08:00)
+    - 原題: Johnny Depp’s Hollywood return ‘Ebenezer’ hits top of box office
+    - 要約: ジョニー・デップのハリウッド復帰作となる『Ebenezer』が、興行収入ランキングで首位に立ったと報じられている。
   - 【同じ話題】**[『エベニーザー』海外で好調、世界初週4200万ドル](https://news.google.com/rss/articles/CBMinAFBVV95cUxORF9XTi1kQ0d0SkdCQmNHQV9KeHRZbnl0NFVNM2UxOGZoZzN3NkdLLUoxdDM3UEMxUHVVUW9kc3JjYmt4SnEyTHM1VDVHQjlwQWc0ZUM2SjgyOHMzYThDN0Zna21kU1VURlpKbEVKYjl3UFhVdGNJYTQ1Sm1tc2xodVU2Vmc5WnY5bndQazc4U282dnRFU0hSaWdKSHg?oc=5)** - Deadline (2026-11-15T08:00)
     - 原題: Box Office Global: Johnny Depp's 'Ebenezer' Richer Abroad with $42M Bow
     - 要約: デッドラインは、ジョニー・デップ主演『Ebenezer』が海外市場でより好調で、世界公開初週に4200万ドルを記録したと報じている。
   - 【同じ話題】**[デップ主演『エベニーザ』、興行予想を上回る](https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ1pFZmtNZllRSzNGdkNGeUppVkhldnNLS2gyVFNTek9qenRDcjV5M29WS2c2NEcxMEVUXzdRQnVDRTNsUzNnM0VxS3ZDSFppR2pmTDQ1RGxiSjZHV085bUNkMlZvYWJoM25GTWxQdnpiZXpnV3hoemwyd1MyWVFLcExkZnNTREk?oc=5)** - Collider (2026-11-15T08:00)
     - 原題: Johnny Depp’s ‘Ebenezer’ Officially Exceeds Box Office Expectations
     - 要約: ジョニー・デップ主演の『エベニーザ』が、事前の興行収入予想を上回る成績を記録したと報じられている。
-  - 【同じ話題】**[『エベニーザ』興行成績は？デップ復帰作の行方](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUGRoN2hQVHdWQWNaMF9ENWw5STlMaERoMVEyQmFkN0ZXZWYtSGdjVlJKeHBaSTlMWjBMQ2NJSkFXUzlUMlVyZm5IQXdZQm1sZlJTN0t0eXlpYmxpaHRKSzVLTnRYSjlvZlp2b1BUcDkxQ0xmYjd6LVZTd09VODU2RFhpbnRFNGZ5QUdFaFo4XzRpNzhHMXZWR1RVczNmSGotLVdGS2hkdUNaa2MxSnJpY3JRWHZNd21vX1ppS2ZGdUg?oc=5)** - USA Today (2026-11-15T08:00)
-    - 原題: 'Ebenezer' box office – How did Johnny Depp comeback film perform?
-    - 要約: USAトゥデイが、ジョニー・デップの復帰作とされる『エベニーザ』の興行成績について伝えている。
   - 【同じ話題】**[デップ復帰作『エベニーザ』、興収4200万ドルの好発進](https://news.google.com/rss/articles/CBMif0FVX3lxTE5zZXdRdnpJd3ZxdHRQY3ZQalV1OHNRWUxVNk95Yk5OMTVGWVBscmJ4c1VwT3kzck03Yjlwck9GaUo2YUhRYjRILXByS3MzUV9ndi1tbFVWV3RPZWtIUEVXQ1Y2R1BrUnBVcGJGMzViQmNPVmhwaHl5X2VfZ2RVVk0?oc=5)** - Entertainment Weekly (2026-11-15T08:00)
     - 原題: Johnny Depp comeback movie ‘Ebenezer’ lights up the box office with $42 million
     - 要約: ジョニー・デップの復帰作『エベニーザ』が興行収入4200万ドルを記録し、好調なスタートを切ったと報じられている。
+  - 【同じ話題】**[『エベニーザ』興行成績は？デップ復帰作の行方](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUGRoN2hQVHdWQWNaMF9ENWw5STlMaERoMVEyQmFkN0ZXZWYtSGdjVlJKeHBaSTlMWjBMQ2NJSkFXUzlUMlVyZm5IQXdZQm1sZlJTN0t0eXlpYmxpaHRKSzVLTnRYSjlvZlp2b1BUcDkxQ0xmYjd6LVZTd09VODU2RFhpbnRFNGZ5QUdFaFo4XzRpNzhHMXZWR1RVczNmSGotLVdGS2hkdUNaa2MxSnJpY3JRWHZNd21vX1ppS2ZGdUg?oc=5)** - USA Today (2026-11-15T08:00)
+    - 原題: 'Ebenezer' box office – How did Johnny Depp comeback film perform?
+    - 要約: USAトゥデイが、ジョニー・デップの復帰作とされる『エベニーザ』の興行成績について伝えている。
 
 #### 動画: [「工作はやめろ！」世界で絶賛の『ゴジラ-0.0』に、IMDb上で最低点続出！？インドからだけ異常な評価となり、背景にあるインドの大作映画『ラーマーヤナ』の存在が指摘されてしまう・・・](https://www.youtube.com/watch?v=ZRm-CvoVaRg)
-- 公開日: 2026-11-15 / 再生数: 348,596 / 高評価: 7,980 / 視聴者関心度: x1.0
+- 公開日: 2026-11-15 / 再生数: 349,046 / 高評価: 7,985 / 視聴者関心度: x0.98
 - 話題 (英語): Japanese film Godzilla Minus Zero is facing suspected review bombing on IMDb, with around 37% of Indian user ratings giving it the lowest score of 1 before its November 20 release there, allegedly linked to box office rivalry with Indian epic Ramayana.
 - 検索した固有名詞: Godzilla Minus Zero, IMDb, Ramayana, India, Toho
-- 視聴者コメントの頻出語: インド, 工作, 評価, 映画, 自分, 信用, ゴジラ, システム, 影響, 未来
+- 視聴者コメントの頻出語: インド, 工作, 評価, ゴジラ, システム, 自分, 映画, 影響, 信用, 中国
 - 概要欄に記載のリンク (参照元の可能性):
   - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
   - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
@@ -420,10 +386,10 @@
     - 要約: 『ラーマーヤナ』と『ゴジラ マイナスゼロ』の同時期公開が、アジア版の「バーベンハイマー」現象を生んでいるとバラエティが報じている。
 
 #### 動画: [「コンコードが道連れに」ソニーの新作ゲーム「フェアゲームズ」が発売前に開発中止へ！買収した多様性、包括性を掲げるスタジオは作品ゼロのまま・・・](https://www.youtube.com/watch?v=l4YTmFVgKp8)
-- 公開日: 2026-11-12 / 再生数: 329,437 / 高評価: 6,986 / 視聴者関心度: x0.94
+- 公開日: 2026-11-12 / 再生数: 330,160 / 高評価: 6,991 / 視聴者関心度: x0.93
 - 話題 (英語): Sony has cancelled Fairgame$, the multiplayer heist game from Montreal's Haven Studios, which it acquired in 2022, leaving the studio with no released titles as it shifts to supporting other PlayStation studios.
 - 検索した固有名詞: Fairgame$, Haven Studios, Sony, PlayStation, Jade Raymond, Concord
-- 視聴者コメントの頻出語: 多様性, 会社, カナダ, ソニー, ゲーム, 目覚, ゲーマー, コンコード, コレ, レッテル
+- 視聴者コメントの頻出語: 多様性, ソニー, ゲーム, 目覚, 会社, カナダ, コレ, レッテル, ゲーマー, 左派
 - 概要欄に記載のリンク (参照元の可能性):
   - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
   - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
@@ -460,17 +426,14 @@
     - 要約: PlayStationが『Fairgame$』を中止し、ソニーがまたもライブサービス型ゲームを打ち切ったと報じられている。
 
 #### 動画: [【スウィートベイビーの悪夢】多様性と包括性全開のゲームスタジオ「リフレクターエンターテイメント」が閉鎖へ！「コンコード2」と言われた『アンノウン9：アウェイクニング』の大失敗を受け・・・](https://www.youtube.com/watch?v=7DiP5tNs5VE)
-- 公開日: 2026-11-11 / 再生数: 406,072 / 高評価: 7,318 / 視聴者関心度: x1.16
+- 公開日: 2026-11-11 / 再生数: 407,333 / 高評価: 7,323 / 視聴者関心度: x1.14
 - 話題 (英語): Bandai Namco is dissolving and liquidating its Canadian studio Reflector Entertainment after the commercial failure of Unknown 9: Awakening, taking a roughly 3.5 billion yen special loss.
 - 検索した固有名詞: Reflector Entertainment, Bandai Namco, Unknown 9: Awakening, Sweet Baby Inc.
-- 視聴者コメントの頻出語: ゲーム, バンナム, 多様性, エンタメ, 実質, 会社, 企業, 目覚, 寄付, 内部
+- 視聴者コメントの頻出語: ゲーム, バンナム, 多様性, 目覚, エンタメ, 企業, 会社, 寄付, 自分, 差別だ！
 - 概要欄に記載のリンク (参照元の可能性):
   - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
   - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
 - 海外ニュース:
-  - 【同じ話題】**[バンダイナムコ、『Unknown 9』開発のReflector解散か](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTnpTV1JtcjVNa040YU5DaC1TX1lmSVRzZFZ6RU9ScVN2WXQ3MzEzMFVYbUpSM2FuaTRpcFBrRzNVY1JMV0RmUFpINzZNb2QwLUlWMVlUcGc5MWl2eFREcW4xcmZRYjVzS0w4MUpXMllLbERTaURFMVdBV0ZKSThPVEwyeG9LdW02S0ptSmRR?oc=5)** - Happy Gamer (2026-11-11T20:22)
-    - 原題: Bandai Namco Is Reportedly Dissolving Unknown 9 Studio Reflector Entertainment
-    - 要約: バンダイナムコが、ゲーム『Unknown 9』を手がけた開発スタジオReflector Entertainmentを解散する見込みだと報じられている。
   - 【同じ話題】**[バンダイナムコ、『Unknown 9: Awakening』開発元を解散へ](https://news.google.com/rss/articles/CBMivwFBVV95cUxOU2ZpVlJ6NkFydFd3MVBGbmlpd01qSXV4dmh5dHlXelJ3eHdKVGJzZ2JRRmhfa3VpbXo2WmF0S1F3elFTYVFMYW12aHFSRzhRZWZ6Rm5ScG43dWRXc0MyNkk2SFFCaldORlBGRzBEY19IZHQxakFqejRqQ2RDZXZaLUlCUHJFQ3RpX0VRYzZDUDdGZkNGd0hUNHZvc1J5bmJ4TWVGZVhTd18yOEhyVl9RSnllZEtpaUZrRFNVbWVYTQ?oc=5)** - The Escapist (2026-11-12T08:00)
     - 原題: Bandai Namco Will Dissolve Reflector Entertainment, the Studio Behind Unknown 9: Awakening
     - 要約: バンダイナムコが、『Unknown 9: Awakening』を開発したReflector Entertainmentを解散すると報じられている。
@@ -498,22 +461,25 @@
   - 【同じ話題】**[バンダイナムコ、Reflectorを清算　発売後に度重なる人員削減](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTFo4bi1SUzlNLU5ubUtsMFpoM3RTajUxdm1DUUwxcjYydElrdTRJS1lkcENPNnVkQllmd2hMSGdXb3hCYWpZcDlUZlctQi1uTy1UbXhfR0RhanEyWVhhdHRSajZQOWVpYm03XzV4V19vbGIzdVRySlZQWTYzNmpfcFJ1YkpWUlVnZVphdUNPanpWSjNfNWE1RWRieG42bERvb0ZWanp1ZVJkeWJoOEVrcTlLMHh5UWJrME5tWkdHM2lOdWdaNXlCMmpndm5IZ3lIeWE1bmgta1cyWFJwNFhTT3U0cVcyckZKNXo4VnJVa29rWXVMa1FVSDJ0VHZySlE?oc=5)** - Rock Paper Shotgun (2026-11-10T08:00)
     - 原題: Bandai Namco is liquidating Unknown 9: Awakening studio Reflector Entertainment, following multiple previous layoffs since the game's launch
     - 要約: バンダイナムコが『Unknown 9: Awakening』開発元Reflector Entertainmentを清算すると報じられた。同作発売以降、同スタジオは複数回の人員削減を経ていたとされる。
+  - 【同じ話題】**[バンナム、リフレクター社を解散　21億円規模の損失](https://news.google.com/rss/articles/CBMib0FVX3lxTE81czVCNVZqZk5ZczZLbTBfUDRxc1BxMXRQWkNvbDNJT1lTQ3N3RnpPNHVNYzZ0TVJjQ2NVWkFucnVhazZpendicjlua0V0NWtnS3VEVzNiOHAxT3E0QkVnNW92UVdNdU1haGh5ZHktMA?oc=5)** - Fandom Pulse (2026-11-10T08:00)
+    - 原題: Bandai Namco Dissolves Reflector Entertainment, the Studio Behind Unknown 9: Awakening, With a €21 Million Loss
+    - 要約: バンダイナムコが、『Unknown 9: Awakening』を手がけたリフレクター・エンターテインメントを解散させ、2100万ユーロの損失を計上したと報じられている。
 
 #### 動画: [「なぜ警告を聞かないの？」海外で多数のトレパク疑惑のあるアーティスト、なぜか東京コミコンに出展へ。海外からは「絶対に買わないように」と警鐘を鳴らされているにもかかわらず、公式が出展を発表してしまう](https://www.youtube.com/watch?v=P5HmOCdMh2A)
-- 公開日: 2026-11-10 / 再生数: 455,046 / 高評価: 7,282 / 視聴者関心度: x1.3
+- 公開日: 2026-11-10 / 再生数: 458,198 / 高評価: 7,295 / 視聴者関心度: x1.29
 - 話題 (英語): American freelance artist Christopher Rock Coates, accused by multiple artists of tracing their artwork and selling it at comic conventions, has been announced as an exhibitor at Tokyo Comic Con 2026, prompting calls for his removal.
 - 検索した固有名詞: Christopher Rock Coates, Tokyo Comic Con, Comic Con
-- 視聴者コメントの頻出語: 運営, コミコン, 東京, アーティスト, 自分, パクリ, グループ, トレース, 参加, イメージ
+- 視聴者コメントの頻出語: 運営, コミコン, 東京, アーティスト, パクリ, トレース, グループ, イベント, 参加, 自分
 - 概要欄に記載のリンク (参照元の可能性):
   - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
   - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
 - 海外ニュース: 同じ話題・関連する記事は見つかりませんでした
 
 #### 動画: [【日本映画の快挙】『ゴジラ-0.0』が全米公開でオープニング1位に！外国語の実写映画としての記録を大幅に更新し、前作の3倍のOP興行収入を叩き出す](https://www.youtube.com/watch?v=pqMUoYisBK4)
-- 公開日: 2026-11-09 / 再生数: 323,392 / 高評価: 6,660 / 視聴者関心度: x0.93
+- 公開日: 2026-11-09 / 再生数: 323,795 / 高評価: 6,664 / 視聴者関心度: x0.91
 - 話題 (英語): Takashi Yamazaki's Godzilla sequel (Godzilla Minus Zero, follow-up to Godzilla Minus One) opened at No. 1 at the North American box office with about $31.6 million, the biggest opening ever for a foreign-language live-action film and the first such No. 1 since Hero in 2004, earning an A CinemaScore and about $63 million worldwide.
 - 検索した固有名詞: Godzilla Minus Zero, Godzilla Minus One, Takashi Yamazaki, Toho, CinemaScore, Hero
-- 視聴者コメントの頻出語: ゴジラ, 映画, アメリカ, 作品, 面白, ハリウッド, 最高, IMAX, アニメ, ハードル
+- 視聴者コメントの頻出語: ゴジラ, 映画, アメリカ, 作品, ハリウッド, 最高, IMAX, アニメ, ハードル, マジ
 - 概要欄に記載のリンク (参照元の可能性):
   - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
   - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
@@ -521,6 +487,9 @@
   - 【同じ話題】**[『ゴジラ マイナスゼロ』、公開初週末に全米興行を席巻](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc19PQlI0VGJhblhwX3lBTEhTNHVlZGItRk5OVVdscmhRUVdrMU1Dd29jMVdXN1FYTTVmTkd3S3BieXJVUkJPT1JwSUM3OElPa2pQd1JBQzZRY1ZvRC1rZWtpREtwYlNhUVJwSy1EaEJ6MW0wUUhHOHJob3dHMkhoR2ZiXzZBZ2sxVTM0clhOUjhhRjBDeU5VTjVlck0tSGdKZkVRQzJ5WC1La0pOTERHMlNTcw?oc=5)** - The Guardian (2026-11-09T08:00)
     - 原題: Godzilla Minus Zero takes US box office by storm in opening weekend
     - 要約: ガーディアン紙は、映画『ゴジラ マイナスゼロ』が公開初週末に全米興行収入ランキングを席巻したと報じている。
+  - 【同じ話題】**[『ゴジラ マイナスゼロ』が興行記録を更新](https://news.google.com/rss/articles/CBMifEFVX3lxTE5INlVCVnYxclNQSm5NSmp1eGlFRHlINWN1ajZwejJZWFh0cE50WDJ3V3Vla0pyVmhNZUdoTnBYa2pzQjVXdWhDVksyZWxkM2hsYnhHVmZpU3p5NFJidGhOci1OUmxPaUI2c0ZjR05SN1NBQU0tRjJQNGpvaTA?oc=5)** - Fangoria (2026-11-09T08:00)
+    - 原題: GODZILLA MINUS ZERO Shatters Big Box Office Records
+    - 要約: 映画専門誌Fangoriaは、新作『ゴジラ マイナスゼロ』が興行収入で大きな記録を塗り替えたと報じている。
   - 【同じ話題】**[『ゴジラ マイナスゼロ』興行の内側、GKidsが語る](https://news.google.com/rss/articles/CBMioAFBVV95cUxPRHJKWHVqOHI4TDZENmhEVHlpUkp5N3NXZ2lFT29QNllTWjY3dVBaWlVQMlhaTzJoX2ZHd3ZJVGR4aEd4NmxFU0VHQ1dTdXYxdkxxX2dfZXJSTkE2Rm9wU1pLTnlFcXZlSVR6SlowejRvYVNoekZXbWNMa3lkc3pLdVJXT1UyYTBiUTNOR0M2QUVXN0FETDdjNWM0Slk1bGFz?oc=5)** - IndieWire (2026-11-11T08:00)
     - 原題: Inside the 'Godzilla Minus Zero' Box Office: GKids on Imax, Subtitles
     - 要約: 米配給会社GKidsが、映画『ゴジラ マイナスゼロ』の興行成績についてIMAX上映や字幕版の扱いなどを語ったと報じられている。
@@ -530,30 +499,27 @@
   - 【同じ話題】**[週末興行成績、『ゴジラ マイナスゼロ』が首位](https://news.google.com/rss/articles/CBMilgFBVV95cUxOOFB2ZGR1M0NhWUZXZjNZNmFROHBVa05OMk5CNm8tc0Qxd1IzSDJteDRQa2VCd19Tcy1mdkM4dmVoSC1LWDBuWE5uMFhWOTQ1V01KczhjWndoUlhwdzU4MDlmMEVNQUpkLS12U2FSazFWRXhqRmFKVGMxS3FEODJ1dS1kY193cGc5bnowZ0RLdzVEb213ekE?oc=5)** - Boxoffice Pro (2026-11-08T08:00)
     - 原題: Weekend Box Office: GODZILLA MINUS ZERO Explodes to Number One
     - 要約: 週末の映画興行ランキングで『ゴジラ マイナスゼロ』が初登場・首位に立ったと報じられている。
-  - 【同じ話題】**[『ゴジラ マイナスゼロ』世界興行で首位、6300万ドル](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQclY0UDNnUTZwUy1kd3VYYVAyV2wxRV9ObzhiVkZaTTFHUzVHdWVJbHNkR0tSaU8wcVA0Nm56dkhRN1dDVks1Tm9GMFRRQXg2SEQ1RUJNbkR3RlFNOFBzYXYzdjRZa1o4MjdGWEF5R1lsTG1BUjU1S2hBbjFESExMUDdTbVFyRHplNklnaW1LMVNBX0lKRnpuZzRIeThNcjFYQS1LNjBtdkxtdFpjekJQZWVtaVZOUElxWVJXS1VRRGNZSEVuVFBWZXY3eUJ5Y0tXYTJR?oc=5)** - Facebook (2026-11-08T08:00)
-    - 原題: 'Godzilla Minus Zero' was no. 1 at the global box office with $63M to 'Ramayana: Rise of a Legend's $55M. Read more below.
-    - 要約: 『ゴジラ マイナスゼロ』が世界興行収入6300万ドルで首位となり、5500万ドルの『ラーマーヤナ』を上回ったとされている。
   - 【同じ話題】**[『ゴジラ マイナスゼロ』初週末興収、驚異の記録を更新](https://news.google.com/rss/articles/CBMie0FVX3lxTE82NFRiTmdZbWhqSlRfTDQtenduSEZPZWs1WkdzcGM1TkJKbzVxdXlGdTJfS0s1MmhjemZ4bVl0QXc0S2tTMmdoM0hFV2syVG9KanRzOVR0MXRfaDNvSm1maVVKaWIxM09CTU9MUXlPYU1wTkxUZ0ZBUGx3Yw?oc=5)** - Polygon.com (2026-11-08T08:00)
     - 原題: Godzilla Minus Zero's Opening Weekend Box Office Breaks An Impressive Record
     - 要約: ゲーム・映画メディアのPolygonが、『ゴジラ マイナスゼロ』の公開初週末の興行収入が注目すべき記録を更新したと報じている。
   - 【同じ話題】**[新作ゴジラ、前作の3倍の初動で初登場1位](https://news.google.com/rss/articles/CBMibEFVX3lxTFBkYWNmaUdvWHhjN2RHRUhDVmVPUkMwZV9MTnl2MklKNmcyNGRUcWxRUTBlUVV5Y0hhcHVnaXhhOENldHFZRWNKclFVdmtFZ2RYWUhrNXhPdXdhZ0lEYzQwZXh2NHQ0V2wxTTF6RA?oc=5)** - Entertainment Weekly (2026-11-08T08:00)
     - 原題: ‘Godzilla Minus Zero’ tops weekend box office over ‘Cat in the Hat’
     - 要約: 新作ゴジラ映画が公開3日間で前作の初動興行収入の3倍を記録し、初登場1位となったとエンターテインメント・ウィークリーが報じている。
-  - 【同じ話題】**[興行成績:『ゴジラ マイナスゼロ』が記録的オープニングへ](https://news.google.com/rss/articles/CBMijwFBVV95cUxQaFVSRWh3OGg5Z2huTzdLYVQ0M3p4UVEyYXpKRkYtWldBLWUxSWNxNkZCbE9NWlFmSlItUGQ3eG5vZ2xvT0ZwejlMQWFscVhBb1BwdWhSNXVWM3R1cGdyRWpKcThoUU9RdklZdno1cW5LN241ZXV0aXZYVjJqSk9lbVdpeG8ydEdGeGxxSW9ORQ?oc=5)** - Deadline (2026-11-08T08:00)
-    - 原題: Box Office: 'Godzilla Minus Zero' Roars Toward Record Opening
-    - 要約: デッドラインは、『ゴジラ マイナスゼロ』が記録的なオープニング興行収入に向けて快進撃を続けていると伝えている。
+  - 【同じ話題】**[『ゴジラ マイナスゼロ』3160万ドルで記録的初登場](https://news.google.com/rss/articles/CBMikAFBVV95cUxNQU9rX0hJdnI3bk1KS3Z4WlgyMUlLOHpnVXZEVFV0czdqdUFtTDdFanFkQ2ptNjBqUnlyNG1wclItWnMyVGtNMkI3RzZ2TTl3djBQTjFWa2Y3clFRWUdURWdrd2pJVmdabHJRQ2owQ29sSjdjOHgxbExXb216MW52bW9TQzZNNTI1bWVaRm80clE?oc=5)** - AP News (2026-11-08T08:00)
+    - 原題: ‘Godzilla Minus Zero’ stomps to a record-setting $31.6 debut, clobbering ‘The Cat in the Hat’
+    - 要約: AP通信によると、『ゴジラ マイナスゼロ』が北米で3160万ドルの記録的なオープニングを記録し、『キャット・イン・ザ・ハット』を抑えて首位に立ったとしている。
+  - 【同じ話題】**[世界興行で『ゴジラ マイナスゼロ』が『ラーマーヤナ』を上回る](https://news.google.com/rss/articles/CBMipwFBVV95cUxNQjM2VFRLeGh3blFFR1Q0c01BLWlkTFdYcnlDdnh4SWFuc1NYb05xMUFSUmFUbHN5Zm96dXdQRkl1WXlqN3pRXzZFMklyMlA3YlJYTWNCYXp6SzgxbHNSelBiZXA4RUllUzlUVl9nYnlYVzdQNkVGWFFjSzFtalkwRHo3dDVYZ3EzcjhZWkx5RXJJVVMzSEk5UzBfbWg5LTBNaFBDXzRxQQ?oc=5)** - Deadline (2026-11-08T08:00)
+    - 原題: Box Office Global: 'Godzilla Minus Zero' Beats 'Ramayana' $63M to $55M WW
+    - 要約: Deadlineは、世界興行収入で『ゴジラ マイナスゼロ』が6300万ドルを記録し、5500万ドルの『ラーマーヤナ』を上回ったと伝えている。
   - 【同じ話題】**[興行収入：『ゴジラ マイナスゼロ』3000万ドルで好発進](https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2RmckJiX0tYT1hmeTdrcDI3ZFhmR2VicmJqNGlpSDQwTVhJakZxYlRiMGQzVFBlTzlRbldKclNfbTduUHloT2lyN0tvMndFSXdYakItVy1MbnZMbjBKX053c053eDI5enRvRXJsbWl3cTByUXZxTTlxcVcyY0VNOUlYazNCOU1SOWJoSlZVcTcwR2htWm9wbVFjZUxvVHg5a1FJcjZfWjJ0OVVNWG40eTF5TlF1eFNHV2FHQ1d6RQ?oc=5)** - Variety (2026-11-08T08:00)
     - 原題: Box Office: ‘Godzilla Minus Zero’ Roars With $30 Million Debut, ‘Cat in the Hat’ Fizzles With $20 Million
     - 要約: 『ゴジラ マイナスゼロ』が初登場3000万ドルの興行収入を記録した一方、『キャット・イン・ザ・ハット』は2000万ドルにとどまり苦戦したと報じられている。
-  - 【同じ話題】**[『ゴジラ マイナスゼロ』北米3160万ドル発進](https://news.google.com/rss/articles/CBMirwFBVV95cUxOcjRfLWVsVWt1VzExRzBrMHRScUxQR2NRalhlTXhJQnNBdW1RSzN1dHNBc3FwRGs1RUpub0lzLTlFaFNUclkxUU9jbnZCYTZZZVdpc3NMNzc3NHpxTmVwSngyaGxXcnFzdXg3cWhnbkU2Y1NaUTdCbkJoY195ajhWN3FqYllueUVTZXMzRGNTNnl1OG40NmhHbVBXMExmM3ZleVYzUzZ3ZVJ2bXVhazRJ?oc=5)** - IndieWire (2026-11-08T08:00)
-    - 原題: Box Office: ‘Godzilla Minus Zero’ Thunders with $31.6 Million, Scoring the Biggest Debut Ever for a Live-Action, Foreign Language Film
-    - 要約: IndieWireによると、映画『ゴジラ マイナスゼロ』が北米で3160万ドルを記録。実写の外国語映画としては史上最大のオープニング興行成績だとしている。
 
 #### 動画: [「Wokeが戻ってきた！」米中間選挙の結果を受けて配信された人気ポッドキャスト番組が大炎上！チャーリーカーク事件を揶揄する投稿に司会者が30秒近く笑い続けた結果、スポンサーが撤退を発表してしまう](https://www.youtube.com/watch?v=ETPNuG-Ig7g)
-- 公開日: 2026-11-08 / 再生数: 439,379 / 高評価: 8,733 / 視聴者関心度: x1.26
+- 公開日: 2026-11-08 / 再生数: 440,096 / 高評価: 8,735 / 視聴者関心度: x1.23
 - 話題 (英語): Hosts Jennifer Welch and Angie Sullivan of the liberal podcast 'I've Had It' sparked backlash and lost advertisers after laughing for nearly 30 seconds at a post mocking Charlie Kirk's killing, later apologizing.
 - 検索した固有名詞: Jennifer Welch, Angie Sullivan, I've Had It podcast, Charlie Kirk
-- 視聴者コメントの頻出語: 左派, 邪悪, ダメ, トランプ, 思想, ヤバ, 自分, 共和党, 左翼, 暗殺
+- 視聴者コメントの頻出語: 人間, トランプ, 左派, 邪悪, 思想, ダメ, 自分, イメージ, ヤバ, オバマ
 - 概要欄に記載のリンク (参照元の可能性):
   - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
   - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
@@ -585,15 +551,15 @@
   - 【同じ話題】**[ポッドキャスト司会者2人、カーク氏巡る騒動に反論](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JOVVUbFU2UldXZk9SelBfT3UxdkY3dWt5OE5MQ21XdTJoYkJLZVFRemRmaDBJNmVtaEpBbW94UEd2bjJPbGJ3bzZVRTltdm5iWGtiakJB?oc=5)** - Fox News (2026-11-10T08:00)
     - 原題: Jennifer Welch and Angie Sullivan from 'I’ve Had It' podcast respond to Charlie Kirk controversy
     - 要約: ポッドキャスト『I've Had It』のジェニファー・ウェルチ氏とアンジー・サリバン氏が、チャーリー・カーク氏を巡る騒動について反応を示したとFOXニュースが報じている。
-  - 【同じ話題】**[スポンサー20社離脱　ポッドキャスト司会者が寄付呼びかけ](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcVhQN05KTklnOWRXR3NuZG9HcHg1YU1idFpiTDRzb2lZQ2tFNnlKRmZyOVJMVG9HemtheXUzZ3JCZHlJT3BIVEZSWHNGdG42X1ptT2QySEZXclNGRkFoM3hBZ3dwSU1yVC1JQnpjZ2FDZzRXMGVpV3pGblMxam5kbm41TkVIUThqaXhTWUJQcWdnTWxYY3pnZDRQUXNwVU9KQURpSVhBbGh2ak5pejJLTEc3VkQzRmNmVGhGUnR5QjAxQQ?oc=5)** - MEAWW News (2026-11-10T08:00)
-    - 原題: Jennifer Welch, Angie Sullivan seek fan donations after 20 sponsors drop podcast over Kirk controversy
-    - 要約: チャーリー・カーク氏を巡る問題で20社のスポンサーが降板したことを受け、ジェニファー・ウェルチ氏とアンジー・サリバン氏がリスナーに寄付を募っていると報じられている。
+  - 【同じ話題】**[ジェニファー・ウェルチのカーク巡る冗談が大炎上](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LaVRxNlBCYW1yUWRHSHRDYzV1MldLcXExTl9uM2t6c3RkUGg2Nk4wWDJMcHl3NEpXRm9nOGFDVEJkbXJYdTdBRHlYNnpNVWgwS1Q2RXNR?oc=5)** - Fox News (2026-11-10T08:00)
+    - 原題: Jennifer Welch’s Charlie Kirk Joke BACKFIRES Spectacularly | The Riley Gaines Show
+    - 要約: FOXニュースの番組「ライリー・ゲインズ・ショー」は、ジェニファー・ウェルチ氏によるチャーリー・カーク氏に関する冗談が激しい反発を招いたと取り上げている。
 
 #### 動画: [【満を持して登場し大コケ】ネットで人気を博したSFが、中国初の生成AI長編映画「三星堆：未来往事」として公開！劇場には誰も足を運ばず、中国全土の劇場がほぼ1人の貸切状態になってしまう](https://www.youtube.com/watch?v=OOexIfOD9OE)
-- 公開日: 2026-11-05 / 再生数: 550,999 / 高評価: 6,684 / 視聴者関心度: x1.58
+- 公開日: 2026-11-05 / 再生数: 556,915 / 高評価: 6,715 / 視聴者関心度: x1.56
 - 話題 (英語): China's first AI-generated feature film, Sanxingdui: Future Memories (Sanxingdui: Past of the Future), flopped at the box office despite a wide release in about 7,000 Chinese theaters, averaging roughly one viewer per screening.
 - 検索した固有名詞: Sanxingdui: Future Memories, China, Sanxingdui
-- 視聴者コメントの頻出語: AI, 牛来, 凡庸, ショートドラマ, フル, 生成, 広告, 人間, ウゴウゴルーガ, クリエイター
+- 視聴者コメントの頻出語: AI, 牛来, 人間, 凡庸, ショートドラマ, フル, 生成, ウゴウゴルーガ, クリエイター, ライティング
 - 概要欄に記載のリンク (参照元の可能性):
   - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
   - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
@@ -630,10 +596,10 @@
     - 要約: ハリウッド・リポーターは、中国初の完全AI生成映画が興行収入で大きく失敗したと報じている。
 
 #### 動画: [【海外の反応】日本のアイドルによる「ひつじのショーン」のハロウィン仮装が騒動に！？そんな中、アメリカのバーガーキングでは顔を黒塗りにした従業員が現れネット騒然...果たして世論はどう動いたのか](https://www.youtube.com/watch?v=N7FaZibHZmM)
-- 公開日: 2026-11-04 / 再生数: 383,140 / 高評価: 6,545 / 視聴者関心度: x1.1
+- 公開日: 2026-11-04 / 再生数: 383,632 / 高評価: 6,548 / 視聴者関心度: x1.08
 - 話題 (英語): A Japanese voice actress/idol, Hazuki Sorida, drew international criticism for a Halloween costume as Shaun the Sheep with her face painted black, while in the US a white Burger King employee went viral for serving customers in blackface and saying she wanted to be Black, reigniting blackface debates online.
 - 検索した固有名詞: Shaun the Sheep, Burger King, Halloween, Japan
-- 視聴者コメントの頻出語: 黒人, 差別, アジア, コスプレ, キャラ, 黒塗, ホワイトウォッシュ, ショーン, 日本人, 人権
+- 視聴者コメントの頻出語: 黒人, 差別, コスプレ, 日本人, 侮辱, アジア, キャラ, 黒塗, ホワイトウォッシュ, ショーン
 - 概要欄に記載のリンク (参照元の可能性):
   - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
   - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
@@ -641,12 +607,12 @@
   - 【同じ話題】**[バーガーキング、従業員の「ブラックフェイス」動画拡散に反応](https://news.google.com/rss/articles/CBMie0FVX3lxTFA4ampDNkZLMFhwSHV1ZTdZa2RKcVpNR1BsQTV4Uk9KNmxvTU94Ym40MGhaMzJSMHYxSWZZQUZwakVPWGh6V2hKRFFDdG92clpfTGhKR1Q4bVpIMENVWlFoNlIzQllMX1I0RVFiNHgwSk5LUHpUQW9mU1N6bw?oc=5)** - Yahoo News Canada (2026-11-03T08:00)
     - 原題: Burger King reacts to viral video of drive-thru employee wearing blackface on Halloween
     - 要約: ハロウィーンにドライブスルーの従業員が顔を黒く塗る「ブラックフェイス」姿だった動画が拡散し、バーガーキングが反応したと報じられている。
+  - 【同じ話題】**[バーガーキング、従業員の黒塗り仮装を「容認できない」と批判](https://news.google.com/rss/articles/CBMihwFBVV95cUxPVjl4cjRCWXVwT0xjb3JwMXZWNGRZUjU1V0ltUWo4V2Z0Zy00WXQyNjlCZFpvYWRYeWE3aXZEZng0dWgzTnRSU2VGVlZxOFdMVEozam0xaU9yMGNGTVd4bnU1MXFZLUxZWWZpbFQ2MkxzUUZ4dE51ME1GNEs5WE1DRnJ4MVNfYWfSAYwBQVVfeXFMTV81RjFFWXdFUVkxUm1CTlU4aXBBRFZFem0wOTdvVkdXOTY5MmVPRzZva25MVGJCbTJua3pEellpQzJld3Y4cHZpd1Z6S0dRbkR5VjJtbkdkX2U0Ti1jZ0dOaHJ2bHBrT1JkMVdKR1gxREZxTm45UVRmWnJKVUtpN3pLZ0YxVmdZYzZZU04?oc=5)** - The Mirror US - News, Sports, Celebrities and Showbiz (2026-11-03T08:00)
+    - 原題: Burger King slams employee's viral Halloween blackface costume as 'unacceptable'
+    - 要約: 米ミラー紙によると、バーガーキングは従業員がハロウィーンで黒塗り(ブラックフェイス)の仮装をした動画が拡散したことを受け、「容認できない」と非難したとしている。
   - 【同じ話題】**[バーガーキング「容認できない」　従業員のブラックフェイス動画に](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMmRqQzVnWEpLRnlxVEx6b2hSMFBHRmFSSWh0bVlobWpKUFRWaENIakh2OFBkb09Rd1Y3aFFfM0tkaGJ1Z0VNNzZlclhHd1dnclFPRi0xaV9zLWtidzZ3OXlKb1ktU2RVN2Z0aHdxTGlERTZLdkp6d0JMeVo4YVFuZktac3MtQWJrUlBUblAwZDZVZTFNSGc?oc=5)** - Complex (2026-11-03T08:00)
     - 原題: Burger King Addresses Video of Employee in Blackface on Halloween: ‘This Is Not Acceptable’
     - 要約: ハロウィーンに従業員がブラックフェイス姿で接客した動画をめぐり、バーガーキングが「容認できない」と表明したと報じられている。
-  - 【同じ話題】**[バーガーキング、従業員のハロウィーン仮装を「容認できない」と非難](https://news.google.com/rss/articles/CBMihgFBVV95cUxPSW1Vam53blBFcmtNcDQtMlJRY29PeDNGWU5UMzVVMzZoazRyRG14T3NjRUptS09mTXRxZUMyX3NqbnhZYnlDZTVpdTFoc2hDeTRWVGhlbV8zZGNnRzRKSmZzV2o3Z1RZeGNTU3JxS2ROR1FOV2VUbWtxOEJGZ0tyaHBuZzAxZw?oc=5)** - AOL.co.uk (2026-11-03T08:00)
-    - 原題: Burger King slams employee's viral Halloween blackface costume as 'unacceptable'
-    - 要約: 拡散した従業員のブラックフェイスによるハロウィーン仮装について、バーガーキングが「容認できない」と強く批判したと伝えられている。
   - 【同じ話題】**[ミネソタ州の従業員がブラックフェイス　バーガーキングが謝意表明](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcXJVMjNuTEczeEdOaXFDeG9tRU9mZVcxbFdXdUY3R3FpTEVsYW5EZ1NiSVJiNjNSWFNKQjBjMDN5TTVmdExJblByOGxFOHZiZEZ0M0hRSHdoZTRZVW91TkhKaHdpd2NqR1FjS3lETDd5VW9zbmpxdUFBTy1KQ0dmX3phWDBqMlZXM3BCOVA4VWFlbFgwQTZiRWJ1YVpKSDBfWmVKemN1LXVmS29laHFNRER6TVNnVHVKcHpTd25BZGRucUdTZml5SHRWR3pKUk5RWjdIY3FR?oc=5)** - The Nerd Stash (2026-11-03T08:00)
     - 原題: 'This Is Not Acceptable': Burger King Responds After Minnesota Worker Wears Blackface for Halloween, Sparking Outrage
     - 要約: 米ミネソタ州のバーガーキング従業員がハロウィーンにブラックフェイス姿で勤務し批判が噴出、同社は「容認できない」と応じたと報じられている。
@@ -659,21 +625,21 @@
   - 【同じ話題】**[バーガーキング、ハロウィーンの従業員ブラックフェイス動画に対応](https://news.google.com/rss/articles/CBMixAFBVV95cUxNY1NXMW5mR3VfN0tFUVVLT05oR3FjTm81eDNIVU1XdFJaOXI1SWV1dmEzcWFNekZQNmVPdlRfcklveWc1MEJNX2RlWUdsTmVWUzNpWGwzTlF0SFd3WHlyTkczSDNkM3BDdEcyTkszV2NfQWo0cWg5ZzZRY1lfMDU5QmgwN3VmclZITFd6RUFaSFIwSFVuMU5qM3ptU1R5UDF2YWgwXzZYN1FpY2YzZnhta2NXWG5QWndhNUdPeEpTRjR6NE5V?oc=5)** - People.com (2026-11-02T08:00)
     - 原題: Burger King Responds to Viral Video of Franchise Employee Wearing Blackface in Drive-Thru on Halloween
     - 要約: ハロウィーンにフランチャイズ店の従業員がドライブスルーでブラックフェイス姿だった動画が拡散し、バーガーキングが見解を示したと報じられている。
+  - 【同じ話題】**[バーガーキング従業員がハロウィンに黒塗りで出勤、同社が対応](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLXhMUXYzTlo1eGVNREhMVWx1SV9FcXQzOFdxLUxqVmVwdWR6ckZZU2xTaVdGT3dlQ05GTl9wMUxubno5eHc3WjVDYXVVYm1kR19hbkd3Q2VEQ2hpT3RWYUV5NU84a0VrV0JMaGlFM29MbGVIVVdoZXNIbzZZWEpUOVNRZWlWM09GMkUw?oc=5)** - TMZ (2026-11-02T08:00)
+    - 原題: Burger King Employee Wears Blackface To Work on Halloween, Fast Food Chain Responds
+    - 要約: 米バーガーキングの従業員がハロウィンに「ブラックフェイス」姿で勤務していたと報じられた。ファストフード大手の同社が対応を示したという。
   - 【同じ話題】**[バーガーキング従業員がハロウィンに黒塗り、客が抗議し会社が対応](https://news.google.com/rss/articles/CBMimgFBVV95cUxNWXVpOEllOFFkczNZandLczFyWkwxUmVfOHFmR043STVuMDJ0ZjhZaHJWdm5wcjBYSU1mSjhZNTBISEpJWTFjUGZvM085THlWV1JNWTg5ZU9DVFBtZ3Izd2U4MzBaSHhqXzZ2VW0ycWhlbWZLQzNuaG5oc05oOG1aRFhKaUhLYlFyT29TRGxUQU5nYWgzbnAtb3Rn?oc=5)** - Yahoo (2026-11-02T08:00)
     - 原題: Burger King Responds After Employee Was Confronted by Customer for Wearing Blackface on Halloween
     - 要約: 米バーガーキングの従業員がハロウィンに顔を黒く塗る「ブラックフェイス」姿で勤務し、客から抗議を受けたと報じられている。同社が対応を示したとされる。
-  - 【同じ話題】**[バーガーキング従業員がハロウィンに黒塗りで出勤、同社が声明](https://news.google.com/rss/articles/CBMihwFBVV95cUxQSlNxVEhmYWdzQkJWZEJtNXJKU1JyaDJ4c21UY09xb2ttYTUzN2cxckJjQXBOdW9vd2F5bnZoMC1UV2hSbEZWbG5famszNnl2NWptTWJMT0pkM0JrTXJKZ2JfVUdGcjFDaHozd2FnR3pGbFFvVmJFZFFTSjdRZGF3b3RqY0RSNjg?oc=5)** - AOL.com (2026-11-02T08:00)
-    - 原題: Burger King Employee Wears Blackface To Work on Halloween, Fast Food Chain Responds
-    - 要約: ハロウィンにブラックフェイス姿で勤務したバーガーキング従業員をめぐり、ファストフード大手が対応を明らかにしたと伝えられている。
   - 【同じ話題】**[「今日は黒人なんだ」バーガーキング店員の黒塗りが物議](https://news.google.com/rss/articles/CBMizwFBVV95cUxPdlhJanFpVnNId25kVEkwTDNEd01fYXpiSUpobnV3MXFtMEpNZ1dsYzN2UWpKSXFMSFlySlVQdm1iSk9abnJpejFFZnFoRGZSR0tSSnVyWHM1YXkzb0VyYjBYSVFfQ0dOQ0FWYUZWcF9oMFo3LVE2UWx4NXphT1hFVTJMQ1hJQkd2YkZHb0JaQ0J2Z3FQLUI2YnhDS09fUU1zMzBEM3JWQzNFRUZ1UjNqTThyd0VETUlkMDJremNFcHYzSWI4Tmh6UWt5Tnk2VjQ?oc=5)** - Jamaica Observer (2026-11-02T08:00)
     - 原題: ‘I’m just Black today’: Burger King employee sparks controversy after blackface at drive-thru for Halloween
     - 要約: ドライブスルーでハロウィンのブラックフェイス姿を見せたバーガーキング従業員が「今日は黒人なんだ」と発言し、批判が広がっていると報じられている。
 
 #### 動画: [「もう我慢できない！」冷凍ピザの配達員にインスタの配信者がドッキリを仕掛け非難が殺到！この男性は自分の境遇を吐露し、この行動を全米が称賛！雇用主が声明を出すと・・・](https://www.youtube.com/watch?v=nUFqcRwWqP8)
-- 公開日: 2026-11-03 / 再生数: 741,852 / 高評価: 8,667 / 視聴者関心度: x2.12
+- 公開日: 2026-11-03 / 再生数: 742,740 / 高評価: 8,671 / 視聴者関心度: x2.08
 - 話題 (英語): An Instagram prankster filmed himself harassing Walter, a Red Baron frozen pizza stocker working late at night, sparking backlash online and a supportive statement from Red Baron after the worker's story went viral.
 - 検索した固有名詞: Red Baron, Walter, Instagram
-- 視聴者コメントの頻出語: ドッキリ, 冗談, 迷惑系, ジョーク, 馬鹿, クソ, ドル, 文化, 仕掛, 時間
+- 視聴者コメントの頻出語: ドッキリ, 冗談, 迷惑系, ジョーク, クソ, コンテンツクリエイター, 馬鹿, 文化, 子供がやったことだから, 万引きしたけど、返すからいいだろ？
 - 概要欄に記載のリンク (参照元の可能性):
   - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
   - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
@@ -684,15 +650,15 @@
   - 【同じ話題】**[ドッキリ被害のレッドバロン社員に40万ドルの寄付](https://news.google.com/rss/articles/CBMilAFBVV95cUxPQTJNODgxZ3BOMTFCU0FSQndJaTlQVFpKNW1OdjhSSVRYWGFlRmNnWkhPZkRwaFBCdFlNSGxjY1FPQXU0SVJ1QU9rNlFXWWxqdHNjME0yTlZ0R19KcThCLTQzNUhHTDlsZmI4b1o5MkFSc3NTWGFrUUV4TUFoeFNHZzFyZDdFaUxGZjhRNktISUhOY1Bl?oc=5)** - CBS News (2026-10-30T07:00)
     - 原題: "My life is hard enough": Michigan Red Baron worker's anguished plea over viral prank turns into $400K windfall
     - 要約: 米ミシガン州のレッドバロン従業員が、拡散した「ドッキリ」動画で訴えた「私の人生は十分つらい」という言葉が共感を呼び、約40万ドルの寄付が集まったと報じられている。
-  - 【同じ話題】**[ドッキリ標的のミシガン州労働者に28万ドル超の寄付](https://news.google.com/rss/articles/CBMisgJBVV95cUxNbEFITjNMd2RBbGl4endlQThnMlFoSE05LWVYNGdSTFJhbVBma1QxTnJOMXdVejM5RU5HaVI5Q1hwNk14NFYyS3Q4bUxrUUNNZHUxaUFRdnNjVlFSMGlfUUdGdkN6eENkelZDbU5PNFdDR3lpYUdEVE1lb0pBN21aNjZUbUF3ZS1CTl9XMExiUktPRzdBR0pNM3ZmODNYbEdfbWFOS1JGc0x6OUJxUVJLZG1ma2xhcnNIMXZqZ3VRcFBTMnZVNXJTYjNnRjVTekYwOTMyT1JVQTlhaUdNU0hPV2kwWF9QeENqejVEdHV5QldsaHVTVzV5ODFHTW5Kc05MY1F2YmJFY0NENnVSbmZOcUFwR3dDWTZoY3V6cWdKM29MLUJOQjNOUnZIRWhlbnYxRlHSAbcCQVVfeXFMTXNxT2Jla29leGJRZFlDUXRUcDR5N3l0ZDYwSzlvVEp3Y05uS3hvSzFDcDl1aXdvS1BZTER6U3FVampNbjNBN3YxTGlZVlVQTkpING00ZDdIZkVKd3lWMUh4dHA1SVRFdy1kOWRsSzJINTdTWm93UTVmWm05cWFYcW52VnJ0dWpROS1HYW84b2g0cE9IMUlUSEhxcXpwWmxjRFVkNTJFeGp6SHFES1gxRWNaLTVQdWF6RjcwZGVZWXNCcWtkejR1ajQ4anVGZUV4XzdkdmZrVnJXbVJGT3dxYjZiczgxM3ZnMWdnZ1NYVGc3MkMyeURLenFLZ2JsRXp6TGZqNVg4RjFrRmpSd0tVcWNsbmczY2QzM0J4dG5hVGNjU2JNcnZtOGZIUklaNjlNX1Vham5qdE0?oc=5)** - The Times of India (2026-10-30T07:00)
-    - 原題: Michigan Red Baron worker targeted in viral prank by influencer, receives over $280,000 in GoFundMe donat
-    - 要約: インフルエンサーのドッキリ企画の標的にされたレッドバロンの従業員に、GoFundMeで28万ドル超の寄付が集まったと伝えられている。
+  - 【同じ話題】**[レッドバロン・ピザ従業員の抗議動画が拡散](https://news.google.com/rss/articles/CBMivAFBVV95cUxQQXpmRmhFeEVvdnVOZURWcC1WbVFiVUQ4cjQ2ZUh1OE0tR1J1TGtnOHFIckwwdjMxUmJDOGV5bXpZVk9BZmxpanhNNlJOckZ2TGItRlFDeXZ5NW1BUXVONG1YLWVZZ3B4Ym5MU2pSaDVXWHVYcHpyeFpOc2hSci11S0R6Tl9SU1o2WnBQYVh2Z3c0RTBXX29kYmp2Tjd0UlNTRzNoRHVHMEtCZTdmVjFleHBrNmN0aEtPUFAyXw?oc=5)** - Detroit Free Press (2026-10-30T07:00)
+    - 原題: Red Baron pizza worker goes viral after impassioned video confrontation
+    - 要約: デトロイト・フリー・プレスは、レッドバロン・ピザの従業員が撮影者に感情的に抗議する動画が拡散し話題になっていると報じている。
   - 【同じ話題】**[SNSドッキリが裏目に、世論はレッドバロン従業員を支持](https://news.google.com/rss/articles/CBMitgFBVV95cUxNbktaN0VMVmw1Y0QzNXBkOVZYVXEyTEFvT2RwWGpVYTg0NUxfMHNyeWNWUmVQWEVaVnRSWWY1bjFRRENHQzhzM0pTYzhkT3l4OHoyM01ZRFRMQXp5bXphSGZ2YXFLUU5pZHljeGowM0UyYVdQZWJZUXZUYUhnZ0Z5WGFJV2NmTlpBQ05YZFcySEtYOTJtZ1FLazh3YzVsT2RCNG53OENza0pVQUdieUdFbTc3TFNXUQ?oc=5)** - KYMA (2026-10-30T07:00)
     - 原題: Social media prank backfires as public sides with Red Baron worker
     - 要約: SNSで行われたドッキリ企画が批判を浴び、標的となったレッドバロンの従業員に世間の支持が集まっていると報じられている。
-  - 【同じ話題】**[レッドバロン・ピザ従業員の口論動画が拡散](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQk43VnBnZ0dvM2daajZ2SlA1SnZTRlZfa05zRkZBbURPMmlVR2VUVlNEVHYtUXRnM2FqVnVWdl84OVhtM0lDakR2LVNvZkZYRkpkLVBGSUg5TXM5ZS1Ic3B3WEZHbDE4aHFCX3QyOEZmc216ZjJTZzBLV0NxdTA3VjZGWmxrTkZV?oc=5)** - Yahoo (2026-10-30T07:00)
-    - 原題: Red Baron pizza worker goes viral after impassioned video confrontation
-    - 要約: Yahooは、レッドバロン・ピザの従業員が感情的に言い争う様子を映した動画がネット上で拡散し話題になっていると報じた。
+  - 【同じ話題】**[ドッキリ標的のミシガン州労働者に28万ドル超の寄付](https://news.google.com/rss/articles/CBMisgJBVV95cUxNbEFITjNMd2RBbGl4endlQThnMlFoSE05LWVYNGdSTFJhbVBma1QxTnJOMXdVejM5RU5HaVI5Q1hwNk14NFYyS3Q4bUxrUUNNZHUxaUFRdnNjVlFSMGlfUUdGdkN6eENkelZDbU5PNFdDR3lpYUdEVE1lb0pBN21aNjZUbUF3ZS1CTl9XMExiUktPRzdBR0pNM3ZmODNYbEdfbWFOS1JGc0x6OUJxUVJLZG1ma2xhcnNIMXZqZ3VRcFBTMnZVNXJTYjNnRjVTekYwOTMyT1JVQTlhaUdNU0hPV2kwWF9QeENqejVEdHV5QldsaHVTVzV5ODFHTW5Kc05MY1F2YmJFY0NENnVSbmZOcUFwR3dDWTZoY3V6cWdKM29MLUJOQjNOUnZIRWhlbnYxRlHSAbcCQVVfeXFMTXNxT2Jla29leGJRZFlDUXRUcDR5N3l0ZDYwSzlvVEp3Y05uS3hvSzFDcDl1aXdvS1BZTER6U3FVampNbjNBN3YxTGlZVlVQTkpING00ZDdIZkVKd3lWMUh4dHA1SVRFdy1kOWRsSzJINTdTWm93UTVmWm05cWFYcW52VnJ0dWpROS1HYW84b2g0cE9IMUlUSEhxcXpwWmxjRFVkNTJFeGp6SHFES1gxRWNaLTVQdWF6RjcwZGVZWXNCcWtkejR1ajQ4anVGZUV4XzdkdmZrVnJXbVJGT3dxYjZiczgxM3ZnMWdnZ1NYVGc3MkMyeURLenFLZ2JsRXp6TGZqNVg4RjFrRmpSd0tVcWNsbmczY2QzM0J4dG5hVGNjU2JNcnZtOGZIUklaNjlNX1Vham5qdE0?oc=5)** - The Times of India (2026-10-30T07:00)
+    - 原題: Michigan Red Baron worker targeted in viral prank by influencer, receives over $280,000 in GoFundMe donat
+    - 要約: インフルエンサーのドッキリ企画の標的にされたレッドバロンの従業員に、GoFundMeで28万ドル超の寄付が集まったと伝えられている。
   - 【同じ話題】**[レッドバロン、話題の従業員を「今月の従業員」に選出](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOMG04YlF5RXhUQlRSTmk4ckc2OXhPUXVtRTRqbzN2UEdiRGMzYUlQM0tlQVlnUEhLbnI5WGpVYlNMTGJNVUZ1OTVJYnJ3WVJqYUhLZnJhbnhDM3E1LUozTmRuT0FZRkVqQVJmYnU4cDdoZlY1VG5CUnVXMDlOczNOQl9SZVlabWZOYTI0em5OcVpwYUJnY2dpZW4yeG5kZjJlTjduaUJCNzlwcXpSUGtIUlgwZ21lcDUtQjFHX3hPSUxmM3RxMHNSeUVqNXdZckJCSVVSX2dmNzZ6NkdVVkRiamZibHZ3VXhPeDRCcmlOYVBjYnB0SVp2b2pFeC1Mc3VWa25TVmpZUXFjTEpSelJOaldhUWtUTkxLZDBFR0dYY0ttdDk4S0lHdTNYYzFMNDlxenNZeG5GUXpGUkHSAcACQVVfeXFMTWV5S1hCRWJkRFJvY1JXanllQVlpeHlvb3Bsa0E1eFRibDB6VFlFZnU0eEZaZ1ZmdE1tWGhHM0I5bTBEMktmWUlUWk8yWmdvWFlwM2NkYzIxQmtoUjQzdE1ldmhDM0d2MEYzYV9Iam5mWXNxYlBTNVk0SElDNmdKME5Ob216Q0poOFgtVUgwSWk0MW55NG5sNmlpd3I5T1A5UGJIdllqZ0R3SC16d0pKbThOa1NZXzBMVkN1WmQ4TENrbHFtd1duVzBhanhWRnRBSHlyaGdLNXoxenNLc3VlR0hFX0Myb1pwczQtN2d4THV6OXdsNVdmZ0ZESEVEUUN1ZkRVaEpsY05lQ1ZnNURwbVZyODVlcGVjMkxlN29rQTZpT0N4REFaejc1X3ZaZzNXZUpSNG9wblVtOGFkMjF4aXM?oc=5)** - The Times of India (2026-10-30T07:00)
     - 原題: Red Baron Pizza makes viral dad Walt Z employee of the month after he stands up to influencer who was mak
     - 要約: ドッキリを仕掛けたインフルエンサーに毅然と対応して話題になった従業員ウォルト・Z氏を、レッドバロン・ピザが「今月の従業員」に選んだと報じられている。
@@ -710,110 +676,150 @@
     - 要約: SNSで拡散した悪質ないたずらの対象となった米ミシガン州のレッドバロン工場従業員が、支援の募金活動を一時停止したとデトロイト・ニュースが報じている。
 
 #### 動画: [「設計ミスを認めないんですか？」ジャングリア沖縄の親会社が記者会見で詳細な赤字額を発表！今期も赤字予想で、苦境続く...渾身の再建計画とは一体...](https://www.youtube.com/watch?v=OMSw2phR0M8)
-- 公開日: 2026-11-01 / 再生数: 349,109 / 高評価: 6,812 / 視聴者関心度: x1.0
+- 公開日: 2026-11-01 / 再生数: 349,540 / 高評価: 6,817 / 視聴者関心度: x0.98
 - 話題 (英語): The parent company of Okinawa theme park Junglia Okinawa revealed at a press conference that it posted a large EBITDA loss on 10.37 billion yen in revenue for the year ended June 2026, with visitor numbers far below the 1.5 million target and another loss forecast as Tsuyoshi Morioka lays out a turnaround plan.
 - 検索した固有名詞: Junglia Okinawa, Tsuyoshi Morioka, Katana, Okinawa
-- 視聴者コメントの頻出語: スタッフ, 従業員, ダメ, コンサル, 森岡氏, クールジャパン, 頑張, ジャングリア, 責任, 機構
+- 視聴者コメントの頻出語: スタッフ, コンサル, 従業員, 森岡氏, ダメ, 責任, 頑張, 顧客満足度, クールジャパン, ジャングリア
 - 概要欄に記載のリンク (参照元の可能性):
   - <https://hkuma.com/tsn/archives/2010/01/-40-1.html>
   - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
   - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
 - 海外ニュース: 同じ話題・関連する記事は見つかりませんでした
 
+#### 動画: [【ファン憤り】億万長者の道楽なのか？ストップモーションアニメ映画「ワイルドウッド」公開初週末で大惨事に...「マスターズオブユニバース」に引き続きトラヴィスナイトがまた・・・](https://www.youtube.com/watch?v=N860wIn3gRo)
+- 公開日: 2026-10-29 / 再生数: 385,394 / 高評価: 5,517 / 視聴者関心度: x1.08
+- 話題 (英語): LAIKA's stop-motion film Wildwood, directed by Travis Knight, opened to about $11 million in North America, one of the studio's weakest debuts despite strong reviews and a reported budget of $100 million or more.
+- 検索した固有名詞: Wildwood, LAIKA, Travis Knight, Masters of the Universe
+- 視聴者コメントの頻出語: 作品, 金持, CG, 技術, ストップモーションアニメ, ピングー, 億万長者, 息子, 道楽, 映像
+- 概要欄に記載のリンク (参照元の可能性):
+  - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
+  - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
+- 海外ニュース:
+  - 【同じ話題】**[ライカ『ワイルドウッド』3位、監督がPG-13の理由を説明](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcGJqYjFOSTY1aHNlVDRBRzJVeGNHTHJVanhiRTJqSFZrcExlZnpHZ3FobkVvcW9vd2prbEVtbmNwMUhydFVJUU5RcXg5RkU0b2htTnNVZkdvUTNGN0tFLW1Uakx3Smo4NjZtSzQxNXhMTDQ2a0lpZENSUm5IWWc0YTcxaHpxZ1pkTzZ3NGJFdUh1cjBsRElwWFhGRThuOWdQZ0NwZHRTMzVTTHZ3TjR4WUgtMWZiUXZacnZJ?oc=5)** - Toonado.com (2026-10-27T07:00)
+    - 原題: LAIKA's Wildwood Lands In Third Place As Travis Knight Explains Why It Had To Be PG-13
+    - 要約: Toonado.comは、スタジオ・ライカの新作『ワイルドウッド』が興行3位となり、トラビス・ナイト監督がPG-13指定にした理由を語ったと報じている。
+  - 【同じ話題】**[『ワイルドウッド』全米3位、ポートランドでは満席続出](https://news.google.com/rss/articles/CBMixwFBVV95cUxPXzhGbmFzYi1QUDNNdVAzVHowMEJXTlM2NDlpSnExZ3VRYjZIOGhfa3A3UWVDUFZwRVJzWjRBcWZROHlqOTNGc1NvU1NJQjFIeUtTLTVodWhLT3JNTWJIQ2NIdUhibFhKdGJyRFdLeVZINnpsaVhiVlhJS296VFhXSjJXZEdWb3lzSlpIRFROWDBWclNuczVFYVUzeklGZWt4N3QwZFJTYUZCZUFNNUUtQXNMMnhZeHpZZWhIQ280Vm5LTFgwZjFr?oc=5)** - Willamette Week (2026-10-27T07:00)
+    - 原題: Laika’s ‘Wildwood’ Comes in Third Nationally but Sells Out in Portland Indie Theaters
+    - 要約: ウィラメット・ウィーク紙は、ライカの『ワイルドウッド』が全米興行で3位となる一方、舞台となったポートランドの独立系映画館では完売が相次いだと伝えている。
+  - 【同じ話題】**[フィル・ナイト氏支援のライカ、『ワイルドウッド』が予想超え](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOamhZSEhHSlU5YmZ4eEZ1dXozY2RkZVZENklIbGdYZ0RyY1N3Nmdib1VlS2hlakIxVFIwLWpQYmNwMWpqOEN1SUcyMjc1aWdVZC1DTXh4WE9DMVR1ZGtVT1RJZ1p2UDd6Sm1tUjRyTFpHejFwc2NSUG5ldHFPb3dZc0pKQWVlM1kwVTBtRFBxRzlLWHFvQzlsM0ZTckhNek5QM0p0bEVpdE4?oc=5)** - CEOWORLD magazine (2026-10-27T07:00)
+    - 原題: Billionaire Phil Knight-Backed Laika Beats Forecasts With Wildwood Debut
+    - 要約: CEOWORLD誌は、富豪フィル・ナイト氏が支援するアニメスタジオ・ライカの新作『ワイルドウッド』の初登場成績が事前予想を上回ったと報じている。
+  - 【同じ話題】**[『ワイルドウッド』1220万ドル発進、監督「AIは人の手に及ばない」](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPT3o2eGRseXo4V1p1bG9DdldHanFwWWp5WUJyRzkya29DZ01zRm5VM1psWUFpSmVZb19pTlRTeEt0c0RxaUlibmx1S3p3bFZvRU1Rakd6SzVma3dIM1B2VjkwbzFWNkgxbTFpRHQ5NXg5SnNVMU5HMjNjRTJYcEtieU42M2FuUUkxV2E4S0JZdmZpVXl6aGNIenpYTVdqbkItUEw1U3RvZklwY29RUkpOdkw3WHhYWVMtVzlvVlptcWE3RVU2dlJzRzJaaUM2TjlhNkwtQg?oc=5)** - JubileeCast (2026-10-27T07:00)
+    - 原題: Wildwood Box Office: Laika Opens to $12.2M as Director Says AI Can’t Match Human Touch
+    - 要約: JubileeCastによると、ライカの『ワイルドウッド』は初週1220万ドルを記録。監督はAIが人の手仕事には及ばないと述べたとしている。
+  - 【同じ話題】**[「『ワイルドウッド』は興行的惨敗」との指摘](https://news.google.com/rss/articles/CBMipgFBVV95cUxPRlN4dWZ5eTFINnppbjlDOTJzN2RpZXNDU0NGV0pob0l4a3NJNFlSRGFHeDIwMGNTWGtPTEowYVV4cEhvR3R4dk12QXBudW5OQWdkTXQ3YUh1Q1JxTW9Qb0NkUFU0dEUzSEhmb2ZpUGNNTW5FclprUi1NNkJDQWZrRVR1R25aMmNrT004Z3FwZmc0SDZndnJXTjRzUUowTS1ORF9sMEdB?oc=5)** - GeekTyrant (2026-10-27T07:00)
+    - 原題: LAIKA's WILDWOOD is a Box Office Bomb and Audiences Are Failing Great Movies
+    - 要約: GeekTyrantは、ライカの『ワイルドウッド』が興行的に失敗しており、観客が優れた作品を支えられていないと論じている。
+  - 【同じ話題】**[ポートランド舞台のライカ『ワイルドウッド』、初週成績は](https://news.google.com/rss/articles/CBMirwFBVV95cUxPWjcxQ3ZaMndPWF81REU2aVJmVnJvN2dCZHBuNzFLeFplQ2pBTVA5NzU5WENYblNNMk5jOExMTjV0NFVZQkVRMDFKWEVxUWNUMWFlTXhibFlSLWFJUHpYbmd5SnE2WG9FMk1TMk9BWHZjN2VhdDVMclFJcVZoNEQ4YXpVNG1hSTJ4OTFOUXFtQ3lUYVdyNGpidGljdTJVVUk2Z2E1QjJfLWRFNXg4TUR30gHDAUFVX3lxTE9taW0xTjNFQl9NSWNxSnpxa0pHOUVGN2xsR1VqR2pfNFQ4M29ja3FWbUdNQ1oxZk1OdXBhWXNOc3dheHJzcDhZcHZfYkxXVnZ1WWRKQWZ4bXplc01wTEpwLVRDbXRvWFlWZWhnaEVKeEl4Qno0RVZ0NjgyeDZvVENFci1TYVU2QTNsQnpzVHNpRDFZWG52OTBzZ1QzbHhEVHJ3aHdFX2ZQT3BTREdOeWdVREZlMHQxUVdSQ0xpLXd2ekgzVQ?oc=5)** - OregonLive.com (2026-10-26T07:00)
+    - 原題: How Laika’s Portland-set ‘Wildwood’ performed on opening weekend
+    - 要約: OregonLive.comが、米オレゴン州ポートランドを舞台にしたライカの『ワイルドウッド』の公開初週末の興行成績を伝えている。
+  - 【同じ話題】**[PG-13の『ワイルドウッド』約1200万ドル発進](https://news.google.com/rss/articles/CBMiugFBVV95cUxNNjFUZEF3THpxZXNSLVRaSU1NNloxc05sSWVSTXcyX0p5SFZ3MzItZDlWMWFvTEx0UjNpckRHNXJXT2pVdVNxVEpFNlhQZ0haekpvQm1fYWNtNmxuaHJSc29qRzZiOW56b0RRU1cxQllpRUFXUFlFUmFiWUtjOG1ZbjJtV0tuQm9JUmJ4d3ZmaEpkQlZQeFM0WU9GNDJKbHVMNV9qdGFlUTdwQURhVUhOalUxV1lJVkhudkE?oc=5)** - Los Angeles Times (2026-10-26T07:00)
+    - 原題: Laika’s PG-13 ‘Wildwood’ opens to nearly $12 million, in test of audiences’ appetite for mature animation
+    - 要約: ロサンゼルス・タイムズは、ライカのPG-13指定作品『ワイルドウッド』が約1200万ドルで初登場し、大人向けアニメへの観客の需要を測る試金石になっていると報じている。
+  - 【同じ話題】**[ライカ『ワイルドウッド』、初週末に予想上回る](https://news.google.com/rss/articles/CBMijgFBVV95cUxOV1R5WDhIX0xFSFhXZVQ1ZzhKei11dmxwRDlDWnkzSWtVM0hsc2FhYjQzcVpXYW1GSUFLRjJuWlY3dHpBcVVBdTZ1anJDdy1pck1Eak94eU94Nmp6QzZwX3Y4OUVfcEtCWVcxRHhBNm5aVUlpS05qanJSdV9uaHJDeXN5U1pZR2pDMzA4QzF3?oc=5)** - The Business Journals (2026-10-26T07:00)
+    - 原題: Laika's "Wildwood" exceeds expectations on its first box office weekend
+    - 要約: ビジネス・ジャーナルズは、ライカの『ワイルドウッド』が公開初週末の興行収入で事前予想を上回ったと伝えている。
+  - 【同じ話題】**[『ワイルドウッド』、ライカに待望の興行的復活](https://news.google.com/rss/articles/CBMikgFBVV95cUxNZlAtS1I2enZSSzdjVzlMVmNjRzZlYlljSEFZU0pON3lyUi02aVFrTi1IY0o0cndEZmppOXcxelBLS3lMVDJMMVJWZ2RhcE5JWGxoSjJBLW5RdmFxOU9JRGpHTTFYWEFzaUFxQzFpcUthRlZNVzB2VGNUU3RTT1RQcWdnVmoxX3A1d3M0ZG5aUFVEdw?oc=5)** - IndieWire (2026-10-26T07:00)
+    - 原題: ‘Wildwood’ Sparked a Much-Needed Comeback for Laika at the Box Office
+    - 要約: IndieWireは、『ワイルドウッド』がアニメスタジオ・ライカにとって待ち望まれた興行面での復調のきっかけになったと報じている。
+  - 【同じ話題】**[『ワイルドウッド』1270万ドル発進、ライカのロングラン傾向は](https://news.google.com/rss/articles/CBMifEFVX3lxTE1Ea0ZMNklCb3lIT2hBQTd2TTIweWUwZzdSNFVPUUVjRUdicnI1OTlWN2ZoeFJxVktmZVdwdl84NTIwWWhZc2Q5U1lxYzZrMWk2dGFSU0RxTnBKUWtMWVloWi1kYUpPcU84VUxXazRxeVpQMVZVX2JUZkF2dEw?oc=5)** - The Outside Scoop | Scott Mendelson (2026-10-26T07:00)
+    - 原題: 'Wildwood' Box Office: After a $12.7M Debut, A Look At Laika's History Of Leggy Releases
+    - 要約: コラムニストのスコット・メンデルソン氏は、『ワイルドウッド』が1270万ドルで初登場したことを受け、ライカ作品が公開後も長く稼いできた歴史を振り返っている。
+
 ## 2. 海外で話題 × 視聴者が興味を持ちそうなニュース
 
 海外ニュースサイトの最新記事を「両チャンネルの視聴者の関心 (再生数で重み付けした動画テーマ・コメント・定番テーマ)」「何媒体が同時に報じているか」「鮮度」でスコアリングしています。
 
-- **[『デューン』第3部、映写機型IMAXポップコーンバケツ登場](https://boundingintocomics.com/movies/movie-news/dune-part-three-gets-an-imax-popcorn-bucket-shaped-like-a-film-projector)** - Bounding into comics (2026-12-04T13:30) [score: 2.99] _[エンタメ / 2媒体が報道 / 関心語: Film]_
-  - 原題: Dune: Part Three gets an IMAX popcorn bucket shaped like a film projector
-  - 要約: ドゥニ・ヴィルヌーヴ監督の『デューン』シリーズで、IMAXが『Dune: Part Three』向けに映写機の形をしたポップコーンバケツを発表したと報じられている。同シリーズは過去にも話題のポップコーンバケツで知られる。
-- **[ボルトン元補佐官に禁錮6カ月、機密日記巡り](https://www.france24.com/en/americas/20261204-ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-over-classified-diaries)** - © Annabelle Gordon, Reuters (2026-12-04T20:27) [score: 2.837] _[国際 / 7媒体が報道 / 関心語: Trump]_
-  - 原題: Ex-Trump adviser John Bolton sentenced to six months in prison over classified diaries
-  - 要約: トランプ米大統領の元国家安全保障担当補佐官で、現在は批判者のジョン・ボルトン氏が、回顧録執筆に使った機密日記を違法に保持したとして禁錮6カ月の判決を受けたと報じられた。裁判官は「分別があるべきだった」と述べたという。
-- **[ロシア、マクロン氏らの「偽通話記録」で英仏に抗議](https://news.google.com/rss/articles/CBMisAFBVV95cUxQRklSaFY4UmkyZ0NyY0kwdC1XNURmX3p1YzJGWVo3eVQzNHBHMjJQSkszel9SdGpkd0VYTHdsZWZIc2NwY1YzNHlEZXdZQlJRYkJLaUpiclRCc0IxVWp1dXNVTTRYbmZyZDRfWWJlMk9IWG1pdGNvTWpveEVXYVB5bFE5Qm9uOFhVU05kQk1weGtxbTdObTNKUkpySDNHcEg0U28yMnd0bkN2MkVsN1ZGMQ?oc=5)** - AP News (2026-12-04T17:50) [score: 2.816] _[国際 / 4媒体が報道 / 関心語: Russia, Ukraine]_
-  - 原題: Russia complains to UK and France over alleged Macron-Burnham transcript branded as a fake
-  - 要約: ロシアが、マクロン仏大統領と英側の人物の会話記録とされる文書を巡り英仏に抗議したと報じられた。英仏両政府は文書を偽物として否定しており、各社はクレムリンが欧州をウクライナ協議から排除する狙いがあると伝えている。
-- **[マーベル、『ドゥームズデイ』後1年間公開作なし](https://boundingintocomics.com/movies/movie-news/marvels-avengers-doomsday-leaves-a-year-long-gap-with-no-film-before-secret-wars)** - Bounding into comics (2026-12-03T16:11) [score: 2.721] _[エンタメ / 関心語: Film, Marvel]_
-  - 原題: Marvel’s ‘Avengers: Doomsday’ leaves a year-long gap with no film before ‘Secret Wars’
-  - 要約: 12月18日公開予定の『アベンジャーズ/ドゥームズデイ』と2027年12月17日公開予定の『シークレット・ウォーズ』の間に、劇場公開作が設定されていないと報じられている。
-- **[ロシア、スターリンク対抗の衛星網を拡大](https://www.japantimes.co.jp/news/2026/12/04/world/russia-starlink-rival/)** - The Japan Times (2026-12-04T10:51) [score: 2.64] _[日本 / 関心語: Russia, Ukraine, Putin, Elon Musk]_
-  - 原題: Russia expands its rival satellite network to Musk’s Starlink with an eye on Ukraine
-  - 要約: プーチン大統領が、イーロン・マスク氏のスターリンクに対抗するロシア独自の衛星インターネット網の展開はまだ始まったばかりだと述べたと報じられた。ウクライナを念頭に置いた動きとされる。
-- **[プーチン氏、フロリダG20を欠席へ](https://www.scmp.com/news/world/russia-central-asia/article/3376940/putin-set-skip-trump-hosted-g20-summit-florida)** - South China Morning Post (2026-12-04T20:44) [score: 2.64] _[アジア / 関心語: Trump, China, Russia, Ukraine]_
-  - 原題: Putin set to skip Trump-hosted G20 summit in Florida
-  - 要約: トランプ米大統領は、今月フロリダで開かれるG20首脳会議にプーチン大統領は出席しない見通しだと述べた。ロシア側は外相が代表団を率いると発表しており、ウクライナ戦争終結への期待に一層の打撃となると報じられている。
-- **[ロシア、英仏大使を呼び出し 偽とされる会話記録巡り](https://www.france24.com/en/video/20261204-russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-as-fake)** - France 24 (2026-12-04T16:30) [score: 2.597] _[国際 / 3媒体が報道 / 関心語: Russia, Ukraine]_
-  - 原題: Russia summons UK and French ambassadors over alleged Macron-Burnham transcript branded as fake
-  - 要約: ロシア外務省が、ウクライナ戦争の長期化を巡る英仏首脳の会話記録とされる文書を理由に英仏の大使を呼び出した。英仏政府は文書を「偽物」「ばかげている」として否定していると報じられている。
-- **[ロシアが英仏大使呼び出し、「偽」会話記録巡り](https://abcnews.com/International/wireStory/russia-summons-uk-french-ambassadors-alleged-macron-burnham-138658515)** - ABC News (US) (2026-12-04T06:34) [score: 2.597] _[国際 / 3媒体が報道 / 関心語: Russia, Ukraine]_
-  - 原題: Russia summons UK, French ambassadors over Macron-Burnham transcript branded fake
-  - 要約: ウクライナ戦争を巡る英仏首脳の会話記録とされる文書を理由に、駐ロシア英国大使らが呼び出されたと報じられた。文書は偽物とされている。
-- **[GTA6の台湾旗、中国でボイコット呼びかけ](https://cosmicbook.news/gta-6-taiwan-flag)** - Cosmic Book News (2026-12-04T20:10) [score: 2.53] _[エンタメ / 関心語: China, Taiwan, boycott]_
-  - 原題: GTA 6’s Taiwan Flag Sets Off Boycott Calls In China
-  - 要約: ゲーム『GTA6』内に描かれた台湾の旗を巡り中国で反発が広がり、ゲーマーからボイコットを求める声が出ていると報じられている。
-- **[ボルトン元補佐官に禁錮6カ月の判決](https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss)** - Al Jazeera (2026-12-04T18:31) [score: 2.464] _[国際 / 4媒体が報道 / 関心語: Trump]_
-  - 原題: Trump’s ex-national security adviser Bolton sentenced to six months in prison
-  - 要約: トランプ大統領の1期目に国家安全保障担当補佐官を務め、現在は批判派のボルトン氏が、機密情報の不適切な取り扱いで6月に有罪を認め、禁錮6カ月を言い渡されたと報じられた。
-- **[ミーガン・フェイヒー、Netflix新ドラマ主演へ](https://www.hollywoodreporter.com/tv/tv-news/meghann-fahy-smokeshow-drama-netflix-1236769715/)** - The Hollywood Reporter (2026-12-04T19:24) [score: 2.419] _[エンタメ / 2媒体が報道 / 関心語: Drama, Netflix]_
-  - 原題: Meghann Fahy to Star in ‘Smokeshow’ Drama in the Works at Netflix
-  - 要約: Netflixで企画中のドラマ『Smokeshow』にミーガン・フェイヒーが主演すると報じられた。カトリオナ・スチュワートの小説をカースティ・スウェインが脚色し、デヴィッド・E・ケリーが製作総指揮を務めるという。
-- **[ハバナ上空で自由選挙求めるビラ散布](https://abcnews.com/International/wireStory/planes-drops-leaflets-havana-calling-free-elections-138667457)** - ABC News (US) (2026-12-04T13:19) [score: 2.344] _[国際 / 6媒体が報道 / 関心語: free speech]_
-  - 原題: Planes drops leaflets over Havana calling for free elections
-  - 要約: 金曜日、キューバの首都ハバナ上空で小型機2機が自由選挙や言論の自由を求めるビラを散布したと報じられている。
-- **[ハバナ上空にビラ散布、キューバ大統領は挑発と非難](https://www.scmp.com/news/world/americas/article/3376933/planes-drop-leaflets-over-cubas-havana-calling-free-elections)** - South China Morning Post (2026-12-04T17:46) [score: 2.344] _[アジア / 6媒体が報道 / 関心語: free speech]_
-  - 原題: Planes drop leaflets over Cuba’s Havana calling for free elections
-  - 要約: 小型機2機がハバナ上空で自由選挙や言論の自由を求めるビラを散布した。ディアスカネル大統領は反政府的な挑発と非難しており、誰が実行したかは直ちに明らかになっていないと報じられている。
-- **[トランプ関税の圧力、インドには重い政治的代償か](https://www.scmp.com/week-asia/economics/article/3376888/why-trumps-tariff-pressure-tactic-offers-india-slim-gains-steep-political-cost)** - South China Morning Post (2026-12-04T09:46) [score: 2.339] _[アジア / 関心語: India, Trump, China, tariff]_
-  - 原題: Why Trump’s tariff ‘pressure tactic’ offers India slim gains at steep political cost
-  - 要約: インドはトランプ大統領から長期停滞中の通商合意締結への圧力を受けているが、関税引き下げのための追加譲歩は政治的・経済的に高くつくと分析筋が指摘していると報じられた。米通商代表部は11月25日、インドやEU、中国など14の主要相手国への関税案を公表した。
-- **[『Backrooms』監督、A24と大型契約](https://www.hollywoodreporter.com/movies/movie-news/backrooms-director-kane-parsons-major-payday-a24-1236769620/)** - The Hollywood Reporter (2026-12-04T19:34) [score: 2.3] _[エンタメ / 関心語: Film]_
-  - 原題: ‘Backrooms’ Director Kane Parsons Inks Rich A24 Film, TV Deal
-  - 要約: YouTube発の21歳の映画監督ケイン・パーソンズが、独立系スタジオA24と映画・テレビの大型契約を結んだと報じられた。同氏の作品は劇場で4億ドル超のヒットになったという。
+- **[トランプ氏、カリフォルニアの国有林を「ジョン・ウェイン」に改称](https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss)** - BBC News (2026-12-05T16:59) [score: 4.479] _[国際 / 5媒体が報道 / 関心語: Film, Trump]_
+  - 原題: Trump renames California forest after film star John Wayne
+  - 要約: トランプ米大統領がサンバーナディーノ国有林を映画俳優ジョン・ウェインにちなんで改称したと報じられている。近隣の空港から同俳優の名前が外された直後の動きだという。
+- **[トランプ氏、ウォルツ国連大使をホワイトハウス報道官に起用](https://www.japantimes.co.jp/news/2026/12/05/world/politics/trump-mike-waltz-white-house-press-secretary/)** - The Japan Times (2026-12-05T13:35) [score: 4.104] _[日本 / 8媒体が報道 / 関心語: Trump, White House]_
+  - 原題: Trump names U.N. Ambassador Mike Waltz as White House press secretary
+  - 要約: トランプ米大統領がマイク・ウォルツ国連大使をホワイトハウス報道官に指名したと報じられた。民主党が多数を握る議会との対峙や、支持率が過去最低水準にある中での人事だとしている。
+- **[トランプ氏、ウォルツ国連大使を報道官に指名](https://www.breitbart.com/politics/2026/12/04/trump-names-u-n-ambassador-mike-waltz-white-house-press-secretary/)** - Breitbart (2026-12-05T05:18) [score: 3.933] _[エンタメ / 8媒体が報道 / 関心語: Trump, White House]_
+  - 原題: Trump Names U.N. Ambassador Mike Waltz White House Press Secretary
+  - 要約: トランプ大統領は金曜夜、マイク・ウォルツ国連大使が1月1日付でホワイトハウス報道官に就任すると発表したと報じられている。
+- **[トランプ氏、新報道官にウォルツ国連大使を起用](https://www.scmp.com/news/world/united-states-canada/article/3376961/trump-picks-un-envoy-mike-waltz-his-new-white-house-press-secretary)** - South China Morning Post (2026-12-05T05:17) [score: 3.863] _[アジア / 9媒体が報道 / 関心語: Trump, White House]_
+  - 原題: Trump picks UN envoy Mike Waltz as his new White House press secretary
+  - 要約: トランプ大統領は金曜夜のSNSで、ウォルツ国連大使を次期ホワイトハウス報道官にすると発表。同氏はフーシ派攻撃を巡るシグナルのチャットに記者を誤って加え、昨年に国家安全保障担当の要職を去った人物だと伝えられている。
+- **[トランプ氏、ウォルツ国連大使の報道官起用を表明](https://news.google.com/rss/articles/CBMiowFBVV95cUxPMVJTZVpBWC1WZzZJMmdFTjVKY0VIeGdyR18zT2JoLWJHdFhjdlQ4a1JWbF9VODU2bkM4ZTBZeV90dF9JbVA5MS1iR3FOSlRrUm9LZmdoclFTYjR0VnVWNjJsNmhZSGtLQ3djTDIwUTNrRVV2X3VmdlVxZFFpQkNIbjZnSkZHZHp1QzlPRjFGY25oMFd1T2tzVU83b1BCanVLRURF?oc=5)** - NBC News (2026-12-05T19:03) [score: 3.762] _[国際 / 8媒体が報道 / 関心語: Trump, White House]_
+  - 原題: Trump says U.N. Ambassador Mike Waltz to be new White House press secretary
+  - 要約: トランプ大統領がマイク・ウォルツ国連大使を新たなホワイトハウス報道官にすると述べたと、米メディア各社が報じている。元国家安全保障担当補佐官としての経歴にも注目が集まっている。
+- **[「シグナルゲート」から報道官へ　ウォルツ氏とは](https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss)** - BBC News (2026-12-05T10:04) [score: 3.648] _[国際 / 7媒体が報道 / 関心語: Trump, White House]_
+  - 原題: From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?
+  - 要約: BBCは、新ホワイトハウス報道官に就くマイク・ウォルツ氏の人物像を紹介。1月に就任予定で、同職は10月にケイティ・ザカリア氏が5日間で退いて以降、空席だったとしている。
+- **[トランプ氏、ウォルツ国連大使を報道官に指名](https://www.foxnews.com/politics/trump-taps-un-ambassador-mike-waltz-white-house-press-secretary-role)** - Fox News (2026-12-04T23:36) [score: 3.42] _[米国政治・社会 / 8媒体が報道 / 関心語: Trump, White House]_
+  - 原題: Trump taps UN Ambassador Mike Waltz for White House press secretary role
+  - 要約: トランプ大統領は、マイク・ウォルツ米国連大使が2027年初めから次期ホワイトハウス報道官を務めると発表したと報じられている。
+- **[トランプ氏、ウォルツ氏をホワイトハウス報道官に指名](https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html)** - CNBC (2026-12-05T15:01) [score: 3.316] _[経済 / 7媒体が報道 / 関心語: Trump, White House]_
+  - 原題: Trump names Michael Waltz as White House press secretary
+  - 要約: 現職の米国連大使マイケル・ウォルツ氏が、トランプ大統領により次期ホワイトハウス報道官に指名されたと報じられている。
+- **[米F16墜落、国防総省はイランの撃墜を疑い　操縦士は救出](https://www.breitbart.com/politics/2026/12/04/pentagon-suspects-iran-downed-u-s-f-16-near-strait-of-hormuz-trump-says-rescued-pilot-in-great-shape/)** - Breitbart (2026-12-05T00:44) [score: 3.312] _[エンタメ / 4媒体が報道 / 関心語: Trump, Iran]_
+  - 原題: Pentagon Suspects Iran Downed U.S. F-16 Near Strait of Hormuz — Trump Says Rescued Pilot in ‘Great Shape’
+  - 要約: 金曜にホルムズ海峡付近で米軍F16戦闘機が墜落し、国防総省はイランによる撃墜の可能性を疑っていると報じられた。トランプ大統領は操縦士が救出され「非常に良好な状態」だと述べたという。
+- **[トランプ氏、国有林をジョン・ウェインに改称　空港名巡る対立受け](https://thatparkplace.com/president-trump-renames-california-national-forest-after-john-wayne-following-airport-controversy/)** - That park place (2026-12-05T14:40) [score: 3.267] _[エンタメ / 6媒体が報道 / 関心語: Trump, Hollywood]_
+  - 原題: President Trump Renames California National Forest After John Wayne Following Airport Controversy
+  - 要約: カリフォルニア州オレンジ郡が空港からジョン・ウェインの名を外す決定をした数日後、トランプ大統領が大統領令で南カリフォルニアの2カ所の連邦landmarkに同氏の名を冠したと報じられている。サンバーナディーノ国有林は「ジョン・ウェイン国有林」となる。
+- **[トランプ氏「F16操縦士を救出」　イラン近海で機体喪失](https://www.japantimes.co.jp/news/2026/12/05/world/us-f-16-fighter-jet-down-iran/)** - The Japan Times (2026-12-05T09:10) [score: 3.187] _[日本 / 3媒体が報道 / 関心語: Trump, Iran]_
+  - 原題: Trump says pilot rescued after F-16 lost near Iran
+  - 要約: トランプ大統領は記者団に、イラン近くで失われたF16の操縦士について「良好、実際には非常に良好な状態だ」と述べたと報じられた。機体喪失の原因は不明としている。
+- **[トランプ氏、ウォルツ国連大使を報道官に任命](https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-world-4025-rdf)** - DW (2026-12-05T06:25) [score: 3.125] _[国際 / 6媒体が報道 / 関心語: Trump, White House]_
+  - 原題: US: Trump appoints UN ambassador Mike Waltz as press secretary
+  - 要約: 元国家安全保障担当補佐官のマイク・ウォルツ氏が新たなホワイトハウス報道官に指名された。トランプ大統領は同職を「世界で最も名誉ある地位の一つ」と評したと報じられている。
+- **[ホルムズ海峡でF16墜落、同士討ちの可能性　操縦士は救出](https://www.france24.com/en/trump-says-pilot-rescued-after-us-f-16-crashes-in-strait-of-hormuz)** - France 24 (2026-12-05T14:34) [score: 3.125] _[国際 / 6媒体が報道 / 関心語: Trump, Iran]_
+  - 原題: Trump says pilot rescued after US F-16 crashes in Strait of Hormuz
+  - 要約: 金曜にホルムズ海峡付近で墜落した米F16は、味方からの誤射だった可能性があると報じられている。イラン軍は当初撃墜したと主張したが、別の米F16による誤射だったと説明を変え、米中央軍は未確認で調査中という。操縦士は脱出し救出された。
+- **[ゴールデングローブ賞 最終予想　『オデュッセイア』が本命に](https://variety.com/2026/film/awards/golden-globes-nominations-final-predictions-odyssey-pattinson-1236966623/)** - Variety (2026-12-05T20:01) [score: 2.899] _[エンタメ / 関心語: Film, Drama, Netflix, box office]_
+  - 原題: Final Golden Globes Nominations Predictions: ‘The Odyssey’ Chases History as Robert Pattinson Eyes a Rare Film Hat Trick
+  - 要約: Varietyは月曜の候補発表を前に予想を掲載。クリストファー・ノーラン監督の『オデュッセイア』が10部門ノミネートと予測され、マット・デイモンの主演男優賞などが有力としている。ロバート・パティンソンの3部門入りにも注目という。
+- **[トランプ氏、国有林とサンティアゴ峰をジョン・ウェインに改称](https://www.breitbart.com/politics/2026/12/04/trump-renames-san-bernardino-national-forest-santiago-peak-after-john-wayne/)** - Breitbart (2026-12-05T03:25) [score: 2.859] _[エンタメ / 6媒体が報道 / 関心語: Trump]_
+  - 原題: Trump Renames San Bernardino National Forest, Santiago Peak, After John Wayne
+  - 要約: トランプ大統領が金曜、大統領令に署名し、サンバーナディーノ国有林とオレンジ郡のサンティアゴ峰を西部劇スターのジョン・ウェインにちなんで改称したと報じられている。
 
 ## 3. 海外メディアが報じる日本
 
-- **[海外での同性婚を日本の裁判所が初認定、「画期的」判決](https://news.google.com/rss/articles/CBMitwFBVV95cUxPT3loLWE3eFRHX19EakRiZWJZWEZYeXBxTWJSbnRuS0pTbHQxVFR2aW85a0UwbnVDTC1PUnEzc09SYWdlNUhrOGdJR1Q5MThrY2FubVhGLUZWNHNLOWxIVXNUSVZlOVBqM1RPUWtrRWswZjBDNlp0M29JZ1VLRFMyQjVjSEZKamRlOWhDZjg2eTFoTzAxNUZGQnBmMEJMTDVGU0NxTG9INnZ5VHlVWmpucWpOeHA4MjA?oc=5)** - Reuters (2026-12-04T10:35) [score: 1.6] _[検索 / 4媒体が報道]_
-  - 原題: 'Groundbreaking' Japan court ruling recognises overseas same-sex marriage
-  - 要約: ロイターによると、日本の裁判所が海外で成立した同性婚を認める判断を示した。報道は「画期的」な判決としている。
-- **[日本の裁判所、海外の同性婚を認める画期的判断](https://news.google.com/rss/articles/CBMitAFBVV95cUxPWExnSzR2VVoxaWFvQU5ZQlhDWmgxa1g3VnFrUzEzTzUtYXIyNzhHUzhsamFFSGlQUmFfbHN5aEtVMUhUdllGdXRORWFLdWFoYmhIem8xaFRwREdmTElXV3lyRzJQelNTeDJxRnBkT05zckt3WkNwOFdjVkRaLUMxcEtlZUJmVkNnVlRWRG1vRU1ndlhLb3UyUTVYaDN0V3MxMlhUTGl4NEpJRzA0T1duZnNNVGE?oc=5)** - NBC News (2026-12-04T14:26) [score: 1.6] _[検索 / 4媒体が報道]_
-  - 原題: Japan court ruling recognises an overseas same-sex marriage in landmark ruling
-  - 要約: NBCニュースは、日本の裁判所が海外で行われた同性婚を認定する判決を出したと伝えた。画期的な判断だとしている。
-- **[日本の裁判所、海外の同性婚を初めて支持](https://news.google.com/rss/articles/CBMimwFBVV95cUxPbG9DMDZmLUhzODZJTUw2VjRwTVRDVlBlSVMxcGZwZGVkYkNWWlF4cU5rcWtrNC1OTGMtY3BBVW8yV3dWalYzUjkxdFZzb29PSkY1NlU5UXpORXJEOV9zWFZ1c2V5d0FZUzMyd0dsbG1nOVEtWVVzRzVpUDlZeUxNSTZsUEsxTVhrRnJHUkNXaFRxWTBaUkxIbmtNNNIBmwFBVV95cUxOcDNyTDVhXy1xdkUwaTMzc21YeHNXYnpVVkZMT05Jc3hSb2t5MVBXbm00bVVra3FBM3Btekd4QTlOZWZHQzF0aDlUdjByTXJkaTBsWGpDSUVDOTBpd25vVDdHWE90Wmd1aldzYzllSFpNZVI2Sm5DVVRYNnFSR2ROYmZ5WjdVOXIwMmpwYkJNeGRsMGh6TU5sdkxzVQ?oc=5)** - DW.com (2026-12-04T11:04) [score: 1.6] _[検索 / 4媒体が報道]_
+- **[日本の裁判所、海外の同性婚を初めて支持](https://news.google.com/rss/articles/CBMimwFBVV95cUxPbG9DMDZmLUhzODZJTUw2VjRwTVRDVlBlSVMxcGZwZGVkYkNWWlF4cU5rcWtrNC1OTGMtY3BBVW8yV3dWalYzUjkxdFZzb29PSkY1NlU5UXpORXJEOV9zWFZ1c2V5d0FZUzMyd0dsbG1nOVEtWVVzRzVpUDlZeUxNSTZsUEsxTVhrRnJHUkNXaFRxWTBaUkxIbmtNNNIBmwFBVV95cUxOcDNyTDVhXy1xdkUwaTMzc21YeHNXYnpVVkZMT05Jc3hSb2t5MVBXbm00bVVra3FBM3Btekd4QTlOZWZHQzF0aDlUdjByTXJkaTBsWGpDSUVDOTBpd25vVDdHWE90Wmd1aldzYzllSFpNZVI2Sm5DVVRYNnFSR2ROYmZ5WjdVOXIwMmpwYkJNeGRsMGh6TU5sdkxzVQ?oc=5)** - DW.com (2026-12-05T05:11) [score: 1.475] _[検索 / 3媒体が報道]_
   - 原題: Japanese court backs overseas same-sex marriage for first time
   - 要約: 独DWによると、日本の裁判所が海外で成立した同性婚を初めて認める判断を示したと報じられている。
-- **[日本の裁判所、海外で挙げた同性婚を認める](https://news.google.com/rss/articles/CBMioAFBVV95cUxNMjY4RDNPRXZEckN1LWRHUjRYb1ZPak43dWJlREFqeXlncWVLZTA1TFI0c3F4Y1lIZ1Q3MHpMZXlsVWpiMkc1bFR3YUxLNzBOaUpwSlIxR29FVFBYN3JkMlItX1FYejJFY0czV2lwQm1nWlp0c3NBa095YWRUZWVBSlpXdHZHV1JiWjByOWZtbnB0NTRwc1A0OXhNd0JmT3BK?oc=5)** - attitude.co.uk (2026-12-04T11:22) [score: 1.6] _[検索 / 4媒体が報道]_
-  - 原題: Japan court recognises same-sex marriage performed overseas
-  - 要約: 英メディアattitudeは、日本の裁判所が海外で行われた同性婚を認める判断を下したと報じている。
-- **[日産エルグランド、2026-2027日本カー・オブ・ザ・イヤー受賞](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZUw3aVZiTmE2ckc1a3kxbHVMNWxTQ3RaSVgyUXFDQ0Jmb0M0WFBzcHE3M2QySjEtTFo5MndWQkJZM3BrMFZnWUZaTkVlZkp0aEtwWmt3RXFFS1Jza0M1VVJUY2ZDdGtnNllFX213NGtVcDJGQzBBdWhrOHAxY0Zvc1NvaWNMdkQyZWVjTGc0VDlwWkV1VE9kbkFhSQ?oc=5)** - Automotive World (2026-12-04T06:30) [score: 1.3] _[検索 / 2媒体が報道]_
-  - 原題: Nissan Elgrand wins 2026-2027 Japan Car of the Year award
-  - 要約: 日産の新型エルグランドが2026-2027年の日本カー・オブ・ザ・イヤーに選ばれたと報じられている。
-- **[新型エルグランドが日本カー・オブ・ザ・イヤーに](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTFY2MjFRZC1zTnJPSndmdWd4bWozWlgzem1oUFQzR0R5ZUtPeWpUOWM5NUd6RW1Kc1VSMjA0dVdQaDZtZDg5djQ4ZldQR2ZqdDQ1ZFJMaUJRMFVrMmNObkRscHhtcURXbmlNZUhxN3JaU1VZNDctYmxlMnVhODg4MTdiN1hpRHJIX1V6YlZjU19yTW9LN2RJT0V5SVkxM0RjU3Bn?oc=5)** - Japan Today (2026-12-04T06:45) [score: 1.3] _[検索 / 2媒体が報道]_
-  - 原題: All-new Nissan Elgrand named 2026-2027 Japan Car of the Year
-  - 要約: ジャパン・トゥデイによると、全面刷新された日産エルグランドが2026-2027日本カー・オブ・ザ・イヤーに選出された。
-- **[東京の駅で女子学生突き落とし、中国人の男を訴追](https://news.google.com/rss/articles/CBMimAFBVV95cUxPR3pWQmNwOG9pYmFhYkZCQndOLVd4cVFGbTZXYUtkUDh6N1o1c25PV0l1aFRqU3VDSV9jbDVQbERhT29XYmhxQmQ3eEsza2l3aUcyNXVwVDF4NTJOczBGUjV6cUs1M0xPVW9xNWV3dnRTbmFuN3pKY19RVXBwS2E3MjBpTm5sU0w5aDZWaVJPQ1hOM0dobGpYcw?oc=5)** - The New York Times (2026-12-03T15:29) [score: 1.279] _[検索 / 2媒体が報道]_
+- **[日本の裁判所、海外の同性婚を認める画期的判断](https://news.google.com/rss/articles/CBMitAFBVV95cUxPWExnSzR2VVoxaWFvQU5ZQlhDWmgxa1g3VnFrUzEzTzUtYXIyNzhHUzhsamFFSGlQUmFfbHN5aEtVMUhUdllGdXRORWFLdWFoYmhIem8xaFRwREdmTElXV3lyRzJQelNTeDJxRnBkT05zckt3WkNwOFdjVkRaLUMxcEtlZUJmVkNnVlRWRG1vRU1ndlhLb3UyUTVYaDN0V3MxMlhUTGl4NEpJRzA0T1duZnNNVGE?oc=5)** - NBC News (2026-12-04T14:26) [score: 1.448] _[検索 / 3媒体が報道]_
+  - 原題: Japan court ruling recognizes an overseas same-sex marriage in landmark ruling
+  - 要約: NBCニュースは、日本の裁判所が海外で行われた同性婚を認定する判決を出したと伝えた。画期的な判断だとしている。
+- **[海外での同性婚を日本の裁判所が初認定、「画期的」判決](https://news.google.com/rss/articles/CBMitwFBVV95cUxPT3loLWE3eFRHX19EakRiZWJZWEZYeXBxTWJSbnRuS0pTbHQxVFR2aW85a0UwbnVDTC1PUnEzc09SYWdlNUhrOGdJR1Q5MThrY2FubVhGLUZWNHNLOWxIVXNUSVZlOVBqM1RPUWtrRWswZjBDNlp0M29JZ1VLRFMyQjVjSEZKamRlOWhDZjg2eTFoTzAxNUZGQnBmMEJMTDVGU0NxTG9INnZ5VHlVWmpucWpOeHA4MjA?oc=5)** - Reuters (2026-12-04T10:49) [score: 1.434] _[検索 / 3媒体が報道]_
+  - 原題: 'Groundbreaking' Japan court ruling recognises overseas same-sex marriage
+  - 要約: ロイターによると、日本の裁判所が海外で成立した同性婚を認める判断を示した。報道は「画期的」な判決としている。
+- **[東京の駅で女子学生突き落とし、中国人の男を訴追](https://news.google.com/rss/articles/CBMimAFBVV95cUxPR3pWQmNwOG9pYmFhYkZCQndOLVd4cVFGbTZXYUtkUDh6N1o1c25PV0l1aFRqU3VDSV9jbDVQbERhT29XYmhxQmQ3eEsza2l3aUcyNXVwVDF4NTJOczBGUjV6cUs1M0xPVW9xNWV3dnRTbmFuN3pKY19RVXBwS2E3MjBpTm5sU0w5aDZWaVJPQ1hOM0dobGpYcw?oc=5)** - The New York Times (2026-12-03T15:29) [score: 1.193] _[検索 / 2媒体が報道]_
   - 原題: Chinese Man Accused of Pushing Student to Her Death at Tokyo Train Station
   - 要約: 米ニューヨーク・タイムズは、東京の駅で学生の女性を線路に突き落として死亡させたとして、中国人の男が訴えられていると報じた。
-- **[片山氏、ベッセント氏との会談後に「大胆な為替対応」示唆](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRVp4RE9GN0xydVVqQ0lNbEJsLVpSWXlRdWE3cVd4V3FCUW04MUpZSTh1QmVGeGxoMUhtdWZyT0dZR3ljSHZjTVh1VWJKR0VOYXhrVzRhYWo4dVdZSUpVUU5kWGw2R2pIX0lHaU5aYVJLNC1xM3E2Q3MwdDNFb2duOEx3UlFNMmVQcHdMcW1QTVpOMHhWSDE1ZHdXTmlsa0QzXzF1X2RGWHUyZw?oc=5)** - FXStreet (2026-12-03T14:57) [score: 1.277] _[検索 / 2媒体が報道]_
+- **[片山氏、ベッセント氏との会談後に「大胆な為替対応」示唆](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRVp4RE9GN0xydVVqQ0lNbEJsLVpSWXlRdWE3cVd4V3FCUW04MUpZSTh1QmVGeGxoMUhtdWZyT0dZR3ljSHZjTVh1VWJKR0VOYXhrVzRhYWo4dVdZSUpVUU5kWGw2R2pIX0lHaU5aYVJLNC1xM3E2Q3MwdDNFb2duOEx3UlFNMmVQcHdMcW1QTVpOMHhWSDE1ZHdXTmlsa0QzXzF1X2RGWHUyZw?oc=5)** - FXStreet (2026-12-03T14:57) [score: 1.191] _[検索 / 2媒体が報道]_
   - 原題: Japan’s Katayama signals bold FX action after talks with Bessent
   - 要約: FXStreetによると、日本の片山氏が米国のベッセント氏との協議後、必要なら為替で大胆な行動をとる姿勢を示したと報じられている。
-- **[RIZINの試合でスラムKO、日本の格闘家が死亡](https://news.google.com/rss/articles/CBMikwFBVV95cUxQUE53cWt0cG1NTEZ1QnRBdlNqTUg5VnNNVUJjenNBOWtGUkkzaHNDYlFiZUZ4UE9PSkR5OWJ5clJDeFFGNWdTM0RrcDA0Sm1wNkdaV0haT0toQ1ZvdkJ2clg0OXBvbG9MMlhvdzVqbVJod2JONHdMZ1VSX1NUVjlBZVI1ampqb0ZpOVFncm5sbjNlX0E?oc=5)** - The New York Times (2026-12-01T20:40) [score: 1.276] _[検索 / 3媒体が報道]_
+- **[RIZINの試合でスラムKO、日本の格闘家が死亡](https://news.google.com/rss/articles/CBMikwFBVV95cUxQUE53cWt0cG1NTEZ1QnRBdlNqTUg5VnNNVUJjenNBOWtGUkkzaHNDYlFiZUZ4UE9PSkR5OWJ5clJDeFFGNWdTM0RrcDA0Sm1wNkdaV0haT0toQ1ZvdkJ2clg0OXBvbG9MMlhvdzVqbVJod2JONHdMZ1VSX1NUVjlBZVI1ampqb0ZpOVFncm5sbjNlX0E?oc=5)** - The New York Times (2026-12-01T20:40) [score: 1.179] _[検索 / 3媒体が報道]_
   - 原題: Japanese MMA fighter dies after suffering injuries from slam knockout in Rizin bout - The Athletic
   - 要約: ニューヨーク・タイムズは、日本のMMA選手がRIZINの試合中にスラム（叩きつけ）によるKOで負傷し、その後死亡したと報じている。
-- **[日本の格闘家・関原翔さん35歳、スラム式KOによる頭部負傷で死去](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzk1a3prRTBnLTE5c0U0S1JnSGYyc2ZaR1RGM0NJV0NPam5HLW83cnNTRlpSVkVBckRIdzNqaFBnVjBETzJraUV6OEUwemtQaFl3VmQ5bmZVQ0FkVDhyV0Y1c05IOG9wRXZJVzdOOFcwRjFkX1RlVUJaUWV3dEhsaEdyS3FnR3NWcy1Qci1rdC11LThwdGZ4cDVvalA?oc=5)** - ESPN (2026-12-01T18:06) [score: 1.266] _[検索 / 3媒体が報道]_
+- **[日本の格闘家・関原翔さん35歳、スラム式KOによる頭部負傷で死去](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzk1a3prRTBnLTE5c0U0S1JnSGYyc2ZaR1RGM0NJV0NPam5HLW83cnNTRlpSVkVBckRIdzNqaFBnVjBETzJraUV6OEUwemtQaFl3VmQ5bmZVQ0FkVDhyV0Y1c05IOG9wRXZJVzdOOFcwRjFkX1RlVUJaUWV3dEhsaEdyS3FnR3NWcy1Qci1rdC11LThwdGZ4cDVvalA?oc=5)** - ESPN (2026-12-01T18:06) [score: 1.168] _[検索 / 3媒体が報道]_
   - 原題: Japanese MMA fighter Sho Sekihara, 35, dies from head injuries in slam knockout
   - 要約: ESPNは、日本のMMA選手・関原翔さん（35）が試合中のスラム（叩きつけ）によるKOで頭部に負傷を負い、死亡したと報じている。
-- **[関原翔さん、スラムでKOされ死去　日本のMMA選手](https://news.google.com/rss/articles/CBMidkFVX3lxTE9VSU5lRFRSZTZfUmpjTXI4Vm1NS1MxbXdtSHEzdHlmQkRxZHQxU0IwNzE4aUxVTEFWOHJSSzBkMThqalB4QlJ6NGx5dFRpcm01QzRyVEM3b25HajBUNWRWbnJyb0JkNGJSRFFJd0NzcmFuRkl4bXc?oc=5)** - BBC (2026-12-01T16:12) [score: 1.258] _[検索 / 3媒体が報道]_
+- **[関原翔さん、スラムでKOされ死去　日本のMMA選手](https://news.google.com/rss/articles/CBMidkFVX3lxTE9VSU5lRFRSZTZfUmpjTXI4Vm1NS1MxbXdtSHEzdHlmQkRxZHQxU0IwNzE4aUxVTEFWOHJSSzBkMThqalB4QlJ6NGx5dFRpcm01QzRyVEM3b25HajBUNWRWbnJyb0JkNGJSRFFJd0NzcmFuRkl4bXc?oc=5)** - BBC (2026-12-01T16:12) [score: 1.16] _[検索 / 3媒体が報道]_
   - 原題: Sho Sekihara: Japanese MMA fighter dies after suffering slam knockout
   - 要約: BBCは、日本の総合格闘技選手・関原翔さんが試合でスラム（叩きつけ）によるKOを受けた後に死亡したと伝えている。
-- **[片山氏、ベッセント氏との会談の有無に言及避ける](https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ3ljaUhzSFpPUjdqb05MU1hOZjVfR3VGdUpHdkhlSnVjY2VNdFJ1WlYxR2xpd0p4RHZCNXBMY2VmYllyYzJoMEFSNFA1OXF2di1aQmxvMjlHeTRCdVh2OUloRDBLLXg4OGE2TGcyTk1FWHpEbWpIbmdQTTBzU2NYNWVkVkNuNDJmMVZteWdVWk1oR0ttSS1qVEU3TEgzOFgydXp2eEVmZU5zM01rdERZbmUzdw?oc=5)** - Bloomberg.com (2026-12-03T02:46) [score: 1.233] _[検索 / 2媒体が報道]_
+- **[片山氏、ベッセント氏との会談の有無に言及避ける](https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ3ljaUhzSFpPUjdqb05MU1hOZjVfR3VGdUpHdkhlSnVjY2VNdFJ1WlYxR2xpd0p4RHZCNXBMY2VmYllyYzJoMEFSNFA1OXF2di1aQmxvMjlHeTRCdVh2OUloRDBLLXg4OGE2TGcyTk1FWHpEbWpIbmdQTTBzU2NYNWVkVkNuNDJmMVZteWdVWk1oR0ttSS1qVEU3TEgzOFgydXp2eEVmZU5zM01rdERZbmUzdw?oc=5)** - Bloomberg.com (2026-12-03T02:46) [score: 1.147] _[検索 / 2媒体が報道]_
   - 原題: Japan’s Katayama Declines to Comment on Possible Bessent Talks
   - 要約: ブルームバーグは、日本の片山氏が米財務長官ベッセント氏との会談の可能性について、コメントを控えたと伝えた。
-- **[片山氏「必要なら為替で大胆な行動」](https://news.google.com/rss/articles/CBMiswFBVV95cUxNdmFpdGtYcklUbGxpZkdka1MxdmxITUNESVJOZ3MyMXlzS2JzUmVIZEVfMHJxSkFybFZia3R3Vi1hal9BSkkyY3VSZXFBODI4Tk96YXlmNU9EMXJKZFpEQ05VUG1OM01WcmR0b2Z0NFpVdTFtRmptZm9NeGdwUmtWZ3hMMi15ME1Kam9IR2hETGVEdWplVTJ5VTVnTGJYcmlVU0NPbTI1dEVFTXlkRDY1MHFsYw?oc=5)** - Bloomberg.com (2026-12-02T00:51) [score: 1.139] _[検索 / 2媒体が報道]_
+- **[「書道」、ユネスコ無形文化遺産に登録決定](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZDVmMEZ6V1RvOUs2LVRGeXZLT29JM1FNZmhHQzVvSEdWSHdpb014elNBNkR4MkRXTjV0ZVFmdy1JY3c0aDFTTDBZazJMMnJrd1IwVXJRMzRuVERJaklKWFpRYnp3VWNqMXcxaHpGZTRmRG90Vl9aVFFySXZOQzVyLWVRaDRqZll2SUtPWU1oSlA4RzN6dGNkTkdHQVRNN2NUWGlOMkEzeUpDOWN0TXc?oc=5)** - Japan Today (2026-12-02T06:55) [score: 1.076] _[検索 / 2媒体が報道]_
+  - 原題: Japanese calligraphy approved as UNESCO intangible cultural heritage
+  - 要約: ジャパン・トゥデイは、日本の書道がユネスコの無形文化遺産として登録が承認されたと報じている。
+- **[片山氏「必要なら為替で大胆な行動」](https://news.google.com/rss/articles/CBMiswFBVV95cUxNdmFpdGtYcklUbGxpZkdka1MxdmxITUNESVJOZ3MyMXlzS2JzUmVIZEVfMHJxSkFybFZia3R3Vi1hal9BSkkyY3VSZXFBODI4Tk96YXlmNU9EMXJKZFpEQ05VUG1OM01WcmR0b2Z0NFpVdTFtRmptZm9NeGdwUmtWZ3hMMi15ME1Kam9IR2hETGVEdWplVTJ5VTVnTGJYcmlVU0NPbTI1dEVFTXlkRDY1MHFsYw?oc=5)** - Bloomberg.com (2026-12-02T00:51) [score: 1.054] _[検索 / 2媒体が報道]_
   - 原題: Japan’s Katayama Says Will Take Bold FX Action If Necessary
   - 要約: ブルームバーグによると、日本の片山氏は必要があれば為替市場で大胆な対応を取ると述べたとされる。
-- **[東京で女性を線路に突き落とし、中国人学生を逮捕](https://news.google.com/rss/articles/CBMiqAFBVV95cUxONVlBWjY5SHFTOUFPekxIZjlick9zSjNiOWI5NzdVb0YtakNFYVFOXzVxQkM4UTNDeUVmQVRhTWRKX21uUGxJZWNKSnJoMGNYVkpKMGl2dmV4dmhBNjhPT2FlblFfaTU5YUJfSkVCNnhBRmZlRE5kX2diSDhRbW01bTJrOEJkaHJPR3lucDFCQkZkS2dtMkUwSmRVSlZyZXFEc1huTDVMRVQ?oc=5)** - The Japan Times (2026-12-01T04:11) [score: 1.065] _[検索 / 2媒体が報道]_
-  - 原題: Chinese student arrested after pushing woman into path of train in Tokyo
-  - 要約: ジャパン・タイムズは、東京で女性を電車の進路に突き落としたとして、中国人留学生が逮捕されたと報じている。
-- **[『ビヒモス!』など公開、賞レース本格化](https://deadline.com/2026/12/indie-films-opening-behemoth-the-gallerist-nuisance-bear-1237240941/)** - Deadline (2026-12-04T21:15) [score: 1.0] _[エンタメ]_
-  - 原題: ‘Behemoth!’, ‘The Gallerist’ Join Sundance Top Doc ‘Nuisance Bear’, Tehran-Set ‘The Friend’s House Is Here’– Specialty Preview
-  - 要約: デッドラインによると、『ビヒモス!』の拡大公開に加え、サンダンス最高賞ドキュメンタリー『Nuisance Bear』など話題作が限定公開。ソニー・ピクチャーズ・クラシックスはカンヌ受賞アニメ『Iron Boy』で、MUBIはアンドリュー・ヘイ監督作でアカデミー賞キャンペーンを始めるとしている。
+- **[欧州、ウクライナ和平交渉を推進　ロシア発の新たな疑惑も](https://www.france24.com/en/europe-pushes-for-ukraine-peace-talks-as-russia-fuels-new-controversy)** - France 24 (2026-12-05T12:58) [score: 1.0] _[国際]_
+  - 原題: Europe pushes for Ukraine peace talks as Russia fuels new controversy
+  - 要約: 欧州が戦争終結に向け、ロシアを交渉のテーブルに就かせようと改めて働きかけていると報じられている。今週、英仏首脳が戦争継続の必要性を話し合ったとされる日本語の会話記録が浮上したが、英仏両政府は稚拙な偽造だとして否定しているという。
+- **[ハルマークのPS型オーナメント、20ドルの好再現](https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale)** - The Verge (2026-12-05T10:49) [score: 1.0] _[IT]_
+  - 原題: Hallmark’s PlayStation ornament is a great console replica for just $20
+  - 要約: 米ハルマークの「キープセイク」オーナメントが、1995年発売の初代プレイステーションを精巧に再現していると紹介。希望小売価格28.99ドルが割引され20ドルで入手できるとしている。
+- **[映画『Behemoth!』、名門スコアリングステージで撮影](https://variety.com/2026/film/features/behemoth-scoring-stages-los-angeles-locations-1236965316/)** - Variety (2026-12-05T18:30) [score: 1.0] _[エンタメ]_
+  - 原題: How ‘Behemoth!’ Shot on Historic Hollywood Scoring Stages and Doubled L.A. for Chicago and Boston
+  - 要約: ペドロ・パスカル主演、トニー・ギルロイ監督の『Behemoth!』が、フォックスのニューマン・スコアリングステージなど歴史あるスタジオで撮影されたと報じられた。ロサンゼルスをシカゴやボストンに見立てた撮影も行われたという。
+- **[中国の探査機「天問2号」、小惑星から初のサンプル採取](https://www.scmp.com/news/china/science/article/3376984/chinas-tianwen-2-probe-collects-first-samples-near-earth-asteroid-2016-ho3)** - South China Morning Post (2026-12-05T13:21) [score: 1.0] _[アジア]_
+  - 原題: China’s Tianwen-2 probe collects first samples from near-Earth asteroid 2016 HO3
+  - 要約: 中国国家宇宙局によると、探査機「天問2号」が地球の準衛星である小惑星2016 HO3から初めて試料を採取した。土曜に小惑星表面に短時間着地したとされ、米国・日本に続くサンプルリターンに向けた節目だと報じられている。
