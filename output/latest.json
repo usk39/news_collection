@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:18:20+00:00",
+  "generated_at": "2026-12-13T05:00:28+00:00",
   "channels": [
     {
       "name": "すみれ&あおいの時事ニュース【すみあお時事】",
@@ -18,12 +18,42 @@
       "related_news": false,
       "videos": [
         {
+          "video_id": "OAFU03AvMqQ",
+          "title": "【物議】ロバート･ダウニー･Jrが共演者をスルー!? アベンジャーズイベント動画が大拡散!【すみあお時事】",
+          "url": "https://www.youtube.com/watch?v=OAFU03AvMqQ",
+          "published_at": "2026-12-12T11:00:12Z",
+          "view_count": 1109,
+          "like_count": 2,
+          "comment_count": 0,
+          "interest_weight": 1.0,
+          "keywords": [
+            "時事",
+            "物議",
+            "ロバート",
+            "ダウニー",
+            "Jr",
+            "スルー",
+            "アベンジャーズイベント",
+            "共演者"
+          ],
+          "keywords_en": [],
+          "comment_keywords": [],
+          "story_en": "",
+          "search_entities": [],
+          "source_links": [
+            "https://www.complex.com/pop-culture/a/helen-storms/viral-footage-downey-liu-snub",
+            "https://www.newsbreak.com/just-jared-291401107/5058593986371-what-simu-liu-said-about-robert-downey-jr-amid-that-viral-avengers-doomsday-clip",
+            "https://dova-s.jp/"
+          ],
+          "overseas_news": []
+        },
+        {
           "video_id": "SFYXEVsR0og",
           "title": "【速報】市川市動植物園のアイドル｢パンチくん｣急死...世界中が涙した早すぎる別れ【すみあお時事】",
           "url": "https://www.youtube.com/watch?v=SFYXEVsR0og",
           "published_at": "2026-12-11T12:30:16Z",
-          "view_count": 71,
-          "like_count": 3,
+          "view_count": 179,
+          "like_count": 7,
           "comment_count": 0,
           "interest_weight": 0.5,
           "keywords": [
@@ -51,10 +81,10 @@
           "title": "ブーメラン? ジミー･キンメルがジョン･ウェインを｢亡くなった人種差別主義者｣と批判→自身の過去の黒塗りメイクが再び問題に…【すみあお時事】",
           "url": "https://www.youtube.com/watch?v=mFTq1tbrcy0",
           "published_at": "2026-12-11T11:00:33Z",
-          "view_count": 481,
-          "like_count": 15,
+          "view_count": 746,
+          "like_count": 22,
           "comment_count": 3,
-          "interest_weight": 0.5,
+          "interest_weight": 0.67,
           "keywords": [
             "すみあお時事",
             "キンメル",
@@ -66,7 +96,18 @@
             "人種差別主義者"
           ],
           "keywords_en": [],
-          "comment_keywords": [],
+          "comment_keywords": [
+            "批判",
+            "MAGA",
+            "アメリカ",
+            "トランプ",
+            "大統領",
+            "過去",
+            "キンベル",
+            "ジョン",
+            "ウェイン",
+            "ネタ"
+          ],
           "story_en": "",
           "search_entities": [],
           "source_links": [
@@ -89,7 +130,7 @@
           "title": "いなばペットフード､猫用｢チャオ｣から基準値2倍超のカビ毒を検出…農水省は出荷停止を指導､それでも回収･謝罪の告知なし?【すみあお時事】",
           "url": "https://www.youtube.com/watch?v=jCbvxWDBs04",
           "published_at": "2026-12-10T11:00:30Z",
-          "view_count": 297,
+          "view_count": 320,
           "like_count": 12,
           "comment_count": 2,
           "interest_weight": 0.5,
@@ -126,7 +167,7 @@
           "title": "GTA6､ゲーム内の｢台湾の旗｣に中国が猛反発! 中国では販売されていないのにボイコット呼びかけ､国営メディアは修正を要求､実況配信は打ち切り… 【すみあお時事】",
           "url": "https://www.youtube.com/watch?v=bSTC_pBgn4Q",
           "published_at": "2026-12-09T11:00:37Z",
-          "view_count": 508,
+          "view_count": 538,
           "like_count": 26,
           "comment_count": 5,
           "interest_weight": 0.5,
@@ -164,10 +205,10 @@
           "title": "HBOドラマの撮影現場にトランスジェンダーの旗…原作者J･K･ローリングとの対立はなぜ続く?【すみあお時事】",
           "url": "https://www.youtube.com/watch?v=IzqDI4v4Zdc",
           "published_at": "2026-12-07T11:00:07Z",
-          "view_count": 1525,
+          "view_count": 1557,
           "like_count": 36,
           "comment_count": 7,
-          "interest_weight": 1.38,
+          "interest_weight": 1.4,
           "keywords": [
             "すみあお時事",
             "ローリング",
@@ -221,7 +262,7 @@
           "title": "【大騒動】アベンジャーズイベントに常習犯が乱入! クリス･ヘムズワース､豪プレミアでアリアナ･グランデを掴んだのと同じ男に襲われる!【すみあお時事】",
           "url": "https://www.youtube.com/watch?v=pCyvTFqngyI",
           "published_at": "2026-12-06T11:00:23Z",
-          "view_count": 1163,
+          "view_count": 1164,
           "like_count": 7,
           "comment_count": 1,
           "interest_weight": 1.05,
@@ -254,7 +295,7 @@
           "title": "映画｢VIVANT｣､初日興収17億円で鬼滅越えの日本歴代1位に!【すみあお時事】",
           "url": "https://www.youtube.com/watch?v=wZs1nAkaAjc",
           "published_at": "2026-12-05T11:00:35Z",
-          "view_count": 1204,
+          "view_count": 1206,
           "like_count": 7,
           "comment_count": 1,
           "interest_weight": 1.09,
@@ -286,10 +327,10 @@
           "title": "【大炎上】実写版｢ボルトロン｣予告編にファン激怒! ｢パワーレンジャーの地獄か?｣…ヘンリー･カヴィルの出番は3シーンだけ?【すみあお時事】",
           "url": "https://www.youtube.com/watch?v=1GsB64SrqL4",
           "published_at": "2026-12-05T03:00:19Z",
-          "view_count": 2129,
-          "like_count": 37,
+          "view_count": 2198,
+          "like_count": 38,
           "comment_count": 12,
-          "interest_weight": 1.92,
+          "interest_weight": 1.98,
           "keywords": [
             "大炎上",
             "すみあお時事",
@@ -302,9 +343,9 @@
           ],
           "keywords_en": [],
           "comment_keywords": [
-            "ボルテス",
             "アニメ",
             "デザイン",
+            "ボルテス",
             "ハリウッド",
             "ロボット",
             "ガンダム",
@@ -361,9 +402,9 @@
             "クリスマスセール",
             "ワンピース",
             "ロッキーホラーショーネタ",
-            "批判",
-            "犬呼",
-            "相変"
+            "紅白",
+            "全裸",
+            "披露"
           ],
           "story_en": "",
           "search_entities": [],
@@ -383,7 +424,7 @@
           "title": "｢クレイフェイス｣が中国で大逆転! 1日で｢スーパーガール｣の中国興収を超えて黒字確定へ…DC史上最低になった｢スーパーガール｣との明暗...【すみあお時事】",
           "url": "https://www.youtube.com/watch?v=9VXppCaZFFc",
           "published_at": "2026-12-02T11:00:17Z",
-          "view_count": 987,
+          "view_count": 992,
           "like_count": 32,
           "comment_count": 4,
           "interest_weight": 0.89,
@@ -402,13 +443,13 @@
             "クレイフェイス",
             "ヴィラン",
             "中国",
-            "ヒット",
             "ホラー",
+            "ヒット",
             "バットマン",
             "マンオブトゥモロー",
             "ジャスティスリーグ",
             "ワンチャン",
-            "映画市場"
+            "自体"
           ],
           "story_en": "",
           "search_entities": [],
@@ -437,7 +478,7 @@
           "title": "ちいかわクリスマスマーケット､初日で大炎上! ｢まさに地獄｣と中国SNSで話題に...中国ファンから｢ホラーなクリスマス｣､｢行かなくてよかった｣と悲鳴!【すみあお時事】",
           "url": "https://www.youtube.com/watch?v=jJYok_2o_1M",
           "published_at": "2026-11-30T11:00:25Z",
-          "view_count": 536,
+          "view_count": 540,
           "like_count": 26,
           "comment_count": 3,
           "interest_weight": 0.5,
@@ -452,18 +493,7 @@
             "ホラー"
           ],
           "keywords_en": [],
-          "comment_keywords": [
-            "ヤー",
-            "中国人",
-            "日本人",
-            "地獄だった・・・",
-            "グッズが飛びように売れていた",
-            "ジャンプフェスタ",
-            "ジジイ",
-            "ファン",
-            "転売",
-            "大挙"
-          ],
+          "comment_keywords": [],
           "story_en": "",
           "search_entities": [],
           "source_links": [
@@ -483,7 +513,7 @@
           "title": "アスモンゴールドが｢007 First Light｣のノミネートをめぐり､ジェフ･キーリーに反論!【すみあお時事】",
           "url": "https://www.youtube.com/watch?v=tgX5Lo6_6Xk",
           "published_at": "2026-11-29T11:00:37Z",
-          "view_count": 1141,
+          "view_count": 1142,
           "like_count": 6,
           "comment_count": 2,
           "interest_weight": 1.03,
@@ -521,7 +551,7 @@
           "title": "ワーナー･ブラザーズ(WB)が｢マルフォイド｣に著作権侵害訴訟起こす! ファン活動への大弾圧!?【すみあお時事】",
           "url": "https://www.youtube.com/watch?v=Qr8Uug1wyX4",
           "published_at": "2026-11-28T11:00:22Z",
-          "view_count": 494,
+          "view_count": 497,
           "like_count": 6,
           "comment_count": 1,
           "interest_weight": 0.5,
@@ -550,7 +580,7 @@
           "title": "【ディズニー新作】｢Hexed｣は大コケする? 製作費2億ドル超なのに｢引用だらけのごちゃごちゃ映画｣と酷評…【すみあお時事】",
           "url": "https://www.youtube.com/watch?v=Mdy0sOU8fKE",
           "published_at": "2026-11-27T11:00:15Z",
-          "view_count": 6659,
+          "view_count": 6668,
           "like_count": 75,
           "comment_count": 25,
           "interest_weight": 3.0,
@@ -829,59 +859,6 @@
             "https://soundeffect-lab.info/"
           ],
           "overseas_news": []
-        },
-        {
-          "video_id": "foEjEPwwUCs",
-          "title": "アダム･ドライバー､幻の｢ザ･ハント･フォー･ベン･ソロ｣の打ち切りを｢犯罪的｣と非難! ベン･ソロ映画はなぜ実現しなかった?【すみあお時事】",
-          "url": "https://www.youtube.com/watch?v=foEjEPwwUCs",
-          "published_at": "2026-11-19T11:00:29Z",
-          "view_count": 946,
-          "like_count": 28,
-          "comment_count": 7,
-          "interest_weight": 0.85,
-          "keywords": [
-            "ベン",
-            "ソロ",
-            "すみあお時事",
-            "映画",
-            "アダム",
-            "ドライバー",
-            "ハント",
-            "フォー"
-          ],
-          "keywords_en": [],
-          "comment_keywords": [
-            "ファン",
-            "映画",
-            "SW",
-            "ウォッチシャドウサイド",
-            "レヴェル",
-            "ディズニー",
-            "シークエル",
-            "キャスリーン",
-            "ドラマ",
-            "随分"
-          ],
-          "story_en": "",
-          "search_entities": [],
-          "source_links": [
-            "https://thatparkplace.com/adam-driver-calls-cancellation-of-the-hunt-for-ben-solo-criminal/",
-            "https://fandomwire.com/adam-driver-1-crucial-kylo-ren-scene-was-never-meant-to-be-made/",
-            "https://belphegor729.hatenablog.com/entry/SWROS3",
-            "https://people.com/adam-driver-disney-turned-down-star-wars-sequel-ben-solo-11833519",
-            "https://bsky.app/profile/bitchuation.bsky.social/post/3m3sqkb27ms25",
-            "https://screenonline.jp/_ct/17366647",
-            "https://www.fanthatracks.com/news/film-music-tv/the-hunt-for-ben-solo-billboard-on-times-square-celebrates-one-year-anniversary-of-reveal/",
-            "https://www.disney.co.jp/publishing/news/20260515_t19",
-            "https://www.filmaffinity.com/us/film501697.html",
-            "https://commons.nicovideo.jp/",
-            "https://www.ac-illust.com/",
-            "https://aivoice.jp/product/aivoice2_kotone/",
-            "https://bgmer.net/",
-            "https://dova-s.jp/",
-            "https://soundeffect-lab.info/"
-          ],
-          "overseas_news": []
         }
       ]
     },
@@ -896,10 +873,10 @@
           "title": "【海外の反応】「アベンジャーズ／ドゥームズデイ」のイベントでロバート・ダウニーJr.がアジア系のシム・リウを無視したのではないかと大炎上！ファンの間で激論が交わされる事態に",
           "url": "https://www.youtube.com/watch?v=E2alSDVHn24",
           "published_at": "2026-12-10T22:00:19Z",
-          "view_count": 177295,
-          "like_count": 4363,
-          "comment_count": 729,
-          "interest_weight": 0.5,
+          "view_count": 197099,
+          "like_count": 4523,
+          "comment_count": 758,
+          "interest_weight": 0.54,
           "keywords": [
             "アベンジャーズ",
             "ドゥームズデイ",
@@ -954,16 +931,16 @@
               "title_ja": "シム・リウ、撮影現場の実情を語る"
             },
             {
-              "title": "Simu Liu shares experience with Robert Downey Jr on 'Avengers: Doomsday' set amid snub controversy",
-              "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPdC1ndDF2YlhXdEs5RW5oa2NVNmdOWEZuSXQ1aXhWY3VaV2JITWkzM0plRlAyalg2czhkM2FpR2RyZno5Ylg3QXN2YnhEck5VMFcwVTNTT2hpTGl5VW1yNjI4NHdsX1ZDaXJiQUgzcXZwMFhvY2kxeExwYkZzR1h4bGxYTy1CQ1R2c3ZxSjhqUXJLWkJxbTFrUExfR2hWYW9OcFdLb0FHZ2FiNnFqVzhWNElQUWRBZDM5RDg2LXlTYUxfbjBtdVVaRkVNbzBsaDQ4WDdlbGVuMEZGUVpKU0Y5LVlxV1gzYnFITjhrNTYwNmxBVENidnE5Mk8xSGFLZm9hdEZjM0Qwcmx6Mk5RV3VrM0VIV25xT3VCYkNvN3hQYw?oc=5",
-              "source": "The Times of India",
-              "summary": "Simu Liu shares experience with Robert Downey Jr on 'Avengers: Doomsday' set amid snub controversy The Times of India",
-              "published_at": "2026-12-10T01:53:00+00:00",
+              "title": "Did Robert Downey Jr. snub Simu Liu? What the London clip shows and what has been said",
+              "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSVAwdHhLV0gyTXJ3ZEdxR2JFQzVISjBBNUpYT0dBZ3BoYTF4NURrblh3amVoRzBGYnNFSl9CSzVabFltMnhXMkNJd0JkSERPN2JUWGpZYjNRb1lTWFFwbXFNWnQtZnJzcXJSZlBUWjY5UDQ3ZTFHQVV6NWJDcDdXV01hRk9kc210eHBNMlFaMFhFLTYtdUQxMGNIRlpOeG1BLTNwZU9B?oc=5",
+              "source": "Nacionale",
+              "summary": "Did Robert Downey Jr. snub Simu Liu? What the London clip shows and what has been said Nacionale",
+              "published_at": "2026-12-11T19:25:30+00:00",
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "summary_ja": "タイムズ・オブ・インディアは、「無視」騒動のさなか、シム・リウが『アベンジャーズ／ドゥームズデイ』現場でのロバート・ダウニーJr.との経験を語ったと報じている。",
-              "title_ja": "シム・リウ、ダウニーJr.との共演を語る"
+              "title_ja": "ダウニーJr.がシム・リウを無視? ロンドンの映像が波紋",
+              "summary_ja": "ロバート・ダウニー・Jr.がロンドンでのイベントでシム・リウを無視したのではないかとの見方が広がっていると報じられている。記事は実際の映像の内容と関係者の発言を検証している。"
             },
             {
               "title": "Robert Downey Jr. Had a Reason for Walking Past Simu Liu — Source",
@@ -1056,10 +1033,10 @@
           "title": "「ほとんど作り直してた」ディズニー最新作「ビリーと魔法のはじまり」の興行収入が2週目で急落！？あの「ウィッシュ」「ストレンジワールド」をも下回りゲームセット。ゴタゴタすぎる制作の舞台裏も報じられる",
           "url": "https://www.youtube.com/watch?v=xKZZKKkywBA",
           "published_at": "2026-12-08T22:00:17Z",
-          "view_count": 451763,
-          "like_count": 6005,
-          "comment_count": 1229,
-          "interest_weight": 1.25,
+          "view_count": 471258,
+          "like_count": 6083,
+          "comment_count": 1245,
+          "interest_weight": 1.29,
           "keywords": [
             "ウィッシュ",
             "ストレンジワールド",
@@ -1082,11 +1059,11 @@
             "主人公",
             "キャラデザ",
             "魔法",
-            "コケ",
+            "思想",
             "ゴリ",
-            "モブ",
-            "デザイン",
-            "思想"
+            "コケ",
+            "ビジュアル",
+            "ポリコレ"
           ],
           "story_en": "Disney's new animated film Hexed fell 64% in its second weekend at the North American box office, dropping below Wish and Strange World, amid reports that about 80% of the movie was remade in the nine months before release, with the protagonist's gender and the director changed, as director Fawn Veerasunthorn moves on to the 2028 film Clay.",
           "search_entities": [
@@ -1163,10 +1140,22 @@
               "title_ja": "ディズニー『Hexed』、2週目に64%減"
             },
             {
-              "title": "Disney’s ‘Hexed’ Drops 64% In Its Second Weekend, Falls Behind ‘Wish’",
+              "title": "'Hexed' Drops 64% in Second Weekend Box Office, Falls to Fourth Place With $7.2 Million",
+              "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVW5NbTctdGh0TXFKSEhScndOQm9YalhjS1czOTE2UWZOel9rYnItckxGVHRDSnZNbDl4c0J1NWZ5b2xfdWtiWVZIOHc4bDJib0d1S0R3M3pTVHNnWmhwSHFEc09KeWQzVVA4c0VqUzk0MXhyNWFzek0wUjgzSndSbjR5cjN1M1VOYTJTWDVMNk5CNW9TS092SVZVSEdZRTNPQzNRYk02YWJVWWtzSWc?oc=5",
+              "source": "WDW News Today",
+              "summary": "'Hexed' Drops 64% in Second Weekend Box Office, Falls to Fourth Place With $7.2 Million WDW News Today",
+              "published_at": "2026-12-07T16:57:41+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "title_ja": "『Hexed』2週目で興収64%減、4位に後退 720万ドル",
+              "summary_ja": "映画『Hexed』が公開2週目の週末興行収入で64%減となり、720万ドルで4位に落ちたと報じられている。"
+            },
+            {
+              "title": "Disney’s ‘Hexed’ Drops 64% In Weekend Two, Trails ‘Wish’",
               "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVEVKMHYyT0lHLXFBdElJZTNJUXM2RE9wdThjU0pKTlVFM05pT29zWVg5MjNJOVVrYm5MTGxneDVXbW1wdjhLRlg4MUZZWW1kOFFYY3JVUm50UmE0OEJMQ0ItT2dtNWx4V3hVYkVlaWk0UWRlRHREdl9ONFJRa19ST0xpbnEzcTQwV3dDbnIwaGFpaUV3N18tQV9R?oc=5",
               "source": "Cartoon Brew",
-              "summary": "Disney’s ‘Hexed’ Drops 64% In Its Second Weekend, Falls Behind ‘Wish’ Cartoon Brew",
+              "summary": "Disney’s ‘Hexed’ Drops 64% In Weekend Two, Trails ‘Wish’ Cartoon Brew",
               "published_at": "2026-12-07T16:08:14+00:00",
               "category": "search",
               "relation": "same",
@@ -1209,18 +1198,6 @@
               "relation_label": "同じ話題",
               "summary_ja": "ディズニーの『Hexed』の公開2週目の減少幅が、過去の不振作『ウィッシュ』や『ストレンジ・ワールド』より大きかったと伝えられている。",
               "title_ja": "『Hexed』、『ウィッシュ』超える2週目の落ち込み"
-            },
-            {
-              "title": "Disney’s Hexed drops to fourth place in its second weekend",
-              "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CdU9ac1ZfcnVzU0I5VDQ0ZmJKRjFqazR3dEFubW9DclNfdFV2ajFIZnJYeTlpSHZwV3BmUkJ1d04zWmdTRFZySlV0OVlHR05uVE01YV9iV25DdnItZ1RfNFd6V19DckE?oc=5",
-              "source": "IMDb",
-              "summary": "Disney’s Hexed drops to fourth place in its second weekend IMDb",
-              "published_at": "2026-12-07T03:23:28+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "title_ja": "ディズニー『Hexed』、公開2週目で4位に後退",
-              "summary_ja": "IMDbは、ディズニーの『Hexed』が公開2週目の週末興行で4位に順位を下げたと伝えている。"
             }
           ]
         },
@@ -1229,8 +1206,8 @@
           "title": "【反省ゼロ】「アベンジャーズドゥームズデイ」のイベントに参加していたクリスヘムズワースに男が飛びかかる！？その正体は昨年アリアナグランデに飛びついたあの配信者だった",
           "url": "https://www.youtube.com/watch?v=Fzd-vlynCTA",
           "published_at": "2026-12-06T22:00:22Z",
-          "view_count": 421920,
-          "like_count": 5227,
+          "view_count": 423513,
+          "like_count": 5239,
           "comment_count": 634,
           "interest_weight": 1.16,
           "keywords": [
@@ -1249,15 +1226,15 @@
           ],
           "comment_keywords": [
             "迷惑系",
-            "BAN",
             "プラットフォーム",
+            "BAN",
             "インフルエンサー",
             "自分",
-            "以上",
             "SNS",
             "ダメ",
             "イベント",
-            "インスタ"
+            "同罪",
+            "時点"
           ],
           "story_en": "Serial prankster Johnson Wen, who was jailed in Singapore for rushing Ariana Grande at the Wicked premiere, lunged at Chris Hemsworth during an Avengers: Doomsday event in Australia.",
           "search_entities": [
@@ -1317,8 +1294,8 @@
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "title_ja": "ヘムズワース、豪イベントでSNS迷惑系に接近される",
-              "summary_ja": "WIONは、オーストラリアで行われた映画『アベンジャーズ／ドゥームズデイ』の関連イベントで、クリス・ヘムズワースがSNSの迷惑系人物に突進されたと報じている。"
+              "summary_ja": "WIONは、オーストラリアで行われた映画『アベンジャーズ／ドゥームズデイ』の関連イベントで、クリス・ヘムズワースがSNSの迷惑系人物に突進されたと報じている。",
+              "title_ja": "ヘムズワース、豪イベントでSNS迷惑系に接近される"
             },
             {
               "title": "Chris Hemsworth Rushed By Celebrity Intruder At Avengers: Doomsday Event In Australia | WATCH",
@@ -1333,28 +1310,28 @@
               "title_ja": "ヘムズワースに乱入者が突進　豪イベントで騒動"
             },
             {
-              "title": "Who is Johnson Wen? Chris Hemsworth, Ariana Grande incidents prompt questions",
-              "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNjk0WmhmUWsyZWtDc2hrQk02Qk5WcEZ6QXNEUVFDYlJBdWcwNGtfWDVETERlQUdCcEhIR2hPaGxEUTJUdllMQVI3V244RTQyX05hZ0tNcGE5SVBMbUFJSXI4QjFwWkxfLV8yZGpsLTFYR2lIekRYMmZwY3lPZjhiS0VyYzZVcjBEZkptUXNpUGYyOURmWXJ0Vmd5dzZHVFU1R0ZJdmoyYzd2SGZtcjhrWER1M0tUWkZWVkFmS0FYYXVrWmhBV29JbXl5ZlRYRzRSNlFqSg?oc=5",
-              "source": "USA Today",
-              "summary": "Who is Johnson Wen? Chris Hemsworth, Ariana Grande incidents prompt questions USA Today",
-              "published_at": "2026-12-04T21:15:00+00:00",
+              "title": "Johnson Wen, notorious celeb gate-crasher who charged Chris Hemsworth, also rushed Ariana Grande",
+              "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPY0VES0NxdUI0amxGRTB2SURlUTlXZmZQdHZqekdGSEIyc0lyWWRnYVBZeXJiWC0xNTBpSUMtS0RVNzdEbWxONnRaWDJveThDb1RGUGlJTGtwM0dvZ0s5NWR2TnJhNmZmZ1VBUzdHaVRmXzVRVGxMQWx4TWR6cGo3Smh2d3NYOXVKaFlNTGh5d3JmLUNfYm13QnoxdDFJRUtEWnhXcWtKdXFrcjhCTEZGbTVWT3V0ejZYN1hSazBjUDE3cW5wREpfOFo3YlhJc0hvUXFrNkx0bzFtMUUyZ0pQamYyTHVpVzdZcXE0QjI2elo4RllyTVQzRl9sQURQMWgtVE1GYzFRSklyQmFsSjc5LXVaSdIBmAJBVV95cUxPTkFzM0d5RHg2cjF4M2hnaW9zQVJtUVRaems1NTQtX3F4WS1BenRHV0w0eWZ5S2pVbW5NcVl5Q0hEZXhvcnVWTlVJR2tjY0ZJbTFha2ZoaTJuTERSS01CWkxwV0N6YWg0bXc2eFF1bDc0cWdQaTd1VmpGdDVwb3JXYVhvYWFXby1PMlVsWUxrZlNEZi13bXcxUEdoQWRKYTdSd3E0aVd0eFQ0TTNHNlVlMXVabWpHQXNaM1htaHB6MldGcy1jdm9iR2w3WHk0bTBrUHF3RTdwUTFiWU16c2JCOVJ2dGUyS3BDem1fTVJiTXNNV1JEYTF5LXBJcndJMV9zVEIwVHFpeFFIRjQ2NE5fUDRfUDN5bzhV?oc=5",
+              "source": "News.com.au",
+              "summary": "Johnson Wen, notorious celeb gate-crasher who charged Chris Hemsworth, also rushed Ariana Grande News.com.au",
+              "published_at": "2026-12-04T22:13:05+00:00",
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "summary_ja": "クリス・ヘムズワースやアリアナ・グランデをめぐる乱入騒動を起こしたとされる人物、ジョンソン・ウェンに関心が集まっていると米USA Todayが報じている。",
-              "title_ja": "ジョンソン・ウェンとは何者か　相次ぐ乱入騒ぎ"
+              "summary_ja": "クリス・ヘムズワースに突進したことで知られる乱入常習者ジョンソン・ウェンが、アリアナ・グランデにも突進していたと報じられている。",
+              "title_ja": "有名人に突進する常習者ジョンソン・ウェン、アリアナにも"
             },
             {
-              "title": "Who Is Johnson Wen? Chris Hemsworth and Ariana Grande Incidents",
-              "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbURJSlFYNnVLblB4WjJLQzM0bDl0QkhkZjFrRU9fVnJFRVRCM2FrNWtieW5SS1VicFljcnBhX2lPS2RUWG8tVmVKU2J6aU51aUxxMzhxdlhPNFhKS3ZuNnJDV1BhSjRfYUdvbFRRd3p5YmI4ZE5FNGVzQUlTNnh0VDFCb1RNd1JaOUUya242aDA?oc=5",
-              "source": "PopTV Culture",
-              "summary": "Who Is Johnson Wen? Chris Hemsworth and Ariana Grande Incidents PopTV Culture",
-              "published_at": "2026-12-04T20:47:02+00:00",
+              "title": "Man lunges at Chris Hemsworth during red-carpet event in Australia, charged by police",
+              "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYjdfbG1Gc0F6cWFnYTJ0TjVHODA4a09QeEdqbmhhY3NOR2VXRE9yV2lEckxFWjlOUmo3MjhQU042VW5hZy04d2JoY1BKaW9PN1BJcG1HVk45NV9GOVBhb194Y0RWeEtzZkhpcHFMaXZVZE9wbTV4Ql9ETFRwRjQxcjRINVExRWRwNlhSckVDeFRUOGh0MEM4cXQ2UHBVT0hNS2RxTjZUakEwOVduTVJxTEVlVzVIYkNx?oc=5",
+              "source": "Washington Times",
+              "summary": "Man lunges at Chris Hemsworth during red-carpet event in Australia, charged by police Washington Times",
+              "published_at": "2026-12-04T21:56:07+00:00",
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "summary_ja": "クリス・ヘムズワースやアリアナ・グランデへの乱入騒動を起こしたとされる人物、ジョンソン・ウェンについて解説する記事。",
-              "title_ja": "ジョンソン・ウェンとは何者か　ヘムズワースとアリアナの件"
+              "title_ja": "豪レッドカーペットでクリス・ヘムズワースに男が突進、訴追",
+              "summary_ja": "オーストラリアのレッドカーペットイベントで、俳優クリス・ヘムズワースに男が突進し、警察に訴追されたと報じられている。"
             },
             {
               "title": "Man charged after lunging at Chris Hemsworth during Marvel red carpet event in Australia",
@@ -1369,28 +1346,28 @@
               "title_ja": "マーベルのレッドカーペットでヘムズワースに飛びかかった男を起訴"
             },
             {
-              "title": "Man Who Grabbed Ariana Grande Rushes Chris Hemsworth at ‘Avengers: Doomsday’ Premiere",
-              "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZFJmVjNqelBfYUE2ZWFsdDNnY1puVEJWMkt0T3hRNnU5WTgtRk1BNXhwSlF4YUJkdF83MzA3YTZqdURXbVhZMEEyb0NRT0RLN0RLdjJlcldNSURCdExHYzVBTk5JaHZxVDIzZTFnZ0RNdUZweS1iWHZzSExfNlJXSHlETG1ud2xCTXFlQTF6ME1qLTk3ekJpMkR4M1dHNHIyOUJBY1pYRnA0bWpKRi1JTWlSYw?oc=5",
-              "source": "GV Wire",
-              "summary": "Man Who Grabbed Ariana Grande Rushes Chris Hemsworth at ‘Avengers: Doomsday’ Premiere GV Wire",
-              "published_at": "2026-12-04T18:48:20+00:00",
+              "title": "Chris Hemsworth rushed at ‘Avengers’ event by man who grabbed Ariana Grande",
+              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeVpzTk5NZ2VsdDJkSEdMUzhZVngwcGpENHR5a0hXRVl3QUZmVE5lU05wb2pMbk1WMzFJTllhYkpRekFRek5EYWgydlVDRjVXWTM0VlctbU1FdzdTX0Ezai0wQ18zcng0YjE1SFZiTTNraW9JZWlzMVM2clhCaTI5Zkg2bGJ4dDVVY2V6T1Bqbw?oc=5",
+              "source": "Global News",
+              "summary": "Chris Hemsworth rushed at ‘Avengers’ event by man who grabbed Ariana Grande Global News",
+              "published_at": "2026-12-04T17:59:14+00:00",
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "summary_ja": "過去にアリアナ・グランデをつかんだとされる男が、『アベンジャーズ／ドゥームズデイ』のプレミアでクリス・ヘムズワースに突進したと報じられている。",
-              "title_ja": "アリアナに接触した男、今度はヘムズワースに突進"
+              "title_ja": "ヘムズワースに突進した男、アリアナ・グランデを掴んだ人物",
+              "summary_ja": "『アベンジャーズ』関連イベントでクリス・ヘムズワースに男が突進したと報じられている。男は以前アリアナ・グランデを掴んだ人物と同一だという。"
             },
             {
-              "title": "Johnson Wen, notorious celeb gate-crasher who charged Chris Hemsworth, also rushed Ariana Grande",
-              "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWDRCcWlfVjVuaFVRNmdzM3JOSllONGtDeV9Md01FVHhUOUtHcnRPbHlfTU16WXNWd0xHUTk5bnNlbjVoV0JYcERxUWkzM2w0WEw4ZEVBVE5YdktfZzNaclI1MnhBejFjWGZuSjR5UHNwRHplbUdqUFNTQlFsb1gyam5aUHBWYlVRcGJpNnZRc2NGVmN1TEktc1JEV3JmQVZFLWktZEJ6QTc1NEplRmRhelE1Sl9vNFNxVlNxdGNB?oc=5",
-              "source": "Page Six",
-              "summary": "Johnson Wen, notorious celeb gate-crasher who charged Chris Hemsworth, also rushed Ariana Grande Page Six",
-              "published_at": "2026-12-04T18:28:02+00:00",
+              "title": "Chris Hemsworth rushed by online troll at Avengers: Doomsday promo",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GQk5EUlpHMmlNc1lMeGpGMHh0aXd0bEcxd0hmdW5raVhtRlRDSnVNTUI3d2dkS2tIS05GWUw0RjNnVUlmcm54Vm5TVzY2QTljcEtsWTFvaXFCTzdkdGtCMkhnUWFxbjFfLTRmMVV6eUVYdzgwS3h3bHR3?oc=5",
+              "source": "CBC",
+              "summary": "Chris Hemsworth rushed by online troll at Avengers: Doomsday promo CBC",
+              "published_at": "2026-12-04T17:53:20+00:00",
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "summary_ja": "クリス・ヘムズワースに突進したとされるジョンソン・ウェンは、著名人イベントへの乱入を繰り返しており、アリアナ・グランデにも接近していたとPage Sixが伝えている。",
-              "title_ja": "常習の乱入男ジョンソン・ウェン、アリアナにも突進していた"
+              "title_ja": "『アベンジャーズ/ドゥームズデイ』宣伝イベントでヘムズワースに突進",
+              "summary_ja": "CBCによると、映画『アベンジャーズ/ドゥームズデイ』のプロモーションイベントで、ネット上の迷惑行為で知られる男がクリス・ヘムズワースに突進したという。"
             }
           ]
         },
@@ -1399,9 +1376,9 @@
           "title": "【イタリア激怒】Netflixが映画で世界的な文化遺産をネタにした結果、莫大な賠償金の支払い命令が下る！？さらに新作ドラマでは配信停止を求める署名が20万件以上集まり大騒動に・・・",
           "url": "https://www.youtube.com/watch?v=HQFj_LY6fTQ",
           "published_at": "2026-12-03T22:00:24Z",
-          "view_count": 254142,
-          "like_count": 5307,
-          "comment_count": 605,
+          "view_count": 255911,
+          "like_count": 5321,
+          "comment_count": 607,
           "interest_weight": 0.7,
           "keywords": [
             "イタリア",
@@ -1472,18 +1449,6 @@
               "title_ja": "ミケランジェロ「ダビデ像」の下ネタでネットフリックスに罰金"
             },
             {
-              "title": "Florence Court Fines Netflix Over Michelangelo David Film Scene",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EdFVDQ19RWm1ZZzJLRFlWd3h0eFVKREhsaFRoUkFaWmhySTltSUVtbTUzZ2xhRHpTYU1BcHJGTE1qbm9KVFczU05ocENGV2Jydzk5TVdmYWdPb0h5cW10Y19MbzlvWndyNkxpLVBFcmMwLVB6cHc?oc=5",
-              "source": "www.suaralandak.co.id",
-              "summary": "Florence Court Fines Netflix Over Michelangelo David Film Scene www.suaralandak.co.id",
-              "published_at": "2026-12-03T08:00:00+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "イタリア・フィレンツェの裁判所が、ミケランジェロのダビデ像を扱った映画シーンをめぐりネットフリックスに制裁金を科したと報じられている。",
-              "title_ja": "フィレンツェ裁判所、ネットフリックスに罰金 ダビデ像の描写めぐり"
-            },
-            {
               "title": "Florence court orders €420,000 in damages over Netflix’s David scenes",
               "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNGlERkphWmNjNlltSjhOQUxRRkJWVG9ZeFdjZ1BGRWtUQjZ2RzhCeUFYNndyeXd2YkV6aDMyRGtqaDdoTE1vQzdjOXRqcVRrV042T0MwODhBSmprN2ZvVE9VWk1Rcm5pS011S2F4UzJqMGw0OXRYZmMxa3VPdG1HLXFFUzA5OFNONTBZM3VFeHl3Rm9lb045WWEyVQ?oc=5",
               "source": "https://streamlinefeed.co.ke/",
@@ -1494,6 +1459,18 @@
               "relation_label": "同じ話題",
               "summary_ja": "フィレンツェの裁判所が、ネットフリックス作品のダビデ像を扱った場面について42万ユーロの損害賠償を命じたと報じられている。",
               "title_ja": "フィレンツェ裁判所、ネトフリに42万ユーロの賠償命令"
+            },
+            {
+              "title": "Italy fines Netflix over ‘tiny’ joke about Michelangelo’s David",
+              "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSVRrWF9hLXh3ZENueXdTTW93M1JLNUh4d29LTXRCc0NVX2VRbGNfd3ZVSnZINmdla0puZEd2bHRiWVpGbURtUWNwWDVpV1JQeHF4SG1rWUUzSXlpTG1Cc2gzUHJJckJtM0VXY3JkclZZQzEyTFFtTjVlRUtvOEhMa3Uwa2RoeE1OaHdQaDNFV1dQNzlnTmJrZU56eS1BM2JNV0hwUnNQa21vY295WER1Q3VSTEstbDVUbEtV0gG7AUFVX3lxTE03aDNSVDhLRlVRZ1FzWGFTc214bmVwNGVBQXZqY1pCdW9YMGJxbmxYeG4wYlhROTY3NndHUi11Y3RDR283NXhiM05PVzVlV3VZMGQ0VEVxcm9ZLTU4Uy05dGd1T3U1c1BneXk0d0kzbl9zckxleFpUVWViSDg5UzE1LTBzNkpuS3prNnl0MFpYS0dJTV8tM3ZQanRKSl9MdDRjdHlkSy1DMG16Q0lZWUdkejZiQkppQTBDbEk?oc=5",
+              "source": "South China Morning Post",
+              "summary": "Italy fines Netflix over ‘tiny’ joke about Michelangelo’s David South China Morning Post",
+              "published_at": "2026-12-02T08:00:00+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "title_ja": "イタリア、ミケランジェロ「ダビデ像」めぐる冗談でネトフリに罰金",
+              "summary_ja": "サウスチャイナ・モーニング・ポストによると、イタリア当局がミケランジェロの「ダビデ像」をめぐる「小さい」という冗談を理由にネットフリックスに罰金を科したという。"
             },
             {
               "title": "Netflix Ordered to Pay $450,000 Over Joke About Michelangelo’s David in a 2019 Ryan Reynolds Film",
@@ -1528,8 +1505,8 @@
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "title_ja": "ミケランジェロ「ダビデ像」場面でNetflixに支払い命令",
-              "summary_ja": "Netflixがミケランジェロの「ダビデ像」を使った場面をめぐり、イタリア側に支払いを命じられたと報じられている。詳細は限定的な報道にとどまる。"
+              "summary_ja": "Netflixがミケランジェロの「ダビデ像」を使った場面をめぐり、イタリア側に支払いを命じられたと報じられている。詳細は限定的な報道にとどまる。",
+              "title_ja": "ミケランジェロ「ダビデ像」場面でNetflixに支払い命令"
             },
             {
               "title": "Netflix Ordered To Pay Italy R7.9 Million Over Michelangelo’s David Joke",
@@ -1562,9 +1539,9 @@
           "title": "【ポリコレ騒動】Amazonが日本のアニメ「百獣王ゴライオン」を実写映画化！そのトレーラーが公開されるとオリジナルとかけ離れたキャスティングやデザインに批判が殺到！長年待ちわびたファンたちが落胆へ",
           "url": "https://www.youtube.com/watch?v=TuBLjysjsq0",
           "published_at": "2026-12-02T22:00:20Z",
-          "view_count": 362349,
-          "like_count": 5725,
-          "comment_count": 1511,
+          "view_count": 364556,
+          "like_count": 5732,
+          "comment_count": 1513,
           "interest_weight": 1.0,
           "keywords": [
             "百獣王ゴライオン",
@@ -1584,16 +1561,16 @@
             "Voltron"
           ],
           "comment_keywords": [
-            "アニメ",
             "ゴライオン",
             "ボルトロン",
+            "アニメ",
             "フィリピン",
             "作品",
+            "実写化",
             "ボルテス",
             "日本人",
-            "実写化",
-            "原作",
-            "アルベガス"
+            "リスペクト",
+            "差別的"
           ],
           "story_en": "The teaser trailer for Amazon Prime Video's live-action Voltron film starring Henry Cavill, based on the Japanese anime Beast King GoLion, drew fan backlash over its diverse DEI-minded casting, character redesigns and streaming-only release.",
           "search_entities": [
@@ -1608,30 +1585,6 @@
           ],
           "overseas_news": [
             {
-              "title": "Henry Cavill’s Voltron Sparks Fan Backlash: More Woke Slop From Amazon",
-              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3czZBMTBsemRrbHdiQ1ExaUxob3phMzE5bnBjcTBCclRNU2FHMmNsRnVxZXFJQXlyTGkzaEZ3czNpNVozbmdkNGN1TkNJbVNHV2RqU2V2UTJTZ3JH?oc=5",
-              "source": "Cosmic Book News",
-              "summary": "Henry Cavill’s Voltron Sparks Fan Backlash: More Woke Slop From Amazon Cosmic Book News",
-              "published_at": "2026-12-02T17:35:05+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "Cosmic Book Newsは、ヘンリー・カヴィル主演のAmazon製作『ボルトロン』に対し、一部ファンから批判的な反応が出ていると報じている。",
-              "title_ja": "カヴィル版『ボルトロン』にファンから反発の声"
-            },
-            {
-              "title": "'Voltron' Live-Action Teaser Arrives — Henry Cavill and a New Generation of Lion Pilots Land May 5, 2027 on Prime Video",
-              "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNzFFeUx0UnVmbl9fd2c1Sng5MzVnc2hQWHJsRUE4YUJBRkpVaTFwc2J5bW1TTFdpeDgwOE5XakRlYklrX2kwQmM1YjlHX1U2bHNvSHVTUlJ1MmdsY20yb2JFeV9Tb1EtVUpzdkJYUDdCUWd4S3VRZHdyN3Zoc3JfNDBsM1hpWlM1TGk2RC1KNnBWNmcwZk5WUC11ck02YlpoSUEtb2dNVXpXMkxXdGJGNGltcmwtS0VoYzh2YVpLbTFaUVhmSnVTSUFOYTJQSU1JMHNoaFdKX2JDVmFOQVFBM1huaW1sQ1Etazl1RTZfNA?oc=5",
-              "source": "The Hype Magazine",
-              "summary": "'Voltron' Live-Action Teaser Arrives — Henry Cavill and a New Generation of Lion Pilots Land May 5, 2027 on Prime Video The Hype Magazine",
-              "published_at": "2026-12-02T14:38:02+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "title_ja": "実写版「ボルトロン」予告公開 2027年5月5日配信",
-              "summary_ja": "実写版『ボルトロン』のティザー映像が公開されたと報じられた。ヘンリー・カヴィルらが出演し、2027年5月5日にPrime Videoで配信予定とされる。"
-            },
-            {
               "title": "Henry Cavill Fans Are Saying the Same Things About New Voltron Trailer",
               "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CYmtLRlhURFFIeTEzYXhzSW15VWVUZ1NoMGdDbHZWZ1JTNXBGV2tVMWx4ZndSX0J2WHRGSnd5ZHRpVnBSOGV4VUp5MmVTWnJvVkUyQVhmTmdKRXplUTFTX3hXYTJOT1hLb2tyWEVvZG9KWjhCTWt4RnBSdDFWQQ?oc=5",
               "source": "AOL.com",
@@ -1644,18 +1597,6 @@
               "title_ja": "ヘンリー・カヴィル新作『ボルトロン』予告にファン反応"
             },
             {
-              "title": "'Voltron' movie gets its 1st teaser trailer, packed with giant mechs, '80s nostalgia, and Henry Cavill (video)",
-              "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVXpoTWs5VFZfWFpvd2dHS2ZhWnZDTk9NVUo0MkxVTFhzVXk3bnlWM21WbVhUNUR3ZzhOSzJOdmR0cHo1cGRHT2h5MEdodnczZlRWZU9icUs4MmRqMFZTaHhpb3cyVlYzeVdOQUVKZ0dycmlRYnRMQTJxcTFqekRxYWwxN2c0aWs4Uzhnc3BUcG9qTFRZcG91ZjhqRlJYeFRHRFdHXzRQd29MTjdENnVMX0JCZmY0bTlzaDlpM25OSmNFaXcyZmxOek1fb2RaZXEtOG5BWWpsVXJsMFpPbnA4SW53MXUxdmNLdjZ3VDNn?oc=5",
-              "source": "Space",
-              "summary": "'Voltron' movie gets its 1st teaser trailer, packed with giant mechs, '80s nostalgia, and Henry Cavill (video) Space",
-              "published_at": "2026-12-03T19:00:00+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "実写映画『ボルトロン』の最初のティーザー予告が公開された。巨大メカや80年代の懐かしさ、ヘンリー・カヴィルの姿が盛り込まれていると報じられている。",
-              "title_ja": "映画『ボルトロン』初の予告公開　巨大ロボとヘンリー・カヴィル"
-            },
-            {
               "title": "Form Blazing Sword! Henry Cavill's Live Action Voltron Movie Just Got Its First Trailer",
               "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV1VFa3hDNWk0YzFVOG5wdGpBZmZVdkJETEhZMlA1ckE3V3FacjVadXQzM2xmMkdDRDFraHkwaVRtUDItcENEclQ5LVVJYjZTdjFacHRENm5xYlBIUWtWRWE5UHZCNEl5dF9fVDU1VTNDODNRR3VsdUVrb1hDNFViVjIzQkhUbkIzbzFr?oc=5",
               "source": "The Main Street Mouse",
@@ -1666,6 +1607,18 @@
               "relation_label": "同じ話題",
               "summary_ja": "The Main Street Mouseによると、ヘンリー・カヴィル主演の実写映画『ボルトロン』の最初の予告編が公開された。",
               "title_ja": "実写版『ボルトロン』、初予告編が到着"
+            },
+            {
+              "title": "Voltron Trailer: First Look at Live-Action Reboot Starring Henry Cavill",
+              "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOS1XbHJwNnV2czIydkc3NGdPUkNlQ0I5eHJRRGo2anAtcVNFdDBGRE1kVWhWZWlHa05VOGRvV1E1ZWQtRXRuZmMzN25WeFlLczU0WXNtM2xGd1FqQXZTQ1pkSlBzcG5ybXJJWllieUd6Q09fUkVQTmdaaEFfWUphU1d2Q19IR3Nfa1gyV1JXZ3ZQQmUzNEVab2I5WFpyUTRkaENIa1lGY0FHMjJjWHIzdG5ZUGhPaDZJN1JDZUwwRTRYWjdfWHlCa1V3?oc=5",
+              "source": "NewsBreak: Local News & Alerts",
+              "summary": "Voltron Trailer: First Look at Live-Action Reboot Starring Henry Cavill NewsBreak: Local News & Alerts",
+              "published_at": "2026-12-01T18:09:35+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "title_ja": "『ボルトロン』予告公開 ヘンリー・カヴィル主演の実写版",
+              "summary_ja": "ヘンリー・カヴィル主演の実写リブート映画『ボルトロン』の予告編が公開され、初映像が披露されたと報じられている。"
             },
             {
               "title": "‘Voltron’ live-action movie reveals first trailer and Prime Video release date with Henry Cavill",
@@ -1688,8 +1641,20 @@
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "title_ja": "Prime Video、カヴィル主演「ボルトロン」予告編を公開",
-              "summary_ja": "Prime Videoがヘンリー・カヴィル主演の『ボルトロン』予告編を公開したと報じられている。公開は2027年5月とされる。"
+              "summary_ja": "Prime Videoがヘンリー・カヴィル主演の『ボルトロン』予告編を公開したと報じられている。公開は2027年5月とされる。",
+              "title_ja": "Prime Video、カヴィル主演「ボルトロン」予告編を公開"
+            },
+            {
+              "title": "Voltron: Henry Cavill stars in first trailer for live-action movie coming to Prime Video",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zMklGV1pjcXQxV0lYVXZuazAzd1BteF80MVdCSUJYV2p5aktvcWVBaUo4U1ZmcTFZMzg2S3BhVHpuaWo1SmNUUS1FVTBoZGdFaFo4QktRSFnSAV5BVV95cUxQZ2NLMElYVGlQN2NlZGdJZnBFb1Y3WndaMXJBMTVWeVdqVjdoMGdpdWROR0I5SWFKU1Yyd045em1tZGxKamVfelpZOEdQcjlWbVpNLW9jUVVCLTJ3c2Jn?oc=5",
+              "source": "JoBlo",
+              "summary": "Voltron: Henry Cavill stars in first trailer for live-action movie coming to Prime Video JoBlo",
+              "published_at": "2026-12-01T14:28:04+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "title_ja": "『ボルトロン』実写版予告 カヴィル主演、Prime Videoで配信へ",
+              "summary_ja": "JoBloによると、ヘンリー・カヴィル主演の実写映画『ボルトロン』の最初の予告編が公開された。作品はPrime Videoで配信される予定だという。"
             },
             {
               "title": "Voltron movie: Henry Cavill's first look as King Alrin revealed in Prime Video's live-action adaptation",
@@ -1700,8 +1665,8 @@
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "title_ja": "実写「ボルトロン」カヴィル演じるアルリン王の姿公開",
-              "summary_ja": "Prime Videoの実写版『ボルトロン』で、ヘンリー・カヴィルが演じるアルリン王のファーストルックが公開されたと報じられている。"
+              "summary_ja": "Prime Videoの実写版『ボルトロン』で、ヘンリー・カヴィルが演じるアルリン王のファーストルックが公開されたと報じられている。",
+              "title_ja": "実写「ボルトロン」カヴィル演じるアルリン王の姿公開"
             },
             {
               "title": "First 'Voltron' Trailer Officially Shows Henry Cavill Leading a Live-Action Sci-Fi Revival",
@@ -1726,6 +1691,18 @@
               "relation_label": "同じ話題",
               "summary_ja": "1980年代アニメの実写リブート版『ボルトロン』の予告編が公開され、ヘンリー・カヴィルとスターリング・K・ブラウンの姿が初めて明らかになったと報じられている。",
               "title_ja": "『ボルトロン』予告公開 カヴィル&ブラウン初披露"
+            },
+            {
+              "title": "'Voltron' Trailer: First Look at Live-Action Henry Cavill Movie",
+              "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTkRFVkdUaldaaU9BNmxYZmgzNFZQeVhfZjF4TU9YYTRLRFA4OEpwMW9NUFBFd0RqcnFRejNqU1R0YlQ2eENuWW5xY1VTVmVzRDVnZ1pVcG5tUmtScFVfcVB0aW43VFVvOFFGd29udWNhYWJLOXB0ZlRmWjBsbW04MTZlUHdVWkE3alZmVVd5cGVCUQ?oc=5",
+              "source": "Gizmodo",
+              "summary": "'Voltron' Trailer: First Look at Live-Action Henry Cavill Movie Gizmodo",
+              "published_at": "2026-12-01T08:00:00+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "title_ja": "『ボルトロン』予告編、カヴィル主演の実写版を初公開",
+              "summary_ja": "ギズモードは、ヘンリー・カヴィル出演の実写映画『ボルトロン』の予告編が公開され、初めて映像が明らかになったと伝えている。"
             }
           ]
         },
@@ -1734,9 +1711,9 @@
           "title": "【全米で論争】家族向けパレードにR指定映画のミュージカルが登場し、批判が殺到！出演俳優がこれに逆ギレし実態が悪化してしまう・・・",
           "url": "https://www.youtube.com/watch?v=U-3gyVMnEFE",
           "published_at": "2026-12-01T22:00:29Z",
-          "view_count": 347774,
-          "like_count": 5958,
-          "comment_count": 984,
+          "view_count": 350173,
+          "like_count": 5968,
+          "comment_count": 986,
           "interest_weight": 0.96,
           "keywords": [
             "パレード",
@@ -1755,16 +1732,16 @@
             "Gillet"
           ],
           "comment_keywords": [
-            "パレード",
             "子供",
-            "自由",
-            "パリ",
+            "パレード",
             "ゾーニング",
+            "多様性",
+            "出来",
             "リベラル",
             "思想",
             "自分",
-            "多様性",
-            "五輪"
+            "中間選挙",
+            "連中"
           ],
           "story_en": "The Rocky Horror Show cast's racy performance at the Macy's Thanksgiving Day Parade drew backlash as inappropriate for a family event, and actor Kevin McHale hit back at critics, calling them losers and dismissing the outrage as conservative performative anger.",
           "search_entities": [
@@ -1790,18 +1767,6 @@
               "title_ja": "マクヘイル、『ロッキー・ホラー』衣装批判を一蹴"
             },
             {
-              "title": "'Glee' alum Kevin McHale fires back at critics of 'Rocky Horror's' Macy's Thanksgiving Day parade performance, slams them as 'losers'",
-              "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOaENvV3FaV1FqRW1hT25iY2dqdmtaakZJQ3p4M3g0ZE4zZktabFVoZXBkMGowazlUTjhOQXIyM0JVQXU2NzNIOEdNTEFTVTJraUVyOHRPWXQ4N0MwTVBkTXJUMXBQM3ZyeGt3N0pSeGpIdDF0dks3dmJIWjd3TTN6b04yZjN5a3p0bHphdXJkLXIySHUzTWgwbjQ0M3ZRbUFZWFBMWU5hVEFHMjhFMmd0eWRKUTRnR2RIXy1sZ1hTRUZnVk1QaklmRFBNZW0zeC0zWl9vZGNRME1XU1ZDdF9Ra20zcUZuZTJGaXFsWlBrUDdWWDg?oc=5",
-              "source": "primetimer.com",
-              "summary": "'Glee' alum Kevin McHale fires back at critics of 'Rocky Horror's' Macy's Thanksgiving Day parade performance, slams them as 'losers' primetimer.com",
-              "published_at": "2026-11-29T23:58:00+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "米メイシーズ感謝祭パレードでの『ロッキー・ホラー・ショー』のパフォーマンスへの批判に対し、『glee』出身の俳優ケビン・マクヘイルが反論し、批判者を「負け犬」と切り捨てたと報じられている。",
-              "title_ja": "『glee』出演ケビン・マクヘイル、『ロッキー・ホラー』批判者に反撃「負け犬」"
-            },
-            {
               "title": "Kevin McHale Responds To Criticism Of THE ROCKY HORROR SHOW’s Macy’s Parade Performance",
               "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ3FpcHItcldsNjBrQ1ZFbzZYVElMblFTdnM0TDhKZHVJb0FLRTBGUUQ4aEd5eGNBY1Q5TWRISVhxZ0ZESEdPSS0xXzctWXo0S1Q3Nk4zcktIa1BmVDlhTThUZGV0aXdPcC11LVBKWm1QSDhJQTVxZV9JcEFZZkVXYS04OFlFV0hQeDlSTjdwQ1M3b00zYnFfZFV0SDVWN0tPcEN3NWtmUXZmTm1qTHlJUmpjcFQ5QTRsbV9CMkRDR01HcXF3dTlGb2dBY1k?oc=5",
               "source": "BroadwayWorld",
@@ -1812,6 +1777,18 @@
               "relation_label": "同じ話題",
               "summary_ja": "ケビン・マクヘイルが、メイシーズ感謝祭パレードでの『ロッキー・ホラー・ショー』公演に寄せられた批判に対し反応したと、ブロードウェイ専門メディアが報じている。",
               "title_ja": "マクヘイル、『ロッキー・ホラー』パレード公演への批判に反応"
+            },
+            {
+              "title": "'Glee' alum Kevin McHale fires back at critics of 'Rocky Horror's' Macy's Thanksgiving Day parade performance, slams them as 'losers'",
+              "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOaENvV3FaV1FqRW1hT25iY2dqdmtaakZJQ3p4M3g0ZE4zZktabFVoZXBkMGowazlUTjhOQXIyM0JVQXU2NzNIOEdNTEFTVTJraUVyOHRPWXQ4N0MwTVBkTXJUMXBQM3ZyeGt3N0pSeGpIdDF0dks3dmJIWjd3TTN6b04yZjN5a3p0bHphdXJkLXIySHUzTWgwbjQ0M3ZRbUFZWFBMWU5hVEFHMjhFMmd0eWRKUTRnR2RIXy1sZ1hTRUZnVk1QaklmRFBNZW0zeC0zWl9vZGNRME1XU1ZDdF9Ra20zcUZuZTJGaXFsWlBrUDdWWDg?oc=5",
+              "source": "primetimer.com",
+              "summary": "'Glee' alum Kevin McHale fires back at critics of 'Rocky Horror's' Macy's Thanksgiving Day parade performance, slams them as 'losers' primetimer.com",
+              "published_at": "2026-11-29T08:00:00+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "summary_ja": "米メイシーズ感謝祭パレードでの『ロッキー・ホラー・ショー』のパフォーマンスへの批判に対し、『glee』出身の俳優ケビン・マクヘイルが反論し、批判者を「負け犬」と切り捨てたと報じられている。",
+              "title_ja": "『glee』出演ケビン・マクヘイル、『ロッキー・ホラー』批判者に反撃「負け犬」"
             },
             {
               "title": "Rocky Horror Show actor claps back at MAGA meltdown over Broadway performance during Macy’s parade",
@@ -1870,8 +1847,8 @@
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "title_ja": "NBC、感謝祭中継の「ロッキー・ホラー」演出に批判",
-              "summary_ja": "NBCがメイシーズ感謝祭パレード中継で『ロッキー・ホラー・ショー』の際どいパフォーマンスを放送し、批判を浴びていると報じられている。"
+              "summary_ja": "NBCがメイシーズ感謝祭パレード中継で『ロッキー・ホラー・ショー』の際どいパフォーマンスを放送し、批判を浴びていると報じられている。",
+              "title_ja": "NBC、感謝祭中継の「ロッキー・ホラー」演出に批判"
             },
             {
               "title": "Kevin McHale Defends Rocky Horror at Macy's Parade",
@@ -1904,10 +1881,10 @@
           "title": "いよいよ公開！ディズニー最新作「ビリーと魔法のはじまり」の興行収入が壊滅...水準はあの悪夢「ウィッシュ」と同等で絶望的なスタートとなってしまう・・・",
           "url": "https://www.youtube.com/watch?v=D1kE_hRzfxg",
           "published_at": "2026-11-30T22:00:21Z",
-          "view_count": 741157,
-          "like_count": 6964,
-          "comment_count": 1761,
-          "interest_weight": 2.05,
+          "view_count": 743973,
+          "like_count": 6975,
+          "comment_count": 1764,
+          "interest_weight": 2.04,
           "keywords": [
             "ウィッシュ",
             "ディズニー",
@@ -1928,13 +1905,13 @@
             "ディズニー",
             "プリンセス",
             "面白",
-            "最近",
-            "目覚",
-            "映画",
+            "魔女",
             "アラジン",
             "攻撃的",
             "他責的",
-            "デザイン"
+            "ジャングル",
+            "ハリポタ",
+            "自分"
           ],
           "story_en": "Disney's new original animated film Hexed opened to about $32 million over the five-day Thanksgiving weekend against a $200 million budget, a debut on par with the flop Wish.",
           "search_entities": [
@@ -1949,16 +1926,16 @@
           ],
           "overseas_news": [
             {
-              "title": "Disney's Hexed ranks third in the Thanksgiving box office",
-              "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeFpSaWltYTNhZW1mWXhiNUgwMzFJd2xYZ1JvaEt1cGV0Ni1KbGxZZXozSnBGTF9sOHBmTy12YS1MMWpVYzR3OGdJS19ocFlabFZsOEQ2VlBKOXNsN3ZvQXh0YmloSVl6YkFvaUFONGxCWDJ2M3E4RUFUWldJU0EwZC10a1h6UWRQSUNuUWZTNXRQUW1vTXFJbklRMk5BWjdxTXBoYkl4REZPZEpNSVZEUzQ2d0hRZTBQRTNOd3ZsRzVvZw?oc=5",
-              "source": "KarloBag.eu",
-              "summary": "Disney's Hexed ranks third in the Thanksgiving box office KarloBag.eu",
-              "published_at": "2026-12-01T04:46:08+00:00",
+              "title": "Hexed Box Office: Beats Disney's Strange World & Wish In Opening Weekend, But Can It Outgross Them Worldwide?",
+              "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVFhpWklfVmE0TmphV3ZuLVptRkNQeDZzWWdTdEJyUU1kQjZZVWRxemFLdjlMSXB0em03TkpCSWN3MWZleDRlLXMzVlN0Nm1KSklMZGVrcWtRM3hWcnE3MnBLR3Izb1d5S1hjSkQ2SlViV0pyWkxNcDlFZU1WMU5ZVU12OHA0SWJMc3VHeDVxcGdyTkhEV0tuTmlEeWN4ZmNnMGhIV3o2S0pWVW52TXp0NEVmOWEzYmNXTHRHcWpLaGF3MUtwd1hOWEtGQklwRTFHZllrVA?oc=5",
+              "source": "Koimoi",
+              "summary": "Hexed Box Office: Beats Disney's Strange World & Wish In Opening Weekend, But Can It Outgross Them Worldwide? Koimoi",
+              "published_at": "2026-12-01T08:24:21+00:00",
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "summary_ja": "KarloBag.euは、ディズニーの『Hexed』が感謝祭期間の興行ランキングで3位にとどまったと報じている。",
-              "title_ja": "ディズニー『Hexed』、感謝祭興行で3位"
+              "summary_ja": "映画『Hexed』がオープニング週末でディズニーの『ストレンジ・ワールド』『ウィッシュ』を上回ったが、世界興行で超えられるかが焦点だと報じられている。",
+              "title_ja": "『Hexed』興行　ディズニー2作の初週を上回るが世界では？"
             },
             {
               "title": "Disney’s Hexed opens in third at Thanksgiving box office, tracking close to Wish",
@@ -1971,6 +1948,30 @@
               "relation_label": "同じ話題",
               "summary_ja": "ディズニーの新作アニメ「Hexed」が感謝祭期間の北米興行収入で3位にとどまり、過去作「ウィッシュ」に近い水準で推移していると報じられている。",
               "title_ja": "ディズニー新作「Hexed」、感謝祭興行で3位発進"
+            },
+            {
+              "title": "Disney’s ‘Hexed’ Is Hollywood’s Latest Original Animated Film to Flop",
+              "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbjk3enl6Y0dERlh6RHpxcFRwWGJIVXI0VGxmS084ZFM5TFBETklrNzhySzlGY292WGhCNE4zYWdtYTBFd0pyazNlOTJUOHMzS2s1VVcwYUdHTUZ4elVvTTJFd21FRXRobXhON1NpWnk0Y3RXdWlSbTVyV2d0UHVxUF8wWnpWNUdiU3J0S3FGR05VbFNISTZsNUZhem9EVkw0a0RpWTVvSUIyRWlweVE?oc=5",
+              "source": "WSJ",
+              "summary": "Disney’s ‘Hexed’ Is Hollywood’s Latest Original Animated Film to Flop WSJ",
+              "published_at": "2026-11-30T08:00:00+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "summary_ja": "米WSJは、ディズニーのアニメ映画『Hexed』が興行的に振るわず、ハリウッドにおけるオリジナルアニメ映画の不振が続いていると報じている。",
+              "title_ja": "ディズニー新作『Hexed』も不振、オリジナルアニメ苦戦続く"
+            },
+            {
+              "title": "Disney’s ‘Hexed’ Opens in Third as ‘The Hunger Games’ Dominates Thanksgiving Box Office",
+              "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeFFxTUdrOFJ6cU84elFfVWNqdE9ZMkhwRkwwNUhwZFNKa19RY2RMSHhQRFZmdUs2ZDdkS3UwWGc2LVI2aWl3NjhLMkhhVnF0NmU5cnJWcDg4SVZWS3otRGxEUXlOSTJteWEtRFMxQmRFR2tOdlc1alVJZ0JCWk1uYURkbktSamZReEl3cFZPWXlYWXBRRnUzNFBra21lTmRERWtfVEZuU1ZzSkI5R0dSdG85eHNnT1R1RkdKV0hJTjVFMjlNbzRlZmg0QUF1VEdNTHJ6X2VR?oc=5",
+              "source": "JubileeCast",
+              "summary": "Disney’s ‘Hexed’ Opens in Third as ‘The Hunger Games’ Dominates Thanksgiving Box Office JubileeCast",
+              "published_at": "2026-11-29T18:49:00+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "title_ja": "ディズニー『Hexed』は3位発進、感謝祭興行は『ハンガー・ゲーム』が首位",
+              "summary_ja": "ディズニーの新作『Hexed』が初登場3位となり、感謝祭週末の北米興行では『ハンガー・ゲーム』が首位を占めたと報じられている。"
             },
             {
               "title": "‘The Hunger Games’ dominates Thanksgiving box office while Disney’s ‘Hexed’ starts slow",
@@ -2033,40 +2034,16 @@
               "title_ja": "「ハンガー・ゲーム」新作が8400万ドルで首位"
             },
             {
-              "title": "‘The Hunger Games: Sunrise on the Reaping’ Tops Thanksgiving Box Office, Beats Ariana Grande’s ‘Focker In-Law’ & Disney’s ‘Hexed’",
-              "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcDFpRzNnS1E3MTFWTkp4bnpNQ0xaZ3NUaHVHX0E2QnhWcnRMMVJsSGZNQUdxSTZ3UjRRbUx4ZEpTbUZ6THVRSDBVeVVXM1FrVGVyUHNhTVM1WU14dHVrSjdwaHdRMlAwRXRiZGVuMXZoWmdkV3N5dE5yNWQ4eXlfdXFLcVlOS2sxdzFMNEpfOWlhRUJLMGdycHNQODg1cFhFV2I1Nw?oc=5",
-              "source": "Just Jared",
-              "summary": "‘The Hunger Games: Sunrise on the Reaping’ Tops Thanksgiving Box Office, Beats Ariana Grande’s ‘Focker In-Law’ & Disney’s ‘Hexed’ Just Jared",
+              "title": "Box Office: ‘Hexed’ Bombs with $32 Million, Continuing Disney’s Original Animation Struggles",
+              "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVEdza2h4ODRFOWdFcGhTV2UtSEl6Y1oyUi0yaWZTYmExYmJzcTRVMkY4NlJlYnpnNEtKOTFIOEZtMzAxbEhhRlBmek5pSkdQb2JzSTBzeENFeGdsUUV0MU5RS21kUkczcmkxeV9rV2N4TnA3NkwyTTg4SzRjSTFTUnhDZEdaSEZZMkxDYnMzc1lvdU9VRE1USk5EcHpiTUoxQmln?oc=5",
+              "source": "IndieWire",
+              "summary": "Box Office: ‘Hexed’ Bombs with $32 Million, Continuing Disney’s Original Animation Struggles IndieWire",
               "published_at": "2026-11-29T08:00:00+00:00",
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "title_ja": "「ハンガー・ゲーム」新作が感謝祭興行で首位",
-              "summary_ja": "『ハンガー・ゲーム：サンライズ・オン・ザ・リーピング』が感謝祭期間の北米興行で首位に立ち、アリアナ・グランデ出演作やディズニー作品を上回ったと報じられている。"
-            },
-            {
-              "title": "Disney’s ‘Hexed’ Is Hollywood’s Latest Original Animated Film to Flop",
-              "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbjk3enl6Y0dERlh6RHpxcFRwWGJIVXI0VGxmS084ZFM5TFBETklrNzhySzlGY292WGhCNE4zYWdtYTBFd0pyazNlOTJUOHMzS2s1VVcwYUdHTUZ4elVvTTJFd21FRXRobXhON1NpWnk0Y3RXdWlSbTVyV2d0UHVxUF8wWnpWNUdiU3J0S3FGR05VbFNISTZsNUZhem9EVkw0a0RpWTVvSUIyRWlweVE?oc=5",
-              "source": "WSJ",
-              "summary": "Disney’s ‘Hexed’ Is Hollywood’s Latest Original Animated Film to Flop WSJ",
-              "published_at": "2026-11-29T08:00:00+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "米WSJは、ディズニーのアニメ映画『Hexed』が興行的に振るわず、ハリウッドにおけるオリジナルアニメ映画の不振が続いていると報じている。",
-              "title_ja": "ディズニー新作『Hexed』も不振、オリジナルアニメ苦戦続く"
-            },
-            {
-              "title": "Disney's Hexed Bombs in Theaters With $57 Million Box Office Debut",
-              "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ3ZINWJERXRQdnJqSkF5dEdCeGxFZW4tVTVlUUZlZWVFVnVjaTVfRl94czE4a3p1aF9kblVTem95ajY4RWRXcmdrMldxSkxIVFVfWmNaaXctV0R3SlRvemNYbXBxbnhfb3hncVcxdTE3M05fNjc0eUE2eHhPcFdqY1VyaXp6MV9xWVFiekhiTVdsM2RUbFZUaA?oc=5",
-              "source": "IGN",
-              "summary": "Disney's Hexed Bombs in Theaters With $57 Million Box Office Debut IGN",
-              "published_at": "2026-11-29T08:00:00+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "ディズニーの新作『Hexed』が公開時興行収入5700万ドルにとどまり、興行的に振るわなかったとIGNが報じている。",
-              "title_ja": "ディズニー『Hexed』、5700万ドルで興行失敗"
+              "summary_ja": "IndieWireによると、ディズニーのアニメ『Hexed』は興収3200万ドルにとどまり不発に終わった。同社のオリジナルアニメの苦境が続いているとしている。",
+              "title_ja": "『Hexed』3200万ドルで惨敗、ディズニーの苦戦続く"
             }
           ]
         },
@@ -2075,10 +2052,10 @@
           "title": "「よく言ってくれた！」ハリーポッターの原作者JKローリングが国連の投稿に反論！新スネイプの主張や新店舗への妨害など、完膚なきまでに叩きのめす正論をぶつけてしまう",
           "url": "https://www.youtube.com/watch?v=doP2x120STM",
           "published_at": "2026-11-26T22:00:17Z",
-          "view_count": 494879,
-          "like_count": 8800,
-          "comment_count": 1178,
-          "interest_weight": 1.37,
+          "view_count": 495806,
+          "like_count": 8810,
+          "comment_count": 1179,
+          "interest_weight": 1.36,
           "keywords": [
             "ハリーポッター",
             "ローリング",
@@ -2099,15 +2076,15 @@
           ],
           "comment_keywords": [
             "JK",
+            "スネイプ",
             "女性",
             "ローリング",
-            "スネイプ",
             "国連",
-            "原作者",
             "作品",
             "レズビアン",
+            "原作者",
             "馬鹿",
-            "組織"
+            "差別"
           ],
           "story_en": "J.K. Rowling publicly rebuked a UN Women post about gender, insisting women are a biological rather than social category, amid ongoing controversy including HBO's Harry Potter series star Paapa Essiedu, who plays Snape, defending trans rights in a Vanity Fair interview.",
           "search_entities": [
@@ -2146,6 +2123,18 @@
               "relation_label": "同じ話題",
               "summary_ja": "J.K.ローリング氏が、女性であることはアイデンティティではなく生物学の問題であり「ただそうであるだけ」と述べたと報じられている。",
               "title_ja": "ローリング氏「女性であることは生物学。アイデンティティではない」"
+            },
+            {
+              "title": "Rowling Rebukes UN Women Over Sex-Based Rights",
+              "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVXdIT01GeEdxa3FnbGJIcDg2Sk5MNjItUXFrQkxmZDRWRThoQXNPMkNlTm9waUxwMjhyZHRieFB0WW9FTXUxOEpDMEg2bml3NHNKc1NOcWxDb2YwWTdrVk4wdHpXaDhPQ2l4bUJVa3RNSjhYSFdJd0ZLMWRtdGllbnNhdTk3OEdoR0Rr?oc=5",
+              "source": "Wisevoter",
+              "summary": "Rowling Rebukes UN Women Over Sex-Based Rights Wisevoter",
+              "published_at": "2026-11-23T08:00:00+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "title_ja": "ローリング氏、国連ウィメンを批判 性別に基づく権利めぐり",
+              "summary_ja": "作家のJ・K・ローリング氏が、性別に基づく権利をめぐって国連機関「UNウィメン」を批判したと報じられている。詳細な経緯は記事見出しからは明らかにされていない。"
             },
             {
               "title": "JK Rowling fumes 'women is not a social construct' as she challenges United Nations",
@@ -2196,28 +2185,16 @@
               "title_ja": "「国連は女性を何度も裏切ってきた」と論評"
             },
             {
-              "title": "'Demanding Women Give Up Their Rights': JK Rowling's Past Trans Comments Resurface as Actors Snub HBO's Harry Potter Series",
-              "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZjZaWGVGT19UZ3ZGLUNlanF3eHRTRXNVZ1QwcDhBbzJXYUlaUS1SVFpwZXpUd3R6ZzRQZ0xkcHU2dDZlU012UGs5X01QSGRqMUhab3hISTFIZ3JmQ2syUzFPSE5BQkprODVKVlg3dzR0NGs3Z2ZueUZhckw1SkhkV050SjhGRUprb3dnUWsySVdodw?oc=5",
-              "source": "Fashion Times UK",
-              "summary": "'Demanding Women Give Up Their Rights': JK Rowling's Past Trans Comments Resurface as Actors Snub HBO's Harry Potter Series Fashion Times UK",
-              "published_at": "2026-11-19T08:00:00+00:00",
-              "category": "search",
-              "relation": "related",
-              "relation_label": "関連",
-              "summary_ja": "ファッション・タイムズUKによると、HBOのハリー・ポッター新シリーズ出演を敬遠する俳優が出る中、「女性に権利の放棄を求めている」などとされるローリング氏の過去のトランスジェンダー関連発言が再び注目されているという。",
-              "title_ja": "ローリング氏の過去発言再燃、俳優らHBO版を敬遠"
-            },
-            {
-              "title": "J.K. Rowling Not Attending Harry Potter HBO World Premiere: ‘Have A Great Time!’",
+              "title": "J.K. Rowling On Skipping Harry Potter Premiere: ‘Red Carpets Aren’t My Favourite Haunts’",
               "link": "https://cosmicbook.news/rowling-harry-potter-premiere",
               "source": "Cosmic Book News",
-              "summary": "J.K. Rowling will not be at the world premiere of HBO’s Harry Potter series. The event takes place December 16…",
+              "summary": "J.K. Rowling has revealed why she will not be at the world premiere of HBO’s Harry Potter series. The event…",
               "published_at": "2026-12-11T20:04:57+00:00",
               "category": "entertainment",
               "relation": "related",
               "relation_label": "関連",
-              "title_ja": "ローリング氏、HBO版ハリポタ世界初公開に欠席",
-              "summary_ja": "J.K.ローリング氏がHBOのドラマ版『ハリー・ポッター』の世界初公開イベントに出席しないと報じられた。イベントは12月16日に行われるという。"
+              "summary_ja": "J.K.ローリング氏がHBOのドラマ版『ハリー・ポッター』の世界初公開イベントに出席しないと報じられた。イベントは12月16日に行われるという。",
+              "title_ja": "ローリング氏、HBO版ハリポタ世界初公開に欠席"
             },
             {
               "title": "Harry Potter’s New Snape Reads Alan Rickman’s Diaries But Never Watched The Movies",
@@ -2228,8 +2205,8 @@
               "category": "entertainment",
               "relation": "related",
               "relation_label": "関連",
-              "title_ja": "新スネイプ役、リックマンの日記を読むも映画は未視聴",
-              "summary_ja": "HBO版『ハリー・ポッター』でスネイプを演じるパーパ・エッシードゥが、故アラン・リックマンの日記を参考にしつつ映画は見ていないと語ったと報じられている。"
+              "summary_ja": "HBO版『ハリー・ポッター』でスネイプを演じるパーパ・エッシードゥが、故アラン・リックマンの日記を参考にしつつ映画は見ていないと語ったと報じられている。",
+              "title_ja": "新スネイプ役、リックマンの日記を読むも映画は未視聴"
             },
             {
               "title": "HBO’s Harry Potter Cast Reveals Lack of Contact With J.K. Rowling",
@@ -2240,8 +2217,8 @@
               "category": "entertainment",
               "relation": "related",
               "relation_label": "関連",
-              "title_ja": "HBO版ハリポタ出演陣「ローリング氏と接点なし」",
-              "summary_ja": "HBOのドラマ版『ハリー・ポッター』の出演者が、米Deadlineの取材でJ.K.ローリング氏とほとんど接触がないと明かしたと報じられている。"
+              "summary_ja": "HBOのドラマ版『ハリー・ポッター』の出演者が、米Deadlineの取材でJ.K.ローリング氏とほとんど接触がないと明かしたと報じられている。",
+              "title_ja": "HBO版ハリポタ出演陣「ローリング氏と接点なし」"
             }
           ]
         },
@@ -2250,10 +2227,10 @@
           "title": "【GTA6】大人気でミーム化したキャラクター“マンディ”の女優が炎上！発売からわずか3日で栄光から一転、そのやばすぎるSNSに批判が殺到してしまう",
           "url": "https://www.youtube.com/watch?v=UfmG4P-W8io",
           "published_at": "2026-11-25T22:00:18Z",
-          "view_count": 266475,
-          "like_count": 5629,
+          "view_count": 266859,
+          "like_count": 5632,
           "comment_count": 1068,
-          "interest_weight": 0.74,
+          "interest_weight": 0.73,
           "keywords": [
             "GTA6",
             "マンディ",
@@ -2285,18 +2262,6 @@
           ],
           "overseas_news": [
             {
-              "title": "“Hope Men Feel Lonely”... Actress Sparks Backlash Over ‘Man-Hating’ Remarks",
-              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU1Y1U050QUN0THg2SGh1UEREUUlON05sWEplakVEQVNvZWZWT1JhRzJWUm1YMldUc1VzdzkweXpSUEc3QUNsOHhzNUplbGp5UklBQ0FBUnpxSTRxYVBLNVpkNlNFdzNDZFNEb05OVHpNdGJDQ05GblJweHNvVGNvbUFBdw?oc=5",
-              "source": "스포츠조선",
-              "summary": "“Hope Men Feel Lonely”... Actress Sparks Backlash Over ‘Man-Hating’ Remarks 스포츠조선",
-              "published_at": "2026-11-26T01:22:27+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "title_ja": "「男性が孤独を感じれば」発言で女優に批判",
-              "summary_ja": "韓国で、ある女優の「男性が孤独を感じてほしい」といった発言が「男性嫌悪」だとして批判を招いていると報じられている。"
-            },
-            {
               "title": "GTA 6 Mandy actress Lexie Sohaibi sparks outrage over past ‘I want the male loneliness epidemic to be real’ remark amid newfound fame",
               "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPbnVldTJFVTRUejhlWUdSZlp6V19LR0xibjdEWjFwaDlGYkE1SllmNG1qZnJFZm9LcWtUUnBqdlJodVlneGtsakl2S3U4Y1hSNHZkaTVxbmdVMVJpRnRiVHIyNTF1Ty1oVzNKdGFUVXJTWFlZTTREdEJoUU5aNG5XMTI1VzNUWUZaVG5uQUVyWFUzWVZ5WlV6akRvVjRoTXM5ckVxZjNpNlJGV1hwcG0tTS1wVkFneDdremhkVTk5SGlBUlY2OXNncklJSGxJbGRMWnA2Vy1RVXR6Z3VJTllFTDgwZFVCX1QxQ2E3RXhKX1Fib05UeWJHbFBWeFh6ZVdoNEVjbjRqeTdrVW1zcWl4QjhlVGFBSWdITnJ2YTJPa9IBpAJBVV95cUxQa0lUaU4wMHR2dWlhLWhpc3pOcE82ZVFJTmlvVVZubk40OXdxQjdKaVdBQ0xZSm13blhvQUpGUThDbVRGWk9abjJQVTBILVhuLWRDazB6dDE3NTNyc1psbGhOTzBTUy15ZWRfSm55RHplQnBNMUx0alpFeklfM1JDZkgtakxzMEpzbGVjSmhFdm1CenRfdjhYNWpsZUVIenJMWHNlU2lERWdQdS1RVURvUk0wc3lZY1ZHYzl6UkM1aHhZTVdkTTVBcmtRZlJDeXN0MjBSak93V1owM0Y3b0hfV3BjZ2VvbTcwa1dkM0VEaXFiVDdNSi02V3ZpVEhuZEhJSlNVb3QtSExMOTBsSnhmOWkxdDBuYVVjeGhkQnRCLVFVemVl?oc=5",
               "source": "Indiatimes",
@@ -2307,6 +2272,18 @@
               "relation_label": "同じ話題",
               "summary_ja": "『GTA6』でマンディ役を演じ注目を集める女優レクシー・ショアイビ氏が、「男性の孤独の流行が本当であってほしい」とした過去の発言をめぐり批判を浴びていると、インド紙などが伝えている。",
               "title_ja": "GTA6マンディ役女優、過去発言で炎上"
+            },
+            {
+              "title": "“Hope Men Feel Lonely”... Actress Sparks Backlash Over ‘Man-Hating’ Remarks",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU1Y1U050QUN0THg2SGh1UEREUUlON05sWEplakVEQVNvZWZWT1JhRzJWUm1YMldUc1VzdzkweXpSUEc3QUNsOHhzNUplbGp5UklBQ0FBUnpxSTRxYVBLNVpkNlNFdzNDZFNEb05OVHpNdGJDQ05GblJweHNvVGNvbUFBdw?oc=5",
+              "source": "스포츠조선",
+              "summary": "“Hope Men Feel Lonely”... Actress Sparks Backlash Over ‘Man-Hating’ Remarks 스포츠조선",
+              "published_at": "2026-11-26T08:00:00+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "summary_ja": "韓国で、ある女優の「男性が孤独を感じてほしい」といった発言が「男性嫌悪」だとして批判を招いていると報じられている。",
+              "title_ja": "「男性が孤独を感じれば」発言で女優に批判"
             },
             {
               "title": "'I Want the Male Loneliness Epidemic To Be Real': GTA 6 Fans Turn on Mandy Actress Lexie Shoaibi Over Old Clip After Game Release",
@@ -2411,9 +2388,9 @@
           "title": "【白雪姫のゼグラー激怒】ジョージフロイドの風刺ミュージカルが大炎上！歌手募集の広告に批判が殺到し、会社は一発バンへ！その立案者は反DEIを掲げるあの人物だった・・・",
           "url": "https://www.youtube.com/watch?v=4VL3iDMN7-c",
           "published_at": "2026-11-24T22:00:28Z",
-          "view_count": 320634,
-          "like_count": 5756,
-          "comment_count": 492,
+          "view_count": 321496,
+          "like_count": 5759,
+          "comment_count": 491,
           "interest_weight": 0.88,
           "keywords": [
             "風刺",
@@ -2519,16 +2496,16 @@
               "title_ja": "「ジョージ・フロイドのミュージカル」募集を削除"
             },
             {
-              "title": "‘George Floyd the Musical’ sparks outrage, Playbill apology",
-              "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVWxldmxvNUdMN3EtNUpvQmVJeEVCZGdQaGtSZ0FpNkhLNDlXNlBZR1Fqa0dOMXZCdkctc1pEc3lQYkZHS3cyZEllZElzUUFlcmtUQ2x1MmtHcUJLRXJWN2dsVzYxNnhvaUNXRGZYaEdGLU4zaGxaaFM2S0dvZjZ2NGxmU0d3WmxtQUNoNXNBd0xwSHhua1lyVXp3?oc=5",
-              "source": "Star Tribune",
-              "summary": "‘George Floyd the Musical’ sparks outrage, Playbill apology Star Tribune",
-              "published_at": "2026-11-20T08:00:00+00:00",
+              "title": "West Milford's 'George Floyd Musical' Sparks Backlash, Playbill Apology",
+              "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWXU4cEJETGZDZG9GMXJDOFZDWWpEVENicmFJVmdHZXVMejU1VWQzV2RGOGV1X1pqMEs4cFR1RlJrTTl5QjNxb254ODhib3pJVW1lN3d2bFZqYndlMWYtTy0zMjhiM3pvQmhncnc1bWJ2MHNDczFQRHdHcjU4RWZveHBhRXNQTlUxMk9PdjFBbkUxMFJvMWtUWnhTZVVMeDNhNHRRdklHci1RZzUyb2VEcU5TazNUVEt3QmZlYkdaaFJCOHg2OWc?oc=5",
+              "source": "NewsBreak: Local News & Alerts",
+              "summary": "West Milford's 'George Floyd Musical' Sparks Backlash, Playbill Apology NewsBreak: Local News & Alerts",
+              "published_at": "2026-11-20T12:12:12+00:00",
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "summary_ja": "演劇情報誌Playbillに掲載された「ジョージ・フロイド・ザ・ミュージカル」関連の告知が批判を呼び、同誌が謝罪したと報じられている。",
-              "title_ja": "「ジョージ・フロイド・ザ・ミュージカル」に批判殺到、Playbillが謝罪"
+              "title_ja": "米ウェストミルフォードの「ジョージ・フロイド・ミュージカル」に批判",
+              "summary_ja": "米ニュージャージー州ウェストミルフォードで上演された「ジョージ・フロイド・ミュージカル」が反発を招き、公演プログラム側が謝罪したと報じられている。"
             },
             {
               "title": "Playbill Removes Casting Call for George Floyd Musical Album",
@@ -2543,6 +2520,18 @@
               "title_ja": "Playbill、ジョージ・フロイド題材ミュージカルの出演者募集を削除"
             },
             {
+              "title": "‘George Floyd the Musical’ sparks outrage, Playbill apology",
+              "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVWxldmxvNUdMN3EtNUpvQmVJeEVCZGdQaGtSZ0FpNkhLNDlXNlBZR1Fqa0dOMXZCdkctc1pEc3lQYkZHS3cyZEllZElzUUFlcmtUQ2x1MmtHcUJLRXJWN2dsVzYxNnhvaUNXRGZYaEdGLU4zaGxaaFM2S0dvZjZ2NGxmU0d3WmxtQUNoNXNBd0xwSHhua1lyVXp3?oc=5",
+              "source": "Star Tribune",
+              "summary": "‘George Floyd the Musical’ sparks outrage, Playbill apology Star Tribune",
+              "published_at": "2026-11-20T08:00:00+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "summary_ja": "演劇情報誌Playbillに掲載された「ジョージ・フロイド・ザ・ミュージカル」関連の告知が批判を呼び、同誌が謝罪したと報じられている。",
+              "title_ja": "「ジョージ・フロイド・ザ・ミュージカル」に批判殺到、Playbillが謝罪"
+            },
+            {
               "title": "‘George Floyd the Musical’ Casting Notice Slammed as ‘Insanely Awful’ and ‘Disgusting’ by Leading Broadway Stars",
               "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSFhOSXRfUmdoMGhCWmZVY0RhYTVSQ0F5aENNenNTZ1JyUFVPZE9sVWx3UDV3VWNDSW1OZ1hMY2hYMGxsMmlTZ2F5WUdQQmt5MUZHdXpqNHZ0ZWtreTVYWmt4OGRBaXE2UmlwdjJKdUNuQjBMRGRFakFfdlhBanczTDl2ZlN3SVpseHBnS1BTamdhY1pyT2k4RW5QblpfVlBQeWpPbG93RVptMm5KemZKRTcwWk1UY1dNNThqS2pkWERDeDdDU25qWlVMY25hYndvdGdMWHhPTHE4ZVhBRWsw?oc=5",
               "source": "People.com",
@@ -2553,18 +2542,6 @@
               "relation_label": "同じ話題",
               "summary_ja": "「ジョージ・フロイド・ザ・ミュージカル」の出演者募集告知について、ブロードウェイの著名俳優らが「正気とは思えないほど酷い」「不快だ」と批判したと報じられている。",
               "title_ja": "ブロードウェイのスターら、フロイド題材ミュージカル募集を「酷い」と非難"
-            },
-            {
-              "title": "Playbill Pulled a Casting Call for ‘George Floyd the Musical’ and Hip-Hop Has Every Right to Be Furious",
-              "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOXlNRkNBd1JmWUZRQkdaTFRtZ1dVWUNsLTFqU2c0ZXNGWWxaVHdwRVlqczhNdHFTd2JTTjUxY3lzWWt5NlpEVmVHR2gtdkJndVYxanJFQzJ6M1Y0SEt1c3E5MVd2LUppVG03emhKS3AtNElyMFpNUl9zUm1VQU85OE9UQTRLN01lM1BlUmtjMTRYV01uRG9vd1JIdFVRSHVFMlFOdFR0RU5yZHhzdVJJTmhoc242TnJBMTZoV0V5T19DLWExb1pLRkt6bFZBTWx4YnMxNFhoWUUyNWs?oc=5",
-              "source": "The Hip Hop Democrat",
-              "summary": "Playbill Pulled a Casting Call for ‘George Floyd the Musical’ and Hip-Hop Has Every Right to Be Furious The Hip Hop Democrat",
-              "published_at": "2026-11-20T08:00:00+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "演劇情報誌Playbillが「George Floyd the Musical」のキャスティング募集を取り下げ、ヒップホップ界から強い怒りが出ていると同メディアが論じている。",
-              "title_ja": "「ジョージ・フロイド・ミュージカル」出演者募集が撤回"
             }
           ]
         },
@@ -2573,8 +2550,8 @@
           "title": "「有名人枠やめろ！」映画『WILDWOOD』スペイン語吹き替えが大炎上！インフルエンサー起用に批判が殺到し、声優3人を“本物の”声優へ交代へ！",
           "url": "https://www.youtube.com/watch?v=mjt8UBDnk6I",
           "published_at": "2026-11-17T22:00:25Z",
-          "view_count": 318900,
-          "like_count": 5433,
+          "view_count": 319156,
+          "like_count": 5437,
           "comment_count": 1052,
           "interest_weight": 0.88,
           "keywords": [
@@ -2662,10 +2639,10 @@
           "title": "地獄の裁判から7年...ジョニーデップが興行収入ランキング1位に返り咲き！新作映画「クリスマス・キャロル 3人のゴーストたち」の評価が観客と批評家で完全に割れてしまう",
           "url": "https://www.youtube.com/watch?v=pKAFC2zFU00",
           "published_at": "2026-11-16T22:00:10Z",
-          "view_count": 361657,
-          "like_count": 5728,
-          "comment_count": 440,
-          "interest_weight": 1.0,
+          "view_count": 362074,
+          "like_count": 5733,
+          "comment_count": 442,
+          "interest_weight": 0.99,
           "keywords": [
             "ジョニーデップ",
             "ランキング",
@@ -2690,12 +2667,12 @@
             "デップ",
             "映画",
             "アンバー",
-            "キャリア",
-            "ハリウッド",
+            "評論家",
             "批評家",
             "人権団体",
-            "ハード",
-            "クリスマス"
+            "キャスト",
+            "クリスマス",
+            "キャロル"
           ],
           "story_en": "Johnny Depp's Christmas Carol adaptation Ebenezer: A Christmas Carol opened at No. 1 at the North American box office with about $19 million domestic and $42 million worldwide, marking his first box office chart-topper in years after his defamation trial with Amber Heard, while audience and critic reviews sharply diverged.",
           "search_entities": [
@@ -2709,18 +2686,6 @@
             "https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382"
           ],
           "overseas_news": [
-            {
-              "title": "What We’re Watching: ‘Ebenezer’ Brings Christmas Cheer to Box Office with $19 Million Opening Johnny Depp is back atop the box office, as “Ebenezer” opened with $19 million this weekend to lead all movies in North America, according to industry estimates released Sunday. ---> https://www.pasadenanow.com/weekendr/what-were-watching-ebenezer-brings-christmas-cheer-to-box-office-with-19-million-opening/",
-              "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUUt5bThZWjJMaWZVSHh4LUwyOHNtY2ttdzZGZzZKeTQ4cDJWdnRkMHpLTWJjeGt4b0JLMmlILTRJbEdLNE5ITVlXXzlMUG00SENzUXBUcUhkTC1YVjN6cGRzb05lU3pBM3B6bTZZMWhxRS1SZ2NTa2VscEdCN3BCS0Q4Mm9oaWcteTZUMjc4UWhaeThjSzcxQWp1dVIzNFNWSEJjMlQ4N3ZSY2xWZmpPMWNLYWdjYXFCSmpTVlp5TWdLQWlwTWFYWnNGT2o4bERRVWlOMUNZRTBpZw?oc=5",
-              "source": "Facebook",
-              "summary": "What We’re Watching: ‘Ebenezer’ Brings Christmas Cheer to Box Office with $19 Million Opening Johnny Depp is back atop the box office, as “Ebenezer” opened with $19 million this weekend to lead all movies in North America, according to industry estimates released Sunday. ---> https://www.pasadenanow.com/weekendr/what-were-watching-ebenezer-brings-christmas-cheer-to-box-office-with-19-million-openi",
-              "published_at": "2026-11-16T08:00:00+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "業界推計によると、ジョニー・デップ主演の『Ebenezer』が週末の北米興行収入で約1900万ドルを稼ぎ初登場1位となったと報じられている。",
-              "title_ja": "ジョニー・デップ主演『エベニーザー』、1900万ドルで初登場首位"
-            },
             {
               "title": "'Ebenezer' Box-Office Numbers Prove Johnny Depp's Comeback Is Starting Strong",
               "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORVpLWGpleENhZGIzZ2J0Yl8yWFdGZFdIOXF2M0hTdkxQdk1rUlB5RlowM2pfYlRqSk9hRXhiR1dwaGs1UEowNWFlYnI0aEZvN21idk1Ga2RTSzdSNlI5YXpBdmFWRFNJcGhBUmtsS3RRVjUzTGt0TnU2WmNId2JPeW9oaHpVQjBfYUhzdzdydTk?oc=5",
@@ -2758,6 +2723,18 @@
               "title_ja": "デップ、8年ぶりのスタジオ作初登場1位　北米1900万ドル"
             },
             {
+              "title": "What We’re Watching: ‘Ebenezer’ Brings Christmas Cheer to Box Office with $19 Million Opening Johnny Depp is back atop the box office, as “Ebenezer” opened with $19 million this weekend to lead all movies in North America, according to industry estimates released Sunday. ---> https://www.pasadenanow.com/weekendr/what-were-watching-ebenezer-brings-christmas-cheer-to-box-office-with-19-million-opening/",
+              "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUUt5bThZWjJMaWZVSHh4LUwyOHNtY2ttdzZGZzZKeTQ4cDJWdnRkMHpLTWJjeGt4b0JLMmlILTRJbEdLNE5ITVlXXzlMUG00SENzUXBUcUhkTC1YVjN6cGRzb05lU3pBM3B6bTZZMWhxRS1SZ2NTa2VscEdCN3BCS0Q4Mm9oaWcteTZUMjc4UWhaeThjSzcxQWp1dVIzNFNWSEJjMlQ4N3ZSY2xWZmpPMWNLYWdjYXFCSmpTVlp5TWdLQWlwTWFYWnNGT2o4bERRVWlOMUNZRTBpZw?oc=5",
+              "source": "Facebook",
+              "summary": "What We’re Watching: ‘Ebenezer’ Brings Christmas Cheer to Box Office with $19 Million Opening Johnny Depp is back atop the box office, as “Ebenezer” opened with $19 million this weekend to lead all movies in North America, according to industry estimates released Sunday. ---> https://www.pasadenanow.com/weekendr/what-were-watching-ebenezer-brings-christmas-cheer-to-box-office-with-19-million-openi",
+              "published_at": "2026-11-16T08:00:00+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "summary_ja": "業界推計によると、ジョニー・デップ主演の『Ebenezer』が週末の北米興行収入で約1900万ドルを稼ぎ初登場1位となったと報じられている。",
+              "title_ja": "ジョニー・デップ主演『エベニーザー』、1900万ドルで初登場首位"
+            },
+            {
               "title": "Johnny Depp Officially Scores Big Against New 135-Minute Sci-Fi Thriller Masterpiece at the Box Office",
               "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yR3YtSnAybzFoR2dvVEctYnYzWHI0MGlTQ2F5SFZDT0NlNzJNdVJGQThqOXlvakdCUlQ5YUxvZVZzM0U3Ry02Z2FOUmZueElLUDNfMkp4Wi1kQXRCZGpmVncxc2RUNkRZdm9Oeg?oc=5",
               "source": "MovieWeb",
@@ -2768,18 +2745,6 @@
               "relation_label": "同じ話題",
               "summary_ja": "ジョニー・デップの新作が、新公開の135分のSFスリラー作品を抑えて興行成績で大きな結果を残したと伝えられている。",
               "title_ja": "デップ作品、135分のSFスリラー大作に興行で勝利"
-            },
-            {
-              "title": "Johnny Depp’s Hollywood return ‘Ebenezer’ hits top of box office",
-              "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeU10LWs3a0Fuc2YzME5Ca19Pc1RUTjlnTXJ6VzBlOEZmejlMa1A5dVVWUGVyS3hwT2VBVkhGckx5RHdMdG96Wl9rcWxuemhiYW1fYlRsOVJIejc1WlBVaXMzeEhCeXg2T200WnJ5ZWtkR3pZNF8zeTJsMkhabFBlMjh2c0tacGJhMzVzaWF1bXB0T0xWX2tHMDhpNFhqTHZQ?oc=5",
-              "source": "NME",
-              "summary": "Johnny Depp’s Hollywood return ‘Ebenezer’ hits top of box office NME",
-              "published_at": "2026-11-16T08:00:00+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "ジョニー・デップのハリウッド復帰作となる『Ebenezer』が、興行収入ランキングで首位に立ったと報じられている。",
-              "title_ja": "デップ復帰作『Ebenezer』が興行収入首位"
             },
             {
               "title": "Johnny Depp Comeback Movie Ebenezer Scares Up a Startling Box Office Opening",
@@ -2828,6 +2793,18 @@
               "relation_label": "同じ話題",
               "summary_ja": "USAトゥデイが、ジョニー・デップの復帰作とされる『エベニーザ』の興行成績について伝えている。",
               "title_ja": "『エベニーザ』興行成績は？デップ復帰作の行方"
+            },
+            {
+              "title": "Johnny Depp's Hollywood comeback is proving to be lucrative.",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ra1Aza3BTS1BEV0Z5Z2dWS2c3QjBDNjNrblNxWWhTZk1taEtEVGZFRTBJcXFSWkc3cVhsWWV6RHdXMVNyM1JNQkIyVFZFNkZQQkVyY1JCRzNnWmtUU1VWOFhYeFJRUWk0dWFUVXdVRUM?oc=5",
+              "source": "Comic Book Resources",
+              "summary": "Johnny Depp's Hollywood comeback is proving to be lucrative. Comic Book Resources",
+              "published_at": "2026-11-15T08:00:00+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "summary_ja": "ジョニー・デップのハリウッド復帰が商業的に大きな利益を上げていると、米メディアCBRが伝えている。",
+              "title_ja": "ジョニー・デップのハリウッド復帰、興行的に成功"
             }
           ]
         },
@@ -2836,10 +2813,10 @@
           "title": "「工作はやめろ！」世界で絶賛の『ゴジラ-0.0』に、IMDb上で最低点続出！？インドからだけ異常な評価となり、背景にあるインドの大作映画『ラーマーヤナ』の存在が指摘されてしまう・・・",
           "url": "https://www.youtube.com/watch?v=ZRm-CvoVaRg",
           "published_at": "2026-11-15T22:00:35Z",
-          "view_count": 351550,
-          "like_count": 7999,
-          "comment_count": 1225,
-          "interest_weight": 0.97,
+          "view_count": 351751,
+          "like_count": 8000,
+          "comment_count": 1224,
+          "interest_weight": 0.96,
           "keywords": [
             "インド",
             "ラーマーヤナ",
@@ -2860,13 +2837,13 @@
           "comment_keywords": [
             "インド",
             "工作",
-            "評価",
             "ゴジラ",
-            "システム",
             "自分",
-            "映画",
             "中国",
             "韓国",
+            "映画",
+            "評価",
+            "AI",
             "リセット"
           ],
           "story_en": "Japanese film Godzilla Minus Zero is facing suspected review bombing on IMDb, with around 37% of Indian user ratings giving it the lowest score of 1 before its November 20 release there, allegedly linked to box office rivalry with Indian epic Ramayana.",
@@ -3009,8 +2986,8 @@
           "title": "「コンコードが道連れに」ソニーの新作ゲーム「フェアゲームズ」が発売前に開発中止へ！買収した多様性、包括性を掲げるスタジオは作品ゼロのまま・・・",
           "url": "https://www.youtube.com/watch?v=l4YTmFVgKp8",
           "published_at": "2026-11-12T22:00:30Z",
-          "view_count": 333469,
-          "like_count": 7008,
+          "view_count": 333890,
+          "like_count": 7012,
           "comment_count": 1081,
           "interest_weight": 0.92,
           "keywords": [
@@ -3033,11 +3010,11 @@
             "カナダ",
             "目覚",
             "ゲーマー",
-            "会社",
-            "コンコード",
-            "レッテル",
             "ゲーム",
-            "左派"
+            "会社",
+            "レッテル",
+            "左派",
+            "税金"
           ],
           "story_en": "Sony has cancelled Fairgame$, the multiplayer heist game from Montreal's Haven Studios, which it acquired in 2022, leaving the studio with no released titles as it shifts to supporting other PlayStation studios.",
           "search_entities": [
@@ -3114,18 +3091,6 @@
               "title_ja": "『Fairgame$』中止、Havenはプレステ支援業務へ"
             },
             {
-              "title": "Sony cancels Fairgame$, but Haven Studios keeps its jobs",
-              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRHppbmV3V0w5Q01ac1ZWamlyR1JfY0dUNTJOcTgxQ255UVhQNFhOd2JhVHlHSDZOa2lkRTZjX19HT3VmZ1pneGhjLXVrSk9sWjNKdWZ4ci1UU05lVkpUWEl5WkZCV1dmYXh6OTFkTDNZbXo4LVhldU5xallCcVloRTRuNWc0SmVPaGZQaFVlNNIBlAFBVV95cUxOTnYzTk84a0std3lTRnBTYlM1Rkc5RkVEZlFuOWl1NVVTYTU1c0RoRmZFaktna1NmamlJNENvZmtySjViRTdCdmpSSXhnT3hhRkhzV3p6MnI1aGNkRDRrRFc0RHcyMkYxZi1wckwxa2tBVDZ6WnRHc25TTDBtRFFvZmJnUWkzZk9uZ0lSVjVrZmpPZExq?oc=5",
-              "source": "Gagadget.com",
-              "summary": "Sony cancels Fairgame$, but Haven Studios keeps its jobs Gagadget.com",
-              "published_at": "2026-11-11T08:00:00+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "ソニーがHaven Studiosの新作『Fairgame$』を中止したと報じられている。ただしスタジオのスタッフの雇用は維持されるとしている。",
-              "title_ja": "ソニー、『Fairgame$』中止もHaven Studiosの雇用は維持"
-            },
-            {
               "title": "Fairgame$ reportedly canceled by PlayStation after a disappointing playtest, but Haven Studios survives",
               "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOTVnMXNQNmVkeUlHZGlaSW80cFJjdWVBVFpkQVdKcTBsczdvelI3U3JMMlVqM3FVNUVCYnJLS1prUlFPNXBhZXpNT3hhV2lUZHVjZFVxRURfWVV4ZmtGVFRzZ3lsMUY2bGNpcjYtQ2hIWEl5X3VnRlY3TEdBWnN1Z3dRUkJKazBreWJrT2lMNnlvX3ZYRzk2RXVWU2xUbTdvNXAwUjFhQkxJbEQ0TGRRc2JsaW1tZzZOLWRsUzlDRFpYSkxVRE52cG1VZGluZ1Vya09QZU9MaG9GeF9fN2xBd9IB9AFBVV95cUxNRE50SmFKa2ZzWlB1bkdpVXVmMW5nUE4yMktvMkpWNDdNelVzQllaV0ZYS1pYeFBKSWlCNjVsSURMRWZTUG80c2dtY3dybE5qR0ZWNmpmOUJGb3MzZklTOTJvZFpDWGkxeTVVbDhRNlBqblRpNGk4dlNwNmpRbzJmbU56b1F4OEdxV1R1T0Y4OWtNekRFVHpVNmRoTUx0a2JCM21hSGpRRjF2TF93VWx3eEJpRGxUNGg3ak9hMkQ2YXFIaU5MUmNNb0dfUzBtOWE5M0hsUEFKSmRLdHcwTnlleDVMejBxeWxTR0QxaWdhNWhmTWxB?oc=5",
               "source": "Diario AS",
@@ -3136,6 +3101,18 @@
               "relation_label": "同じ話題",
               "summary_ja": "スペイン紙ASは、プレイテストの結果が振るわなかったことからプレイステーションが『Fairgame$』を中止したと報じる一方、開発元のHaven Studiosは存続すると伝えている。",
               "title_ja": "『Fairgame$』中止と報道、開発元Havenは存続"
+            },
+            {
+              "title": "Sony cancels Fairgame$, but Haven Studios keeps its jobs",
+              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRHppbmV3V0w5Q01ac1ZWamlyR1JfY0dUNTJOcTgxQ255UVhQNFhOd2JhVHlHSDZOa2lkRTZjX19HT3VmZ1pneGhjLXVrSk9sWjNKdWZ4ci1UU05lVkpUWEl5WkZCV1dmYXh6OTFkTDNZbXo4LVhldU5xallCcVloRTRuNWc0SmVPaGZQaFVlNNIBlAFBVV95cUxOTnYzTk84a0std3lTRnBTYlM1Rkc5RkVEZlFuOWl1NVVTYTU1c0RoRmZFaktna1NmamlJNENvZmtySjViRTdCdmpSSXhnT3hhRkhzV3p6MnI1aGNkRDRrRFc0RHcyMkYxZi1wckwxa2tBVDZ6WnRHc25TTDBtRFFvZmJnUWkzZk9uZ0lSVjVrZmpPZExq?oc=5",
+              "source": "Gagadget.com",
+              "summary": "Sony cancels Fairgame$, but Haven Studios keeps its jobs Gagadget.com",
+              "published_at": "2026-11-11T08:00:00+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "summary_ja": "ソニーがHaven Studiosの新作『Fairgame$』を中止したと報じられている。ただしスタジオのスタッフの雇用は維持されるとしている。",
+              "title_ja": "ソニー、『Fairgame$』中止もHaven Studiosの雇用は維持"
             },
             {
               "title": "PlayStation Reportedly Cancels Haven Studios Shooter FAIRGAME$",
@@ -3162,16 +3139,16 @@
               "title_ja": "Concordに続き『Fairgame$』も　PlayStationの不振続く"
             },
             {
-              "title": "Sony Cancels Fairgames, Developer Haven Studios to Support Other PlayStation Teams",
-              "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRGVXaE10RHFONzVSZlR2NWU0MkRTdnFsT2hkc2Zlb1VtQTRjRjY4d0pBdzV2Z0x2RTRIYUFhNlphTkhFNmtlaE1STXRSYXAtYkhHMk1JSkNXcFJ3dXVaUmhuVGREdlM1MUl4VVpQejYwWU1lWkJUUWN0T1B5U2VqWUQ5eFhhSFBhQlpyODdIeVRDaGhmT2xyN2k5TVl0V3ViSmNJT3c1ZHB1bFV6?oc=5",
-              "source": "SSBCrack",
-              "summary": "Sony Cancels Fairgames, Developer Haven Studios to Support Other PlayStation Teams SSBCrack",
+              "title": "Sony Kills Another Live-Service Game As PlayStation Cans ‘Fairgame$’",
+              "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdHF3dDc2eHZnMmFNTHMxajZBdlBnSlloUjZuTVh2SGVuMlZUaWFpdXZ2T0hsVFJObFJYX1l6V2QzbGFrNUV3NHpYUV9tWXdlcEs1SnkzSTJLa3NLeC1zWXJuVHgxN3lIODgzcDBSZml0U0JFYjkxdnd3ZXRVMHpNUEpzTnN3Z2dyeVpiZGViWDBqdWtm?oc=5",
+              "source": "Geek Culture",
+              "summary": "Sony Kills Another Live-Service Game As PlayStation Cans ‘Fairgame$’ Geek Culture",
               "published_at": "2026-11-11T08:00:00+00:00",
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "title_ja": "ソニー、「Fairgames」開発中止 ヘイブンは他部門支援へ",
-              "summary_ja": "ソニーがゲーム『Fairgames』の開発を中止し、開発元ヘイブン・スタジオは他のプレイステーション系スタジオを支援する体制になると報じられている。"
+              "summary_ja": "PlayStationが『Fairgame$』を中止し、ソニーがまたもライブサービス型ゲームを打ち切ったと報じられている。",
+              "title_ja": "ソニー、またライブサービス作品打ち切り　『Fairgame$』中止"
             }
           ]
         },
@@ -3180,10 +3157,10 @@
           "title": "【スウィートベイビーの悪夢】多様性と包括性全開のゲームスタジオ「リフレクターエンターテイメント」が閉鎖へ！「コンコード2」と言われた『アンノウン9：アウェイクニング』の大失敗を受け・・・",
           "url": "https://www.youtube.com/watch?v=7DiP5tNs5VE",
           "published_at": "2026-11-11T22:00:34Z",
-          "view_count": 412847,
-          "like_count": 7349,
+          "view_count": 413606,
+          "like_count": 7353,
           "comment_count": 1339,
-          "interest_weight": 1.14,
+          "interest_weight": 1.13,
           "keywords": [
             "リフレクターエンターテイメント",
             "多様性",
@@ -3203,12 +3180,12 @@
             "バンナム",
             "企業",
             "目覚",
-            "DEI",
+            "キャラ",
             "カナダ",
             "多様性",
             "時代",
             "資金",
-            "内部"
+            "DEI"
           ],
           "story_en": "Bandai Namco is dissolving and liquidating its Canadian studio Reflector Entertainment after the commercial failure of Unknown 9: Awakening, taking a roughly 3.5 billion yen special loss.",
           "search_entities": [
@@ -3235,18 +3212,6 @@
               "title_ja": "バンダイナムコ、『Unknown 9: Awakening』開発元を解散へ"
             },
             {
-              "title": "Bandai Namco Decides to Shut Down Unknown 9 Developer Reflector Entertainment",
-              "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNzhqNlhyc0h6ejBPb25wcldCWG44WEx5ZW9WY0R0YWNpYjMwbGJ3OTVWc1ZlMV91bHdjSnpRS1NwTThsWkxmUzNWd1M0U3ZNVFd6UkJJNms2Sk1YZkR6MkJUNU9ISW1ndG1FeTlDZGpyWFZDV3pwOEdfSHZoZEo1ZFlIbDlxdGowZXFkZm1SUWVuX29mTVNUSkpYTk9mT1JTaDBfbGEwdmdjUQ?oc=5",
-              "source": "GamerBraves",
-              "summary": "Bandai Namco Decides to Shut Down Unknown 9 Developer Reflector Entertainment GamerBraves",
-              "published_at": "2026-11-11T10:38:32+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "バンダイナムコが、『Unknown 9』を開発したReflector Entertainmentを閉鎖する決定を下したと伝えられている。",
-              "title_ja": "バンダイナムコ、『Unknown 9』開発元の閉鎖を決定"
-            },
-            {
               "title": "Bandai Namco Shuts Down Reflector Entertainment, Expects €21 Million in Losses",
               "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbngtdXhmRWg1S002RjE5RW4tOFBKR3NFQ0JUM2JMRUpqUzQ0NUZWTVRMUkdNVlFtNHZEWnk0RW5TaEYwWFIxTmNqdEdrUDVRVkR0QThfQXp5SllibEJlUldtS2xhTkNvNkIwZGR4cWlZT0lSNFpnajlZUmQtQVJlRkNMN0ZmZzl5ZWJMRFdNdURERl9BbnRpdkZRdnE3ZVdGUURJSzZnYXRZZw?oc=5",
               "source": "DualShockers",
@@ -3259,6 +3224,18 @@
               "title_ja": "バンダイナムコがReflector閉鎖、2100万ユーロの損失見込み"
             },
             {
+              "title": "Bandai Namco to close Unknown 9 studio Reflector, expects loss of about €21 million",
+              "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUkhfNU1LWTRpWnhwek0ybE1nZjRnQXE5eUpWSzVrRks4b3BLb3ZlQWt2Tllxa2MyYVNUbmlUenYtNEpKSDhPN0I4TU1nTTNoeGF2cEUyWDNpUHUxUFZ1dkF4emFCa0EzaEJxaWxkYWtHZXZCc2pFejcteHoxME5vMjZ4UW11b1c4Wjg2OXNGVXdSdzRfdnhGWlBGSndScGt1aWdaM09EODY5bXpQU1BXaDJLc0gtWGc?oc=5",
+              "source": "GamesReviews.com",
+              "summary": "Bandai Namco to close Unknown 9 studio Reflector, expects loss of about €21 million GamesReviews.com",
+              "published_at": "2026-11-11T08:00:00+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "title_ja": "バンナム、「Unknown 9」開発のReflector閉鎖へ 約21億円の損失見込み",
+              "summary_ja": "バンダイナムコが、ゲーム『Unknown 9』を手がけたスタジオReflectorを閉鎖する方針だと報じられた。約2100万ユーロの損失を見込んでいるという。"
+            },
+            {
               "title": "Bandai Namco Shuts Down Unknown 9 Developer Reflector",
               "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTmNNa3UxWWdMNWJvUUVmOUl3UXlpZ0I2QnRiTEhnY1plSzFqYVpnUXRZR2hhSmZJTnVEWHRmNWRkZmpHS0dYRVhTYW1acVFKc0dEQXNDUnk1TEtobHNkWXJqSjNVTjloQl9XWEFkd1I3UHpDSHNwWkVrTF9zNTVUdm9hMXdCODRuV2ZYaS1MMFJLMTdPVnItcEJGZw?oc=5",
               "source": "EGW.News",
@@ -3267,8 +3244,8 @@
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "title_ja": "バンダイナムコ、「Unknown 9」開発元を閉鎖",
-              "summary_ja": "バンダイナムコが『Unknown 9』を手がけた開発スタジオReflectorを閉鎖したと報じられている。"
+              "summary_ja": "バンダイナムコが『Unknown 9』を手がけた開発スタジオReflectorを閉鎖したと報じられている。",
+              "title_ja": "バンダイナムコ、「Unknown 9」開発元を閉鎖"
             },
             {
               "title": "Reflector Entertainment to Close Two Years After Unknown 9: Awakening",
@@ -3349,10 +3326,10 @@
           "title": "「なぜ警告を聞かないの？」海外で多数のトレパク疑惑のあるアーティスト、なぜか東京コミコンに出展へ。海外からは「絶対に買わないように」と警鐘を鳴らされているにもかかわらず、公式が出展を発表してしまう",
           "url": "https://www.youtube.com/watch?v=P5HmOCdMh2A",
           "published_at": "2026-11-10T22:00:03Z",
-          "view_count": 469413,
-          "like_count": 7340,
+          "view_count": 469845,
+          "like_count": 7343,
           "comment_count": 988,
-          "interest_weight": 1.3,
+          "interest_weight": 1.29,
           "keywords": [
             "コミコン",
             "出展",
@@ -3397,10 +3374,10 @@
           "title": "【日本映画の快挙】『ゴジラ-0.0』が全米公開でオープニング1位に！外国語の実写映画としての記録を大幅に更新し、前作の3倍のOP興行収入を叩き出す",
           "url": "https://www.youtube.com/watch?v=pqMUoYisBK4",
           "published_at": "2026-11-09T22:00:11Z",
-          "view_count": 325628,
+          "view_count": 325829,
           "like_count": 6678,
           "comment_count": 705,
-          "interest_weight": 0.9,
+          "interest_weight": 0.89,
           "keywords": [
             "ゴジラ",
             "快挙",
@@ -3505,18 +3482,6 @@
               "title_ja": "『ゴジラ マイナスゼロ』北米3160万ドル発進"
             },
             {
-              "title": "‘Godzilla Minus Zero’ tops weekend box office over ‘Cat in the Hat’",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkYWNmaUdvWHhjN2RHRUhDVmVPUkMwZV9MTnl2MklKNmcyNGRUcWxRUTBlUVV5Y0hhcHVnaXhhOENldHFZRWNKclFVdmtFZ2RYWUhrNXhPdXdhZ0lEYzQwZXh2NHQ0V2wxTTF6RA?oc=5",
-              "source": "Entertainment Weekly",
-              "summary": "‘Godzilla Minus Zero’ tops weekend box office over ‘Cat in the Hat’ Entertainment Weekly",
-              "published_at": "2026-11-08T08:00:00+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "新作ゴジラ映画が公開3日間で前作の初動興行収入の3倍を記録し、初登場1位となったとエンターテインメント・ウィークリーが報じている。",
-              "title_ja": "新作ゴジラ、前作の3倍の初動で初登場1位"
-            },
-            {
               "title": "Godzilla Minus Zero's Opening Weekend Box Office Breaks An Impressive Record",
               "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82NFRiTmdZbWhqSlRfTDQtenduSEZPZWs1WkdzcGM1TkJKbzVxdXlGdTJfS0s1MmhjemZ4bVl0QXc0S2tTMmdoM0hFV2syVG9KanRzOVR0MXRfaDNvSm1maVVKaWIxM09CTU9MUXlPYU1wTkxUZ0ZBUGx3Yw?oc=5",
               "source": "Polygon.com",
@@ -3527,6 +3492,18 @@
               "relation_label": "同じ話題",
               "summary_ja": "ゲーム・映画メディアのPolygonが、『ゴジラ マイナスゼロ』の公開初週末の興行収入が注目すべき記録を更新したと報じている。",
               "title_ja": "『ゴジラ マイナスゼロ』初週末興収、驚異の記録を更新"
+            },
+            {
+              "title": "‘Godzilla Minus Zero’ tops weekend box office over ‘Cat in the Hat’",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkYWNmaUdvWHhjN2RHRUhDVmVPUkMwZV9MTnl2MklKNmcyNGRUcWxRUTBlUVV5Y0hhcHVnaXhhOENldHFZRWNKclFVdmtFZ2RYWUhrNXhPdXdhZ0lEYzQwZXh2NHQ0V2wxTTF6RA?oc=5",
+              "source": "Entertainment Weekly",
+              "summary": "‘Godzilla Minus Zero’ tops weekend box office over ‘Cat in the Hat’ Entertainment Weekly",
+              "published_at": "2026-11-08T08:00:00+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "summary_ja": "新作ゴジラ映画が公開3日間で前作の初動興行収入の3倍を記録し、初登場1位となったとエンターテインメント・ウィークリーが報じている。",
+              "title_ja": "新作ゴジラ、前作の3倍の初動で初登場1位"
             },
             {
               "title": "‘Godzilla Minus Zero’ stomps to a record-setting $31.6 debut, clobbering ‘The Cat in the Hat’",
@@ -3571,9 +3548,9 @@
           "title": "「Wokeが戻ってきた！」米中間選挙の結果を受けて配信された人気ポッドキャスト番組が大炎上！チャーリーカーク事件を揶揄する投稿に司会者が30秒近く笑い続けた結果、スポンサーが撤退を発表してしまう",
           "url": "https://www.youtube.com/watch?v=ETPNuG-Ig7g",
           "published_at": "2026-11-08T22:00:15Z",
-          "view_count": 443533,
-          "like_count": 8754,
-          "comment_count": 1873,
+          "view_count": 443790,
+          "like_count": 8756,
+          "comment_count": 1874,
           "interest_weight": 1.22,
           "keywords": [
             "結果",
@@ -3600,7 +3577,7 @@
             "トランプ",
             "自分",
             "思想",
-            "ヤバ",
+            "ゴキブリ",
             "共和党",
             "左翼",
             "虹色"
@@ -3744,10 +3721,10 @@
           "title": "【満を持して登場し大コケ】ネットで人気を博したSFが、中国初の生成AI長編映画「三星堆：未来往事」として公開！劇場には誰も足を運ばず、中国全土の劇場がほぼ1人の貸切状態になってしまう",
           "url": "https://www.youtube.com/watch?v=OOexIfOD9OE",
           "published_at": "2026-11-05T22:00:22Z",
-          "view_count": 576505,
-          "like_count": 6787,
-          "comment_count": 1270,
-          "interest_weight": 1.59,
+          "view_count": 577279,
+          "like_count": 6791,
+          "comment_count": 1269,
+          "interest_weight": 1.58,
           "keywords": [
             "三星堆",
             "劇場",
@@ -3768,12 +3745,12 @@
             "生成",
             "人間",
             "ショートドラマ",
-            "無料",
+            "フル",
             "牛来",
             "ウゴウゴルーガ",
-            "ウシ",
-            "フル",
-            "結果"
+            "普通",
+            "無料",
+            "金払"
           ],
           "story_en": "China's first AI-generated feature film, Sanxingdui: Future Memories (Sanxingdui: Past of the Future), flopped at the box office despite a wide release in about 7,000 Chinese theaters, averaging roughly one viewer per screening.",
           "search_entities": [
@@ -3821,18 +3798,6 @@
               "relation_label": "同じ話題",
               "summary_ja": "中国初となるAIで全編生成された長編映画が、公開初日に1万回を超える上映枠を確保したものの、4日目には1上映あたりの観客が平均1人未満だったと報じられている。",
               "title_ja": "中国初のAI生成映画、初日1万回上映も4日目は1回平均1人未満"
-            },
-            {
-              "title": "Billed as China’s First AI Film, It Grossed $253K in 11 Days",
-              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU3lTVEREd3RxUmdvVVlDZEg2WjNVUGtQdURPZFJiQWtiZFhiWl9hWW5QUnVrc3phUVJkTGE1TDlPME5vRUFYRGpiUHdMbk1jRE9CbktHUGstX1J1Zm8xV2NVVTNDTS1oOEo3SzhYM3BabnZtQ3JkQ2kxWS1fMHpzdnMyNy1IYmFiVUcxUjh3?oc=5",
-              "source": "FourWeekMBA",
-              "summary": "Billed as China’s First AI Film, It Grossed $253K in 11 Days FourWeekMBA",
-              "published_at": "2026-11-02T08:00:00+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "中国初のAI生成映画とうたわれた作品の興行収入が、公開11日間で25万3000ドルにとどまったと伝えられている。",
-              "title_ja": "「中国初のAI映画」、11日間の興行収入は25万3千ドル"
             },
             {
               "title": "What happened to China's first fully AI-generated movie? Sanxingdui: Future Past struggles to attract cinema audiences",
@@ -3905,6 +3870,18 @@
               "relation_label": "同じ話題",
               "summary_ja": "中国で初めて劇場公開されたAI生成による映画が、興行収入面で振るわなかったと報じられている。",
               "title_ja": "中国初の劇場公開AI生成映画、興行的に失敗"
+            },
+            {
+              "title": "China’s First Fully AI-Generated Movie Flops at the Box Office",
+              "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT1l1TXRyYnY5WVk2dXJ0U3JHamF6c1lCMDJPLTB2U1JPRDVYLVRCakJsUnNMd05WOUhCRnFBQXlZbTdaMHhaZmtULUhfSjRZZkYzVmVFNy1JX2Z5UGZuX2lGSkNTT0gtNmNVYlpkV2x3VmFwdm9GN3pBQ2Z4YlpNck8zU0dwbkdLcWd1Mk5JWTMzUU5wc0lJS1NFTEwySUN3dklZLW9OOVAxYThCbHZHTg?oc=5",
+              "source": "The Hollywood Reporter",
+              "summary": "China’s First Fully AI-Generated Movie Flops at the Box Office The Hollywood Reporter",
+              "published_at": "2026-10-29T07:00:00+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "summary_ja": "ハリウッド・リポーターは、中国初の完全AI生成映画が興行収入で大きく失敗したと報じている。",
+              "title_ja": "中国初の全編AI生成映画、興行で惨敗"
             }
           ]
         },
@@ -3913,8 +3890,8 @@
           "title": "【海外の反応】日本のアイドルによる「ひつじのショーン」のハロウィン仮装が騒動に！？そんな中、アメリカのバーガーキングでは顔を黒塗りにした従業員が現れネット騒然...果たして世論はどう動いたのか",
           "url": "https://www.youtube.com/watch?v=N7FaZibHZmM",
           "published_at": "2026-11-04T22:00:06Z",
-          "view_count": 385166,
-          "like_count": 6560,
+          "view_count": 385291,
+          "like_count": 6561,
           "comment_count": 1770,
           "interest_weight": 1.06,
           "keywords": [
@@ -3939,14 +3916,14 @@
           "comment_keywords": [
             "黒人",
             "差別",
-            "コスプレ",
-            "アジア",
-            "ショーン",
-            "キャラ",
-            "黒塗",
-            "ホワイトウォッシュ",
+            "侮辱",
             "日本人",
-            "人権"
+            "コスプレ",
+            "ショーン",
+            "ホワイトウォッシュ",
+            "黒塗",
+            "人権",
+            "利権"
           ],
           "story_en": "A Japanese voice actress/idol, Hazuki Sorida, drew international criticism for a Halloween costume as Shaun the Sheep with her face painted black, while in the US a white Burger King employee went viral for serving customers in blackface and saying she wanted to be Black, reigniting blackface debates online.",
           "search_entities": [
@@ -4087,52 +4064,51 @@
   ],
   "keyword_profile": {
     "映画": 1.0,
-    "すみあお時事": 0.861,
-    "ディズニー": 0.612,
-    "時事": 0.387,
-    "公開": 0.355,
-    "ファン": 0.318,
-    "ローリング": 0.255,
-    "批判": 0.253,
-    "作品": 0.233,
-    "大炎上": 0.232,
-    "ドラマ": 0.214,
-    "ボルトロン": 0.212,
-    "ウィッシュ": 0.204,
-    "ビリーと魔法のはじまり": 0.204,
-    "興行収入": 0.189,
-    "Hexed": 0.186,
-    "Disney": 0.186,
-    "ドル": 0.186,
-    "製作費": 0.186,
-    "引用": 0.186,
-    "アニメ": 0.18,
-    "中国": 0.175,
-    "多様性": 0.164,
-    "激怒": 0.163,
-    "デザイン": 0.162,
-    "投稿": 0.161,
-    "インフルエンサー": 0.158,
-    "面白": 0.156,
-    "炎上": 0.156,
-    "反論": 0.149
+    "すみあお時事": 0.962,
+    "ディズニー": 0.688,
+    "時事": 0.525,
+    "公開": 0.413,
+    "ファン": 0.327,
+    "ローリング": 0.3,
+    "批判": 0.294,
+    "大炎上": 0.276,
+    "作品": 0.273,
+    "ボルトロン": 0.252,
+    "ウィッシュ": 0.241,
+    "ビリーと魔法のはじまり": 0.241,
+    "自分": 0.23,
+    "ドラマ": 0.221,
+    "興行収入": 0.22,
+    "Hexed": 0.217,
+    "Disney": 0.217,
+    "ドル": 0.217,
+    "製作費": 0.217,
+    "引用": 0.217,
+    "アニメ": 0.213,
+    "中国": 0.205,
+    "激怒": 0.194,
+    "多様性": 0.191,
+    "投稿": 0.187,
+    "インフルエンサー": 0.184,
+    "魔女": 0.183,
+    "面白": 0.183,
+    "炎上": 0.181
   },
   "keyword_profile_en": {
     "Film": 1.0,
-    "Disney": 0.612,
-    "Fan": 0.318,
-    "Criticism": 0.253,
-    "Drama": 0.214,
-    "Voltron": 0.212,
-    "Wish": 0.204,
-    "Hexed": 0.204,
-    "Dollar": 0.186,
-    "Quotation": 0.186,
-    "China": 0.175,
-    "Diversity": 0.164,
-    "Design": 0.162,
-    "Influencer": 0.158,
-    "Rebuttal": 0.149,
+    "Disney": 0.688,
+    "Fan": 0.327,
+    "Criticism": 0.294,
+    "Voltron": 0.252,
+    "Wish": 0.241,
+    "Hexed": 0.241,
+    "Drama": 0.221,
+    "Dollar": 0.217,
+    "Quotation": 0.217,
+    "China": 0.205,
+    "Diversity": 0.191,
+    "Influencer": 0.184,
+    "Witch": 0.183,
     "Trump": 0.4,
     "White House": 0.4,
     "election": 0.4,
@@ -4170,56 +4146,86 @@
   "general_trends": [],
   "overseas_trends": [
     {
-      "title": "Russia’s Putin agrees to a holiday ceasefire in Ukraine",
-      "link": "https://www.japantimes.co.jp/news/2026/12/12/world/russia-putin-holiday-ceasefire-ukraine/",
-      "source": "The Japan Times",
-      "summary": "The ceasefire, with details yet to be finalized, is set to take place over the New Year and Orthodox Christmas in early January.",
-      "published_at": "2026-12-12T08:44:00+09:00",
-      "category": "japan",
-      "coverage": 4,
-      "interest_score": 4.224,
-      "matched_keywords": [
-        "Russia",
-        "Ukraine",
-        "Putin"
-      ],
-      "title_ja": "プーチン大統領、ウクライナで「休日停戦」に合意",
-      "summary_ja": "ロシアのプーチン大統領が、ウクライナでの休日停戦に合意したと報じられた。詳細は未確定だが、年末年始と1月初旬の正教会のクリスマスにかけて実施される見通しとされる。"
-    },
-    {
-      "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
-      "link": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss",
-      "source": "Al Jazeera",
-      "summary": "US President Trump says temporary ceasefires to be held over the New Year and Orthodox Christmas holidays.",
-      "published_at": "2026-12-11T21:26:44+00:00",
-      "category": "world",
+      "title": "James Cameron Denies ‘Bad Blood’ With Disney After Inking Skydance Deal and Says He’ll Continue the ‘Avatar’ Saga ‘When the Time is Right’",
+      "link": "https://variety.com/2026/film/news/james-cameron-disney-bad-blood-claim-skydance-deal-avatar-1236973187/",
+      "source": "Variety",
+      "summary": "James Cameron has responded to claims of a “strained relationship” with Disney after inking a new overall deal with Skydance on Thursday — and has offered insight into when he’ll return to the world of Pandora for another “Avatar” film. On Friday, Cameron took to X to respond to a piece published by TheWrap titled […]",
+      "published_at": "2026-12-12T19:48:09+00:00",
+      "category": "entertainment",
       "coverage": 3,
-      "interest_score": 3.895,
+      "interest_score": 3.713,
       "matched_keywords": [
-        "Trump",
-        "Russia",
-        "Ukraine",
-        "Putin"
+        "Film",
+        "Disney"
       ],
-      "title_ja": "プーチン・ゼレンスキー両氏、休日停戦案を支持",
-      "summary_ja": "米トランプ大統領は、年末年始と正教会のクリスマスに合わせた一時停戦が行われると述べた。露ウクライナ双方の指導者が提案を支持しているとされる。"
+      "title_ja": "キャメロン監督、ディズニーとの不仲報道を否定　「時が来れば」アバター続行",
+      "summary_ja": "ジェームズ・キャメロン監督が、スカイダンスとの包括契約締結後に出た「ディズニーとの関係悪化」報道をX上で否定したと報じられている。『アバター』シリーズについては「時が来れば」続けると語ったという。"
     },
     {
-      "title": "Trump says Putin agrees to 2 holiday ceasefires with Ukraine",
-      "link": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine",
+      "title": "Xi leaves for Miami G20 summit, while Trump says Putin will join via Zoom",
+      "link": "https://www.scmp.com/news/us/article/3377869/xi-leaves-miami-g20-summit-while-trump-says-putin-will-join-zoom",
       "source": "South China Morning Post",
-      "summary": "US President Donald Trump said Russian President Vladimir Putin agreed Friday to a pair of holiday ceasefires in Ukraine and completed arrangements for an exchange of thousands of Russian and Ukrainian prisoners next week. Putin separately said their phone conversation resulted in a commitment from Trump to free a Russian journalist who was arrested by the US Department of Homeland Security this m",
-      "published_at": "2026-12-11T17:44:48+00:00",
+      "summary": "Chinese President Xi Jinping left Beijing on Sunday for Miami, where he will take part in the G20 summit. Xi’s entourage for the Group of 20 gathering includes Foreign Minister Wang Yi, Vice-Premier He Lifeng, and Cai Qi, often referred to as Xi’s chief of staff, according to state news agency Xinhua. Last month, Xi and US President Donald Trump held their third face-to-face meeting this year in t",
+      "published_at": "2026-12-13T04:49:09+00:00",
       "category": "asia",
-      "coverage": 4,
-      "interest_score": 3.872,
+      "coverage": 2,
+      "interest_score": 2.86,
       "matched_keywords": [
         "Trump",
-        "Ukraine",
+        "Xi Jinping",
         "Putin"
       ],
-      "title_ja": "トランプ氏「プーチン氏が2度の休日停戦に合意」",
-      "summary_ja": "トランプ米大統領は金曜、プーチン露大統領がウクライナでの2度の休日停戦に合意し、来週に数千人規模の捕虜交換を行う手はずが整ったと述べた。プーチン氏は電話会談で、米国土安全保障省に拘束されたロシア人記者の解放をトランプ氏が約束したとしている。"
+      "title_ja": "習近平主席、マイアミG20へ出発　トランプ氏「プーチン氏はZoom参加」",
+      "summary_ja": "中国の習近平国家主席が日曜、G20首脳会議が開かれるマイアミへ向け北京を出発したと国営新華社が伝えた。随行には王毅外相、何立峰副首相らが含まれる。トランプ米大統領はプーチン大統領がオンラインで参加すると述べたとされる。"
+    },
+    {
+      "title": "Trump to host Xi for dinner at Miami G20 but no major announcements expected: White House",
+      "link": "https://www.scmp.com/news/us/diplomacy/article/3377852/no-announcements-expected-trump-xi-miami-meeting-g20-white-house-says",
+      "source": "South China Morning Post",
+      "summary": "US President Donald Trump will host a bilateral dinner with Chinese counterpart Xi Jinping on the sidelines of the Group of 20 (G20) summit in Miami next week, but no major announcements are likely to emerge from the talks, the White House said on Saturday. “Just like at Shenzhen, we are not expecting any announcements from this event,” said Anna Kelly, principal deputy press secretary at the Whit",
+      "published_at": "2026-12-12T16:24:59+00:00",
+      "category": "asia",
+      "coverage": 2,
+      "interest_score": 2.86,
+      "matched_keywords": [
+        "Trump",
+        "White House",
+        "Xi Jinping"
+      ],
+      "title_ja": "トランプ氏、G20で習主席と夕食会　「大きな発表はない」とホワイトハウス",
+      "summary_ja": "ホワイトハウスは土曜、来週マイアミで開かれるG20首脳会議に合わせ、トランプ大統領が習近平主席との二国間夕食会を催すと発表した。ただし深圳での会談同様、重要な発表は想定していないとしている。"
+    },
+    {
+      "title": "James Cameron Blasts TheWrap Over “Fact-Free Screed” About His Disney Relationship",
+      "link": "https://boundingintocomics.com/movies/movie-news/james-cameron-blasts-thewrap-over-fact-free-screed-about-his-disney-relationship",
+      "source": "Bounding into comics",
+      "summary": "James Cameron is taking aim at Hollywood trade publication TheWrap following a report suggesting that a deteriorating relationship with Disney helped drive the legendary filmmaker into a new partnership with David Ellison’s Skydance. The director of Titanic, Terminator 2: Judgment Day, and the Avatar franchise issued a scathing statement on X, disputing the publication’s reporting,",
+      "published_at": "2026-12-12T14:36:05+00:00",
+      "category": "entertainment",
+      "coverage": 2,
+      "interest_score": 2.823,
+      "matched_keywords": [
+        "Disney",
+        "Hollywood"
+      ],
+      "title_ja": "キャメロン監督、TheWrap報道を「事実無根の暴言」と非難",
+      "summary_ja": "ディズニーとの関係悪化がスカイダンスとの新提携につながったとするTheWrapの報道に対し、キャメロン監督がXで強く反論したと伝えられている。"
+    },
+    {
+      "title": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
+      "link": "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike",
+      "source": "© Bashar Taleb, AFP",
+      "summary": "A baby was delivered via an emergency C-section from the womb of his mother after both his parents were killed in an Israeli strike, doctors at a southern Gaza hospital said Saturday. The Israeli military launched a series of airstrikes across Gaza that killed at least 15 people during Gadi Eisenkot's first two days as Israel's new prime minister.",
+      "published_at": "2026-12-12T14:45:27+00:00",
+      "category": "world",
+      "coverage": 4,
+      "interest_score": 2.816,
+      "matched_keywords": [
+        "Israel",
+        "Gaza"
+      ],
+      "title_ja": "ガザ　イスラエル空爆で死亡の母親から胎児を救出",
+      "summary_ja": "ガザ南部の病院の医師らは土曜、イスラエルの攻撃で両親が死亡した後、母親の胎内から緊急帝王切開で赤ちゃんを取り上げたと述べた。報道によると、イスラエル軍の一連の空爆で少なくとも15人が死亡したという。"
     },
     {
       "title": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
@@ -4228,95 +4234,31 @@
       "summary": "President Donald Trump said that in a conversation with Russian leader Vladimir Putin they finalized details of a 3,404-person prisoner exchange with Ukraine.",
       "published_at": "2026-12-11T18:05:32+00:00",
       "category": "business",
-      "coverage": 4,
-      "interest_score": 3.52,
+      "coverage": 2,
+      "interest_score": 2.773,
       "matched_keywords": [
         "Trump",
         "Ukraine",
         "Putin"
       ],
-      "title_ja": "トランプ氏、プーチン氏が「休日停戦」に合意と発表",
-      "summary_ja": "トランプ米大統領は、プーチン露大統領との会談で3404人規模の捕虜交換の詳細を最終調整したと述べた。あわせてウクライナでの休日停戦に合意したとしている。"
+      "summary_ja": "トランプ米大統領は、プーチン露大統領との会談で3404人規模の捕虜交換の詳細を最終調整したと述べた。あわせてウクライナでの休日停戦に合意したとしている。",
+      "title_ja": "トランプ氏、プーチン氏が「休日停戦」に合意と発表"
     },
     {
-      "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
-      "source": "Al Jazeera",
-      "summary": "US President Donald Trump says Russia has agreed to two holiday ceasefires. Ukraine has backed the proposals.",
-      "published_at": "2026-12-12T04:05:40+00:00",
-      "category": "world",
+      "title": "James Cameron signs with Skydance, says he’ll return to Pandora ‘when the time is right’",
+      "link": "https://boundingintocomics.com/movies/movie-news/james-cameron-signs-with-skydance-says-hell-return-to-pandora-when-the-time-is-right",
+      "source": "Bounding into comics",
+      "summary": "The future of Disney’s Avatar franchise is looking increasingly uncertain following James Cameron’s announcement that he has entered into an exclusive film and television partnership with David Ellison’s Skydance. Just one day after the partnership was announced, Cameron indicated that returning to Pandora is no longer his immediate creative priority, expressing excitement about the opportunity",
+      "published_at": "2026-12-11T23:00:01+00:00",
+      "category": "entertainment",
       "coverage": 2,
-      "interest_score": 3.146,
+      "interest_score": 2.711,
       "matched_keywords": [
-        "Trump",
-        "Russia",
-        "Ukraine"
+        "Film",
+        "Disney"
       ],
-      "title_ja": "露ウクライナ、トランプ氏仲介の休日停戦で合意",
-      "summary_ja": "トランプ米大統領は、ロシアが2度の休日停戦に合意したと述べた。ウクライナ側もこの提案を支持していると報じられている。"
-    },
-    {
-      "title": "Japan’s viral baby monkey Punch dies",
-      "link": "https://www.scmp.com/news/asia/east-asia/article/3377754/japans-viral-baby-monkey-punch-dies",
-      "source": "South China Morning Post",
-      "summary": "Punch the baby snow monkey, whose devotion to a stuffed orangutan captured hearts around the world, died on Friday, a zoo near Tokyo where he lived announced, triggering an outpouring of grief online. The Japanese macaque had become an international sensation this year, spawning memes and even winning over the White House with his charm and sad backstory. Punch’s mother had abandoned ⁠him when he ",
-      "published_at": "2026-12-11T09:40:33+00:00",
-      "category": "asia",
-      "coverage": 6,
-      "interest_score": 3.125,
-      "matched_keywords": [
-        "White House",
-        "Japan"
-      ],
-      "title_ja": "日本の人気の赤ちゃんザル「パンチ」死ぬ",
-      "summary_ja": "ぬいぐるみのオランウータンを離さない姿で世界的な人気となった赤ちゃんニホンザル「パンチ」が金曜に死んだと、東京近郊の動物園が発表した。母親に育児放棄された境遇も話題を呼び、ネット上で追悼の声が広がっているという。"
-    },
-    {
-      "title": "US Senate passes bill to avert government shutdown, sending it to Trump",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5",
-      "source": "Reuters",
-      "summary": "US Senate passes bill to avert government shutdown, sending it to Trump Reuters Senate votes to avert government shutdown ahead of midnight deadline CNN Senate passes funding bill to avert US government shutdown BBC Senate C-SPAN WATCH LIVE: Senate expected to vote on continuing resolution to avoid shutdown PBS",
-      "published_at": "2026-12-12T03:58:17+00:00",
-      "category": "world",
-      "coverage": 7,
-      "interest_score": 2.837,
-      "matched_keywords": [
-        "Trump"
-      ],
-      "title_ja": "米上院、政府閉鎖回避法案を可決 大統領へ",
-      "summary_ja": "米上院は、深夜の期限を前に政府機関の閉鎖を回避するつなぎ予算法案を可決した。法案はトランプ大統領に送られると報じられている。"
-    },
-    {
-      "title": "Senate passes short-term spending bill to avert government shutdown – as it happened",
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-      "source": "The Guardian",
-      "summary": "This live blog is now closed. US Senate passes short-term measure to avoid government shutdown Sign up for the Breaking News US email A federal appeals court has blocked Donald Trump ’s administration from punishing Democratic senator Mark Kelly over his remarks urging service members to refuse unlawful orders, finding the move probably violated constitutional free speech protections . The ⁠US cou",
-      "published_at": "2026-12-12T02:59:35+00:00",
-      "category": "world",
-      "coverage": 6,
-      "interest_score": 2.734,
-      "matched_keywords": [
-        "Trump",
-        "free speech"
-      ],
-      "title_ja": "米上院、短期つなぎ予算を可決 政府閉鎖回避",
-      "summary_ja": "米上院が政府閉鎖を避ける短期の予算案を可決した。また連邦控訴裁は、違法な命令への拒否を呼びかけた民主党のマーク・ケリー上院議員への処分を、言論の自由を侵害する可能性があるとして差し止めたと伝えられている。"
-    },
-    {
-      "title": "US Senate passes stopgap funding bill to avert Christmas shutdown",
-      "link": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown",
-      "source": "© Jim Watson, AFP (File)",
-      "summary": "The Republican-led ⁠US Senate passed legislation late Friday to avert a holiday-season government shutdown just hours before a midnight deadline. While Democrats failed to include restrictions on military funding for the Iran war, the bill, which will be signed into law by President Donald Trump, keep most federal agencies funded until March 19.",
-      "published_at": "2026-12-12T02:07:26+00:00",
-      "category": "world",
-      "coverage": 6,
-      "interest_score": 2.734,
-      "matched_keywords": [
-        "Trump",
-        "Iran"
-      ],
-      "title_ja": "米上院、クリスマス前の政府閉鎖回避でつなぎ予算可決",
-      "summary_ja": "共和党主導の米上院は金曜深夜、期限直前につなぎ予算法案を可決した。民主党が求めたイラン戦争への軍事費制限は盛り込まれず、大半の連邦機関の予算は3月19日まで手当てされるとされる。"
+      "title_ja": "キャメロン監督がスカイダンスと契約　パンドラ復帰は「時が来れば」",
+      "summary_ja": "キャメロン監督がデヴィッド・エリソン氏率いるスカイダンスと映画・テレビの独占提携を結んだと発表。『アバター』シリーズへの復帰は当面の優先事項ではないと示唆し、シリーズの先行きに不透明感が広がっていると報じられている。"
     },
     {
       "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
@@ -4333,106 +4275,146 @@
         "Ukraine",
         "Putin"
       ],
-      "title_ja": "露ウクライナ、トランプ氏提案の停戦を支持の姿勢",
-      "summary_ja": "プーチン、ゼレンスキー両氏がそれぞれトランプ米大統領と電話会談し、捕虜交換と停戦案を協議したと報じられた。クリスマスと新年の停戦に支持を示しているという。"
+      "summary_ja": "プーチン、ゼレンスキー両氏がそれぞれトランプ米大統領と電話会談し、捕虜交換と停戦案を協議したと報じられた。クリスマスと新年の停戦に支持を示しているという。",
+      "title_ja": "露ウクライナ、トランプ氏提案の停戦を支持の姿勢"
     },
     {
-      "title": "Senate passes funding bill to avert US government shutdown",
-      "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
-      "published_at": "2026-12-12T03:54:14+00:00",
-      "category": "world",
-      "coverage": 9,
-      "interest_score": 2.575,
-      "matched_keywords": [
-        "Trump"
-      ],
-      "title_ja": "米上院、政府閉鎖回避の予算法案を可決",
-      "summary_ja": "米上院は、すでに下院を通過していた歳出法案に賛成票を投じた。法案はトランプ大統領に送付されると報じられている。"
-    },
-    {
-      "title": "Trump invites new Israel PM Eisenkot to White House",
-      "link": "https://www.scmp.com/news/world/middle-east/article/3377806/trump-invites-new-israel-pm-eisenkot-white-house",
+      "title": "Trump tells Zelensky to go to Russia and ‘get the deal done’ with Putin",
+      "link": "https://www.scmp.com/news/world/united-states-canada/article/3377857/trump-tells-zelensky-go-russia-and-get-deal-done-putin",
       "source": "South China Morning Post",
-      "summary": "US President Donald Trump has invited new Israeli Prime Minister Gadi Eisenkot to visit the White House for a first meeting, according to a White House official speaking on condition of anonymity on Friday to discuss a conversation between the leaders. The timing of the meeting was not immediately clear. The official said Trump extended the invitation during a call Thursday after Israel’s parliame",
-      "published_at": "2026-12-11T18:17:55+00:00",
+      "summary": "US President Donald ⁠Trump confirmed on Saturday that ⁠he spoke with Ukrainian President ⁠Volodymyr Zelensky a day earlier, describing the phone call positively but expressing frustration that Russia and Ukraine have yet to reach a peace deal. “It was a very good tone, I think a very good tone,” Trump told reporters before he departed for ‌New Jersey. “I said, ‘You gotta get the deal done, you got",
+      "published_at": "2026-12-13T01:21:56+00:00",
       "category": "asia",
       "coverage": 1,
-      "interest_score": 2.42,
-      "matched_keywords": [
-        "Trump",
-        "White House",
-        "Israel"
-      ],
-      "title_ja": "トランプ氏、イスラエル新首相アイゼンコット氏をホワイトハウスに招請",
-      "summary_ja": "トランプ米大統領がイスラエルのガディ・アイゼンコット新首相を初会談のためホワイトハウスに招いたと、匿名のホワイトハウス当局者が明らかにした。招請は木曜の電話会談で伝えられ、会談時期は未定という。"
-    },
-    {
-      "title": "Trump pushes holiday truce in Ukraine, but Christmas dates a sticking point",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsTWhqd0s0RzFIZ2hJbTFkRGRtQ1Y5aEh4Sk1tQ0JnNGNSNFg0REcwUjJsZjZ0OGZxZjhUSVRWRm1qQndYLXBHWUh4czcxX2ozc1ZvV3hlMTdNdXpGY2RyMEVxNlNIb3Rza3UxNjNPYkFMYnhVR1ZqeUcwOA?oc=5",
-      "source": "Axios",
-      "summary": "Trump pushes holiday truce in Ukraine, but Christmas dates a sticking point Axios Russian Offensive Campaign Assessment, December 11, 2026 Institute for the Study of War Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires BBC Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine CNBC Ukraine: Zelenskyy backs holiday ceasefires announced by Trump DW.com",
-      "published_at": "2026-12-12T03:08:57+00:00",
-      "category": "world",
-      "coverage": 1,
-      "interest_score": 2.42,
+      "interest_score": 2.64,
       "matched_keywords": [
         "Trump",
         "Russia",
         "Ukraine",
         "Putin"
       ],
-      "title_ja": "トランプ氏が休日停戦を推進、クリスマスの日程が焦点",
-      "summary_ja": "トランプ米大統領がウクライナでの休日停戦を働きかけているが、クリスマスの日程が調整上の課題になっているとAxiosが伝えた。露ウクライナ双方は停戦案に支持を示しているとされる。"
+      "title_ja": "トランプ氏、ゼレンスキー氏に「ロシアへ行き合意をまとめよ」",
+      "summary_ja": "トランプ米大統領は土曜、前日にゼレンスキー大統領と電話会談したと確認し、「とても良い雰囲気だった」と述べた一方、露ウクライナ間の和平合意がまだ成立していないことに不満を示したと報じられている。"
     },
     {
-      "title": "Ron Howard testifies in Congress why 'Andy Griffith Show' wouldn’t film in America today",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVkJ5T1JHX0thc0sya0pkdVdwUjFHNEdwNVlqUkg0VENCOWJoLVprWWRXNlpOLUc0dzdYYVBydXdIRktlQ0VlOFNQUWU3LUVwNEJMd3g1b1pxWUFUV1JtQ2thNjViZzNqcGl6aTBhcFZndzhEcldNakFMNHk1NzJrSWpSVEh3YUs5Y0ZGdThCeDRuZkRGNHRIcVZsbzlzUWhmeUw3N0FGSXoxRXQwSldMRDRFY1ZQZVFrVko3TXRKQjN2dmRadlpucmtoNFI?oc=5",
-      "source": "The National News Desk",
-      "summary": "Ron Howard testifies in Congress why 'Andy Griffith Show' wouldn’t film in America today The National News Desk Ron Howard Tells Congress ‘The Andy Griffith Show’ Would Not Have Filmed in America If It Were Made Today People.com Podcaster Says His Taxes Shouldn’t Pay Pedro Pascal’s Salary as Hollywood Pushes for Federal Help Yahoo Hollywood Faces Skeptics in Congress on Federal Tax Credit: “Is Thi",
-      "published_at": "2026-12-11T21:00:00+00:00",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "published_at": "2026-12-12T12:44:39+00:00",
       "category": "world",
-      "coverage": 1,
-      "interest_score": 2.42,
+      "coverage": 3,
+      "interest_score": 2.597,
       "matched_keywords": [
-        "Film",
-        "Hollywood"
+        "Israel",
+        "Gaza"
       ],
-      "title_ja": "ロン・ハワード氏が議会証言 「アンディ・グリフィス・ショー」は今の米国では撮れない",
-      "summary_ja": "俳優・監督のロン・ハワード氏が米議会で証言し、「アンディ・グリフィス・ショー」が今日作られるなら米国内では撮影されなかっただろうと述べたと報じられた。ハリウッドが連邦の税額控除支援を求める中、議会では懐疑的な声も出ているという。"
+      "title_ja": "ガザの医師、空爆で死亡した母親から赤ちゃんを救出",
+      "summary_ja": "BBCは、イスラエルの空爆で死亡した母親から赤ちゃんが取り上げられたと報道。一連の攻撃は、イスラエルの新首相ガディ・アイゼンコット氏の就任に伴う慎重な楽観ムードを打ち消したとしている。"
     },
     {
-      "title": "James Cameron signs exclusive Skydance deal, and the future of Avatar sequels is unclear",
-      "link": "https://boundingintocomics.com/movies/movie-news/james-cameron-signs-exclusive-skydance-deal-and-the-future-of-avatar-sequels-is-unclear",
-      "source": "Bounding into comics",
-      "summary": "James Cameron has signed an exclusive film and television partnership with David Ellison’s Skydance, raising questions about the future of Disney’s multibillion-dollar Avatar franchise and marking another significant development in Ellison’s expanding Hollywood empire. According to Variety, Cameron will direct two major theatrical event films under the agreement while also developing, writing, and",
-      "published_at": "2026-12-10T21:15:26+00:00",
+      "title": "Putin agrees to holiday ceasefire",
+      "link": "https://www.france24.com/en/putin-agrees-to-holiday-ceasefire",
+      "source": "France 24",
+      "summary": "Ukraine says it is ready for a ceasefire over Christmas and the New Year, although Kyiv and Moscow have yet to agree on the exact dates. French President Emmanuel Macron is urging Donald Trump to invite Volodymyr Zelensky to next week’s G20 summit in Miami, hoping the meeting could pave the way for a truce. Jack Pownall has more.",
+      "published_at": "2026-12-12T09:21:34+00:00",
+      "category": "world",
+      "coverage": 2,
+      "interest_score": 2.574,
+      "matched_keywords": [
+        "Trump",
+        "Ukraine",
+        "Putin"
+      ],
+      "title_ja": "プーチン大統領、年末年始の停戦に同意",
+      "summary_ja": "ウクライナはクリスマスと新年期間の停戦に応じる用意があるとしているが、日程は未合意と報じられている。マクロン仏大統領は、来週マイアミで開かれるG20にゼレンスキー大統領を招くようトランプ氏に促しているという。"
+    },
+    {
+      "title": "Tribeca Lisboa Festival’s Francisco Pedro Balsemão Talks Promoting Film, Artistic Expression in a Polarized World",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/tribeca-lisboa-fest-co-founder-indie-filmmaking-polarized-world-1236775428/",
+      "source": "The Hollywood Reporter",
+      "summary": "The Impresa Group CEO spoke to The Hollywood Reporter as his Lisbon storytelling event launched in partnership with Tribeca Enterprise’s Robert De Niro and Jane Rosenthal is holding its third edition in Portugal.",
+      "published_at": "2026-12-12T22:26:05+00:00",
       "category": "entertainment",
       "coverage": 1,
-      "interest_score": 2.353,
+      "interest_score": 2.53,
       "matched_keywords": [
         "Film",
-        "Disney",
-        "Dollar",
         "Hollywood"
       ],
-      "summary_ja": "ジェームズ・キャメロン監督がスカイダンスと独占的な映画・TVパートナーシップを締結したと報じられた。ディズニーの「アバター」続編の先行きが不透明になり、エリソン氏のハリウッドでの影響力拡大を示すとしている。",
-      "title_ja": "キャメロン、スカイダンスと独占契約　アバター続編は不透明"
+      "title_ja": "トライベッカ・リスボア映画祭、分断の時代の芸術表現を語る",
+      "summary_ja": "ポルトガルで3回目を迎えるリスボンのストーリーテリング・イベントについて、インプレーザ・グループCEOのフランシスコ・ペドロ・バルセマン氏がハリウッド・リポーターに語った。ロバート・デ・ニーロ氏らのトライベッカ・エンタープライズとの提携事業。"
+    },
+    {
+      "title": "James Cameron Slams Article Alleging “Bad Blood” With Disney After Inking Skydance Deal",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/james-cameron-denies-bad-blood-disney-skydance-deal-1236775423/",
+      "source": "The Hollywood Reporter",
+      "summary": "The filmmaker said he would have \"debunked any rumors that I have anything but the most respectful and collaborative relationship with Disney on the 'Avatar' sequels,\" adding that he'll continue the franchise \"when the time is right.\"",
+      "published_at": "2026-12-12T21:05:12+00:00",
+      "category": "entertainment",
+      "coverage": 2,
+      "interest_score": 2.524,
+      "matched_keywords": [
+        "Disney"
+      ],
+      "title_ja": "キャメロン監督、ディズニーとの「不仲」報道を一蹴",
+      "summary_ja": "キャメロン監督は、『アバター』続編を巡りディズニーとは敬意ある協力関係しかないと噂を否定したと報じられている。シリーズは「時が来れば」継続するとも述べた。"
+    },
+    {
+      "title": "James Cameron Fires Back At Disney Feud Report: ‘Fact-Free Screed’",
+      "link": "https://cosmicbook.news/cameron-disney-feud",
+      "source": "Cosmic Book News",
+      "summary": "James Cameron has a problem with the story that Disney lost him. TheWrap published a report Friday titled “How Disney…",
+      "published_at": "2026-12-13T02:24:16+00:00",
+      "category": "entertainment",
+      "coverage": 2,
+      "interest_score": 2.524,
+      "matched_keywords": [
+        "Disney"
+      ],
+      "title_ja": "キャメロン監督、ディズニー不仲報道に反撃「事実無根の暴言」",
+      "summary_ja": "TheWrapが金曜に公開した「ディズニーはいかに彼を失ったか」とする記事に、キャメロン監督が強く反発していると報じられている。"
+    },
+    {
+      "title": "Gaza baby saved from womb of mother killed in Israeli strike",
+      "link": "https://www.scmp.com/news/world/middle-east/article/3377855/gaza-baby-saved-womb-mother-killed-israeli-strike",
+      "source": "South China Morning Post",
+      "summary": "Doctors in Gaza said they had managed to rescue a baby from the womb of his deceased mother on Saturday, shortly after she and her husband were killed in an Israeli strike. The husband and wife were among seven people killed by Israeli fire on Saturday, according to Gaza’s civil defence agency. The Israeli military said it had targeted “terrorists” in a series of strikes and gunfire across the ter",
+      "published_at": "2026-12-12T22:20:25+00:00",
+      "category": "asia",
+      "coverage": 4,
+      "interest_score": 2.464,
+      "matched_keywords": [
+        "Gaza"
+      ],
+      "title_ja": "ガザ　空爆で死亡した母親の胎内から赤ちゃんを救出",
+      "summary_ja": "ガザの医師らは土曜、イスラエルの攻撃で夫婦が死亡した直後、母親の胎内から赤ちゃんを救い出したと述べた。ガザ民間防衛によると、この日の攻撃で7人が死亡。イスラエル軍は「テロリスト」を標的にしたとしている。"
     }
   ],
   "japan_in_overseas": [
     {
-      "title": "Japan’s viral baby monkey Punch dies",
-      "link": "https://www.scmp.com/news/asia/east-asia/article/3377754/japans-viral-baby-monkey-punch-dies",
-      "source": "South China Morning Post",
-      "summary": "Punch the baby snow monkey, whose devotion to a stuffed orangutan captured hearts around the world, died on Friday, a zoo near Tokyo where he lived announced, triggering an outpouring of grief online. The Japanese macaque had become an international sensation this year, spawning memes and even winning over the White House with his charm and sad backstory. Punch’s mother had abandoned ⁠him when he ",
-      "published_at": "2026-12-11T09:40:33+00:00",
-      "category": "asia",
-      "coverage": 7,
-      "interest_score": 1.842,
-      "title_ja": "日本の人気の赤ちゃんザル「パンチ」死ぬ",
-      "summary_ja": "ぬいぐるみのオランウータンを離さない姿で世界的な人気となった赤ちゃんニホンザル「パンチ」が金曜に死んだと、東京近郊の動物園が発表した。母親に育児放棄された境遇も話題を呼び、ネット上で追悼の声が広がっているという。"
+      "title": "Punch the lonely monkey dies in Japanese zoo",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUndsdnlsdFZUUmJ4NFFoZVI1UmFsd19pdEthcW1PaklJWXNjcThaRTFXUXBFRVlGYjBsMXNzdTQ3bm11aXE2bUU0RXJKNDdpNlB0Wm9LeVJEdzU2NHRFbHNQTHV4X0t0YVFHemJLdlpxYkd2a0N0VDhhTDdYN2tuNDlaMU8tTWF5Y3QwLUF3MGZPREoxRXRHRmNVSzluRFNF?oc=5",
+      "source": "The Times",
+      "summary": "Punch the lonely monkey dies in Japanese zoo The Times",
+      "published_at": "2026-12-11T10:38:00+00:00",
+      "category": "search",
+      "coverage": 10,
+      "interest_score": 1.895,
+      "summary_ja": "英タイムズ紙は、母親と離れ孤独に過ごしていたサル「パンチ」が日本の動物園で死んだと伝えている。",
+      "title_ja": "孤独なサル「パンチ」、日本の動物園で死ぬ"
+    },
+    {
+      "title": "Punch the monkey, dies at Japan's Ichikawa zoo",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSnZkalpCcHlidVUxX3lRejJwZzhoUndBWmNVV1Uxd2Fnb0x1SmN1d2pSRDZ6cHltdW9JMjhsLURtS1E5NkxqQzAxWGlqWGNQYzduanRDUXExTHlGaVN2cV9YZkl6bkFmTmVWTHJPV01IME1OWTBEb1hFM0w3R2p0ZHY4QdIBgwFBVV95cUxPSHF2RUNEaFl3YUhYaFRITU9XYTQ3MGhwSnRVdUF5Qjl2ek42VERKQjZ0MTVpdGxubVFta3RGSkRPZ3VfRGR1NVNWYkFQbS1lWGMwa09JRk02M2trSHNlX0hBLS16b3B3RUNZVFhSS3BsLTM3dm1zVEVwV19ORE1rcmdvbw?oc=5",
+      "source": "DW.com",
+      "summary": "Punch the monkey, dies at Japan's Ichikawa zoo DW.com",
+      "published_at": "2026-12-12T07:10:03+00:00",
+      "category": "search",
+      "coverage": 6,
+      "interest_score": 1.775,
+      "summary_ja": "独DWは、人気を集めたサル「パンチ」が日本・市川市の動物園で死んだと報じている。",
+      "title_ja": "サル「パンチ」、市川の動物園で死ぬ"
     },
     {
       "title": "Punch the snow monkey dies in Japan",
@@ -4441,70 +4423,22 @@
       "summary": "Punch the snow monkey dies in Japan Reuters",
       "published_at": "2026-12-11T17:12:18+00:00",
       "category": "search",
-      "coverage": 7,
-      "interest_score": 1.842,
-      "title_ja": "ニホンザルの「パンチ」死ぬ",
-      "summary_ja": "日本で人気を集めたニホンザルの「パンチ」が死んだとロイターが伝えた。"
-    },
-    {
-      "title": "Punch the viral monkey dies at the age of 1",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91akV2X2dWSl9LQ0MwYjBPSTFKUVUwaFlSakkzYmN0alZCenpuMFdwLXBBQy00S1FxeFBqMUhGNU5mOXpWZzBMTk9ZbmhtVVRQR2FqUEpYMmhKZ3NHQnJ1dmotSi03cm5qUkktT1hMZUp4TGt4REl2aA?oc=5",
-      "source": "The Japan Times",
-      "summary": "Punch the viral monkey dies at the age of 1 The Japan Times",
-      "published_at": "2026-12-11T09:58:00+00:00",
-      "category": "search",
-      "coverage": 7,
-      "interest_score": 1.842,
-      "title_ja": "ネットで話題のサル「パンチ」1歳で死ぬ",
-      "summary_ja": "ジャパンタイムズは、ネット上で話題となった日本のサル「パンチ」が1歳で死んだと報じている。"
-    },
-    {
-      "title": "Punch the lonely monkey dies in Japanese zoo",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUndsdnlsdFZUUmJ4NFFoZVI1UmFsd19pdEthcW1PaklJWXNjcThaRTFXUXBFRVlGYjBsMXNzdTQ3bm11aXE2bUU0RXJKNDdpNlB0Wm9LeVJEdzU2NHRFbHNQTHV4X0t0YVFHemJLdlpxYkd2a0N0VDhhTDdYN2tuNDlaMU8tTWF5Y3QwLUF3MGZPREoxRXRHRmNVSzluRFNF?oc=5",
-      "source": "The Times",
-      "summary": "Punch the lonely monkey dies in Japanese zoo The Times",
-      "published_at": "2026-12-11T10:38:00+00:00",
-      "category": "search",
-      "coverage": 7,
-      "interest_score": 1.842,
-      "title_ja": "孤独なサル「パンチ」、日本の動物園で死ぬ",
-      "summary_ja": "英タイムズ紙は、母親と離れ孤独に過ごしていたサル「パンチ」が日本の動物園で死んだと伝えている。"
-    },
-    {
-      "title": "Japanese monkey Punch, global sensation, dies",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZeWRpajZpZjlJYzFGN3RXN3ZlQmJ5UkRHUjdrc3NJdGhxNGtMSGt4WWE5RlVZUkpBX19UT2x6T0pXRC1rbXJ6ZVdXSl9GUV9keFpJYW9RMjUxdw?oc=5",
-      "source": "Japan Wire by Kyodo News",
-      "summary": "Japanese monkey Punch, global sensation, dies Japan Wire by Kyodo News",
-      "published_at": "2026-12-11T14:51:37+00:00",
-      "category": "search",
       "coverage": 6,
-      "interest_score": 1.775,
-      "title_ja": "世界的人気のニホンザル「パンチ」死ぬ",
-      "summary_ja": "共同通信のJapan Wireは、世界的な人気を集めたニホンザル「パンチ」が死んだと報じている。"
+      "interest_score": 1.717,
+      "summary_ja": "日本で人気を集めたニホンザルの「パンチ」が死んだとロイターが伝えた。",
+      "title_ja": "ニホンザルの「パンチ」死ぬ"
     },
     {
-      "title": "Viral star Punch, the Japanese baby monkey, dies",
-      "link": "https://www.bbc.co.uk/news/videos/c69w929ynr79o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Asia",
-      "summary": "A Japanese macaque monkey that captured the hearts of millions after being abandoned by his mother has died, the zoo where he was kept has announced.",
-      "published_at": "2026-12-11T14:13:49+00:00",
-      "category": "asia",
+      "title": "Tearful fans pray at Japanese zoo after Punch the monkey dies suddenly",
+      "link": "https://abcnews.com/International/wireStory/tearful-fans-pray-japanese-zoo-after-punch-orphaned-138867322",
+      "source": "ABC News (US)",
+      "summary": "Dozens of fans gathered at the Ichikawa City Zoological and Botanical Gardens to mourn Punch, a beloved orphaned monkey who died at 16 months old",
+      "published_at": "2026-12-12T07:53:17-05:00",
+      "category": "world",
       "coverage": 5,
       "interest_score": 1.697,
-      "title_ja": "ネットの人気者、子ザル「パンチ」死ぬ",
-      "summary_ja": "BBCによると、母親に育児放棄された後に数百万人の心をつかんだニホンザルが死んだと、飼育していた動物園が発表した。"
-    },
-    {
-      "title": "Punch the monkey, dies at Japan's Ichikawa zoo",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSnZkalpCcHlidVUxX3lRejJwZzhoUndBWmNVV1Uxd2Fnb0x1SmN1d2pSRDZ6cHltdW9JMjhsLURtS1E5NkxqQzAxWGlqWGNQYzduanRDUXExTHlGaVN2cV9YZkl6bkFmTmVWTHJPV01IME1OWTBEb1hFM0w3R2p0ZHY4QdIBgwFBVV95cUxPSHF2RUNEaFl3YUhYaFRITU9XYTQ3MGhwSnRVdUF5Qjl2ek42VERKQjZ0MTVpdGxubVFta3RGSkRPZ3VfRGR1NVNWYkFQbS1lWGMwa09JRk02M2trSHNlX0hBLS16b3B3RUNZVFhSS3BsLTM3dm1zVEVwV19ORE1rcmdvbw?oc=5",
-      "source": "DW.com",
-      "summary": "Punch the monkey, dies at Japan's Ichikawa zoo DW.com",
-      "published_at": "2026-12-11T09:55:15+00:00",
-      "category": "search",
-      "coverage": 5,
-      "interest_score": 1.697,
-      "title_ja": "サル「パンチ」、市川の動物園で死ぬ",
-      "summary_ja": "独DWは、人気を集めたサル「パンチ」が日本・市川市の動物園で死んだと報じている。"
+      "title_ja": "日本の動物園でサルの「パンチ」急死　ファンが涙の祈り",
+      "summary_ja": "市川市動植物園で、親を亡くした人気のサル「パンチ」が生後16か月で急死し、多くのファンが集まって追悼したと報じられている。"
     },
     {
       "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
@@ -4513,22 +4447,106 @@
       "summary": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
       "published_at": "2026-12-11T12:32:25+00:00",
       "category": "world",
-      "coverage": 4,
-      "interest_score": 1.6,
-      "title_ja": "ネットで有名なサル「パンチ」1歳で死ぬ",
-      "summary_ja": "BBCによると、母親代わりに与えられたぬいぐるみを抱きしめる姿がネットで拡散し話題となったニホンザルが、日本の動物園で1歳で死んだ。"
+      "coverage": 5,
+      "interest_score": 1.619,
+      "summary_ja": "BBCによると、母親代わりに与えられたぬいぐるみを抱きしめる姿がネットで拡散し話題となったニホンザルが、日本の動物園で1歳で死んだ。",
+      "title_ja": "ネットで有名なサル「パンチ」1歳で死ぬ"
     },
     {
-      "title": "Japan puts long-range missiles in Hokkaido as Russia threatens countermeasures",
-      "link": "https://www.scmp.com/week-asia/politics/article/3377749/japan-puts-long-range-missiles-hokkaido-russia-threatens-countermeasures",
-      "source": "South China Morning Post",
-      "summary": "Japan deployed long-range missiles on its northernmost island of Hokkaido on Friday, a move that analysts warn risks further inflaming tensions with Russia. The deployment at Camp Kamifurano – making it only the second Japanese base equipped with surface-to-surface “counterstrike” capability – went ahead despite opposition from local residents and warnings of retaliation from Moscow, raising the p",
-      "published_at": "2026-12-11T09:14:30+00:00",
-      "category": "asia",
+      "title": "Punch the viral monkey dies at the age of 1",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91akV2X2dWSl9LQ0MwYjBPSTFKUVUwaFlSakkzYmN0alZCenpuMFdwLXBBQy00S1FxeFBqMUhGNU5mOXpWZzBMTk9ZbmhtVVRQR2FqUEpYMmhKZ3NHQnJ1dmotSi03cm5qUkktT1hMZUp4TGt4REl2aA?oc=5",
+      "source": "The Japan Times",
+      "summary": "Punch the viral monkey dies at the age of 1 The Japan Times",
+      "published_at": "2026-12-11T09:58:00+00:00",
+      "category": "search",
+      "coverage": 5,
+      "interest_score": 1.607,
+      "summary_ja": "ジャパンタイムズは、ネット上で話題となった日本のサル「パンチ」が1歳で死んだと報じている。",
+      "title_ja": "ネットで話題のサル「パンチ」1歳で死ぬ"
+    },
+    {
+      "title": "Tearful fans pray at a Japanese zoo after Punch the orphaned monkey dies suddenly",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeXNMM1czY014TnJlM2hhSjFxbUI3LV9wc0Z0NHM4Ml9fMW9pMHhqckQyX29oVTdZZ0t1OC1GdXc2VnRUbHVrbTB1UzQ5N2JfVVZiaUJNcXEzUlBBLXppSHZJaE93N0taRm5UVm1TMkQyX2dMTUs2aVRGRWJoQkQ3cmZlU3BESm5YeGlRb284N3E4MW13aGgwbGFFWEx0UTd2a2plNTg2R2PSAa4BQVVfeXFMTzhmQ1NXb0Q1MVN1UzBkeVdKVkdhVlhjTXIxbWRfM2RsSS12TkJMOU9GQlJ3OEhMakVtQ3U0djBqemlCWTVDYm9OWXBhRXFsWTViZW1jWkNyQXlSUXAxQlAybUpMSG02bUZ1RVMwSi1RcUtNWWFIZUlmU25HQ0pTZmhNejlkX2J2U0ZJa2lnOThCdmIzVUpDeWVTYk9qdkVsaW52WmozMEJNSVlpY1d3?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "summary": "Tearful fans pray at a Japanese zoo after Punch the orphaned monkey dies suddenly ABC News - Breaking News, Latest News and Videos",
+      "published_at": "2026-12-12T11:36:41+00:00",
+      "category": "search",
       "coverage": 4,
       "interest_score": 1.6,
-      "title_ja": "日本、北海道に長射程ミサイル配備 ロシアは対抗措置を警告",
-      "summary_ja": "SCMPは、日本が金曜に北海道・上富良野駐屯地へ長射程ミサイルを配備したと報道。地対地の「反撃能力」を持つ国内2例目の基地で、地元の反対やロシアの報復警告を押し切った形で、緊張激化が懸念されるとしている。"
+      "title_ja": "日本の動物園でみなしごザル「パンチ」急死　ファンが涙",
+      "summary_ja": "日本の動物園で、親を亡くしたサル「パンチ」が突然死し、ファンが涙ながらに祈りを捧げたとABCニュースが伝えている。"
+    },
+    {
+      "title": "Fans mourn Punch, the lonely monkey who died at a Japan zoo",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZmZ3RkwtUEtVMk0xYmkyeHM1RmlBbUFrejkyQnNFeXhLNE9Qd2JTS0lZQzFzOUJDbWkyU2NoeDRoaThmb1VLYUtsdVRGdzc2aTVKd21ZbURCWERnUlMzY1NKbGhaRHZKSVZLZHVteUdremJpT2c1WkZ3TWVQa2tmeC1nV0tmM184OUlRVGh4aF9UMFl2QmJxV0Nqc9IBoAFBVV95cUxPalNhVGNIenF5UEFEVVpVdGx5OWU1R05uYVFfN0ZFWF9fMHJsZzdlOEZyZTRJYlAwblNCbXJzYVZsRmtzQjB0QW03UWdteUhXc1ZFeFZ5bi14cXFHYjN0dFo1eUl6TWNERHBpS0RpZVhSeEM1WWNaMXlmRUdabTZGOTFOTWZlVllBaGtKSmxsTHg3QWlYcGJrNVA4UWpGZzlw?oc=5",
+      "source": "Al Jazeera",
+      "summary": "Fans mourn Punch, the lonely monkey who died at a Japan zoo Al Jazeera",
+      "published_at": "2026-12-12T16:27:06+00:00",
+      "category": "search",
+      "coverage": 4,
+      "interest_score": 1.6,
+      "title_ja": "日本の動物園で死んだ「孤独なサル」パンチをファンが悼む",
+      "summary_ja": "日本の動物園で飼育されていたサル「パンチ」が死んだと、アルジャジーラが報じている。「孤独なサル」として知られ、ファンがその死を悼んでいるという。"
+    },
+    {
+      "title": "Viral star Punch, the Japanese baby monkey, dies",
+      "link": "https://www.bbc.co.uk/news/videos/c69w929ynr79o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Asia",
+      "summary": "A Japanese macaque monkey that captured the hearts of millions after being abandoned by his mother has died, the zoo where he was kept has announced.",
+      "published_at": "2026-12-11T14:13:49+00:00",
+      "category": "asia",
+      "coverage": 4,
+      "interest_score": 1.534,
+      "summary_ja": "BBCによると、母親に育児放棄された後に数百万人の心をつかんだニホンザルが死んだと、飼育していた動物園が発表した。",
+      "title_ja": "ネットの人気者、子ザル「パンチ」死ぬ"
+    },
+    {
+      "title": "Baby Monkey Punch, Global Internet Sensation, Dies In Japan",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ3VNOUdEdGNvdnlGeEhYQi1ILTNrSVg0T1FDMWVKRXhUcmpNMXZPWFg0ZEVGUEhfaVFOTC1KMVVvN3NKVDJzYXo0clNwNmxFYnRDZTBUWklpWDY0VS1ncVRSME91cHpQelV5SVBSQXlhMVpxZEhtdllpQjJid2RxcjUwTE5Xemt6aEVsa3B0cGV6UEJ5S1MyUk83MEl1YTDSAacBQVVfeXFMT3dwbmdtNlk1cGRNTGNQMHdtSVVlNzM4TEpmNHdNcVkxaXJRdHRKazRkU0l1RFpQRU1fTy02TG9VcGt0Uy1WdUJwaGJUU3NXZTRNajk2VWZHYk1PQXgwdldhNl93blhUb1l1MERFelljMG9kLUtRTmozek9iS0RQYXpvLVd6a3d6ZUJtY2pRLVdyalRWVmoteTRBLW50bkV0ZF9yWGNKcUk?oc=5",
+      "source": "NDTV",
+      "summary": "Baby Monkey Punch, Global Internet Sensation, Dies In Japan NDTV",
+      "published_at": "2026-12-11T09:23:26+00:00",
+      "category": "search",
+      "coverage": 4,
+      "interest_score": 1.513,
+      "title_ja": "ネットで話題の子ザル「パンチ」、日本で死ぬ",
+      "summary_ja": "世界的にインターネットで注目を集めていた子ザル「パンチ」が日本で死んだと、インドのNDTVが報じている。"
+    },
+    {
+      "title": "Japan fans mourn death of Punch, the lonely monkey, with flowers",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb0swWEZtUEJOTWhXclRNV3JUa3BKSDA0ZmxVa045bng3RUV4MnpzZHh2RkFRYmMwdUNPSmtHaW1GaHNES0lHVTNJNTdYYUR3ZDFpa3ZUeXd0TkIzakl0bnFnVTFNdmNfcGlvMkVpYWZjWGlrSVRuT0thNDlmTzBISXBYMUxjQVFQbHZndTNnT283VlczVkNRNFVGaGJaQQ?oc=5",
+      "source": "Reuters",
+      "summary": "Japan fans mourn death of Punch, the lonely monkey, with flowers Reuters",
+      "published_at": "2026-12-12T18:06:48+00:00",
+      "category": "search",
+      "coverage": 3,
+      "interest_score": 1.475,
+      "title_ja": "「孤独なサル」パンチの死、日本のファンが花を手向け追悼",
+      "summary_ja": "ロイターによると、日本で人気を集めた「孤独なサル」パンチの死を受け、ファンが花を供えて追悼しているという。"
+    },
+    {
+      "title": "Japan: Fans of Punch gather at zoo to mourn his death",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbE5yOUJJdVhRaU5SLVduOG93aUxHT2ZTRFVEZFVObk1jWEpKemt6dUItclU3Y0h0QUhwaEsydS1Jenk1b2s0MWYzTUx2TFE0bjFwZ09DTXRTTWxKbUUyamUxMExfcEVjSzU5NVU2emZPYm15QXVnLWxYSUJRaFNVRDJ1eG1vWVZTa3ByOWxB0gGOAUFVX3lxTE1Ub2JzNGFHRlJfcHJqcE9LSXh0NU8zNkMyajNldFhUODI0aUV6cGx5RE4zQWpReG1GLWFXMHJBdzA1QzRlay11S3lWNUQxVVc0NHEzMEJIdWduRTBPaEhoX29PX0FYWjlFaEtHR19pYWNsXzBuVUtZVWxEUE05eDUxRlNzUks5VWliU0R6TGc?oc=5",
+      "source": "DW.com",
+      "summary": "Japan: Fans of Punch gather at zoo to mourn his death DW.com",
+      "published_at": "2026-12-12T17:59:05+00:00",
+      "category": "search",
+      "coverage": 3,
+      "interest_score": 1.475,
+      "title_ja": "日本:パンチのファンが動物園に集まり追悼",
+      "summary_ja": "独メディアDWは、サル「パンチ」の死を悼むファンが日本の動物園に集まっていると報じている。"
+    },
+    {
+      "title": "Japan deploys long-range missiles near Russia amid souring relations with Moscow",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRHlNWFBWbXJyMnFGUjMxMzB1eEFSVmdINXdIekZuLVdobnlqU3JiUFpVc1RIc0hmRDdYcHZ3N0ZmcFFxUnNkN3dYcVFYZ3JWSnZIU3pqSUV1dXlvOXZZNVdtSFlzeVZ5UmFaSWkyajhmY29BYVRVRjViMGdGTGhGSFVyXzdBWmxaSFJXVklPOWdkUHRXRlFQZFFvN1BpZk1NYnJfLUItWjR6VWF4cWloWWJXRWVvRzA?oc=5",
+      "source": "Euronews",
+      "summary": "Japan deploys long-range missiles near Russia amid souring relations with Moscow Euronews",
+      "published_at": "2026-12-11T09:58:26+00:00",
+      "category": "search",
+      "coverage": 3,
+      "interest_score": 1.398,
+      "summary_ja": "ユーロニュースは、モスクワとの関係が悪化する中で日本がロシア近くに長射程ミサイルを配備したと伝えている。",
+      "title_ja": "対ロ関係悪化の中、日本が長射程ミサイル配備"
     },
     {
       "title": "Japan deploys long-range missiles near Russia amid rising tensions with Moscow",
@@ -4537,70 +4555,22 @@
       "summary": "Japan deploys long-range missiles near Russia amid rising tensions with Moscow The Guardian",
       "published_at": "2026-12-11T06:51:00+00:00",
       "category": "search",
-      "coverage": 4,
-      "interest_score": 1.6,
-      "title_ja": "日本、ロシア近傍に長射程ミサイル配備 緊張高まる",
-      "summary_ja": "ガーディアンは、対ロシア関係の緊張が高まる中、日本がロシアに近い地域に長射程ミサイルを配備したと報じている。"
-    },
-    {
-      "title": "Japan deploys long-range missiles near Russia amid souring relations with Moscow",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRHlNWFBWbXJyMnFGUjMxMzB1eEFSVmdINXdIekZuLVdobnlqU3JiUFpVc1RIc0hmRDdYcHZ3N0ZmcFFxUnNkN3dYcVFYZ3JWSnZIU3pqSUV1dXlvOXZZNVdtSFlzeVZ5UmFaSWkyajhmY29BYVRVRjViMGdGTGhGSFVyXzdBWmxaSFJXVklPOWdkUHRXRlFQZFFvN1BpZk1NYnJfLUItWjR6VWF4cWloWWJXRWVvRzA?oc=5",
-      "source": "Euronews.com",
-      "summary": "Japan deploys long-range missiles near Russia amid souring relations with Moscow Euronews.com",
-      "published_at": "2026-12-11T09:58:26+00:00",
-      "category": "search",
-      "coverage": 4,
-      "interest_score": 1.6,
-      "title_ja": "対ロ関係悪化の中、日本が長射程ミサイル配備",
-      "summary_ja": "ユーロニュースは、モスクワとの関係が悪化する中で日本がロシア近くに長射程ミサイルを配備したと伝えている。"
-    },
-    {
-      "title": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
-      "link": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
-      "source": "The Guardian",
-      "summary": "Zoo says one-year-old macaque died next to his beloved orangutan plushie after falling ill this week A young macaque whose friendship with a cuddly toy stole the hearts of animal lovers around the world has died, according to the zoo in Japan where he lived. Punch, a one-year-old Japanese macaque, died on Friday at a veterinary facility at Ichikawa city zoo after falling ill this week, the zoo sai",
-      "published_at": "2026-12-11T10:32:12+00:00",
-      "category": "world",
       "coverage": 3,
-      "interest_score": 1.475,
-      "title_ja": "ぬいぐるみと寄り添うサル「パンチ」死ぬ",
-      "summary_ja": "ガーディアンによると、ぬいぐるみとの friendship で世界の動物好きを魅了した1歳のニホンザル「パンチ」が、今週体調を崩し、市川市動物園の獣医施設で金曜に死んだと動物園が発表した。"
+      "interest_score": 1.385,
+      "summary_ja": "ガーディアンは、対ロシア関係の緊張が高まる中、日本がロシアに近い地域に長射程ミサイルを配備したと報じている。",
+      "title_ja": "日本、ロシア近傍に長射程ミサイル配備 緊張高まる"
     },
     {
-      "title": "Russia warns Japan against deploying long-range missiles to Hokkaido",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80Y2lVdElvdWQ2ZTNIQVlkcFBJdC1mOHNKZ3liZTdDdElXa2xwZ3ZxVlZxbDJLQkV4VGoyZEVBanpLN1BQdkl2RXZ1emlkWWVYRHZYaDRUeTBpdw?oc=5",
-      "source": "Japan Wire by Kyodo News",
-      "summary": "Russia warns Japan against deploying long-range missiles to Hokkaido Japan Wire by Kyodo News",
-      "published_at": "2026-12-09T13:11:03+00:00",
+      "title": "Mourners pay tribute to Punch the lonely monkey in Japan",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSE5xWGU0dkF1dWhyQWZ6WWxRUjdrUGdkQVZxMmxvdFRlTUE4bDlhQ3JHNEJqY1oyMEhKdlB1YXpkVDNYSlQzMmlHMVFaY1hVa2NrWm1DeW83TnBvWmRmdF94dldaRWhQUTZVMkQ3SVdrOUF4R2dBeThjZ0V3cjliem1TaHFJRWJQQnlxdWg4OGRfT0cyZkhXbjJhZHprVHfSAaQBQVVfeXFMT0EyTTk4UTN2akxXbVFtZmduQ3lYVXhlSnRMc05sUWhIMGRuU0ROZ2RRT1VVMVhLaUNrVHpFSTdPbENXZzdPcm9PaC1XNV9zX1pzRWdselN6SkZIYlhyVnBZc2dEcFlMVEpUNENGTGdrbkRKRkZGdlpLVkxjNDdFcTBpN19RZ3I0aGRUTmVWRTVSMGFMRmhDSjJSNTBKQkxjZkttTDg?oc=5",
+      "source": "Al Jazeera",
+      "summary": "Mourners pay tribute to Punch the lonely monkey in Japan Al Jazeera",
+      "published_at": "2026-12-12T11:09:02+00:00",
       "category": "search",
-      "coverage": 4,
-      "interest_score": 1.417,
-      "title_ja": "ロシア、北海道への長射程ミサイル配備を警告",
-      "summary_ja": "共同通信のJapan Wireは、ロシアが日本に対し北海道への長射程ミサイル配備を行わないよう警告したと報じている。"
-    },
-    {
-      "title": "System Failures Cancel Flights Across Japan",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX2JYOTJNLVRteXUwbE1DRlBseFR2UUExekF0bGRpWG9BSTRCYzZXLXpDYVhNbUs4dElkd2MtRlZocWUtWWMwTno0TzV3QnF6cjZGeHlrRHZQaFNISHJNQ0VyZmwyVGJUdnhDbjFicC1JUC1pSzlnS19HOVM5Y0dIMDZsZVBPd0E?oc=5",
-      "source": "AirlineGeeks.com",
-      "summary": "System Failures Cancel Flights Across Japan AirlineGeeks.com",
-      "published_at": "2026-12-09T18:38:23+00:00",
-      "category": "search",
-      "coverage": 3,
-      "interest_score": 1.329,
-      "title_ja": "システム障害で日本各地の航空便が欠航",
-      "summary_ja": "AirlineGeeks.comは、システム障害により日本各地で航空便の欠航が発生したと報じている。"
-    },
-    {
-      "title": "Video: Beloved Punch the Monkey Dies in Japan Zoo Causing Viral Outpouring of Grief",
-      "link": "https://www.breitbart.com/environment/2026/12/11/video-beloved-punch-the-monkey-dies-in-japan-zoo-causing-viral-outpouring-of-grief/",
-      "source": "Breitbart",
-      "summary": "Punch the baby snow monkey who with its stuffed toy orangutan companion captured the hearts of both adults and children around the world, has died and triggered a viral outpouring of grief and condolences on social media. The post Video: Beloved Punch the Monkey Dies in Japan Zoo Causing Viral Outpouring of Grief appeared first on Breitbart .",
-      "published_at": "2026-12-11T22:06:48+00:00",
-      "category": "entertainment",
       "coverage": 2,
       "interest_score": 1.3,
-      "title_ja": "人気のサル「パンチ」死ぬ 追悼の声拡散",
-      "summary_ja": "ブライトバートは、オランウータンのぬいぐるみと寄り添う姿で世界の大人や子どもを魅了した子ザル「パンチ」が死に、SNS上で追悼や哀悼の声が広がっていると伝えている。"
+      "title_ja": "「孤独なサル」パンチに追悼の声、日本",
+      "summary_ja": "アルジャジーラによると、日本で「孤独なサル」として知られたパンチを悼む人々が追悼の意を示しているという。"
     }
   ]
 }
