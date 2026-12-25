@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:21:46+00:00",
+  "generated_at": "2026-12-25T19:10:11+00:00",
   "channels": [
     {
       "name": "すみれ&あおいの時事ニュース【すみあお時事】",
@@ -18,14 +18,48 @@
       "related_news": false,
       "videos": [
         {
+          "video_id": "N08j72g3y98",
+          "title": "｢ガーディアンズ･オブ･ギャラクシー｣のデイヴ･バウティスタがポッドキャストでトランプ大統領を痛烈批判!｢詐欺師｣｢独裁者気取り｣､支持者にも｢愚か｣…【すみあお時事】",
+          "url": "https://www.youtube.com/watch?v=N08j72g3y98",
+          "published_at": "2026-12-25T11:00:04Z",
+          "view_count": 140,
+          "like_count": 12,
+          "comment_count": 2,
+          "interest_weight": 0.5,
+          "keywords": [
+            "すみあお時事",
+            "トランプ",
+            "デイヴ",
+            "バウティスタ",
+            "大統領",
+            "ガーディアンズ",
+            "オブ",
+            "ギャラクシー"
+          ],
+          "keywords_en": [],
+          "comment_keywords": [],
+          "story_en": "",
+          "search_entities": [],
+          "source_links": [
+            "https://www.breitbart.com/entertainment/2026/12/22/disneys-star-wars-starfighter-star-dave-bautista-trump-a-piece-of-sht-fking-puy-sexual-assaulter/",
+            "https://commons.nicovideo.jp/",
+            "https://www.ac-illust.com/",
+            "https://aivoice.jp/product/aivoice2_kotone/",
+            "https://bgmer.net/",
+            "https://dova-s.jp/",
+            "https://soundeffect-lab.info/"
+          ],
+          "overseas_news": []
+        },
+        {
           "video_id": "Iwfrq4Gw-rI",
           "title": "Netflix版｢｢ナルニア国物語:魔術師のおい｣､新予告編が大荒れ! メリル･ストリープのアスランに低評価5万1000件､｢声を変えて!｣と3万人超が署名…【すみあお時事】",
           "url": "https://www.youtube.com/watch?v=Iwfrq4Gw-rI",
           "published_at": "2026-12-24T11:00:08Z",
-          "view_count": 575,
-          "like_count": 25,
-          "comment_count": 6,
-          "interest_weight": 0.53,
+          "view_count": 1337,
+          "like_count": 34,
+          "comment_count": 12,
+          "interest_weight": 1.14,
           "keywords": [
             "Netflix",
             "すみあお時事",
@@ -38,16 +72,16 @@
           ],
           "keywords_en": [],
           "comment_keywords": [
+            "原作",
+            "ナルニア",
+            "ネトフリ",
+            "作品",
+            "出来",
+            "映画",
+            "日本人",
             "子様向",
             "アメリカ",
-            "ナルニア",
-            "エンタメ",
-            "ケチ",
-            "ギクシャク",
-            "ライオン",
-            "内容",
-            "意見",
-            "素直"
+            "ディズニー"
           ],
           "story_en": "",
           "search_entities": [],
@@ -71,10 +105,10 @@
           "title": "映画｢デューン 砂の惑星 PART3｣､中国で先行上映が急きょ中止! 原因は衣装デザイナーの｢ダライ･ラマに着想を得た｣発言? 中国当局は｢レッドライン｣と通知…【すみあお時事】",
           "url": "https://www.youtube.com/watch?v=SU7kIKS31kE",
           "published_at": "2026-12-23T11:00:38Z",
-          "view_count": 1076,
-          "like_count": 27,
-          "comment_count": 4,
-          "interest_weight": 1.0,
+          "view_count": 1242,
+          "like_count": 30,
+          "comment_count": 5,
+          "interest_weight": 1.06,
           "keywords": [
             "中国",
             "すみあお時事",
@@ -119,8 +153,8 @@
           "title": "アベンジャーズ､ロッテン40%でMCU史上最低評価なのに､先行上映は歴代最高記録! ディズニー株は6%下落､中国ではチケット払い戻し107万枚…｢酷評なのに大ヒット｣の謎【すみあお時事】",
           "url": "https://www.youtube.com/watch?v=hF1fWTLYqos",
           "published_at": "2026-12-21T11:00:12Z",
-          "view_count": 4447,
-          "like_count": 43,
+          "view_count": 4509,
+          "like_count": 42,
           "comment_count": 5,
           "interest_weight": 3.0,
           "keywords": [
@@ -213,7 +247,7 @@
           "title": "【波紋】アニメ｢ヤニねこ｣配信停止問題で､台湾が｢たばこ描写25%以下｣の自主規制案を提示!【すみあお時事】",
           "url": "https://www.youtube.com/watch?v=tmZBzNexagQ",
           "published_at": "2026-12-19T11:00:13Z",
-          "view_count": 97,
+          "view_count": 98,
           "like_count": 6,
           "comment_count": 0,
           "interest_weight": 0.5,
@@ -242,8 +276,8 @@
           "title": "ディズニー｢Hexed/ビリーと魔法のはじまり｣は｢ウィッシュ｣､｢ストレンジ･ワールド｣の再来か? 公開2週目で65%急落､555館で上映打ち切り…【すみあお時事】",
           "url": "https://www.youtube.com/watch?v=VtAZ6c7OkjE",
           "published_at": "2026-12-18T11:00:38Z",
-          "view_count": 4194,
-          "like_count": 44,
+          "view_count": 4230,
+          "like_count": 45,
           "comment_count": 11,
           "interest_weight": 3.0,
           "keywords": [
@@ -301,10 +335,10 @@
           "title": "｢アベンジャーズ/ドゥームズデイ｣､カイ･セナットの配信に出演したキャストが気まずすぎると話題に! ｢黙れ｣発言､ロバート･ダウニー･Jrが配信を強制終了…【すみあお時事】",
           "url": "https://www.youtube.com/watch?v=5_fsRMiFGnU",
           "published_at": "2026-12-17T11:00:38Z",
-          "view_count": 2822,
+          "view_count": 2830,
           "like_count": 36,
           "comment_count": 4,
-          "interest_weight": 2.62,
+          "interest_weight": 2.41,
           "keywords": [
             "アベンジャーズ",
             "配信",
@@ -346,7 +380,7 @@
           "title": "DUNE Part3､批評家の評価が真っ二つ! ロッテン76%でシリーズ最低､｢映像は最高､物語は微妙｣の声…｢アベンジャーズ/ドゥームズデイ｣と同日公開の興行収入バトルの行方は!?【すみあお時事】",
           "url": "https://www.youtube.com/watch?v=EDy1WMyLi4E",
           "published_at": "2026-12-16T11:00:12Z",
-          "view_count": 4148,
+          "view_count": 4197,
           "like_count": 56,
           "comment_count": 13,
           "interest_weight": 3.0,
@@ -396,10 +430,10 @@
           "title": "HBOドラマ版｢ハリー･ポッター｣､最終予告編が公開され､再び話題を呼び､原作の変更点についてさらなる疑問を投げかけられる!【すみあお時事】",
           "url": "https://www.youtube.com/watch?v=NqJb6_L4984",
           "published_at": "2026-12-14T11:00:34Z",
-          "view_count": 578,
+          "view_count": 582,
           "like_count": 17,
           "comment_count": 1,
-          "interest_weight": 0.54,
+          "interest_weight": 0.5,
           "keywords": [
             "すみあお時事",
             "ドラマ",
@@ -466,7 +500,7 @@
           "view_count": 1175,
           "like_count": 3,
           "comment_count": 0,
-          "interest_weight": 1.09,
+          "interest_weight": 1.0,
           "keywords": [
             "時事",
             "物議",
@@ -522,10 +556,10 @@
           "title": "ブーメラン? ジミー･キンメルがジョン･ウェインを｢亡くなった人種差別主義者｣と批判→自身の過去の黒塗りメイクが再び問題に…【すみあお時事】",
           "url": "https://www.youtube.com/watch?v=mFTq1tbrcy0",
           "published_at": "2026-12-11T11:00:33Z",
-          "view_count": 917,
+          "view_count": 918,
           "like_count": 24,
           "comment_count": 4,
-          "interest_weight": 0.85,
+          "interest_weight": 0.78,
           "keywords": [
             "すみあお時事",
             "キンメル",
@@ -571,7 +605,7 @@
           "title": "いなばペットフード､猫用｢チャオ｣から基準値2倍超のカビ毒を検出…農水省は出荷停止を指導､それでも回収･謝罪の告知なし?【すみあお時事】",
           "url": "https://www.youtube.com/watch?v=jCbvxWDBs04",
           "published_at": "2026-12-10T11:00:30Z",
-          "view_count": 406,
+          "view_count": 409,
           "like_count": 13,
           "comment_count": 3,
           "interest_weight": 0.5,
@@ -586,7 +620,17 @@
             "指導"
           ],
           "keywords_en": [],
-          "comment_keywords": [],
+          "comment_keywords": [
+            "レベル",
+            "メーカ",
+            "内容",
+            "意見",
+            "即座",
+            "基準",
+            "素早",
+            "対応",
+            "必要"
+          ],
           "story_en": "",
           "search_entities": [],
           "source_links": [
@@ -608,10 +652,10 @@
           "title": "GTA6､ゲーム内の｢台湾の旗｣に中国が猛反発! 中国では販売されていないのにボイコット呼びかけ､国営メディアは修正を要求､実況配信は打ち切り… 【すみあお時事】",
           "url": "https://www.youtube.com/watch?v=bSTC_pBgn4Q",
           "published_at": "2026-12-09T11:00:37Z",
-          "view_count": 630,
+          "view_count": 631,
           "like_count": 28,
           "comment_count": 5,
-          "interest_weight": 0.59,
+          "interest_weight": 0.54,
           "keywords": [
             "中国",
             "すみあお時事",
@@ -657,10 +701,10 @@
           "title": "HBOドラマの撮影現場にトランスジェンダーの旗…原作者J･K･ローリングとの対立はなぜ続く?【すみあお時事】",
           "url": "https://www.youtube.com/watch?v=IzqDI4v4Zdc",
           "published_at": "2026-12-07T11:00:07Z",
-          "view_count": 1642,
-          "like_count": 37,
+          "view_count": 1644,
+          "like_count": 36,
           "comment_count": 7,
-          "interest_weight": 1.53,
+          "interest_weight": 1.4,
           "keywords": [
             "すみあお時事",
             "ローリング",
@@ -680,9 +724,9 @@
             "女子",
             "無視",
             "弁える",
-            "コレ",
             "バスケ",
-            "オリンピック"
+            "オリンピック",
+            "ボクシング"
           ],
           "story_en": "",
           "search_entities": [],
@@ -717,7 +761,7 @@
           "view_count": 1169,
           "like_count": 7,
           "comment_count": 1,
-          "interest_weight": 1.09,
+          "interest_weight": 0.99,
           "keywords": [
             "大騒動",
             "時事",
@@ -750,7 +794,7 @@
           "view_count": 1210,
           "like_count": 7,
           "comment_count": 1,
-          "interest_weight": 1.12,
+          "interest_weight": 1.03,
           "keywords": [
             "時事",
             "VIVANT",
@@ -779,10 +823,10 @@
           "title": "【大炎上】実写版｢ボルトロン｣予告編にファン激怒! ｢パワーレンジャーの地獄か?｣…ヘンリー･カヴィルの出番は3シーンだけ?【すみあお時事】",
           "url": "https://www.youtube.com/watch?v=1GsB64SrqL4",
           "published_at": "2026-12-05T03:00:19Z",
-          "view_count": 2310,
-          "like_count": 38,
+          "view_count": 2312,
+          "like_count": 37,
           "comment_count": 12,
-          "interest_weight": 2.15,
+          "interest_weight": 1.97,
           "keywords": [
             "大炎上",
             "すみあお時事",
@@ -825,51 +869,6 @@
             "https://soundeffect-lab.info/"
           ],
           "overseas_news": []
-        },
-        {
-          "video_id": "uYcRnFZOTJA",
-          "title": "【炎上】メイシーズ感謝祭パレード100回目で｢ロッキー･ホラー･ショー｣が物議! 朝の家族向け生放送でランジェリー風衣装に批判殺到→出演者は｢負け犬｣と反撃…【すみあお時事】",
-          "url": "https://www.youtube.com/watch?v=uYcRnFZOTJA",
-          "published_at": "2026-12-03T11:00:04Z",
-          "view_count": 778,
-          "like_count": 22,
-          "comment_count": 5,
-          "interest_weight": 0.72,
-          "keywords": [
-            "炎上",
-            "すみあお時事",
-            "メイシーズ",
-            "パレード",
-            "ホラー",
-            "家族向",
-            "ロッキー",
-            "ショー"
-          ],
-          "keywords_en": [],
-          "comment_keywords": [
-            "アメリカ",
-            "感謝祭",
-            "ブラックフライデー",
-            "ボディスーツ",
-            "クリスマスセール",
-            "ワンピース",
-            "ロッキーホラーショーネタ",
-            "批判",
-            "犬呼",
-            "相変"
-          ],
-          "story_en": "",
-          "search_entities": [],
-          "source_links": [
-            "https://thatparkplace.com/macys-thanksgiving-day-parade-receives-backlash-for-rocky-horror-segment/",
-            "https://commons.nicovideo.jp/",
-            "https://www.ac-illust.com/",
-            "https://aivoice.jp/product/aivoice2_kotone/",
-            "https://bgmer.net/",
-            "https://dova-s.jp/",
-            "https://soundeffect-lab.info/"
-          ],
-          "overseas_news": []
         }
       ]
     },
@@ -880,14 +879,178 @@
       "related_news": true,
       "videos": [
         {
+          "video_id": "l1iBdONhUVg",
+          "title": "エンドゲーム並でもまだ足りない！？「アベンジャーズ/ドゥームズデイ」の総製作費が約12億6500万ドルになるとForbesが試算し、ディズニー、マーベルの焦りが裏付けられる事態に...",
+          "url": "https://www.youtube.com/watch?v=l1iBdONhUVg",
+          "published_at": "2026-12-24T22:00:14Z",
+          "view_count": 197375,
+          "like_count": 4928,
+          "comment_count": 572,
+          "interest_weight": 0.53,
+          "keywords": [
+            "アベンジャーズ",
+            "ドゥームズデイ",
+            "ドル",
+            "Forbes",
+            "ディズニー",
+            "試算",
+            "エンドゲーム",
+            "マーベル"
+          ],
+          "keywords_en": [
+            "Doomsday",
+            "Dollar",
+            "Forbes",
+            "Disney",
+            "Endgame",
+            "Marvel"
+          ],
+          "comment_keywords": [],
+          "story_en": "Forbes estimates that Marvel's Avengers: Doomsday carries a total production cost of about $1.265 billion, meaning it may need roughly $2.5 billion at the box office to break even, after Disney used a UK legal loophole to avoid disclosing its budget during filming.",
+          "search_entities": [
+            "Avengers: Doomsday",
+            "Forbes",
+            "Disney",
+            "Marvel",
+            "Avengers: Endgame",
+            "Beauty and the Beast"
+          ],
+          "source_links": [
+            "https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588",
+            "https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382"
+          ],
+          "overseas_news": [
+            {
+              "title": "Forbes: Avengers: Doomsday cost $1.265bn and needs $2.5bn to break even",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOF9wdGhrR0cxakFsR21iUFhpalFETnRZSm9iVGNhLVkyQ3FmS1pyZHJmbVFVT2RRSGphdmU3OGk1U21kOWpyOWVXVzd2c3lrT0stQUJYbmZZbk9ROGk4VnZXUmhIeVFtQUJOb0tHcS1Pb3U5WlBDY1RJbjlLQmhwaUJ4T2lzUG1VeGdzT1Jfa0E0MmF4RGtuYzFDXzU3d9IBowFBVV95cUxOM25BVVRTRXBMaWYxWUxLZHBCaTVGeHZ4VGt5RkxNSWdGUEpyclBiOEZqUEI1ZFFkYkVJeEYyajNIYlk4RXlFazlBS0FVeFE3YWl6Nk5qWVdXT2NFQzBnZ3BIUEZlbGpWSnJXRUpXbC1ScktiYldqQi0yMmZBSkVoMXBCS2VnOGF0ZnJBZUk2MXo1ekF4azBUZGdyeXd0dmlVcWRj?oc=5",
+              "source": "Gagadget.com",
+              "summary": "Forbes: Avengers: Doomsday cost $1.265bn and needs $2.5bn to break even Gagadget.com",
+              "published_at": "2026-12-24T12:26:44+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "title_ja": "フォーブス：「アベンジャーズ／ドゥームズデイ」製作費12.65億ドル、損益分岐は25億ドル",
+              "summary_ja": "米フォーブスの分析として、マーベル映画「アベンジャーズ／ドゥームズデイ」の費用が12億6500万ドルに達し、採算を取るには興行収入25億ドルが必要だと報じられている。"
+            },
+            {
+              "title": "Avengers: Doomsday needs about $2.53 billion to break even, Forbes analysis estimates",
+              "link": "https://boundingintocomics.com/movies/movie-news/avengers-doomsday-needs-about-2-53-billion-to-break-even-forbes-analysis-estimates",
+              "source": "Bounding into comics",
+              "summary": "Avengers: Doomsday may need to become one of the three highest-grossing movies in cinematic history just to break even at the worldwide box office, according to a new financial analysis published by Forbes. The report comes just one day after an investigation revealed that The Walt Disney Company had exercised a legal accounting loophole to",
+              "published_at": "2026-12-23T16:54:51+00:00",
+              "category": "entertainment",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "summary_ja": "フォーブスの新たな財務分析として、『アベンジャーズ／ドゥームズデイ』は世界興行収入で採算を取るために史上3位以内の成績が必要になる可能性があると報じられた。前日にはディズニーが合法的な会計上の抜け道を使ったとの調査報道も出ていたという。",
+              "title_ja": "『ドゥームズデイ』損益分岐点は約25.3億ドル、フォーブス試算"
+            },
+            {
+              "title": "'Avengers: Doomsday' box office: How much does Marvel need to break even?",
+              "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa3hLZGE5cFp2a3RYWFRGT0pxb3IzN203SGJGWUVJN25LT2piZTZvbmM2SkVnRS1VYzdReHNvZU1qUzFEUzhVQkRob2FOX0pRb29sVE9wbVR0ejhOM05mR3R4SkxtZEZGVjFYUzl6VkNIdnB1SkhGa3BhQjlLc1VpU0UzYUlpVWw1Q0c0eFZja2JSaVBTQmJEZGJwRGx2M2dkQ1c5czdQVGlBMl96Sko40gGrAUFVX3lxTE8wdGdNS1pLWEhWRUQ4OTlhVzZwTWNVTWFqczlGdUJFUDNERHZfVVEwQTJrcGhGaXNtTnk3d2hvRy1LeHpEQVN5SHg5ek5PdVVfOFVaR0lGTzNpTUhWQldlOXJMRnN3cFhSWVpuM1hDcUNNVnZrUVhrMDlGQkJiREtvREJJVFcxNVl4clZ6VThnekZfQkxpd0lfSVJaeGwteXJEWm1lVWRlNUJocw?oc=5",
+              "source": "The News International",
+              "summary": "'Avengers: Doomsday' box office: How much does Marvel need to break even? The News International",
+              "published_at": "2026-12-23T15:12:05+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "title_ja": "「アベンジャーズ／ドゥームズデイ」、マーベルの損益分岐点はいくらか",
+              "summary_ja": "ニューズ・インターナショナルが、マーベル最新作「アベンジャーズ／ドゥームズデイ」の興行収入と、採算ラインに必要な金額を取り上げている。"
+            },
+            {
+              "title": "Forbes: ‘Avengers: Doomsday’ needs a $2.5 billion box office to break even",
+              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOXQwazV1NWhVTVdaeHhLa1NuM2hCMFZ3VDdaelBMUlFqMkdLMWIzWVpVVWptLWR6aTB0SnNwVkkwQ2VJTDBQV0tTTy0tajM4UTZZa3RUTVZGdW5JZlRra2NRUTdCZmYxdUVqRW5GS1NqakZ6SDIwMmlKUE81cmxtMUdDMHg5VFJlek8wUTItdk42UmUyb25EdDVpNjY4TzQyTThPT0dnTQ?oc=5",
+              "source": "Celebitchy",
+              "summary": "Forbes: ‘Avengers: Doomsday’ needs a $2.5 billion box office to break even Celebitchy",
+              "published_at": "2026-12-23T12:25:59+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "title_ja": "「ドゥームズデイ」、黒字化には25億ドルの興収が必要とフォーブス",
+              "summary_ja": "フォーブスの試算として、「アベンジャーズ／ドゥームズデイ」が損益分岐点に達するには世界興行収入25億ドルが必要だと報じられている。"
+            },
+            {
+              "title": "Disney Withholds 2025 ‘Avengers: Doomsday’ Production Costs in U.K. Filing Using a Legal Loophole",
+              "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWFpPN0hTOGtvNzdCRDl2RmoxSzN0THJoSVdNUi1VTEJLNFhtdG9yelB4RTh0a3Q2akhyWGhETGhlRkl6SmRMRmUtWWpRc1Z6a2t1eU5ncW1pWWJ1NEhFbWIyR3hBUGg0amRxRmtBc290TWthc21EQm9kQ3lQVTl1Y0pGNXM3Sm9pdVc4RjZnaEVyaE1ocmdzVk9MdGZtQkpwdW5PSFNEdHJ6UTZVdzhadjZkeWhtT2VUTVU4MVZxRWZ1MjZxYkFXRjJ3OWNfQQ?oc=5",
+              "source": "Disney Fanatic",
+              "summary": "Disney Withholds 2025 ‘Avengers: Doomsday’ Production Costs in U.K. Filing Using a Legal Loophole Disney Fanatic",
+              "published_at": "2026-12-23T01:41:02+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "title_ja": "ディズニー、法の抜け穴で「ドゥームズデイ」製作費を英国申告で非開示",
+              "summary_ja": "ディズニーが英国での届け出において、法的な抜け穴を利用し2025年公開「アベンジャーズ／ドゥームズデイ」の製作費を開示していないと報じられている。"
+            },
+            {
+              "title": "Why ‘Avengers: Doomsday’ May Need To Gross At Least $2.5 Billion Just To Break Even",
+              "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOXJlaHczX2pjLXRVRG5GdW5mQlJuWllnMENHVjJGTDdxdjJzUnU0OVRoNXpBa1JSd2lGcGpxbG5kcUhGM1JBWExDbldCM3NONFI3QkFuQVk3bXhGNHJQTVNQcjVfekNmVmlUdjZ0ajRCVy1sZXByUjJqbnZzLW5VSnczVUZuVDc2V0kyejZjS0ZOckJYZFVRYTBCZV96cDZwTEpncm5BelNjUzZ3MC14TWhQQUh5LXlhZUF6OG0zYWNDX0Q1d0s4Q19yQUI?oc=5",
+              "source": "Forbes",
+              "summary": "Why ‘Avengers: Doomsday’ May Need To Gross At Least $2.5 Billion Just To Break Even Forbes",
+              "published_at": "2026-12-23T00:57:51+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "title_ja": "なぜ「ドゥームズデイ」は最低25億ドル稼ぐ必要があるのか",
+              "summary_ja": "フォーブスが、「アベンジャーズ／ドゥームズデイ」が損益分岐に達するには少なくとも25億ドルの興行収入が必要となる理由を解説している。"
+            },
+            {
+              "title": "Disney Wants to Hide How Much 'Avengers: Doomsday' Really Cost",
+              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZWNsUWU1MUtmNEdqT3VQR1Q0S0lUTVY1SFNaQ0lnbmkzOWhEbjIyQ21XTGdQZlpEWGhwOU5HVkJDUTZ3T2FXWFF5bEUxN1NyLXNNc2VKUE0yUWRPY1dSVHcyaGtqdFVVUDg1a3lRSThHUWNadVlfRmZDcFkzeEtXaEVpRVNSeHM3enVEZzV3cGYwNkxfODgzby1OdElvMW1IOHhUbkJCTQ?oc=5",
+              "source": "Pajiba",
+              "summary": "Disney Wants to Hide How Much 'Avengers: Doomsday' Really Cost Pajiba",
+              "published_at": "2026-12-22T15:00:00+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "title_ja": "ディズニー、「ドゥームズデイ」の実際の製作費を隠したい",
+              "summary_ja": "映画サイトPajibaが、ディズニーが「アベンジャーズ／ドゥームズデイ」の実際の製作費を公表したがっていないと伝えている。"
+            },
+            {
+              "title": "Avengers Doomsday: Despite Grossing $365 Million On 1st Weekend, Why Is Disney Hiding Budget Of Marvel Film?",
+              "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOVnI5bkJfbkJmeVFILTRUR2YxQnBid0t6VEY3TkZJdWFkSlRmSDRNWVM4bnZreEJaQzFUWEZlVWJ3ODJOZGc2WVNrbnQxQmotQ3VYQnlORmtTUjhnWjUzT0JzWUYzT1NxbmhySkZaLUI1LWhFTmdKOFJPOVJPNjJtWFgwVXlXR05yOTlnY05YZXhfRmIwTzI5eDFMS1B5cGhPcm9vSXF6VHo5TzcwU3hmMUhYQk1FNk1FQWJSUWxLOC1LNVNlZ3VjZlE2aXlwejE3b2VvclZBZzBUUkhEZzFyVlFrQUZFSG9QYWtUZHhsamM5LW5tNW1mTXZ5VHdWS0h6SEtFS05nSjJnUVR60gGSAkFVX3lxTE1vOHcyTm5pNGhrOTUtYVp6ZXdVdlhpb1ZXUVYwSWpDY2Z0R3BKM3Nsb3NRM3VBX1FhRkNEMHBlUEdLaFJvWXhSaC1KRUN5QmV5Wi14b1NITU9PNG85QzBldXhjRUxpSzBYdEhBTHJaM1Npa0l0a0RkTlNFc0xQdHF6Z0FDWlhQR0tqbll2R04xVWZlMTFGSFZvRUtFdmFwUGljaHdwQXJ2NnFuV1YyaW9UbHNmVWtNcHpjRkhDTlBCUG5fSGhMZm5FTWpXOElvc2psa0x0dzBmVm5hR1F0U3dKSVpoVC1BQ2dCcENjOFQxam1QUEszck9teTgxYy1jZmpnTW02OWhnQXhqT2JhbzRqM0E?oc=5",
+              "source": "Times Now",
+              "summary": "Avengers Doomsday: Despite Grossing $365 Million On 1st Weekend, Why Is Disney Hiding Budget Of Marvel Film? Times Now",
+              "published_at": "2026-12-22T12:35:06+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "title_ja": "初週末3.65億ドルでも、なぜディズニーは製作費を隠すのか",
+              "summary_ja": "タイムズ・ナウは、「アベンジャーズ／ドゥームズデイ」が公開初週末に3億6500万ドルを稼いだ一方、ディズニーが製作費を明かさない理由を論じている。"
+            },
+            {
+              "title": "‘Even The Budget Was Off-Screen’ Disney Used Legal Loophole To Hide Avengers: Doomsday’s Real Budget",
+              "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaW1Sb01lazE2eFhubkFlSk5NMFR4dXpHcXUzT2VEWkp6NWVWRVdmVVZldGlTUDVPMGVTaXdzbmtwWGtUT2lVc2lWZmNUUW9BYWFyTGp1SlRfNy1SYmtnWklfSVNpNHFpTEc1eGZjV1Rsd0pkaS1Ld2pUUkx0MzFIRWhma2VRSEFQZTBraFBzb3Y4WjV0RVlOYWc5ZkhnRWgxSTRKVHdGZUZRVDU3Q3lwU1otbGI4UzhXWFBMSdIBwgFBVV95cUxOa21TY0dUaUZ1aWd3OTZ0MERRQnozVm84YUZqTHpZcUR3c1Jqa29KbnJ3Qm9fZjh3UHdFbjBaS1kwdGMtcUFuX205Zlo5aUU1bmN4emt5ZWRLOE0yR3h1dHlMeG1mQmlCNnBNUGczUDVOVUU5YkJXV2dtTm5MSzRfdlI1WndOZjVielpWcE9wcWFWN241UmZBUXFraVBQVndnd3owdEZ3QlQ2T3o1VWhoOF8tbDA2NHNRSk9NbDVRZDcwZw?oc=5",
+              "source": "iDiva",
+              "summary": "‘Even The Budget Was Off-Screen’ Disney Used Legal Loophole To Hide Avengers: Doomsday’s Real Budget iDiva",
+              "published_at": "2026-12-22T09:32:14+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "title_ja": "「予算も画面の外」ディズニー、法の抜け穴で製作費を非公開に",
+              "summary_ja": "iDivaは、ディズニーが法的な抜け穴を使って「アベンジャーズ／ドゥームズデイ」の実際の製作費を隠したと報じている。"
+            },
+            {
+              "title": "Disney Used Legal Loophole to Avoid Disclosing ‘Avengers: Doomsday’ Cost",
+              "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSHJxellFZVVYV3VZTVRZQnNsMWlCYnRFVXZsSEctRl9Icm1Hb2VVWV9FTk1NWU1tT1dzcGpIMjJmUWZ2NVhtMkt4dUdSQzV2RFNUTzhlYWlLTEpVTFptWElUYUd1ZVJ0anFfQmNGNUZEb29CTWRqb3FGSWwwYjRlYmVTYW43TzR3ZFNNZ2VSbWdOUQ?oc=5",
+              "source": "TheWrap",
+              "summary": "Disney Used Legal Loophole to Avoid Disclosing ‘Avengers: Doomsday’ Cost TheWrap",
+              "published_at": "2026-12-21T23:43:26+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "title_ja": "ディズニー、抜け穴利用し「ドゥームズデイ」の費用開示を回避",
+              "summary_ja": "TheWrapは、ディズニーが法的な抜け穴を用いて「アベンジャーズ／ドゥームズデイ」の製作費開示を避けたと伝えている。"
+            }
+          ]
+        },
+        {
           "video_id": "7CkJ0hNtrZQ",
           "title": "「任天堂ありがとう！」映画「ゼルダの伝説」の予告編が初公開に！ポリコレ要素のない実写化に海外ニキら大歓喜してしまう。一方でKotakuは・・・",
           "url": "https://www.youtube.com/watch?v=7CkJ0hNtrZQ",
           "published_at": "2026-12-23T22:00:29Z",
-          "view_count": 360977,
-          "like_count": 7517,
-          "comment_count": 1101,
-          "interest_weight": 0.98,
+          "view_count": 424477,
+          "like_count": 8058,
+          "comment_count": 1150,
+          "interest_weight": 1.14,
           "keywords": [
             "任天堂",
             "ゼルダ",
@@ -914,8 +1077,8 @@
             "普通",
             "ファン",
             "ゲーム",
-            "ハンター",
             "レベル",
+            "ハンター",
             "コタク",
             "ガノンドロフ"
           ],
@@ -942,20 +1105,8 @@
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "title_ja": "『ゼルダの伝説』実写予告、ファンがゲームと比較",
-              "summary_ja": "公開された映画『ゼルダの伝説』の予告編について、ファンがゲーム本編の描写と比較せずにいられないと話題になっていると報じている。"
-            },
-            {
-              "title": "The Zelda Movie Trailer Might Have Just Teased One Of The Series’ Coolest Mechanics",
-              "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYjk2M2xnNTZQRTkyeWU3aEZ0YUFFS3g1X3hCSUZYS0pua0JPLXJuNFlkWDI1eVdVRm9iY19uTlZiZTRYZ0w0aDIzaGZfU2hxQzVZTTE5Y2NJRmpqeEdZdkMxMDhLbjlaSDVUS0JwTllOZmVKMGZ2djdMWU4yMXpUV2dvNFdIbzZ2Sm82SW5HblhKV3lzSHhLUElzM3M5dDQyZ3JrT0dZLUhzNEFjaUFwN2N3?oc=5",
-              "source": "Kotaku",
-              "summary": "The Zelda Movie Trailer Might Have Just Teased One Of The Series’ Coolest Mechanics Kotaku",
-              "published_at": "2026-12-23T16:30:26+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "title_ja": "ゼルダ映画予告、シリーズ屈指の人気要素を示唆か",
-              "summary_ja": "ゲーム情報サイトKotakuは、『ゼルダの伝説』実写映画の予告編がシリーズで人気の高いゲーム内の仕組みの一つをほのめかしている可能性があると伝えている。"
+              "summary_ja": "公開された映画『ゼルダの伝説』の予告編について、ファンがゲーム本編の描写と比較せずにいられないと話題になっていると報じている。",
+              "title_ja": "『ゼルダの伝説』実写予告、ファンがゲームと比較"
             },
             {
               "title": "PTV. . #PTVNewsTonight | ‘The Legend of Zelda’ live-action film adaptation drops 1st official trailer",
@@ -966,20 +1117,8 @@
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "title_ja": "『ゼルダの伝説』実写版、初の公式予告を公開",
-              "summary_ja": "フィリピンのPTVニュースが、『ゼルダの伝説』の実写映画化作品の初公式予告編が公開されたと報じている。"
-            },
-            {
-              "title": "The Legend Of Zelda's First Trailer Has Everyone Saying The Same Thing",
-              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUXFYcXNpdDlSUkRQQ2ZCV3FvdzZnV2k3SDIyaUR2eG1WU1ZPU29PSXpZYU44MFEyNTFFNjJaaXV1bEw0clN0c1RMdW9mSGhqZktFOW1xV3p0LUJZcm1RbGRLZ2FwT1JDSzh5SmtaeVRTOGVJbngwRnFueW1rZGVYRw?oc=5",
-              "source": "Looper",
-              "summary": "The Legend Of Zelda's First Trailer Has Everyone Saying The Same Thing Looper",
-              "published_at": "2026-12-23T14:31:25+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "title_ja": "ゼルダ初予告、皆が同じ感想を口にする",
-              "summary_ja": "映画情報サイトLooperは、『ゼルダの伝説』実写映画の初の予告編に対し、視聴者から共通した反応が相次いでいると伝えている。"
+              "summary_ja": "フィリピンのPTVニュースが、『ゼルダの伝説』の実写映画化作品の初公式予告編が公開されたと報じている。",
+              "title_ja": "『ゼルダの伝説』実写版、初の公式予告を公開"
             },
             {
               "title": "Nintendo Brings Hyrule to Life in Stunning First Trailer for ‘The Legend of Zelda’",
@@ -990,8 +1129,8 @@
               "category": "entertainment",
               "relation": "same",
               "relation_label": "同じ話題",
-              "title_ja": "任天堂、実写『ゼルダの伝説』初予告でハイラルを再現",
-              "summary_ja": "任天堂がハイラル王国を舞台にしたゲームを世に出してから40年、ついに実写映画の予告編でその世界がスクリーンに映し出されたと報じられている。"
+              "summary_ja": "任天堂がハイラル王国を舞台にしたゲームを世に出してから40年、ついに実写映画の予告編でその世界がスクリーンに映し出されたと報じられている。",
+              "title_ja": "任天堂、実写『ゼルダの伝説』初予告でハイラルを再現"
             },
             {
               "title": "Link Stays Silent in The Legend of Zelda Movie’s First Trailer, Keeping a 40-Year Mainline Tradition Intact Ahead of April 30, 2027",
@@ -1002,32 +1141,32 @@
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "title_ja": "映画のリンクも無言、40年の伝統維持　2027年4月30日公開",
-              "summary_ja": "Wccftechは、『ゼルダの伝説』実写映画の初予告編で主人公リンクが喋らず、シリーズ40年の「無言の主人公」の伝統が保たれていると伝えている。公開は2027年4月30日とされる。"
+              "summary_ja": "Wccftechは、『ゼルダの伝説』実写映画の初予告編で主人公リンクが喋らず、シリーズ40年の「無言の主人公」の伝統が保たれていると伝えている。公開は2027年4月30日とされる。",
+              "title_ja": "映画のリンクも無言、40年の伝統維持　2027年4月30日公開"
             },
             {
-              "title": "Nintendo Finally Releases First Official The Legend of Zelda Live-Action Movie Trailer",
-              "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWEVyMkNqRHJldEUtSEZpMk9SbC1NQjhRZ2JRby1xTXNaY3JYbWZUUWxWd1NDb2pLelBVRzVhcW1WVTZnVWx1SHJLVlRPRmZiaTg0M1BCdnlCWFByQ1hsUTdPQm1qWmhNV0Nmd0tXWWdKOEhrOUxPNDVNSnJYM2JqMmliQm9vOEl6TVVrWE1EZ3dqUXBKM1BKWDhFcTh6R2I3YTQ0b3VpRGtuYXRFOTNQVzI3TTJlQQ?oc=5",
-              "source": "IGN",
-              "summary": "Nintendo Finally Releases First Official The Legend of Zelda Live-Action Movie Trailer IGN",
-              "published_at": "2026-12-22T23:37:36+00:00",
+              "title": "Live-action The Legend of Zelda trailer and casting win praise from X user oAzzoo",
+              "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBnQXRCbi1TUXBPQThmODFkV2h3eXVQaXg4aXJWTWUtZXlMM3RuTk1PZ1pMbl9VcWpab1hWdldDVkhjSXRsbEJZRmFwZVR2eENW?oc=5",
+              "source": "Digg",
+              "summary": "Live-action The Legend of Zelda trailer and casting win praise from X user oAzzoo Digg",
+              "published_at": "2026-12-22T23:53:00+00:00",
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "title_ja": "任天堂、実写『ゼルダの伝説』初の公式予告を公開",
-              "summary_ja": "IGNは、任天堂が実写映画『ゼルダの伝説』の初の公式予告編をついに公開したと報じている。"
+              "title_ja": "実写版「ゼルダの伝説」予告とキャスト、Xで称賛集める",
+              "summary_ja": "実写映画「ゼルダの伝説」の予告編とキャスティングが、Xのユーザーから高い評価を受けていると報じられている。"
             },
             {
               "title": "'The Legend of Zelda' live-action trailer: Benjamin Evan Ainsworth as Link and Bo Bragason as Princess Z",
-              "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNeU96dUx5a2JfN3VmMFlwV3JMaDFVRnNTdGFLQlFScElRQjZsSWZxdUNVLUpzbXZOSDlaVTdJNzZrNmNtQXZXZm83OFhIMXBxVmRxb2lUNVR6eXpyMWlvbkdLbWlWc2IwT0VWTDhmN05ueDVaeDQzNVdPdFpCTDdoTVRUemFoeHZFaTYzbEJjOEVmQzFfWm1oSWR3RHBGRXlRaERST1NHUk9rOUdJaGlkd1FLb2hCazJtNUxFU1VneG00dHJrNEZkeHhWeWtzdVprLW9xWnFnWExMSTdRVGc3ODZYaXBMMnBRRmxGRG1CS2N3cWt5OUw5NDFJSlpFSDlFNlBkQ3Bqa0dQQzExdUYwdEZaSGhqa0VlLWl0dDNyUEQ1Vnd2NmprZExzOG1FcWtmWEpQVGhqb3R2blNGdWRGYWJsQU9kaHdtMVQ2TUJn0gHTAkFVX3lxTFBzVzBDeXpvbVV0VHljbnhLZzdZLXV5MjNhQjRCVkVOUzBlRHZpMDRzalFBazNiNjloRlp5QThFa0Zwb2JleFUwbFV2emZrMXJFRjlnQWFDcERQMUJkSGdTQkw5Zm1WQ2tOWXNtblhNVEhGNm5LMWEyQkpKWk81MmE2bzRiN1JMUWx2a012X0hibXNiNXVac3dPODE1OXlhdy1VX05wT1Bfd2QzMDJqWXhKSlVNOUxlUTBxNThONmh0N2dLR1k5YjFtQm13MkFNbUpDSVdvaTRESlhfRHpWYloyMkFhdTdQN25XQld4V012VWhqenlhQ2VQaHhJckw2SE5BV05lbEFhV0VSY1c4bEtIRFIyUlZzNzl0dkdqY1lKMDg1WS1sc2R5UTFjelFfdl9uQzlBVk8tWTB2bkE2eFZzamlTRk9nSVZEN2toS2Y3OUoxTQ?oc=5",
+              "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQc1cwQ3l6b21VdFR5Y254S2c3WS11eTIzYUI0QlZFTlMwZUR2aTA0c2pRQWszYjY5aEZaeUE4RWtGcG9iZXhVMGxVdnpmazFyRUY5Z0FhQ3BEUDFCZEhnU0JMOWZtVkNrTllzbW5YTVRIRjZuSzFhMkJKSlpPNTJhNm80YjdSTFFsdmtNdl9IYm1zYjV1WnN3TzgxNTl5YXctVV9OcE9QX3dkMzAyall4SkpVTTlMZVEwcTU4TjZodDdnS0dZOWIxbUJtdzJBTW1KQ0lXb2k0REpYX0R6VmJaMjJBYXU3UDduV0JXeFdNdlVoanp5YUNlUGh4SXJMNkhOQVdOZWxBYVdFUmNXOGxLSERSMlJWczc5dHZHamNZSjA4NVktbHNkeVExY3pRX3ZfbkM5QVZPLVkwdm5BNnhWc2ppU0ZPZ0lWRDdraEtmNzlKMU3SAdMCQVVfeXFMUHNXMEN5em9tVXRUeWNueEtnN1ktdXkyM2FCNEJWRU5TMGVEdmkwNHNqUUFrM2I2OWhGWnlBOEVrRnBvYmV4VTBsVXZ6ZmsxckVGOWdBYUNwRFAxQmRIZ1NCTDlmbVZDa05Zc21uWE1USEY2bksxYTJCSkpaTzUyYTZvNGI3UkxRbHZrTXZfSGJtc2I1dVpzd084MTU5eWF3LVVfTnBPUF93ZDMwMmpZeEpKVU05TGVRMHE1OE42aHQ3Z0tHWTliMW1CbXcyQU1tSkNJV29pNERKWF9EelZiWjIyQWF1N1A3bldCV3hXTXZVaGp6eWFDZVBoeElyTDZITkFXTmVsQWFXRVJjVzhsS0hEUjJSVnM3OXR2R2pjWUowODVZLWxzZHlRMWN6UV92X25DOUFWTy1ZMHZuQTZ4VnNqaVNGT2dJVkQ3a2hLZjc5SjFN?oc=5",
               "source": "The Times of India",
               "summary": "'The Legend of Zelda' live-action trailer: Benjamin Evan Ainsworth as Link and Bo Bragason as Princess Z The Times of India",
               "published_at": "2026-12-22T21:30:00+00:00",
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "title_ja": "実写ゼルダ予告、リンク役とゼルダ姫役の俳優明らかに",
-              "summary_ja": "インドのタイムズ・オブ・インディアは、実写『ゼルダの伝説』予告編でベンジャミン・エヴァン・エインズワースがリンク、ボー・ブラガソンがゼルダ姫を演じると伝えている。"
+              "title_ja": "実写「ゼルダの伝説」予告公開　リンク役とゼルダ姫役を発表",
+              "summary_ja": "実写版「ゼルダの伝説」の予告編が公開され、リンク役をベンジャミン・エヴァン・エインズワース、ゼルダ姫役をボー・ブラガソンが演じると伝えられている。"
             },
             {
               "title": "‘The Legend of Zelda’ movie: Release date, cast, and first trailer for the live-action adaptation",
@@ -1038,8 +1177,8 @@
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "title_ja": "映画『ゼルダの伝説』公開日・キャスト・初予告まとめ",
-              "summary_ja": "米エンターテインメント・ウィークリーが、実写映画『ゼルダの伝説』の公開日やキャスト、初の予告編の内容をまとめて紹介している。"
+              "summary_ja": "米エンターテインメント・ウィークリーが、実写映画『ゼルダの伝説』の公開日やキャスト、初の予告編の内容をまとめて紹介している。",
+              "title_ja": "映画『ゼルダの伝説』公開日・キャスト・初予告まとめ"
             },
             {
               "title": "The Legend Of Zelda Movie Trailer Makes A Whimsical World Look So Grey And Joyless",
@@ -1050,8 +1189,32 @@
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "title_ja": "ゼルダ映画予告、幻想的な世界が灰色で味気ないとの指摘",
-              "summary_ja": "Kotakuは、『ゼルダの伝説』実写映画の予告編について、ゲームの童話的で明るい世界観が灰色で楽しさに欠ける映像になっていると批判的に伝えている。"
+              "summary_ja": "Kotakuは、『ゼルダの伝説』実写映画の予告編について、ゲームの童話的で明るい世界観が灰色で楽しさに欠ける映像になっていると批判的に伝えている。",
+              "title_ja": "ゼルダ映画予告、幻想的な世界が灰色で味気ないとの指摘"
+            },
+            {
+              "title": "First Trailer For 'The Legend of Zelda' Hints It Will Draw Inspiration From 'Breath of the Wild' & More",
+              "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaTFNQXA4bEQtQVRvWnFwUmY3dVp6dmVwMzBVREppX1FJVktsTWQ1dWhfZEh3RlFIYlZEbzNLTUlVU2FIaGdneFN2aUtrc3h5YnQyd3hJa0p0bXpyNFBZT3FmRnQxdDdBZWF0ZnZ4LTFDb1ZTRkdXRU5aVzFVR2R5bHFB?oc=5",
+              "source": "Hip-Hop Wired",
+              "summary": "First Trailer For 'The Legend of Zelda' Hints It Will Draw Inspiration From 'Breath of the Wild' & More Hip-Hop Wired",
+              "published_at": "2026-12-22T19:10:43+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "title_ja": "「ゼルダの伝説」初予告、「ブレス オブ ザ ワイルド」の影響示唆",
+              "summary_ja": "実写映画「ゼルダの伝説」の最初の予告編が、「ブレス オブ ザ ワイルド」などの作品から着想を得ている可能性を示していると報じられている。"
+            },
+            {
+              "title": "'The Legend of Zelda' Movie Trailer Impresses Fans on X: 'They Absolutely Nailed It'",
+              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOTFrTjk3ZHEzQWNVS2Q5Y25sa1lLRE45RjhYeFpGRHRUM2RTTG5CcDJIMVNXczF1T0xhWFhMclNXb1JxcXk3UTI3dHpvczl0V2RCSlNTNUJFV1hWX0wyV2k1YVRURGdFWm1XWlFrLVZIa1JieGxqRTYzcjFqU2Iwa0Nkc2ZqVVlTQnctQ2R3?oc=5",
+              "source": "International Business Times UK",
+              "summary": "'The Legend of Zelda' Movie Trailer Impresses Fans on X: 'They Absolutely Nailed It' International Business Times UK",
+              "published_at": "2026-12-22T18:27:53+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "title_ja": "「ゼルダの伝説」映画予告にファン絶賛「完璧に仕上げた」",
+              "summary_ja": "実写映画「ゼルダの伝説」の予告編がX上のファンから好評で、「完璧にやり遂げた」といった声が上がっていると報じられている。"
             }
           ]
         },
@@ -1060,10 +1223,10 @@
           "title": "【本公開も中止の危機】「デューン 砂の惑星 PART3」が中国の逆鱗に触れ先行上映やイベントが次々と中止に。本上映も危ぶまれる事態に陥り期待を下回った興行成績に追い打ちか...",
           "url": "https://www.youtube.com/watch?v=aLl8jrmdHCQ",
           "published_at": "2026-12-22T22:00:03Z",
-          "view_count": 242041,
-          "like_count": 4831,
-          "comment_count": 812,
-          "interest_weight": 0.66,
+          "view_count": 256787,
+          "like_count": 4894,
+          "comment_count": 816,
+          "interest_weight": 0.69,
           "keywords": [
             "中止",
             "デューン",
@@ -1108,6 +1271,18 @@
               "title_ja": "中国、ダライ・ラマ言及で『デューン3』行事を中止"
             },
             {
+              "title": "Why has China cancelled Dune: Part Three events? Dalai Lama row explained",
+              "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV05XOVo1Q01JRnZZQ3U3UjljQmNiNUFIdGVVWnpCMWFHdWl6M0R3OGVvUlRaYnBZWEhKT2V3YVJraWd4VVU0MzNxTG9BbHBTTVBNYWxaempYSzVKWDFpaWxVTEtwZlNVNHhMTFZpbjJGS0gtTkpkX2tiYnpBS2c2dWNoSGY1dWJFNjhJU2d4THdRcWxIZmpBS3d3MUt3MWpIVUxzcnNhbzJnYkk?oc=5",
+              "source": "The Independent",
+              "summary": "Why has China cancelled Dune: Part Three events? Dalai Lama row explained The Independent",
+              "published_at": "2026-12-22T04:17:00+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "title_ja": "中国はなぜ「デューン3」イベントを中止したのか　ダライ・ラマ巡る騒動",
+              "summary_ja": "英インディペンデントが、中国で映画「デューン　砂の惑星PART3」の関連イベントが中止された経緯と、ダライ・ラマを巡る論争について解説している。"
+            },
+            {
               "title": "China accuses ‘Dune: Part Three’ of crossing ‘political red line’ with homage to Dalai Lama",
               "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbUJqdzJfX1BQNDVrUDQyQkw0OHc4dDNRNy1iRFk3NVd4OG1YN09QSmw3VEo5Z2liNnU4UndLWVR3LV9ZRlJmdDhQYlRzbXBMREYyVGFGdmdpUkdKeHNYUlU0T2JneVdHWEJJSDFZUHMxbU5iR3ZkY0Z2WVM3Y1gzUXVwQkhINFJhMkhIa2N0UjBISTc2NDlfYlRUb192bFZfYlBaUFBidml3NzRYRU1DUWg5VWVtV1hRbkE?oc=5",
               "source": "New York Post",
@@ -1120,16 +1295,16 @@
               "title_ja": "中国、『デューン3』のダライ・ラマ敬意表現は「政治的一線」越えと批判"
             },
             {
-              "title": "Why has China cancelled Dune: Part Three events? Dalai Lama row explained",
-              "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbUtEUFBCLU9SN09mYWN5VnlTMVFmU0pVSmpndG92bDhWdnJNSGN0dGVIYVZIa0s1ZVJyS2RiMUEyUEVmYV9fbHY1MVFKTE5QLXFQMjJNSDRieHdmSTdqVENUOXJYU0p2NkpJNk1jSmpxV1J2QWl3VTFiTVQzUEJfdXlKenlreVJaZGtIN1U3YTYxT2FycTc0TXREZEhuY2pSOXR2NVR0SFhEQQ?oc=5",
-              "source": "The Independent",
-              "summary": "Why has China cancelled Dune: Part Three events? Dalai Lama row explained The Independent",
-              "published_at": "2026-12-21T16:20:00+00:00",
+              "title": "'Dune: Part Three' release in China in jeopardy over Dalai Lama reference",
+              "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYmh0eVhZenQxU1BCTFdFYVdhZzRDd01LR3VGQ1owd2lYZGJFQlRiTkwwZ0NSS0xTWEdIdi1vQXdtUUthX0xTN1BZV1dxUHVrVng3LWt6M0J1M1VNYWZfWkU3bGpEakdHV3pXV0FWbVFPOTM5TC1YV2drTC0xdGJ3OWNmZ0pzVU1nNDJjejJWTDh6a0FzbWJGNDdrVTNnOS1MdTA2amhZaGV3VVRBNG4taDRTSmNKLVV1QVM4ekJWQmZNMWhmdEY3VWluT1NkTkRzcC1qS1FSaVNEYTBN?oc=5",
+              "source": "Le Monde.fr",
+              "summary": "'Dune: Part Three' release in China in jeopardy over Dalai Lama reference Le Monde.fr",
+              "published_at": "2026-12-21T21:30:15+00:00",
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "summary_ja": "英インディペンデントが、中国で映画『デューン パート3』の関連イベントが中止された背景にあるダライ・ラマをめぐる論争を解説している。",
-              "title_ja": "なぜ中国は『デューン3』のイベントを中止したのか"
+              "summary_ja": "ダライ・ラマへの言及をめぐり、映画『デューン パート3』の中国での公開が不透明になっているとルモンドが報じている。",
+              "title_ja": "ダライ・ラマ言及で『デューン3』の中国公開が危うく"
             },
             {
               "title": "China cancels Dune: Part Three premiere over Dalai Lama costume remark",
@@ -1144,18 +1319,6 @@
               "title_ja": "中国、ダライ・ラマ衣装発言で『デューン3』プレミア中止"
             },
             {
-              "title": "China cancels ‘Dune: Part Three’ advance screenings amid Dalai Lama controversy",
-              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR3pVSHdCRURub0tiSXotS1V6S3Q2NEZYdUhXLXNMSFN3cTFlX2xhRWhoTi1CV2pJa2dDdk5pTWtCMEJycTFMTFhwMU44ZFlEZXFnNG5LeW5jaUh4TnpMdnFNNjZ4YkFtWG1hNmhWVXBtZnRFVWRkN1ZEWWo3aXVqTnY1T3doRjEwT2M0QXJnNTJKb2czYWJJX2pCbUc?oc=5",
-              "source": "Yahoo",
-              "summary": "China cancels ‘Dune: Part Three’ advance screenings amid Dalai Lama controversy Yahoo",
-              "published_at": "2026-12-21T11:41:20+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "title_ja": "中国、ダライ・ラマ巡る問題で『デューン3』先行上映中止",
-              "summary_ja": "中国でダライ・ラマを巡る論争を受け、映画『デューン 砂の惑星 PART3』の先行上映が取りやめになったと報じられている。"
-            },
-            {
               "title": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link",
               "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93?oc=5",
               "source": "Reuters",
@@ -1166,18 +1329,6 @@
               "relation_label": "同じ話題",
               "summary_ja": "ダライ・ラマとの関連が指摘されたことを受け、中国で映画『デューン パート3』のプレミアと先行上映が中止されたとロイターが伝えている。",
               "title_ja": "中国、『デューン3』のプレミアと先行上映を中止"
-            },
-            {
-              "title": "'Dune: Part Three' release in China in jeopardy over Dalai Lama reference",
-              "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYmh0eVhZenQxU1BCTFdFYVdhZzRDd01LR3VGQ1owd2lYZGJFQlRiTkwwZ0NSS0xTWEdIdi1vQXdtUUthX0xTN1BZV1dxUHVrVng3LWt6M0J1M1VNYWZfWkU3bGpEakdHV3pXV0FWbVFPOTM5TC1YV2drTC0xdGJ3OWNmZ0pzVU1nNDJjejJWTDh6a0FzbWJGNDdrVTNnOS1MdTA2amhZaGV3VVRBNG4taDRTSmNKLVV1QVM4ekJWQmZNMWhmdEY3VWluT1NkTkRzcC1qS1FSaVNEYTBN?oc=5",
-              "source": "Le Monde.fr",
-              "summary": "'Dune: Part Three' release in China in jeopardy over Dalai Lama reference Le Monde.fr",
-              "published_at": "2026-12-21T05:57:31+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "ダライ・ラマへの言及をめぐり、映画『デューン パート3』の中国での公開が不透明になっているとルモンドが報じている。",
-              "title_ja": "ダライ・ラマ言及で『デューン3』の中国公開が危うく"
             },
             {
               "title": "BBC retracts report that Chinese distributor of Dune: Part Three apologised for costume designer’s remarks about Dalai Lama-inspired robe",
@@ -1192,18 +1343,6 @@
               "title_ja": "BBC、「デューン3」中国配給元の謝罪報道を撤回"
             },
             {
-              "title": "China cancels 'Dune: Part Three' screenings after designer's comments on Dalai Lama",
-              "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9FVFQ1REFrWC11S29zbW9OU1R2TFZYR24yZ1I1UWlLbGU5YjlTZEVYbjdrSnJCMHQwcEJEWTJjbVFMQVByQWV1R0ZMcmw?oc=5",
-              "source": "ABC News - Breaking News, Latest News and Videos",
-              "summary": "China cancels 'Dune: Part Three' screenings after designer's comments on Dalai Lama ABC News - Breaking News, Latest News and Videos",
-              "published_at": "2026-12-21T01:34:52+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "title_ja": "デザイナーのダライ・ラマ発言で『デューン3』上映中止",
-              "summary_ja": "米ABCニュースは、映画関係のデザイナーによるダライ・ラマに関する発言を受け、中国が『デューン PART3』の上映を取りやめたと伝えている。"
-            },
-            {
               "title": "China cancels ‘Dune: Part Three’ premiere over Dalai Lama-inspired costume",
               "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZGVhbFNIeXgtc1VwdllrcG5zUG1MOVE4WElKSUw0YW9sbzFhVDhIVXJyQXRSSXZnUEo2ekdrUTBTamhvblBuLUtLOWtlWlZVLUhKWFk0TkFuNzJFdGF5N1cyQ3ZSV0dobXVCY0IyOGgxZkJ3cm1KdExEUzlGTWhvTlJWUHVRQ19MZ0xHVXhKOXBtbFcxbDRfbkJON0xqLUVzdTg3Qm1vOFl6WGh4N090OA?oc=5",
               "source": "Semafor",
@@ -1214,6 +1353,30 @@
               "relation_label": "同じ話題",
               "summary_ja": "中国で映画「デューン Part Three」のプレミア上映が、ダライ・ラマに着想を得た衣装をめぐり中止されたとセマフォーが報じている。",
               "title_ja": "中国、「デューン3」のプレミア中止 ダライ・ラマ風衣装めぐり"
+            },
+            {
+              "title": "China scraps 'Dune: Part Three' previews over Dalai Lama costume",
+              "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMGtCV2p5UHg1QWtaUlQzcFNULUtHRXREd2g2Yl90Rk9mQ0gtcnkwQ1Nha1RyWEhrUHVYM25hNFA5WklVQ3VpVFV4M1ZXMEFUM0xjSExGZUlDSG82aHpRXzhzbi01bmZETzFqTE91SjRJMmh0Vm9IWldjNE4wd2xDQ1VRSTFIZDJ5dm45NE1aSXpnNWRqLXJkRUM3ZERrenl4cmxScmYzb08yUQ?oc=5",
+              "source": "Türkiye Today",
+              "summary": "China scraps 'Dune: Part Three' previews over Dalai Lama costume Türkiye Today",
+              "published_at": "2026-12-20T08:11:53+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "title_ja": "中国、『デューン3』試写中止　ダライ・ラマ風衣装巡り",
+              "summary_ja": "中国で映画『デューン　パート3』の先行上映が中止されたと報じられている。理由はダライ・ラマを思わせる衣装が問題視されたためとされる。"
+            },
+            {
+              "title": "Dune: Part Three China premiere cancelled over Dalai Lama comments",
+              "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMjM5cENMM0dQX2laVUJRd0xucFlCZENhSF9lSFJqYTVfazJrTkNVUVVlcHd0RUIyRmF6b0NmSHVRdzJSbkdGZHkyN2dRb0JneFYxazlMbGJWM2xsdWlNa3hmR2RqNUVGcm1fMzhVR3RYb1o0R0lKQlZ1NEhZRWRoajdXN0F1RTdPTDBZMWgtTnhsdkphTFVMU3k0V3FOZ2NqeF9qVlExdjQ4OVZSZkVvbDg1aFlWNG9RUzA5NUFqXzR2U0Itb21aXy1R?oc=5",
+              "source": "The National",
+              "summary": "Dune: Part Three China premiere cancelled over Dalai Lama comments The National",
+              "published_at": "2026-12-20T07:47:42+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "summary_ja": "ダライ・ラマに関する発言を受け、映画「デューン Part Three」の中国でのプレミア上映が中止されたとザ・ナショナルが報じている。",
+              "title_ja": "「デューン3」中国プレミア中止 ダライ・ラマ発言めぐり"
             }
           ]
         },
@@ -1222,10 +1385,10 @@
           "title": "絶賛？酷評？「アベンジャーズ/ドゥームズデイ」の初週末興行収入が下方修正されたにも関わらず北米で歴代最高記録を樹立！中国では大量の払い戻しが発生したと報じられる事態に・・・",
           "url": "https://www.youtube.com/watch?v=wkllHxWyIHE",
           "published_at": "2026-12-21T22:00:21Z",
-          "view_count": 344371,
-          "like_count": 5212,
-          "comment_count": 719,
-          "interest_weight": 0.93,
+          "view_count": 348908,
+          "like_count": 5234,
+          "comment_count": 721,
+          "interest_weight": 0.94,
           "keywords": [
             "アベンジャーズ",
             "ドゥームズデイ",
@@ -1243,15 +1406,15 @@
           ],
           "comment_keywords": [
             "映画",
+            "大使",
             "ダメ",
+            "カット",
             "アベンジャーズ",
             "興行収入",
+            "エンドゲーム",
             "意味",
-            "大使",
             "信頼",
-            "完全版商法",
-            "フフッ",
-            "ハリウッド"
+            "総集編"
           ],
           "story_en": "Avengers: Doomsday opened to about $975 million worldwide and a record domestic debut despite downward revisions, while China reportedly saw over a million ticket refunds on opening day amid poor audience reception.",
           "search_entities": [
@@ -1278,6 +1441,30 @@
               "title_ja": "『アベンジャーズ／ドゥームズデイ』賛否割れるも興行記録"
             },
             {
+              "title": "A list of all the records Disney/Marvel's 'Avengers: Doomsday' broke at the box office and other milestones. Read more below.",
+              "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVFUzQmpqaWFiOWE2b25WdE1QajdPZXBUSFU4eUhKU2lCb2FveUoxRVJxQWc2UzRLWkhoSTVoMDFxRGRpR3NWcDZXM1U3dGh4YnI0NXVwYjVHUVlSalVQdzdKbDhTMmE4ZEFSVkdmYldYWHJMMVhYbFN1Ri12MllfalM4dzZnQXlpeHJncnduTnpwMUlHRk1OVjFVcmFxMENDVFFQV3ljaUVmRDBSUDBsODNKZXc2cUxxRFRmOTBvTjBHRmJTZm1OMWVpOVhKTWxTT2pnSw?oc=5",
+              "source": "Facebook",
+              "summary": "A list of all the records Disney/Marvel's 'Avengers: Doomsday' broke at the box office and other milestones. Read more below. Facebook",
+              "published_at": "2026-12-21T04:00:07+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "title_ja": "『アベンジャーズ／ドゥームズデイ』が塗り替えた記録一覧",
+              "summary_ja": "ディズニー/マーベルの『アベンジャーズ／ドゥームズデイ』が興行収入で打ち立てた各種記録や節目をまとめた投稿が紹介されている。"
+            },
+            {
+              "title": "Disney Beats Doubters With Record-Smashing Debut for ‘Avengers: Doomsday’",
+              "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWmpPLXl1SnJ5UExzVU53RWhnNllvSjNwN3l5T2lWOTFCWWhnM0lmRWlxMVoxTklCREREamI5bHFNZjM0bWJIcmpiQmctV2dhTnl1U1lNcXZyWTJ6NTJndXg3N2RMUzBsaFE3NG1RR0dtZ3JpT21MbjBTUm96WGxHdHBualg3QQ?oc=5",
+              "source": "Barron's",
+              "summary": "Disney Beats Doubters With Record-Smashing Debut for ‘Avengers: Doomsday’ Barron's",
+              "published_at": "2026-12-20T21:01:00+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "title_ja": "ディズニー、懐疑論一蹴　『ドゥームズデイ』記録的滑り出し",
+              "summary_ja": "米バロンズは、ディズニーの『アベンジャーズ／ドゥームズデイ』が記録破りの公開初動を記録し、事前の懐疑的な見方を覆したと報じている。"
+            },
+            {
               "title": "'Avengers: Doomsday' Sets All-Time Domestic Opening Record, Second-Biggest Global Debut Ever",
               "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQakY4YVRMOW42eUd1MDhSWjBvc3BwdmFFRmRwanZBNENzOGNNbE90OXdERUMtYlotcnNaT3BVUWVhRlpxNERuNDdTdC1KU3dKLXIwLUdQSG8zWGNVN2VaNTBGeE1wUjNoR1doUVROenlLOTZKd2liaGw0ZUxaYVFFR3V5S2wzNWxWSWc?oc=5",
               "source": "The Walt Disney Company",
@@ -1288,18 +1475,6 @@
               "relation_label": "同じ話題",
               "summary_ja": "ディズニーは、『アベンジャーズ／ドゥームズデイ』が北米で史上最高のオープニング興収を記録し、全世界でも歴代2位の初登場成績となったとしている。",
               "title_ja": "『ドゥームズデイ』北米歴代最高の初動、世界では歴代2位"
-            },
-            {
-              "title": "Avengers: Doomsday Hit by 1 Million China Refunds as Reviews Tank",
-              "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN0I1UHhQMWxuZm1Va1lhQ3pJRWg3Mm9FcjRMNGlyOTRyWExTVTY1dktVMm1HZmdrYThZREtnN2Z5ZXFtTUFYemVsbHJyNkw3QUUtNmxlbS1LNWlURUtDbExmSUw2ZWZMSjRNamFianI5YUo3eTdtYzVCQ2hCd1JRa1RFLWNZMEJJc3R2cE5rOA?oc=5",
-              "source": "Trak.in",
-              "summary": "Avengers: Doomsday Hit by 1 Million China Refunds as Reviews Tank Trak.in",
-              "published_at": "2026-12-19T14:25:31+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "title_ja": "『アベンジャーズ／ドゥームズデイ』中国で100万件の払い戻し",
-              "summary_ja": "インドのTrak.inは、評価が低迷する『アベンジャーズ：ドゥームズデイ』について、中国で100万件規模のチケット払い戻しが発生したと報じている。"
             },
             {
               "title": "Avengers: Doomsday China box office forecast drops 49% in two days, with 1 million tickets refunded",
@@ -1324,18 +1499,6 @@
               "relation_label": "同じ話題",
               "summary_ja": "否定的なレビューを受け、中国で『アベンジャーズ／ドゥームズデイ』のチケット100万枚超の払い戻しが求められ、申請が急増したと報じられている。",
               "title_ja": "中国で『ドゥームズデイ』100万枚超の払い戻し要求"
-            },
-            {
-              "title": "'Avengers: Doomsday' sees mass ticket refunds in China?",
-              "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZXd1QTNKLVA3bjdJSmROcjN4am1MYngzZUNXaDBmTUgyZVQxT2xDVFZaSllWMTZUM1d4RzB4WEZqVGtfdklnM3lKZ2FoWmVMZ0s4V3d1TldLc0dZVUlCTW9JQjBhUXpCOU5ySXlWR3loMVIzRkN3dHQ4SF83bm14bzRraGhsTE0?oc=5",
-              "source": "Vietnam.vn",
-              "summary": "'Avengers: Doomsday' sees mass ticket refunds in China? Vietnam.vn",
-              "published_at": "2026-12-18T14:27:29+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "中国で『アベンジャーズ／ドゥームズデイ』のチケット払い戻しが大量に発生しているとの報道が出ている。",
-              "title_ja": "『アベンジャーズ／ドゥームズデイ』、中国で大量払い戻しか"
             },
             {
               "title": "Avengers: Doomsday faces box office trouble, over 1 million China tickets refunded: Report",
@@ -1374,16 +1537,16 @@
               "title_ja": "『ドゥームズデイ』中国で100万枚超の払い戻し"
             },
             {
-              "title": "Avengers: Doomsday Faces 1 Million Ticket Refunds In China Due To Negative Word Of Mouth",
-              "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNM1F5OXNNSlRkWVFvU2pFZGZXRUs5MHZZQ0RyUDk3Mk1mcEE5YVgwNFMzR1pFcTh3RGZOWG5lSXJudkJBSHZLcUhXR19YSTlxS3RwZG5yUS1qeGV5S1hvOXpxYWZQMUV3SHhsTHRoRU1WaWVpZjFuOUZDcXl1UTFMOThNQklFWURXOGdFQzJSdDhVeWlZdkhEUXRDX0wxVkNKN1ZCby00M0hQcV9BdWE5QnBWNVd5VDFsSmNzaGtrX3VuSW5LdEh3MTdmTGhzaktkYlZObHh0YkJMSUwz0gHqAUFVX3lxTE1BZjdpYVZLVm00WGs4R2pJSk5reENPTWIyelgwV3FUR08tVUNFcUF5V0F1WmtFY0txbzBGQ0djS05YRklBYmhWT3FhNjVlaEJTQmUwNnBVdTN4UUs1cGRhdkc1OUJxTWtKX09YYVFnbVFQLU93cmVScnhIVi1aRWxoMzBmRXBqUEdxRWJpZWFMME1NN1BGenpNUHhVVGNoQlpjMXhySUwyZzhCQndhRnVTTC1wczltWGYtSE1yb3RoaDJNek50SUxtS2pzMUh2RlVtLVR4VnlKXzNUSlpzTGo3MmtBTThhTDdMdw?oc=5",
-              "source": "Outlook India",
-              "summary": "Avengers: Doomsday Faces 1 Million Ticket Refunds In China Due To Negative Word Of Mouth Outlook India",
-              "published_at": "2026-12-18T11:12:05+00:00",
+              "title": "Avengers: Doomsday sees 1 million ticket refunds in China amid poor word of mouth",
+              "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLWZIOExmallMRk9kamtMeUdNQ0FZbFJXUHhsM3JnWDZYVWFjeFNQV0x5TTZWaG0yVGVIQjFyb3dzT0lucEFwa1N6YXFWUmk5NkE5clFpdkx5RW9qNUFia3BHOGVadkxsQkotdzRqanUtY3FIYU56TTd6RWdBQWVCYVNPZElQTFRySGVPemIxUXB0YzN6N29JZFM2cEhCUHE3dFJfWVV1YjB6bzVOZWdZVFpsZlFBNjhkd2d0dFF5b2taclFFM210eNIBzgFBVV95cUxORzdFVFBpOW8tb2JSYkhFVHVrS1RfTlYxS0JBaEpZQzFpYVVNU0Fmc2k3STZCZDVCMFZHM1BzX1lqLWMxQ25PR0V3QU9paUwyaG5NS1B4NGpEbm9JdEhfc3Yta0J4YTZiRXVaNzJCZDB5eUlobU53Mm5iTjJUaXZnZkQydENxbElkMlMwZEItX0d2RllMT3FOcEpUd2ZoeWxYcllIckR5bTVtNnZnMGhYWmV0ZVJSWXhJTVVkanY2VE1qcTZxTzU4VDdOUGRIdw?oc=5",
+              "source": "India Today",
+              "summary": "Avengers: Doomsday sees 1 million ticket refunds in China amid poor word of mouth India Today",
+              "published_at": "2026-12-18T10:13:49+00:00",
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "summary_ja": "口コミの悪化により、中国で『アベンジャーズ／ドゥームズデイ』のチケット100万枚が払い戻されたと報じられている。",
-              "title_ja": "悪評響く『ドゥームズデイ』、中国で100万枚払い戻し"
+              "title_ja": "『ドゥームズデイ』中国で100万件の払い戻し　口コミ低迷",
+              "summary_ja": "インディア・トゥデイによると、中国で『アベンジャーズ／ドゥームズデイ』のチケット払い戻しが100万件に達したとされ、口コミ評価の低迷が背景にあると報じられている。"
             }
           ]
         },
@@ -1392,10 +1555,10 @@
           "title": "「もはやただの悪魔」ネットフリックス映画「ナルニア：魔術師のおい」の第2弾予告編が公開になり遂にアスランの声と全貌が初お披露目！覚悟していたファンの想像を遥かに上回る酷さで声優変更を求める声も",
           "url": "https://www.youtube.com/watch?v=HfeeefZ2S0c",
           "published_at": "2026-12-20T22:00:20Z",
-          "view_count": 364154,
-          "like_count": 5916,
-          "comment_count": 1468,
-          "interest_weight": 0.99,
+          "view_count": 372586,
+          "like_count": 5954,
+          "comment_count": 1477,
+          "interest_weight": 1.0,
           "keywords": [
             "ナルニア",
             "魔術師",
@@ -1420,9 +1583,9 @@
             "ストリープ",
             "自分",
             "威厳",
+            "表現",
             "ゴミ",
-            "ウェルカム",
-            "レインボーカラー"
+            "ウェルカム"
           ],
           "story_en": "The second trailer for Greta Gerwig's Netflix film The Chronicles of Narnia: The Magician's Nephew revealed Meryl Streep's voice and look for Aslan, sparking fan backlash and a petition to recast the lion with a male actor.",
           "search_entities": [
@@ -1471,8 +1634,8 @@
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "title_ja": "「ナルニア救え」署名、ストリープのアスラン役交代要求",
-              "summary_ja": "Netflix版『ナルニア国物語』でメリル・ストリープがアスラン役を務めることに反対し、交代を求める署名運動が起きていると報じられている。"
+              "summary_ja": "Netflix版『ナルニア国物語』でメリル・ストリープがアスラン役を務めることに反対し、交代を求める署名運動が起きていると報じられている。",
+              "title_ja": "「ナルニア救え」署名、ストリープのアスラン役交代要求"
             },
             {
               "title": "Netflix Narnia Aslan Backlash Erupts as Meryl Streep’s New Lion Look Sparks Outrage",
@@ -1485,18 +1648,6 @@
               "relation_label": "同じ話題",
               "summary_ja": "Netflixの『ナルニア国物語』で、メリル・ストリープが演じるライオン・アスランの新たな姿と声に、ファンから強い反発が起きていると報じられている。",
               "title_ja": "Netflix『ナルニア』アスランに批判噴出　ストリープ起用で"
-            },
-            {
-              "title": "Netflix’s Narnia fan backlash grows as petitions target Meryl Streep’s casting and Greta Gerwig’s direction",
-              "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQMDd3dk5OcDdnLVFkeXdneFNTQXZOYmNFOHhRZmVscTNWZ1A4YmUzWUs1MGhDek1GR3VhbE9OVHloTnk0YzQ1YVppRXl4aUg1Sjg0WV9MRUdObWZ2bnY1S3lZQW5vS2Vjc1ZsTVN0cjExWEliS2N2SXFETUVweHNxVGdKSmdoLWIyc1hSZnRUbGFETU1vTUlwWHFwV3BtU1lmWG5kTm9GczBjOE1pQlNBV2FhX2FCeldZZjN1LUpsaVdqVmhETjFhdk5VZDRqcExPclc5RFljWFhPb2hGV2NGV0Z2M05DRVVUVUdlR1ZrdDEydmk5cE8tVUFhTjZyZ21UUHdHc2FB0gGLAkFVX3lxTE9DbURKZU8zRmpZRDlTVFNIMzd5U1c5M2JxSzYtbWg0S21xOVpKX0xRM0daSXNZaHdwanMzUjJodHI0M3FEQzg3Z2I1ekU3b3NZeVE5MG1kWFRhWTVqSS1halVmZWtDbDBjSExYWUhvRmpMZDhNQzJyS2s5RkFzcWlfSlpTT0xzTWQzcmxDc2M5dEFBbXVOaXhWSG5sLV91QWxYU3pyM2s5c1hBaFk1RmxQZjU5ZktaUHRDdjRHcHJmSU44cklVOEpjTUJNc2N3UjI2WFNfS1E5S21rRFhpUDN1b1R3YXdpWWctWWVtWE5WV0lvTXIzTV8taUV4MTRHaE13NWZYQ2F2OEpfRQ?oc=5",
-              "source": "WION",
-              "summary": "Netflix’s Narnia fan backlash grows as petitions target Meryl Streep’s casting and Greta Gerwig’s direction WION",
-              "published_at": "2026-12-18T06:21:46+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "Netflixの新作『ナルニア国物語』に対するファンの反発が拡大し、メリル・ストリープの起用やグレタ・ガーウィグ監督の演出を批判する署名が出ていると報じられている。",
-              "title_ja": "Netflix『ナルニア』批判拡大　署名はストリープ起用と監督に矛先"
             },
             {
               "title": "'Narnia' director Greta Gerwig touts Meryl Streep's 'astonishing' voice performance as male lion Aslan",
@@ -1557,6 +1708,18 @@
               "relation_label": "同じ話題",
               "summary_ja": "Netflix『ナルニア国物語』の予告編で聞かれたメリル・ストリープのアスランの声について、ファンから映画『エクソシスト』を思わせるとの声が上がっていると報じられている。",
               "title_ja": "ストリープのアスランの声、ファンは「エクソシスト」を連想"
+            },
+            {
+              "title": "Narnia: The Magician's Nephew Director Greta Gerwig Says Meryl Streep's Aslan Voice Is 'Just Her' and 'Not Treated,' as Fan Backlash Kicks In",
+              "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSkh2OTdhWDRIemM0bktCRklzZFpuU3ZXVlJBQzBZMnBtUV9SbkZGUkVVNE5tMUg2UmxzMXVuWVdnYXZidldBeVpWd051UlJrelpvekpsMXRpVUl0WlJhRHgyTXFONUtJaXpaWXhtanJFNGo0cS1XdUVaRVMxTGZXOGZ6OC1id1UxSVh1MDktLTVXOWRBbFZnX0VTY1FVRVFoXzV3MWlzLUs?oc=5",
+              "source": "Yahoo",
+              "summary": "Narnia: The Magician's Nephew Director Greta Gerwig Says Meryl Streep's Aslan Voice Is 'Just Her' and 'Not Treated,' as Fan Backlash Kicks In Yahoo",
+              "published_at": "2026-12-17T11:53:22+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "title_ja": "ガーウィグ監督「ストリープの声は加工なし」　ナルニア反発に",
+              "summary_ja": "『ナルニア国物語　魔術師のおい』のグレタ・ガーウィグ監督が、アスラン役メリル・ストリープの声は加工しておらず本人の声そのままだと説明した。ファンからは反発が出ていると報じられている。"
             }
           ]
         },
@@ -1565,10 +1728,10 @@
           "title": "シリーズではなくMCU最低へ！？「アベンジャーズ/ドゥームズデイ」評価が下げ止まらず、中国での興行収入予測が大幅下方修正。一方で初週末のチケット売上はというと・・・",
           "url": "https://www.youtube.com/watch?v=26mgz9yx0PI",
           "published_at": "2026-12-17T22:00:03Z",
-          "view_count": 548743,
-          "like_count": 5951,
-          "comment_count": 1348,
-          "interest_weight": 1.49,
+          "view_count": 549751,
+          "like_count": 5957,
+          "comment_count": 1346,
+          "interest_weight": 1.48,
           "keywords": [
             "アベンジャーズ",
             "ドゥームズデイ",
@@ -1589,14 +1752,14 @@
           "comment_keywords": [
             "エンドゲーム",
             "ディズニー",
-            "ヒーロー",
-            "アベンジャーズ",
             "キャラ",
-            "ドラマ",
+            "アベンジャーズ",
             "ファン",
             "映画",
-            "シリーズ最低",
-            "ライト"
+            "ヒーロー",
+            "ドラマ",
+            "サノス",
+            "マーベル"
           ],
           "story_en": "Avengers: Doomsday's Rotten Tomatoes score has fallen to 45%, the lowest of any MCU film, with Disney shares dipping and China box office projections cut, even as global presales top $500 million and a roughly $900 million opening weekend is forecast.",
           "search_entities": [
@@ -1624,28 +1787,28 @@
               "title_ja": "ディズニー株下落　新アベンジャーズが低評価"
             },
             {
-              "title": "'Avengers: Doomsday' hits record-low 42% on Rotten Tomatoes — Disney stock drops nearly 6% in 48 hours as analysts weigh in",
-              "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU3hsaERQR2lzYm9lLWJWV0VLM1BCb2dBY2RMRExzTk5lV3loM3otSjhnUmtKN3FjbzhGc2JQOVpFRW5RZEhJaEhLNGo3WU9FZjl6RDFJTUlFVFFWM1NTcU53NFdDdElLLVd6dHAxYl9WdC05QWhDQ2xwcjlaUnFwcTFOVTNfeEdaajdHeQ?oc=5",
-              "source": "MoneyWise.com",
-              "summary": "'Avengers: Doomsday' hits record-low 42% on Rotten Tomatoes — Disney stock drops nearly 6% in 48 hours as analysts weigh in MoneyWise.com",
-              "published_at": "2026-12-17T21:35:07+00:00",
+              "title": "'Avengers: Doomsday' Rotten Tomatoes odds: Traders forecast 39%, lowest in MCU history",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOVhFRU1zMmJaTzBmNWY2cURwT3ZsVkF4Wm83N2ZRTnl2bTJrcFR5VDdVbC1RbWN6TXBiQmltX3d6dTdhbXpFMnlnel8weDM4Qzc0QUtxQ1JBRjcwNWFjRGN3UUhXNDVYaTFnVHpacGlaVl9qZ19aN3VIX1Myd0FBZw?oc=5",
+              "source": "Kalshi News",
+              "summary": "'Avengers: Doomsday' Rotten Tomatoes odds: Traders forecast 39%, lowest in MCU history Kalshi News",
+              "published_at": "2026-12-17T22:44:47+00:00",
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "summary_ja": "「アベンジャーズ：ドゥームズデイ」がロッテン・トマトで42%と過去最低水準の評価となり、48時間でディズニー株が6%近く下落したとMoneyWiseが報じている。",
-              "title_ja": "「アベンジャーズ」新作が低評価、ディズニー株6%近く下落"
+              "title_ja": "『ドゥームズデイ』RT予想39%　MCU史上最低の見通し",
+              "summary_ja": "予測市場Kalshiで、『アベンジャーズ／ドゥームズデイ』のロッテン・トマト評価がMCU史上最低の39%になるとトレーダーが見込んでいると報じられている。"
             },
             {
-              "title": "'Avengers: Doomsday' Earns MCU's Lowest 'Rotten Tomatoes' Score Ever",
-              "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSUROU2twWXozak5hdDExSE50dEpnQ01nQThZVXhDNWx5TTc3VTU0d24zQVZGT0lDM00tdUhIeklTQTFYc2ZSeUJ6Qi1zWVl2b0M1U1ZiTjNhMEtNX0kwVUw1TWxGVmJ0cWM0c1g4Yzh5UzNMWW5nWnVWd1pvZnVrLURCRkIyT3RnblRteVdzU0pLUG1oVVgwWmI5cWd5c3kybWRJ?oc=5",
-              "source": "Complex",
-              "summary": "'Avengers: Doomsday' Earns MCU's Lowest 'Rotten Tomatoes' Score Ever Complex",
-              "published_at": "2026-12-18T03:01:49+00:00",
+              "title": "‘Avengers: Doomsday’ Sets A Rotten Tomatoes Review Score Record",
+              "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSy10V0VYVEVwN19UTVk5enFoVUVRakM3MXBhSzVYLU9YcTlvNDFHSGV6d0U5NWliZWxKa2pXUXBDc0d3dVNLWFRDUXlnbDJQOFg5OW1Hc2JjNW9RckZweDdZc25ZTXNDRVVJUFVFMWNVek1LdGVHRjQwR2hlcHU0MmZsUUtaMEEzSURTTDZiajJ4NU0wVVR3YXprazk4MmtoUFQwYWR1VnEwMWFHNE1kNw?oc=5",
+              "source": "Forbes",
+              "summary": "‘Avengers: Doomsday’ Sets A Rotten Tomatoes Review Score Record Forbes",
+              "published_at": "2026-12-17T20:01:00+00:00",
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "summary_ja": "Complexは、『アベンジャーズ／ドゥームズデイ』がロッテン・トマトでマーベル・シネマティック・ユニバース史上最低のスコアを記録したと報じている。",
-              "title_ja": "新アベンジャーズ、MCU史上最低の評価に"
+              "summary_ja": "フォーブスは、同作がロッテン・トマトの批評スコアで記録を更新する低評価となったと伝えている。",
+              "title_ja": "『アベンジャーズ／ドゥームズデイ』が低評価記録"
             },
             {
               "title": "Avengers: Doomsday reviews slam ‘ridiculous’ movie with terrible Rotten Tomatoes score",
@@ -1684,16 +1847,16 @@
               "title_ja": "新アベンジャーズ、MCU最低評価に転落"
             },
             {
-              "title": "‘Avengers: Doomsday’ Becomes Lowest Rated Marvel MCU Movie On Rotten Tomatoes",
-              "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZUtCQk9EMjBWMk1VVFRPTGpIbnF6X2l2d1RobnFzbmpiRzgyWHBIMDJxUjNOZzIwbnRQTWdzUmR3T3ZpYy1rRGFjanNGY2NRcVcxeTFvSTVEbzRCM0JYQjdhOFhRVEVBSGo5cFlLei1BSFVLNk1CNjhSdm15U2JPNFVGMFRsNkgxQzljWUtUa200VHV4eXZvY0ZOc3R5eGRyVy05bTloUkNjd0FzMlp0ZHNvaTJFN054UmxydVduZ1FOS3NYdlVr?oc=5",
-              "source": "Forbes",
-              "summary": "‘Avengers: Doomsday’ Becomes Lowest Rated Marvel MCU Movie On Rotten Tomatoes Forbes",
-              "published_at": "2026-12-17T00:43:14+00:00",
+              "title": "'Avengers: Doomsday' Earns MCU's Lowest 'Rotten Tomatoes' Score Ever",
+              "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSUROU2twWXozak5hdDExSE50dEpnQ01nQThZVXhDNWx5TTc3VTU0d24zQVZGT0lDM00tdUhIeklTQTFYc2ZSeUJ6Qi1zWVl2b0M1U1ZiTjNhMEtNX0kwVUw1TWxGVmJ0cWM0c1g4Yzh5UzNMWW5nWnVWd1pvZnVrLURCRkIyT3RnblRteVdzU0pLUG1oVVgwWmI5cWd5c3kybWRJ?oc=5",
+              "source": "Complex",
+              "summary": "'Avengers: Doomsday' Earns MCU's Lowest 'Rotten Tomatoes' Score Ever Complex",
+              "published_at": "2026-12-17T08:00:00+00:00",
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "summary_ja": "フォーブスは、『アベンジャーズ／ドゥームズデイ』がRotten Tomatoesで最も評価の低いマーベルMCU作品になったと報じている。",
-              "title_ja": "『ドゥームズデイ』、Rotten TomatoesでMCU最低評価作に"
+              "summary_ja": "Complexは、『アベンジャーズ／ドゥームズデイ』がロッテン・トマトでマーベル・シネマティック・ユニバース史上最低のスコアを記録したと報じている。",
+              "title_ja": "新アベンジャーズ、MCU史上最低の評価に"
             },
             {
               "title": "Avengers: Doomsday’s Historic Rotten Tomatoes Score Is The Worst Case Scenario For Marvel Studios",
@@ -1708,28 +1871,28 @@
               "title_ja": "『アベンジャーズ／ドゥームズデイ』の評価、マーベルに最悪の事態"
             },
             {
+              "title": "AVENGERS: DOOMSDAY’s Rotten Tomatoes Score Is Ridiculously Low, and I’m Surprised and Baffled",
+              "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUXFYZE5HZ3pOemlaTFJ2dGp1TjVNNGZMaFdWMGkwUzQzSEdtZTduRVNjUndnZE43X204XzF5WGlQVEE5WTR1aGxIdGxqZHBYczJuV2prVzJodUNTd3N3cUdZNnRJNU9kUXNpYV9aQm9la194MGxNd1VZeXdNQkhMN2t4SmtWR2ZjRkZZdWJwYnF5UG5HcnVDZWtxamJtZlY4X2NCcTUyTTFjYVBxcGd0OG91aU5yN2hu?oc=5",
+              "source": "GeekTyrant",
+              "summary": "AVENGERS: DOOMSDAY’s Rotten Tomatoes Score Is Ridiculously Low, and I’m Surprised and Baffled GeekTyrant",
+              "published_at": "2026-12-16T16:57:00+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "summary_ja": "GeekTyrantは、『アベンジャーズ／ドゥームズデイ』のRotten Tomatoesスコアが極めて低いとして、驚きと戸惑いを示す記事を掲載している。",
+              "title_ja": "『ドゥームズデイ』のRT評価が異様に低いと驚きの声"
+            },
+            {
               "title": "‘Avengers: Doomsday’ Sinks to MCU’s Lowest Rotten Tomatoes Score Ever at 45% on Night Before First Showtimes",
               "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaG5HMTdIV3JvS3ZXQmtHWHNYdEpraFkwRVBYZ3dXdWZSYVU2RXo4ckhsMVgwdmk3VG9QY2ZCQm5BRE5DWkRURzl5dVpZTTRpalBDUkhESERBX3FhMVFEZWtzcjdCQWt1OHJsZms4RU9KVGlUTEpuQnNkaFVaWk1CNGdHbzl0QUtxVGMtV3QybE4zMTcwd3Z5ckpkNGxrUQ?oc=5",
               "source": "Variety",
               "summary": "‘Avengers: Doomsday’ Sinks to MCU’s Lowest Rotten Tomatoes Score Ever at 45% on Night Before First Showtimes Variety",
-              "published_at": "2026-12-16T23:45:00+00:00",
+              "published_at": "2026-12-16T08:00:00+00:00",
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
               "summary_ja": "バラエティによると、『アベンジャーズ／ドゥームズデイ』は初回上映前夜の時点でRotten Tomatoes45%となり、MCU史上最低のスコアに落ち込んだとしている。",
               "title_ja": "『ドゥームズデイ』、公開前夜に45%とMCU最低スコア"
-            },
-            {
-              "title": "Avengers: Doomsday Officially Sets All-Time Negative Rotten Tomatoes Record For The MCU",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zcDd5ZHFaOTZzQ2x1TzduNUthNXl1ZkNFWkxZZ1dsMEVuMTlaRjJmMDVKZjUwdnB0NXFVRWVSX1JaTXprc3BuaVo4N2M3dkwwZG5tUlFBTWxybFVONTIxVHprcklWOEFhUWplZDBOWGlwUzVVdVE?oc=5",
-              "source": "ScreenRant",
-              "summary": "Avengers: Doomsday Officially Sets All-Time Negative Rotten Tomatoes Record For The MCU ScreenRant",
-              "published_at": "2026-12-16T21:55:28+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "映画『アベンジャーズ／ドゥームズデイ』が、Rotten TomatoesでMCU作品として史上最低のスコアを記録したとScreenRantが伝えている。",
-              "title_ja": "『アベンジャーズ／ドゥームズデイ』MCU史上最低評価を記録"
             }
           ]
         },
@@ -1738,10 +1901,10 @@
           "title": "【シリーズ最低】マーベル最新作「アベンジャーズ/ドゥームズデイ」のレビューが解禁！ロッテントマトやメタクリティックで最低スコアを大幅に更新してしまう。絶賛、そして酷評が入り乱れる異例の事態に...",
           "url": "https://www.youtube.com/watch?v=Pg78eZgKm0Q",
           "published_at": "2026-12-16T22:00:01Z",
-          "view_count": 474809,
-          "like_count": 5828,
+          "view_count": 475746,
+          "like_count": 5829,
           "comment_count": 1371,
-          "interest_weight": 1.29,
+          "interest_weight": 1.28,
           "keywords": [
             "アベンジャーズ",
             "ドゥームズデイ",
@@ -1783,18 +1946,6 @@
           ],
           "overseas_news": [
             {
-              "title": "Avengers: Doomsday Officially Sets All-Time Negative Rotten Tomatoes Record For The MCU",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zcDd5ZHFaOTZzQ2x1TzduNUthNXl1ZkNFWkxZZ1dsMEVuMTlaRjJmMDVKZjUwdnB0NXFVRWVSX1JaTXprc3BuaVo4N2M3dkwwZG5tUlFBTWxybFVONTIxVHprcklWOEFhUWplZDBOWGlwUzVVdVE?oc=5",
-              "source": "ScreenRant",
-              "summary": "Avengers: Doomsday Officially Sets All-Time Negative Rotten Tomatoes Record For The MCU ScreenRant",
-              "published_at": "2026-12-16T21:55:28+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "映画『アベンジャーズ／ドゥームズデイ』が、Rotten TomatoesでMCU作品として史上最低のスコアを記録したとScreenRantが伝えている。",
-              "title_ja": "『アベンジャーズ／ドゥームズデイ』MCU史上最低評価を記録"
-            },
-            {
               "title": "Avengers: Doomsday hits 45% on Rotten Tomatoes, the lowest score for any Avengers film",
               "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb2dqZjhuelRvTHh2TXBZS3JfZ3lUUElQMHVWSFBxdHhzbVdPV2lqUndDZ1VYYnRlLUFGZEZzbXNrMDZURmw1dW4wbk1LNnJLTEl3RVhzQWFKMGJ2SXFVTWhrWGhRRG9mMU5vZzFxLU1NeU9HMTZKN2FFLTRwMnowbW9abUktMGZhM2t6VTZBY000LTlsNXl0bkxKVS1lU1c5TlJzamFGT0pDX3hfeG5yV3RTWUZ3MTN6UHc?oc=5",
               "source": "Yahoo",
@@ -1807,28 +1958,16 @@
               "title_ja": "『ドゥームズデイ』RT評価45%、シリーズ最低"
             },
             {
-              "title": "‘Avengers: Doomsday’ Sinks to MCU’s Lowest Rotten Tomatoes Score Ever at 45% on Night Before First Showtimes",
-              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaG5HMTdIV3JvS3ZXQmtHWHNYdEpraFkwRVBYZ3dXdWZSYVU2RXo4ckhsMVgwdmk3VG9QY2ZCQm5BRE5DWkRURzl5dVpZTTRpalBDUkhESERBX3FhMVFEZWtzcjdCQWt1OHJsZms4RU9KVGlUTEpuQnNkaFVaWk1CNGdHbzl0QUtxVGMtV3QybE4zMTcwd3Z5ckpkNGxrUQ?oc=5",
-              "source": "Variety",
-              "summary": "‘Avengers: Doomsday’ Sinks to MCU’s Lowest Rotten Tomatoes Score Ever at 45% on Night Before First Showtimes Variety",
-              "published_at": "2026-12-16T23:45:00+00:00",
+              "title": "Avengers: Doomsday Rotten Tomatoes and Metacritic Scores Revealed: Critics Split at 50%, the Lowest Score of Any Avengers Film",
+              "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQWQwS0J0NVltcGlBR205Vk84Q01BR3dsWmtIbElnZzlDYVFPT3UtdXhpR25qUHpROUdHUGtxVnQ2c3RLbVdpLTF6RkpGcVVqRjEzTXFuMUY0TUgxVTlKNG9BMy1BZl94Slh3ZGVpTUZNdm16NXJYZGRkVnJ0UDdjZFhVekk4TWVCR0tDUkRMRHBDUnduRzF4NXozbWxRUG80Q240Ui1PdVA3d2VuV3NVSnpBNlZjNVpSRUhfemhlRGM2c1RXeWdyUWFR?oc=5",
+              "source": "JubileeCast",
+              "summary": "Avengers: Doomsday Rotten Tomatoes and Metacritic Scores Revealed: Critics Split at 50%, the Lowest Score of Any Avengers Film JubileeCast",
+              "published_at": "2026-12-16T17:42:00+00:00",
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "summary_ja": "バラエティによると、『アベンジャーズ／ドゥームズデイ』は初回上映前夜の時点でRotten Tomatoes45%となり、MCU史上最低のスコアに落ち込んだとしている。",
-              "title_ja": "『ドゥームズデイ』、公開前夜に45%とMCU最低スコア"
-            },
-            {
-              "title": "Avengers: Doomsday's Record-Breaking Rotten Tomatoes Score Explained: 6 Reasons The Reviews Are Bad",
-              "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWWVYYkQ0U0h3QXd6V1VsZlQ1SElGdWR2S0oybVdmYV9TSGZ2XzliUjlKazJENnV4bFhrQS1FSndQOFY4T005MjBYc1NZTDNIdXdhWDNNdURLNnlEa21IQXljMm02dUYyLXVUeG0tVzctSFdlQ20zemo5MVV4V25ZTVJzTjQ4T05ZMHpfNnBwY3E?oc=5",
-              "source": "ScreenRant",
-              "summary": "Avengers: Doomsday's Record-Breaking Rotten Tomatoes Score Explained: 6 Reasons The Reviews Are Bad ScreenRant",
-              "published_at": "2026-12-16T17:45:18+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "ScreenRantが、『アベンジャーズ／ドゥームズデイ』の記録的に低いRotten Tomatoesスコアについて、批評が芳しくない6つの理由を解説している。",
-              "title_ja": "『ドゥームズデイ』酷評の理由を6点で解説"
+              "summary_ja": "JubileeCastによると、『アベンジャーズ／ドゥームズデイ』のRotten Tomatoesとメタクリティックのスコアが公開され、批評家の評価は50%と歴代アベンジャーズ作品で最低だとしている。",
+              "title_ja": "『ドゥームズデイ』批評家評価は50%、歴代アベンジャーズ最低"
             },
             {
               "title": "AVENGERS: DOOMSDAY’s Rotten Tomatoes Score Is Ridiculously Low, and I’m Surprised and Baffled",
@@ -1843,40 +1982,16 @@
               "title_ja": "『ドゥームズデイ』のRT評価が異様に低いと驚きの声"
             },
             {
-              "title": "Avengers: Doomsday Metacritic Score Revealed As Critically Divisive Movie Settles At 50% On Rotten Tomatoes",
-              "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPalhlSUt2UHd0ekZEZ21HWnFhVURSLV80Sk5VY0R1WEE0T2g5MzRpZ3NMc3JXellfYlpTZEJnbmNLa2pRZGUzN0ZmNE5vd1lsN3QxSjliQ1c4M0tnUVRyYy1GZkdmMWNmRHZIenBQamt2ZWVXLU92OGFrZDYwQTdkd1VVLWVfY1VpZUgxQ2Q1bGY0ZUJLdlE5UjRBYmhqYk5EX0xFcm1YTVhWUWx3eDZmUVB0RzlMVDBGSWNTVGRXSmN5azJWQTZJSkY0M2wxcUk1Qkg0N2RsU19HckNxbTlqcjgtZ0d3SVRhVDMzNmdjNUs1QUxDUzJZdmZWVQ?oc=5",
-              "source": "ComicBookMovie.com",
-              "summary": "Avengers: Doomsday Metacritic Score Revealed As Critically Divisive Movie Settles At 50% On Rotten Tomatoes ComicBookMovie.com",
-              "published_at": "2026-12-16T15:25:00+00:00",
+              "title": "'Avengers: Doomsday' Earns MCU's Lowest 'Rotten Tomatoes' Score Ever",
+              "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSUROU2twWXozak5hdDExSE50dEpnQ01nQThZVXhDNWx5TTc3VTU0d24zQVZGT0lDM00tdUhIeklTQTFYc2ZSeUJ6Qi1zWVl2b0M1U1ZiTjNhMEtNX0kwVUw1TWxGVmJ0cWM0c1g4Yzh5UzNMWW5nWnVWd1pvZnVrLURCRkIyT3RnblRteVdzU0pLUG1oVVgwWmI5cWd5c3kybWRJ?oc=5",
+              "source": "Complex",
+              "summary": "'Avengers: Doomsday' Earns MCU's Lowest 'Rotten Tomatoes' Score Ever Complex",
+              "published_at": "2026-12-17T08:00:00+00:00",
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "summary_ja": "ComicBookMovie.comは、批評家の評価が割れている『アベンジャーズ：ドゥームズデイ』のMetacriticスコアが明らかになり、ロッテン・トマトは50%に落ち着いたと伝えている。",
-              "title_ja": "『ドゥームズデイ』メタスコア判明、RTは50%で推移"
-            },
-            {
-              "title": "'Avengers: Doomsday' Rotten Tomatoes Score Is In, and It's the Lowest of Any Avengers Movie",
-              "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcHNoQy1mZE5wMF9Bc2RYdm1nMWF5M1B6LVR1ck1LcERwQXE5MHVBWmVfcHIxc0JzczRZZF94MU9pWTJDTjZGT2VETXBLU1BiaEM3aFJFTUxfSXpHeC14T19WRTVlbTBmNmFBUlJRWUszMlhsQ18yaE5jRUNDTWpBMnNmcU0yUnFX?oc=5",
-              "source": "Men's Journal",
-              "summary": "'Avengers: Doomsday' Rotten Tomatoes Score Is In, and It's the Lowest of Any Avengers Movie Men's Journal",
-              "published_at": "2026-12-16T13:00:58+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "Men's Journalによると、『アベンジャーズ／ドゥームズデイ』のRotten Tomatoesスコアが出そろい、歴代アベンジャーズ映画で最も低い評価となったとしている。",
-              "title_ja": "『ドゥームズデイ』RTスコア判明、アベンジャーズ史上最低"
-            },
-            {
-              "title": "'Avengers: Doomsday' Joins Lowest-Rated Marvel Movies List as Its Rotten Tomatoes Score Raises Eyebrows",
-              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQUJkc3ZVV0RReVkwVGFOa0JCeExCaWNVVlVQVmM2MUtUV2ZaMlVMRmVlaGZMNXVIdWlQdUlpRVdic0h4Y2ZyNEtJX0MxdWdFS0JxZ0U4VF9UZS10M0o4SVB3U3owX2plQWFVcUw0eXdHQUdBbkVnVUlXaG1TSjVRczhRU250VW91YzFyTEY5QmtBWFQ0QmhhaWN3SnY5cTZtaWVHSGxvWQ?oc=5",
-              "source": "Parade Magazine",
-              "summary": "'Avengers: Doomsday' Joins Lowest-Rated Marvel Movies List as Its Rotten Tomatoes Score Raises Eyebrows Parade Magazine",
-              "published_at": "2026-12-16T12:30:48+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "『アベンジャーズ／ドゥームズデイ』のロッテン・トマトのスコアが低く、マーベル作品の中でも低評価作品の一つに数えられていると報じられている。",
-              "title_ja": "『ドゥームズデイ』、マーベル最低評価作の仲間入りか"
+              "summary_ja": "Complexは、『アベンジャーズ／ドゥームズデイ』がロッテン・トマトでマーベル・シネマティック・ユニバース史上最低のスコアを記録したと報じている。",
+              "title_ja": "新アベンジャーズ、MCU史上最低の評価に"
             },
             {
               "title": "Avengers: Doomsday Is Now Marvel Studios' Lowest-Rated Movie On Rotten Tomatoes Ahead Of $400M Opening",
@@ -1891,16 +2006,64 @@
               "title_ja": "『アベンジャーズ／ドゥームズデイ』、MCU最低評価に　公開前"
             },
             {
+              "title": "‘Avengers: Doomsday’ Is Officially the Worst-Reviewed MCU Movie of All Time on Rotten Tomatoes",
+              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONm54MU5VVlZuVzM3NEI3c2Q5S1U3M25WVWRHSWYyd21wZEhicXA4Q3ZkalpsWHBwU2wxSWVRTUVsS3ZiUkZCRC1mU2ZIUnNVSW02eUk4cEdpQjg1WGxpZ0haSjl5djNOZWk3bEk4Rzc3VWNGNnU5MW41SFItdmRlaUlPbkc?oc=5",
+              "source": "Collider",
+              "summary": "‘Avengers: Doomsday’ Is Officially the Worst-Reviewed MCU Movie of All Time on Rotten Tomatoes Collider",
+              "published_at": "2026-12-17T11:30:12+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "summary_ja": "Colliderは、『アベンジャーズ／ドゥームズデイ』がロッテン・トマトで歴代MCU作品中最も評価の低い作品となったと報じている。",
+              "title_ja": "新アベンジャーズ、MCU史上最低評価作に"
+            },
+            {
+              "title": "Avengers: Doomsday Officially Sets All-Time Negative Rotten Tomatoes Record For The MCU",
+              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zcDd5ZHFaOTZzQ2x1TzduNUthNXl1ZkNFWkxZZ1dsMEVuMTlaRjJmMDVKZjUwdnB0NXFVRWVSX1JaTXprc3BuaVo4N2M3dkwwZG5tUlFBTWxybFVONTIxVHprcklWOEFhUWplZDBOWGlwUzVVdVE?oc=5",
+              "source": "ScreenRant",
+              "summary": "Avengers: Doomsday Officially Sets All-Time Negative Rotten Tomatoes Record For The MCU ScreenRant",
+              "published_at": "2026-12-16T08:00:00+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "summary_ja": "映画『アベンジャーズ／ドゥームズデイ』が、Rotten TomatoesでMCU作品として史上最低のスコアを記録したとScreenRantが伝えている。",
+              "title_ja": "『アベンジャーズ／ドゥームズデイ』MCU史上最低評価を記録"
+            },
+            {
               "title": "Why Avengers: Doomsday's Reviews Are So Bad On Rotten Tomatoes",
               "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVG1uOXVGUkRaT3Q1UGlNNVU1SlIyZVNlU0k2VWU0MlBvS21FTmpzcERxTVFOSXJ4akxNaUdka2ZGdlBRWkM3dXcwbnIzVlR4TkNCdG1zbjBidzFFd0h4c0NnUC1aZmY1NW1VOTN0NWRKYzlBUU9uVy03UzJzbDh4a3U0blBqQQ?oc=5",
               "source": "The Direct",
               "summary": "Why Avengers: Doomsday's Reviews Are So Bad On Rotten Tomatoes The Direct",
-              "published_at": "2026-12-16T02:03:55+00:00",
+              "published_at": "2026-12-16T08:00:00+00:00",
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
               "summary_ja": "The Directは、映画『アベンジャーズ／ドゥームズデイ』がロッテン・トマトで低い評価となっている理由を取り上げている。",
               "title_ja": "『アベンジャーズ／ドゥームズデイ』　低評価の理由は"
+            },
+            {
+              "title": "‘Avengers: Doomsday’ Sinks to MCU’s Lowest Rotten Tomatoes Score Ever at 45% on Night Before First Showtimes",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaG5HMTdIV3JvS3ZXQmtHWHNYdEpraFkwRVBYZ3dXdWZSYVU2RXo4ckhsMVgwdmk3VG9QY2ZCQm5BRE5DWkRURzl5dVpZTTRpalBDUkhESERBX3FhMVFEZWtzcjdCQWt1OHJsZms4RU9KVGlUTEpuQnNkaFVaWk1CNGdHbzl0QUtxVGMtV3QybE4zMTcwd3Z5ckpkNGxrUQ?oc=5",
+              "source": "Variety",
+              "summary": "‘Avengers: Doomsday’ Sinks to MCU’s Lowest Rotten Tomatoes Score Ever at 45% on Night Before First Showtimes Variety",
+              "published_at": "2026-12-16T08:00:00+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "summary_ja": "バラエティによると、『アベンジャーズ／ドゥームズデイ』は初回上映前夜の時点でRotten Tomatoes45%となり、MCU史上最低のスコアに落ち込んだとしている。",
+              "title_ja": "『ドゥームズデイ』、公開前夜に45%とMCU最低スコア"
+            },
+            {
+              "title": "Avengers: Doomsday's Record-Breaking Rotten Tomatoes Score Explained: 6 Reasons The Reviews Are Bad",
+              "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWWVYYkQ0U0h3QXd6V1VsZlQ1SElGdWR2S0oybVdmYV9TSGZ2XzliUjlKazJENnV4bFhrQS1FSndQOFY4T005MjBYc1NZTDNIdXdhWDNNdURLNnlEa21IQXljMm02dUYyLXVUeG0tVzctSFdlQ20zemo5MVV4V25ZTVJzTjQ4T05ZMHpfNnBwY3E?oc=5",
+              "source": "ScreenRant",
+              "summary": "Avengers: Doomsday's Record-Breaking Rotten Tomatoes Score Explained: 6 Reasons The Reviews Are Bad ScreenRant",
+              "published_at": "2026-12-16T08:00:00+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "summary_ja": "ScreenRantが、『アベンジャーズ／ドゥームズデイ』の記録的に低いRotten Tomatoesスコアについて、批評が芳しくない6つの理由を解説している。",
+              "title_ja": "『ドゥームズデイ』酷評の理由を6点で解説"
             }
           ]
         },
@@ -1909,10 +2072,10 @@
           "title": "「ウィッシュ」すら遠のく...「ビリーと魔法のはじまり」悲惨な興行収入の落ち込みを記録し、3週目でディズニー最新作公開を中止する映画館が続出してしまう",
           "url": "https://www.youtube.com/watch?v=wywJEepkwFE",
           "published_at": "2026-12-15T22:00:35Z",
-          "view_count": 622471,
-          "like_count": 6736,
-          "comment_count": 1288,
-          "interest_weight": 1.69,
+          "view_count": 625975,
+          "like_count": 6754,
+          "comment_count": 1287,
+          "interest_weight": 1.68,
           "keywords": [
             "ウィッシュ",
             "ディズニー",
@@ -1934,9 +2097,9 @@
             "ディズニー",
             "キャラ",
             "主人公",
-            "目覚",
             "アニメ",
             "表情",
+            "目覚",
             "面白",
             "人気",
             "子供",
@@ -2082,10 +2245,10 @@
           "title": "目覚めすぎ注意！ゲームアワード2026の受賞スピーチが物議を醸し主催者への非難が殺到！？ゲーム開発者がハードのボイコットを呼びかける事態にファンも呆れてしまう",
           "url": "https://www.youtube.com/watch?v=I7PflK2t7d8",
           "published_at": "2026-12-14T22:00:17Z",
-          "view_count": 363698,
-          "like_count": 5835,
-          "comment_count": 1138,
-          "interest_weight": 0.99,
+          "view_count": 364069,
+          "like_count": 5840,
+          "comment_count": 1137,
+          "interest_weight": 0.98,
           "keywords": [
             "ゲームアワード",
             "ボイコット",
@@ -2105,14 +2268,14 @@
           "comment_keywords": [
             "ゲーム",
             "パレスチナ",
+            "解放",
             "フリーチベット",
             "メッセージ",
             "イベント",
-            "解放",
             "拍手",
+            "ハマス",
             "ラリ",
-            "政治的",
-            "支持"
+            "政治的"
           ],
           "story_en": "At The Game Awards, several winners used their acceptance speeches to call for Palestinian liberation, with the developer of Big Walk urging a boycott of Xbox, sparking backlash against the organisers and viral reactions from a Spyro promotional figure in the audience.",
           "search_entities": [
@@ -2184,8 +2347,8 @@
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "title_ja": "『Big Walk』開発者のXboxボイコット呼びかけ、マイクロソフトが応答",
-              "summary_ja": "ゲーム・アワードで『Big Walk』の開発者がXboxのボイコットを呼びかけ、これに対しマイクロソフトが反応したとWindows Forumが報じている。"
+              "summary_ja": "ゲーム・アワードで『Big Walk』の開発者がXboxのボイコットを呼びかけ、これに対しマイクロソフトが反応したとWindows Forumが報じている。",
+              "title_ja": "『Big Walk』開発者のXboxボイコット呼びかけ、マイクロソフトが応答"
             },
             {
               "title": "Big Walk co-creator calls for Xbox Game Pass cancellations and Xbox boycott at The Game Awards 2026",
@@ -2224,18 +2387,6 @@
               "title_ja": "MS「創作者と players の表明の権利を尊重」ボイコット発言に"
             },
             {
-              "title": "'Get The F*8k Out Of There': xQc Slams Big Walk Dev's Call To Boycott Xbox At The Game Awards",
-              "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdDVrRVVtRk80Q1RROVBDRV83b016UDhMRl93b1FXby1hN1B2WGVVamUtMW1wallxWHAtRm9TNWJ2UHVTR1JUWFRpbm5ON2J3am45LVN0Wl9lV1VRd2o4SWlxS2JLRjJTLUFLT25mWXNDS3FOT0lKMmtrSjU3VmR2Q3dxdkE5SkF0SExqcUYxVDhndUNmU0JqcktKN0xVbHpJYVZITUNsNVA2bWJHSjNPaktIRmRBbDVNR01OR2V4T0ZqN25yejJ0OHJyU25iLWltYlkySw?oc=5",
-              "source": "NDTV Sports",
-              "summary": "'Get The F*8k Out Of There': xQc Slams Big Walk Dev's Call To Boycott Xbox At The Game Awards NDTV Sports",
-              "published_at": "2026-12-11T08:00:00+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "ゲーム・アワードで『Big Walk』の開発者がXboxのボイコットを呼びかけたことに対し、人気ストリーマーのxQcが強い言葉で批判したと報じられている。",
-              "title_ja": "人気配信者xQc、Xboxボイコット呼びかけを批判"
-            },
-            {
               "title": "Who is Jake Strasser? Big Walk developer's 'Free Palestine' message and Xbox boycott call steal the show at The Game Awards 2026 ceremony",
               "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPYjZSbEg4dlhiMnJ5WUVUNzc2MjZqUWpEQmstT3VvQm9FQ2I1WTRlSVFndXRsc2E3MFp3Y3VUclI2QUdfOGxhbWtvN29SZ3VqX0otVlkzT3ZIdFRsdjRaXzNJNkpJTmVIZEFfZXpwelp5Y01pRFQyelVDb1p2cUx1SFhtSS1WVXY2LVUwejNVeWdITzdUODhwQ3owazJxY251c0w2SGlQOXg3UW5KZWRrTFFJaDBxb29vS3R4SFExRm8ycC1QbC1najhMdkY3Ymd4MGNCSTc1a0ZJQW5NdkRSeE9sMGY4S3BqbEQxMXY5SmcxWEhCaUZ6TV9ndDUtM1RtNVFJa2NKa3hieGNybFVjTVhoSW5XZXVNQnZpcUtsU3pkQdIBpwJBVV95cUxOMDNpNGt1bHhWVjBaZ1pETzZiVXBYU18zSUtYZXplbWJCUlYtYVdieXQxd3VVQVpGSUhrMW9sM3NaU2Z1T05iR1BSWktfR05XS2h6U19vZkk3cnVaa0M3bDlUWk1YMmdsamt0V1IxQjVPTmQ1SWM2NGJLb1IzZlltYWNiYTJCb3NnT0xiVWxSSklEak55V1RxYk94R09FdEJBWXBpYVI0MkMxR3V2OVNjblN5Rk5zOVlSYS05Q2tsaTRPNzNtS0tURl9CWTlqbnhvYTZ3S3AwVGZQV05tTmRpdUNrSi1sMFhkRGpwV0ZzbEpiTl9PRXRBdTZoMTI1UDZzeWRzcGh5bnl4ZlFJUmJLZnZmRVdZNkFiVEtGVWV0X2o5MTV3NFdR?oc=5",
               "source": "Indiatimes",
@@ -2246,6 +2397,18 @@
               "relation_label": "同じ話題",
               "summary_ja": "The Game Awards 2026で、『Big Walk』開発者のジェイク・ストラッサー氏が「フリー・パレスチナ」と訴え、Xboxのボイコットを呼びかけ注目を集めたと報じられている。",
               "title_ja": "ジェイク・ストラッサー氏とは　TGAでパレスチナ支持発言が話題"
+            },
+            {
+              "title": "'Free Palestine' Reaches The Game Awards as Big Walk Dev Calls for Xbox Boycott, and Microsoft Responds",
+              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS1Z2MEREZnZHc2pjdzlWa3VRWFNqeVFBWVh4Tkp0eXM2TFJZcTVnYnRHWFU0Zlp6M0VnSnBqcm4zaElIaXFRRFFzbFlXcnFmcG1mNUpmODlnTUp3WWNmZDA3Sk92TlFNdlROMWN5YmNUbGZURndldjRDZnV2eVIwWDFMUi1uUjdwSmFJYURid2ZKT2JlUVJsRlU3bDlMX2FvQmN6UlZGMA?oc=5",
+              "source": "TalkEsport",
+              "summary": "'Free Palestine' Reaches The Game Awards as Big Walk Dev Calls for Xbox Boycott, and Microsoft Responds TalkEsport",
+              "published_at": "2026-12-11T08:00:00+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "summary_ja": "The Game Awardsで『Big Walk』開発者が「フリー・パレスチナ」を掲げXboxのボイコットを呼びかけ、マイクロソフトが応答したとTalkEsportが報じている。",
+              "title_ja": "TGAで「フリー・パレスチナ」、Xboxボイコット発言にMSが反応"
             }
           ]
         },
@@ -2254,10 +2417,10 @@
           "title": "【海外の反応】「アベンジャーズ／ドゥームズデイ」のイベントでロバート・ダウニーJr.がアジア系のシム・リウを無視したのではないかと大炎上！ファンの間で激論が交わされる事態に",
           "url": "https://www.youtube.com/watch?v=E2alSDVHn24",
           "published_at": "2026-12-10T22:00:19Z",
-          "view_count": 242823,
-          "like_count": 4844,
+          "view_count": 243290,
+          "like_count": 4843,
           "comment_count": 805,
-          "interest_weight": 0.66,
+          "interest_weight": 0.65,
           "keywords": [
             "アベンジャーズ",
             "ドゥームズデイ",
@@ -2312,28 +2475,28 @@
               "title_ja": "シム・リウ、撮影現場の実情を語る"
             },
             {
-              "title": "Robert Downey Jr. faces backlash after viral Avengers: Doomsday video shows him walking past Simu Liu",
-              "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVXd2OUxQZjB2dkdFRVFkTWN1MGJEUWhfMTJRNXJKc2dvZ3UwTWUxaGFTSnF1bGdULTdWanNSTk5CYjVGSnhJemtlemJzbl9kSUt2UzVjcFJ6STN0MnRwaWxsenFHRnFpX0tIdkxmcjZQR1lKbWRneGNCb28zRWdwZWRsLXcwOEowVkUyMm1ReUdUS2ppS183c3hNQzFtaHRZNWp4YUNSeGpIUmRfOERNYnA0Rmh0VTNXbFpZWjFtcV9pbF9udXFIUGo5dTdNT1cy?oc=5",
-              "source": "primetimer.com",
-              "summary": "Robert Downey Jr. faces backlash after viral Avengers: Doomsday video shows him walking past Simu Liu primetimer.com",
+              "title": "Robert Downey Jr. Faces Backlash After Appearing to Skip Simu Liu While Hugging Co-Stars",
+              "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLXpVZzBBNU5WZl9jYy1mNVd3cDlSWkNVVnZnRkpta0g2TkFNV01qamZfaVRvMFRoUDFfRU5jM2hVMGJmVHdCdnVINDkzX0c5RDh5Y1B1SGo4U2o4TXlUVXM2NVd2QnJWS1E4ZGxoZjU3Q2R2R3RuYnZIaUlpWmF3RElVbGtCTFBGRHZQdlQ4YXczczBxMVR5Z19JdmNzSGhxU1JZ?oc=5",
+              "source": "Yahoo",
+              "summary": "Robert Downey Jr. Faces Backlash After Appearing to Skip Simu Liu While Hugging Co-Stars Yahoo",
               "published_at": "2026-12-10T08:00:00+00:00",
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "summary_ja": "映画『アベンジャーズ／ドゥームズデイ』の動画が拡散し、ロバート・ダウニーJr.がシム・リウの横を素通りしたように見えるとして批判を受けていると報じられている。",
-              "title_ja": "ダウニーJr.、シム・リウ素通り動画で批判浴びる"
+              "title_ja": "RDJ、シム・リウだけハグ回避か　批判浴びる",
+              "summary_ja": "ロバート・ダウニー・Jr.が共演者とハグを交わす中、シム・リウを飛ばしたように見えたとして批判を受けていると報じられている。"
             },
             {
-              "title": "Robert Downey Jr. Faces Backlash After Appearing to Ignore Simu Liu at Avengers: Doomsday Premiere",
-              "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUHJhZEg1bGhFN0o5d1pxd0JvN1huS253TjFzcHoxcTlhMF9WNDUwYjhLRmxYRlAtUU1lWXp6S2RtdThreFBCOWNIUWl1R0c1dl9UWXJtSERzaHpHUHlZdklXa1BSOXBGbFoxYTc0NTg1RjlKWGc5NGxNX3I2U1BUX3lpcDQtTkFtQ1hiNlozLVh6OHM1?oc=5",
-              "source": "TheMix.net",
-              "summary": "Robert Downey Jr. Faces Backlash After Appearing to Ignore Simu Liu at Avengers: Doomsday Premiere TheMix.net",
-              "published_at": "2026-12-09T14:43:18+00:00",
+              "title": "Robert Downey Jr. appears to snub Simu Liu at Avengers event",
+              "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaFlIQzVIc3JCbjdCazdtSFI2MVBlcURHWGVwSHVva2VWRkZGUFU0b1JkdFVJczNwRWkyMTNpNlRLUWpOQ2VnekFkWGhVSmRldFd4c0YwSjV4ZERsNGh3a0hjVGFJdk9CaWp1SjBVV1NMVGpyQVhwODBONDMxUFNFT1RfVjF4bmJMUlBrckxyWTNQN3BiSWRibUxDSWw3OElrM1F2Nmp2YjlZRFZ6blZwRUdDS2otdGg5?oc=5",
+              "source": "NewsBreak: Local News & Alerts",
+              "summary": "Robert Downey Jr. appears to snub Simu Liu at Avengers event NewsBreak: Local News & Alerts",
+              "published_at": "2026-12-09T21:13:42+00:00",
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "summary_ja": "『アベンジャーズ／ドゥームズデイ』のプレミアで、ロバート・ダウニー・Jr.がシム・リウを無視したように見えたとして反発が起きていると伝えている。",
-              "title_ja": "RDJに批判　プレミアでシム・リウを無視したように見え"
+              "title_ja": "ダウニー・Jr.、アベンジャーズ催しでシム・リウを素通りか",
+              "summary_ja": "アベンジャーズ関連イベントで、ロバート・ダウニー・Jr.がシム・リウを無視したように見えたと報じられている。"
             },
             {
               "title": "‘Avengers: Doomsday’ star Simu Liu hints at cast tensions after brutal red carpet ‘snub’ from Robert Downey Jr.",
@@ -2348,18 +2511,6 @@
               "title_ja": "シム・リウ、RDJの「冷遇」後にキャスト間の緊張を示唆"
             },
             {
-              "title": "Robert Downey Jr. faces backlash over Simu Liu snub at 'Avengers: Doomsday' premiere",
-              "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWFBKZkhSREFmSDVZV05xakg3MGVIdmNjUGg3RlRnUWlDNEpIRGp0UDRNcUhoRERZYnppRVF1TFBYd3V6TE9GckNwM01PVkJmNXV2V3pfeFVwYmFrNUZxRnlCOFExaU5WcEpVWVFBbXFqenRKVXo4MUQwUHZWNVdtQS1OY0lmb0pMclZrZnBoQVpKZjNRWGVzUDMzaWNzdGhuWXBubmVaUmVOR2lSYjVBeTEyOA?oc=5",
-              "source": "Geo News",
-              "summary": "Robert Downey Jr. faces backlash over Simu Liu snub at 'Avengers: Doomsday' premiere Geo News",
-              "published_at": "2026-12-09T08:00:00+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "Geo Newsは、『アベンジャーズ／ドゥームズデイ』のプレミアでロバート・ダウニー・Jr.がシム・リウを無視したとされ、批判を浴びていると伝えた。",
-              "title_ja": "RDJ、プレミアでのシム・リウ無視めぐり批判"
-            },
-            {
               "title": "‘Avengers: Doomsday’ star Simu Liu hints at cast tensions after shocking red carpet ‘snub’ from Robert Downey Jr.",
               "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa29DTWY2aDhPZ1NsdU1BRWloRXlKWTNZQmJzSUdJbjFDX3lrd09PdXpiX1FxX0tweVgwQk1Cd0J3OUJMdmJsdUlOT0pNN1R0QWhSYnlmV2tGdzJfNjY4NEhLT0QydS1fbURmOEJCcVlUQUZLNjU4TmlRTjRWQ2l1YnFySDY3M1QwLUFhT2E2aVQxZWw1S2NacGhNTDM4dDM5ZVU4?oc=5",
               "source": "Yahoo",
@@ -2370,6 +2521,18 @@
               "relation_label": "同じ話題",
               "summary_ja": "『アベンジャーズ／ドゥームズデイ』出演のシム・リウが、レッドカーペットでのロバート・ダウニー・Jr.の対応を巡る騒動後、キャスト間の緊張をにおわせたと報じられている。",
               "title_ja": "シム・リウ、RDJの「無視」騒動後にキャスト間の緊張を示唆"
+            },
+            {
+              "title": "Robert Downey Jr. faces backlash over Simu Liu snub at 'Avengers: Doomsday' premiere",
+              "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWFBKZkhSREFmSDVZV05xakg3MGVIdmNjUGg3RlRnUWlDNEpIRGp0UDRNcUhoRERZYnppRVF1TFBYd3V6TE9GckNwM01PVkJmNXV2V3pfeFVwYmFrNUZxRnlCOFExaU5WcEpVWVFBbXFqenRKVXo4MUQwUHZWNVdtQS1OY0lmb0pMclZrZnBoQVpKZjNRWGVzUDMzaWNzdGhuWXBubmVaUmVOR2lSYjVBeTEyOA?oc=5",
+              "source": "Geo News",
+              "summary": "Robert Downey Jr. faces backlash over Simu Liu snub at 'Avengers: Doomsday' premiere Geo News",
+              "published_at": "2026-12-09T08:00:00+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "summary_ja": "Geo Newsは、『アベンジャーズ／ドゥームズデイ』のプレミアでロバート・ダウニー・Jr.がシム・リウを無視したとされ、批判を浴びていると伝えた。",
+              "title_ja": "RDJ、プレミアでのシム・リウ無視めぐり批判"
             },
             {
               "title": "What Simu Liu Said About Robert Downey Jr. Amid That Viral ‘Avengers: Doomsday’ Clip",
@@ -2392,8 +2555,8 @@
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "title_ja": "ロバート・ダウニー・Jr.、共演シム・リウを無視か　批判浴びる",
-              "summary_ja": "映画『アベンジャーズ／ドゥームズデイ』のロンドンでのプレミアで、ロバート・ダウニー・Jr.が共演者のシム・リウを無視したように見えたとして批判を集めていると報じられている。"
+              "summary_ja": "映画『アベンジャーズ／ドゥームズデイ』のロンドンでのプレミアで、ロバート・ダウニー・Jr.が共演者のシム・リウを無視したように見えたとして批判を集めていると報じられている。",
+              "title_ja": "ロバート・ダウニー・Jr.、共演シム・リウを無視か　批判浴びる"
             },
             {
               "title": "Robert Downey Jr. Simu Liu Video Explained: Avengers: Doomsday London Event and December 18 Release Date",
@@ -2414,10 +2577,10 @@
           "title": "「ほとんど作り直してた」ディズニー最新作「ビリーと魔法のはじまり」の興行収入が2週目で急落！？あの「ウィッシュ」「ストレンジワールド」をも下回りゲームセット。ゴタゴタすぎる制作の舞台裏も報じられる",
           "url": "https://www.youtube.com/watch?v=xKZZKKkywBA",
           "published_at": "2026-12-08T22:00:17Z",
-          "view_count": 528781,
-          "like_count": 6346,
+          "view_count": 530005,
+          "like_count": 6350,
           "comment_count": 1281,
-          "interest_weight": 1.43,
+          "interest_weight": 1.42,
           "keywords": [
             "ウィッシュ",
             "ストレンジワールド",
@@ -2439,10 +2602,10 @@
             "作品",
             "主人公",
             "キャラデザ",
+            "魔法",
             "思想",
             "ゴリ",
             "コケ",
-            "魔法",
             "映画",
             "ビジュアル"
           ],
@@ -2533,18 +2696,6 @@
               "title_ja": "ディズニー『Hexed』、興行成績がさらに悪化"
             },
             {
-              "title": "Disney’s Hexed drops to fourth place in its second weekend",
-              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8yNjVnbHpFZVc3ZjVPZGFlcHNrdG1PS3plcW1fLVlzY2JzTVd2bG43RzFKWHU3V1BPc0tQbmllelAyc0JjbURzNWNwa005Zw?oc=5",
-              "source": "IMDb",
-              "summary": "Disney’s Hexed drops to fourth place in its second weekend IMDb",
-              "published_at": "2026-12-07T08:00:00+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "ディズニーのアニメ映画『Hexed』が、公開2週目の週末興行で4位に順位を落としたと報じられている。",
-              "title_ja": "ディズニー『Hexed』、公開2週目で4位に後退"
-            },
-            {
               "title": "Weekend Box Office: Hunger Games Wins Again as Disney’s Hexed Slips to Fourth With $7.2 Million",
               "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV0ZoUkFSXzg4VUllam1nLURYMUgwZnJsU1JsY09ySnNDWDBpcGhfSUJfZW9Fc2NnMjJxX2dDTTVnOXhFT3g2T0RqekI5ZkREUk9CWDRBa2cxLXFmREdWanBrX1hyazc4Nk91VkNjVW16WGhFWkp2d3RWeDBVOWJoOFFqUkdoWmRjOXBTblBhWnBybDFpejU0ZFBtVFB6VGs?oc=5",
               "source": "The Main Street Mouse",
@@ -2555,6 +2706,18 @@
               "relation_label": "同じ話題",
               "summary_ja": "北米週末興行収入で『ハンガー・ゲーム』が再び首位となり、ディズニーの『Hexed』は720万ドルで4位に後退したと伝えられている。",
               "title_ja": "週末興行：『ハンガー・ゲーム』首位、『Hexed』は4位720万ドル"
+            },
+            {
+              "title": "Disney’s Hexed drops to fourth place in its second weekend",
+              "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8yNjVnbHpFZVc3ZjVPZGFlcHNrdG1PS3plcW1fLVlzY2JzTVd2bG43RzFKWHU3V1BPc0tQbmllelAyc0JjbURzNWNwa005Zw?oc=5",
+              "source": "IMDb",
+              "summary": "Disney’s Hexed drops to fourth place in its second weekend IMDb",
+              "published_at": "2026-12-07T08:00:00+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "summary_ja": "ディズニーのアニメ映画『Hexed』が、公開2週目の週末興行で4位に順位を落としたと報じられている。",
+              "title_ja": "ディズニー『Hexed』、公開2週目で4位に後退"
             },
             {
               "title": "‘Disney’s Hexed’ Earns $7.2 Million Domestically on Second Weekend",
@@ -2587,10 +2750,10 @@
           "title": "【反省ゼロ】「アベンジャーズドゥームズデイ」のイベントに参加していたクリスヘムズワースに男が飛びかかる！？その正体は昨年アリアナグランデに飛びついたあの配信者だった",
           "url": "https://www.youtube.com/watch?v=Fzd-vlynCTA",
           "published_at": "2026-12-06T22:00:22Z",
-          "view_count": 431203,
+          "view_count": 431499,
           "like_count": 5297,
           "comment_count": 634,
-          "interest_weight": 1.17,
+          "interest_weight": 1.16,
           "keywords": [
             "アベンジャーズドゥームズデイ",
             "イベント",
@@ -2607,8 +2770,8 @@
           ],
           "comment_keywords": [
             "迷惑系",
-            "プラットフォーム",
             "BAN",
+            "プラットフォーム",
             "インフルエンサー",
             "自分",
             "以上",
@@ -2757,10 +2920,10 @@
           "title": "【イタリア激怒】Netflixが映画で世界的な文化遺産をネタにした結果、莫大な賠償金の支払い命令が下る！？さらに新作ドラマでは配信停止を求める署名が20万件以上集まり大騒動に・・・",
           "url": "https://www.youtube.com/watch?v=HQFj_LY6fTQ",
           "published_at": "2026-12-03T22:00:24Z",
-          "view_count": 268709,
-          "like_count": 5400,
+          "view_count": 269459,
+          "like_count": 5402,
           "comment_count": 613,
-          "interest_weight": 0.73,
+          "interest_weight": 0.72,
           "keywords": [
             "イタリア",
             "ネタ",
@@ -2920,10 +3083,10 @@
           "title": "【ポリコレ騒動】Amazonが日本のアニメ「百獣王ゴライオン」を実写映画化！そのトレーラーが公開されるとオリジナルとかけ離れたキャスティングやデザインに批判が殺到！長年待ちわびたファンたちが落胆へ",
           "url": "https://www.youtube.com/watch?v=TuBLjysjsq0",
           "published_at": "2026-12-02T22:00:20Z",
-          "view_count": 377888,
-          "like_count": 5784,
-          "comment_count": 1522,
-          "interest_weight": 1.03,
+          "view_count": 378628,
+          "like_count": 5787,
+          "comment_count": 1524,
+          "interest_weight": 1.02,
           "keywords": [
             "百獣王ゴライオン",
             "アニメ",
@@ -2947,11 +3110,11 @@
             "アニメ",
             "フィリピン",
             "実写化",
+            "日本人",
             "作品",
             "ボルテス",
-            "日本人",
-            "リスペクト",
-            "原作"
+            "パシフィックリム",
+            "リスペクト"
           ],
           "story_en": "The teaser trailer for Amazon Prime Video's live-action Voltron film starring Henry Cavill, based on the Japanese anime Beast King GoLion, drew fan backlash over its diverse DEI-minded casting, character redesigns and streaming-only release.",
           "search_entities": [
@@ -2978,30 +3141,6 @@
               "title_ja": "カヴィル版『ボルトロン』にファンから反発の声"
             },
             {
-              "title": "First 'Voltron' Trailer Officially Shows Henry Cavill Leading a Live-Action Sci-Fi Revival",
-              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NUWJZNzhOODNWTDFJbjFZN1d4TE9DdnRVN0VuZGUwSVVaelQtVUg2SldXSWtlZ1M0elFIQnVNQzZDX2hKME96V3JidndKcXlTWmxDZFoxaVFNQWs3X1hYdmFCNFgwMlZtOEJ3?oc=5",
-              "source": "Polygon.com",
-              "summary": "First 'Voltron' Trailer Officially Shows Henry Cavill Leading a Live-Action Sci-Fi Revival Polygon.com",
-              "published_at": "2026-12-01T08:00:00+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "実写SFとしてよみがえる『ボルトロン』の初予告編が公開され、ヘンリー・カヴィルが主演を務める姿が示されたと報じられている。",
-              "title_ja": "初の『ボルトロン』予告、カヴィル主演の実写SF復活"
-            },
-            {
-              "title": "“Voltron” live-action trailer: Henry Cavill assembles his lionhearted heroes for nostalgic remake",
-              "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ19oT0ZhT0M1ZEdsNVU2MFpmX2hiRVJ3YnZtSkNFcU9vWDJrRjJ5UXZFS2RBQnAwMVkzSlZxRTMtMWwzbUJaa05reGVnaEtibjc5SWJ0aDdBREdUVXFXQlNyZGpvMjlLbzFfRV9RVFNTenFncGFPZklJbFVxc2p1OXJFRGxlaTdxaW90amhoVFozWnljV3pMTzRyLV90SW5YcVFGZ0x2ejdqQTZLRkE?oc=5",
-              "source": "Yahoo",
-              "summary": "“Voltron” live-action trailer: Henry Cavill assembles his lionhearted heroes for nostalgic remake Yahoo",
-              "published_at": "2026-12-01T08:00:00+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "1980年代アニメの実写リメイク「ボルトロン」の予告編が公開され、ヘンリー・カヴィルが仲間を率いる姿が描かれていると報じられている。",
-              "title_ja": "実写「ボルトロン」予告公開 ヘンリー・カヴィル主演"
-            },
-            {
               "title": "Voltron Trailer: Henry Cavill Leads Live-Action Remake of Beloved 1980s TV Show",
               "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVnd4Z0hZWllnNjhjazZmM2t6UWNZTVU0Q3J0Q2RpbEtvbVhKcE5kWlVNY1dMZjd2NTRtTERqS2MtLUdvZ05iZUF3OG5sNm9ESXl1Y09JYWgzNmhBQ01kM2ZtZjY3WFlJajliTE9pRURDNlJGc2VBMTc3a1NlQmZwSXY1TVU?oc=5",
               "source": "AOL.com",
@@ -3012,6 +3151,18 @@
               "relation_label": "同じ話題",
               "summary_ja": "人気1980年代TVシリーズの実写リメイク版「ボルトロン」の予告編が公開され、ヘンリー・カヴィルが主演を務めるとAOLが伝えている。",
               "title_ja": "「ボルトロン」予告編、カヴィルが実写リメイクを主演"
+            },
+            {
+              "title": "First Look: Henry Cavill as King Alrin in Live-Action Voltron Movie Divides Fans",
+              "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLeG5ZTDRFb0FBdlZBNk04MGUtVGgzTmt4TXBWbEMyLXBCUmYxUXJTTEtya0gtNm5wQ3dvWVF2dXp5T0ZrR0wwdm5SbmZFM1NPZ0JYb2paNWktVUFaYm9WOHFja0k4R0RhcEtIckFXdWd1N2dwNXVTTjZYUG4?oc=5",
+              "source": "AOL.com",
+              "summary": "First Look: Henry Cavill as King Alrin in Live-Action Voltron Movie Divides Fans AOL.com",
+              "published_at": "2026-12-01T08:00:00+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "title_ja": "実写『ボルトロン』　カヴィル王役の初画像にファン賛否",
+              "summary_ja": "実写映画『ボルトロン』でヘンリー・カヴィルが演じるアルリン王の初公開画像が公開され、ファンの間で評価が分かれていると報じられている。"
             },
             {
               "title": "'Voltron' trailer offers first look at Henry Cavill, Sterling K. Brown in live-action '80s reboot",
@@ -3084,6 +3235,18 @@
               "relation_label": "同じ話題",
               "summary_ja": "アマゾンの実写SF映画『ボルトロン』の初予告編が公開され、ヘンリー・カビルの出演と公開日が明らかになったと伝えられている。",
               "title_ja": "『ボルトロン』初予告公開、ヘンリー・カビル出演　公開日も発表"
+            },
+            {
+              "title": "First 'Voltron' Trailer Officially Shows Henry Cavill Leading a Live-Action Sci-Fi Revival",
+              "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NUWJZNzhOODNWTDFJbjFZN1d4TE9DdnRVN0VuZGUwSVVaelQtVUg2SldXSWtlZ1M0elFIQnVNQzZDX2hKME96V3JidndKcXlTWmxDZFoxaVFNQWs3X1hYdmFCNFgwMlZtOEJ3?oc=5",
+              "source": "Polygon.com",
+              "summary": "First 'Voltron' Trailer Officially Shows Henry Cavill Leading a Live-Action Sci-Fi Revival Polygon.com",
+              "published_at": "2026-12-01T08:00:00+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "summary_ja": "実写SFとしてよみがえる『ボルトロン』の初予告編が公開され、ヘンリー・カヴィルが主演を務める姿が示されたと報じられている。",
+              "title_ja": "初の『ボルトロン』予告、カヴィル主演の実写SF復活"
             }
           ]
         },
@@ -3092,10 +3255,10 @@
           "title": "【全米で論争】家族向けパレードにR指定映画のミュージカルが登場し、批判が殺到！出演俳優がこれに逆ギレし実態が悪化してしまう・・・",
           "url": "https://www.youtube.com/watch?v=U-3gyVMnEFE",
           "published_at": "2026-12-01T22:00:29Z",
-          "view_count": 368493,
-          "like_count": 6043,
-          "comment_count": 986,
-          "interest_weight": 1.0,
+          "view_count": 369730,
+          "like_count": 6047,
+          "comment_count": 985,
+          "interest_weight": 0.99,
           "keywords": [
             "パレード",
             "ミュージカル",
@@ -3114,11 +3277,11 @@
           ],
           "comment_keywords": [
             "パレード",
-            "リベラル",
             "子供",
             "多様性",
             "自由",
             "ゾーニング",
+            "リベラル",
             "思想",
             "自分",
             "中間選挙",
@@ -3208,18 +3371,6 @@
               "title_ja": "『ロッキー・ホラー』俳優、MAGA層の反発に反論"
             },
             {
-              "title": "Glee's Kevin McHale slams MAGA's 'faux outrage' over Macy's Parade Rocky Horror segment",
-              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeW0zT0hWVE1CV1N0OTF5QTNZaTYwbTI4MjBpcnhzMm9seWcwTjBsTjBYdl82WGhDVHhjTEE2a1FXamVhb0E4Tlo1RU45aXVWd3hzcmhIcGZfSTBqODVnMW1qdjF3SzN2VVd6Y3FVNmoyQ25VcTBGNmtoMWQ1UzJnRHl6SUPSAYoBQVVfeXFMTXVUc05xbXJ3QjV5QWlhZ3lNV2ExYk56a2hNZzlsNWE4cEpUNnFNLVlQZnMwNmNETXBfa1NRNWQtcUFGd01kT01SYlozOUNxQTN1YkJHNURqbVFNUWttVDlRUDFFRlF2VmFvMVl6RllHSnNUTmJTcjFEaHFVS1ZXWkhkay16RGhaRHdR?oc=5",
-              "source": "The Mirror US - News, Sports, Celebrities and Showbiz",
-              "summary": "Glee's Kevin McHale slams MAGA's 'faux outrage' over Macy's Parade Rocky Horror segment The Mirror US - News, Sports, Celebrities and Showbiz",
-              "published_at": "2026-11-29T08:00:00+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "『グリー』のケビン・マクヘイルが、メイシーズ・パレードの『ロッキー・ホラー』演出をめぐるMAGA層の反発を「偽りの怒り」と批判したと報じられている。",
-              "title_ja": "グリー俳優、パレード演出へのMAGA批判を「偽りの怒り」と一蹴"
-            },
-            {
               "title": "Rocky Horror Show star furiously hits back at 'loser' backlash to cast's parade act",
               "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcGV6S25SSW5Zb3dWTWVjbzB2NF9HbVFiSFljTlJRbkhCMjltdEctdVdWUTdmWWxYRFB0S19XbXF0R0VUWW9mN0hmaUhlOVBpZFpqSmxNOUZlaGpsWWpSaDFYRkZXTy1JdTlzLVF4dnp1RDFzN09jMWtBQ280MGRnSzVSNnBZM0hWdjhnanBTcXJ6Sl9UdTJWZ3BYSkxGOUdn?oc=5",
               "source": "Daily Mail",
@@ -3230,6 +3381,18 @@
               "relation_label": "同じ話題",
               "summary_ja": "パレードでの出演者のパフォーマンスに寄せられた批判に対し、『ロッキー・ホラー・ショー』の出演者が強く反論したと報じられている。",
               "title_ja": "『ロッキー・ホラー・ショー』出演者、批判に猛反論"
+            },
+            {
+              "title": "Glee's Kevin McHale slams MAGA's 'faux outrage' over Macy's Parade Rocky Horror segment",
+              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeW0zT0hWVE1CV1N0OTF5QTNZaTYwbTI4MjBpcnhzMm9seWcwTjBsTjBYdl82WGhDVHhjTEE2a1FXamVhb0E4Tlo1RU45aXVWd3hzcmhIcGZfSTBqODVnMW1qdjF3SzN2VVd6Y3FVNmoyQ25VcTBGNmtoMWQ1UzJnRHl6SUPSAYoBQVVfeXFMTXVUc05xbXJ3QjV5QWlhZ3lNV2ExYk56a2hNZzlsNWE4cEpUNnFNLVlQZnMwNmNETXBfa1NRNWQtcUFGd01kT01SYlozOUNxQTN1YkJHNURqbVFNUWttVDlRUDFFRlF2VmFvMVl6RllHSnNUTmJTcjFEaHFVS1ZXWkhkay16RGhaRHdR?oc=5",
+              "source": "The Mirror US - News, Sports, Celebrities and Showbiz",
+              "summary": "Glee's Kevin McHale slams MAGA's 'faux outrage' over Macy's Parade Rocky Horror segment The Mirror US - News, Sports, Celebrities and Showbiz",
+              "published_at": "2026-11-29T08:00:00+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "summary_ja": "『グリー』のケビン・マクヘイルが、メイシーズ・パレードの『ロッキー・ホラー』演出をめぐるMAGA層の反発を「偽りの怒り」と批判したと報じられている。",
+              "title_ja": "グリー俳優、パレード演出へのMAGA批判を「偽りの怒り」と一蹴"
             },
             {
               "title": "NBC Faces Backlash For Airing Racy ‘Rocky Horror Show’ Performance During Macy’s Thanksgi...",
@@ -3262,10 +3425,10 @@
           "title": "いよいよ公開！ディズニー最新作「ビリーと魔法のはじまり」の興行収入が壊滅...水準はあの悪夢「ウィッシュ」と同等で絶望的なスタートとなってしまう・・・",
           "url": "https://www.youtube.com/watch?v=D1kE_hRzfxg",
           "published_at": "2026-11-30T22:00:21Z",
-          "view_count": 761370,
-          "like_count": 7054,
-          "comment_count": 1761,
-          "interest_weight": 2.07,
+          "view_count": 762002,
+          "like_count": 7057,
+          "comment_count": 1760,
+          "interest_weight": 2.05,
           "keywords": [
             "ウィッシュ",
             "ディズニー",
@@ -3286,11 +3449,11 @@
             "ディズニー",
             "プリンセス",
             "面白",
+            "映画",
             "アラジン",
             "攻撃的",
             "他責的",
             "ジャングル",
-            "レベル",
             "ハリポタ",
             "自分"
           ],
@@ -3317,18 +3480,6 @@
               "relation_label": "同じ話題",
               "summary_ja": "映画『Hexed』がオープニング週末でディズニーの『ストレンジ・ワールド』『ウィッシュ』を上回ったが、世界興行で超えられるかが焦点だと報じられている。",
               "title_ja": "『Hexed』興行　ディズニー2作の初週を上回るが世界では？"
-            },
-            {
-              "title": "The struggles for ‘Hexed’ and other lessons from the Thanksgiving box office",
-              "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRzRqZFNkVHQ2cWVVZDVEV2h1dVVIaHBqR1l0MkJWSkdsMG9ram1tZlJLUVd6RTJObEpzSUE2Y181NEFxTThPUkRpeXRWbE1lWmw0YVR1Z3ZEX0YweEVPTkNLZm1ObFp6Q1VwMEZjc2NiR3lLN2RYLVluRHVpR0lYTFlYUThlWkd5dXBLV1hpWEE3U3dlbXdWZUhuQ00zUW1rUDRDUkthbzFXV2s?oc=5",
-              "source": "Los Angeles Times",
-              "summary": "The struggles for ‘Hexed’ and other lessons from the Thanksgiving box office Los Angeles Times",
-              "published_at": "2026-12-01T08:00:00+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "ロサンゼルス・タイムズが、ディズニー作品「Hexed」の苦戦をはじめ、感謝祭期間の北米興行成績から読み取れる映画業界の傾向を分析している。",
-              "title_ja": "「Hexed」苦戦、感謝祭興行が示した教訓"
             },
             {
               "title": "‘Hexed’ Extends Disney’s Original Animation Curse With $32 Million Thanksgiving Debut",
@@ -3367,10 +3518,22 @@
               "title_ja": "ディズニー新作『Hexed』、感謝祭興行で振るわず"
             },
             {
+              "title": "Disney’s Billie Doe and ‘Hexed’ End Thanksgiving Weekend With Just $32 Million",
+              "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTWZwZ3BCVXNZazRrQlN1Qm15VVlmaVJ2OVVoaTh3X0szWk9BX2ExcEZlamdyU3JKZ0ZYcTJoYmhjYmx4UzhwVWFuSkFzOUVIU01VbE9WMjZITEdYdlkzcDFJdGNHbXRSVkZpMmVQS2Q5VVZoUng3NDdWbzZCaUN3cWpDNnZjT1pRNEQ5TWJLRnZadWxGVDNlWXYyX0hoR3ZaeW9aNklHeUpDZTNoUWhMU0NCeW9PMEk?oc=5",
+              "source": "Inside the Magic",
+              "summary": "Disney’s Billie Doe and ‘Hexed’ End Thanksgiving Weekend With Just $32 Million Inside the Magic",
+              "published_at": "2026-11-30T08:00:00+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "summary_ja": "米メディアは、ディズニーの『Billie Doe』と『Hexed』が感謝祭の週末に合計3200万ドルにとどまったと報じている。",
+              "title_ja": "ディズニー2作品、感謝祭週末の興収は3200万ドル止まり"
+            },
+            {
               "title": "The Hunger Games Beats Disney's Hexed At Thanksgiving Box Office",
               "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb2hhXy1kRjhqeGE4WFVYSENKcnBwaGVycHhMZG91aXA0azNMaDRSOURJRmVIbGRRQ2lldDNra0haZmMzZllrR1ZObDJJUy1jOGp2MFJNcEZTXzhjMU5VTTF1YjZPNkRaSmlwTzVPYkg2aEJfZlhVV2h5bnp1bHhwSnFqaFBvY2FGakR6SzBCeXhfZmNyUWRyUGRiOVcwSlZQTmdjZXNOZzI?oc=5",
-              "source": "80 LEVEL",
-              "summary": "The Hunger Games Beats Disney's Hexed At Thanksgiving Box Office 80 LEVEL",
+              "source": "80 Level",
+              "summary": "The Hunger Games Beats Disney's Hexed At Thanksgiving Box Office 80 Level",
               "published_at": "2026-11-30T08:00:00+00:00",
               "category": "search",
               "relation": "same",
@@ -3433,10 +3596,10 @@
           "title": "「よく言ってくれた！」ハリーポッターの原作者JKローリングが国連の投稿に反論！新スネイプの主張や新店舗への妨害など、完膚なきまでに叩きのめす正論をぶつけてしまう",
           "url": "https://www.youtube.com/watch?v=doP2x120STM",
           "published_at": "2026-11-26T22:00:17Z",
-          "view_count": 517093,
-          "like_count": 8977,
-          "comment_count": 1198,
-          "interest_weight": 1.4,
+          "view_count": 518027,
+          "like_count": 8982,
+          "comment_count": 1197,
+          "interest_weight": 1.39,
           "keywords": [
             "ハリーポッター",
             "ローリング",
@@ -3461,11 +3624,11 @@
             "ローリング",
             "スネイプ",
             "原作者",
+            "国連",
             "作品",
             "権利",
             "トランス",
-            "レズビアン",
-            "トイレ"
+            "レズビアン"
           ],
           "story_en": "J.K. Rowling publicly rebuked a UN Women post about gender, insisting women are a biological rather than social category, amid ongoing controversy including HBO's Harry Potter series star Paapa Essiedu, who plays Snape, defending trans rights in a Vanity Fair interview.",
           "search_entities": [
@@ -3566,18 +3729,6 @@
               "title_ja": "「国連は女性を何度も裏切ってきた」と論評"
             },
             {
-              "title": "JK Rowling thrashed over gender views by liberal media ahead of Harry Potter series release",
-              "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObDVRb3JsdXVlNjd1Y3JoNlFzVzZQTjkwSldpVTduWEJPTnUtVmYxTUU1NWZTWF80eEJqX25JR21TdWk1R1ZLbVdpcU1FWlJMTzFTNDRmSTRpcG96OHBnUlhXWHJ2ZGZnNXdZcU9lYmtxNUVfcGRyTlFwVTlSNzFaeUFMSGFwNkNaamtEMEVpY2l4U3NlN2ExVkI2WGJHV2g5bHJUanh1aFdhWXphX3dRRTRSa3AxZ9IBuwFBVV95cUxNLVI2N3RXZ2tlQ2xWUDhSYmVKYWI4LWk5LU5PYldwcjF3aEFyVThkdUpLZmhxVU52Q2ZWSXhEWnp4bk9pNFhJb2xwcFdPRGY3czVTMlBqZldHRGVRbFNpMGNYdzYtV3VpSElvUk1tWWlEcnlkdEh3TWQ1eEYzR0RxbnZ3YTdOLTZ3WElXT213bU9tUzlUN1FXQjBldnJOSUdoOVNybUZRZlVCU0Z3SmVqV1Y0QmVIRmlxdVlZ?oc=5",
-              "source": "Fox News",
-              "summary": "JK Rowling thrashed over gender views by liberal media ahead of Harry Potter series release Fox News Harry Potter and the economist's nightmare The Economist I'm a TV critic who watches nearly every show. But I refuse to watch HBO's 'Harry Potter' USA Today Can HBO’s Harry Potter Series Sidestep the Debate Over J.K. Rowling’s Gender Politics? The New York Times Cursed Child The Atlantic",
-              "published_at": "2026-12-24T15:30:13+00:00",
-              "category": "world",
-              "relation": "related",
-              "relation_label": "関連",
-              "title_ja": "ハリポタ新ドラマ前に、ローリング氏のジェンダー観めぐり論争再燃",
-              "summary_ja": "HBOの『ハリー・ポッター』ドラマ公開を前に、J.K.ローリング氏のジェンダーをめぐる発言がリベラル系メディアから強く批判されているとFoxニュースが報道。各紙も作品と作者の政治的立場の関係を論じている。"
-            },
-            {
               "title": "HBO’s Harry Potter Premieres Christmas Day Amid Renewed J.K. Rowling Boycott Calls",
               "link": "https://cosmicbook.news/harry-potter-premiere",
               "source": "Cosmic Book News",
@@ -3586,8 +3737,32 @@
               "category": "entertainment",
               "relation": "related",
               "relation_label": "関連",
-              "title_ja": "HBO版『ハリー・ポッター』、クリスマスに配信開始　ボイコット論再燃の中",
-              "summary_ja": "HBOの『ハリー・ポッター』シリーズが第1・2話「生き残った男の子」「組分け帽子」でクリスマスに配信開始されると報じられている。J.K.ローリング氏へのボイコットを求める声が再び高まる中での公開だとしている。"
+              "summary_ja": "HBOの『ハリー・ポッター』シリーズが第1・2話「生き残った男の子」「組分け帽子」でクリスマスに配信開始されると報じられている。J.K.ローリング氏へのボイコットを求める声が再び高まる中での公開だとしている。",
+              "title_ja": "HBO版『ハリー・ポッター』、クリスマスに配信開始　ボイコット論再燃の中"
+            },
+            {
+              "title": "How HBO’s ‘Harry Potter’ Series Introduces Paapa Essiedu’s Professor Severus Snape",
+              "link": "https://deadline.com/2026/12/hbo-harry-potter-series-introduces-paapa-essiedu-snape-1237257777/",
+              "source": "Deadline",
+              "summary": "SPOILER ALERT! This post contains details from the first two episodes of HBO’s Harry Potter and the Philosopher’s Stone. Harry Potter and the Philosopher’s Stone takes its time getting viewers to Hogwarts School of Witchcraft and Wizardry, which delays the introduction of some major characters, including Paapa Essideu’s Professor Severus Snape. After a unique opening, […]",
+              "published_at": "2026-12-25T16:30:00+00:00",
+              "category": "entertainment",
+              "relation": "related",
+              "relation_label": "関連",
+              "title_ja": "HBO版『ハリー・ポッター』　エシエドゥ演じるスネイプ登場描写",
+              "summary_ja": "デッドラインが、HBOドラマ『ハリー・ポッターと賢者の石』第1・2話で、パーパ・エシエドゥ演じるスネイプ先生がどのように登場するかを伝えている（ネタバレを含む）。"
+            },
+            {
+              "title": "USA Today TV Critic Refuses to Watch HBO’s ‘Harry Potter’",
+              "link": "https://thatparkplace.com/usa-today-tv-critic-refuses-watch-hbo-harry-potter/",
+              "source": "That park place",
+              "summary": "A USA Today TV critic who watches nearly every show explains why she refuses to watch HBO’s Harry Potter series ahead of its Christmas Day premiere. The post USA Today TV Critic Refuses to Watch HBO’s ‘Harry Potter’ appeared first on That Park Place .",
+              "published_at": "2026-12-25T17:22:43+00:00",
+              "category": "entertainment",
+              "relation": "related",
+              "relation_label": "関連",
+              "title_ja": "米USAトゥデイ評論家、HBO版『ハリポタ』視聴を拒否",
+              "summary_ja": "ほぼ全ての番組を見るというUSAトゥデイのテレビ批評家が、クリスマス公開のHBO版『ハリー・ポッター』を見ない理由を説明したと報じられている。"
             }
           ]
         },
@@ -3596,10 +3771,10 @@
           "title": "【GTA6】大人気でミーム化したキャラクター“マンディ”の女優が炎上！発売からわずか3日で栄光から一転、そのやばすぎるSNSに批判が殺到してしまう",
           "url": "https://www.youtube.com/watch?v=UfmG4P-W8io",
           "published_at": "2026-11-25T22:00:18Z",
-          "view_count": 272002,
+          "view_count": 272287,
           "like_count": 5665,
-          "comment_count": 1068,
-          "interest_weight": 0.74,
+          "comment_count": 1070,
+          "interest_weight": 0.73,
           "keywords": [
             "GTA6",
             "マンディ",
@@ -3680,15 +3855,15 @@
             },
             {
               "title": "GTA 6’s Mandy Actress Confirms She’s ‘Super Woke’ On Hasan Piker’s Stream",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTYW1lUDczNm8zUmFfMW0tb1lFOFRCNllBRFNEdkstYlJKeDdzQUI0VXMtWlNQT0paQkpFZVJmbTV2bEloWFFsSWlxbw?oc=5",
-              "source": "Where Is The Buzz",
-              "summary": "GTA 6’s Mandy Actress Confirms She’s ‘Super Woke’ On Hasan Piker’s Stream Where Is The Buzz",
+              "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQU5LeldfVGpQeDVIYVVqckdxMlNmMFFQclNaLWJZa1hlekxUUWRhRko4cWxrX05QdzFNMnhsbDloUmRwWnpZQ1NJOXFTOXY0dy1nVWN6VU5OVGxtX0pfNXVPSXVqNDlnT0o3Wk92VlYwUHFOa2Z4NlNpVHp5S1IxaDkxT3QzUkVhakVPQTVwYmpnX0VobVZ0dkltM3I0S2UzNGhlUGl5TE45VmJlWGc?oc=5",
+              "source": "Yahoo",
+              "summary": "GTA 6’s Mandy Actress Confirms She’s ‘Super Woke’ On Hasan Piker’s Stream Yahoo",
               "published_at": "2026-11-23T08:00:00+00:00",
               "category": "search",
               "relation": "same",
               "relation_label": "同じ話題",
-              "summary_ja": "GTA6でマンディ役を務める女優が、配信者ハサン・パイカー氏の番組で自らを「スーパー・ウォーク(意識高い系)」だと認めたと報じられている。",
-              "title_ja": "GTA6のマンディ役女優、「超ウォーク」と配信で発言"
+              "summary_ja": "『GTA6』のマンディ役女優が、配信者ハサン・パイカー氏のストリームに出演し、自身が「超ウォーク(進歩派)」だと認めたと報じられている。",
+              "title_ja": "GTA6マンディ役女優、配信で「超ウォーク」と認める"
             },
             {
               "title": "GTA VI Actress Lexie Shoaibi Streams with Hasan Piker",
@@ -3739,16 +3914,16 @@
               "title_ja": "GTA6脚本家にネット上の攻撃、11年前のコラムが曲解"
             },
             {
-              "title": "GTA 6's Mandy Actress Says She Was Asked To Play a 'Sexy Ex-Girlfriend' Without Knowing It Was GTA",
-              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKRmU0TlpZQ0cyNHhfOEVpT0NFRjFPaXlLTzBkNjlUa1RmWTVuVm0tOVRvNHZZRWlnRk1xUHRuRHFzT25yOXVCdHl3b1R0UGdEbDE0eHUxelJJLW9vNTRiZHFkZWlVaVNWTldGSVJTYjJnR3JuTFBKTnltTVRhQQ?oc=5",
-              "source": "Fashion Times UK",
-              "summary": "GTA 6's Mandy Actress Says She Was Asked To Play a 'Sexy Ex-Girlfriend' Without Knowing It Was GTA Fashion Times UK",
-              "published_at": "2026-11-25T08:00:00+00:00",
+              "title": "Did backlash over Lucia go too far? GTA 6 writer Alexa D'Agostino quits X as harassment spills over to another woman",
+              "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOeDQxMlJ4MjRPcU12UUhZQnBpSEswUmFEN1dkbmFDYXVINDdIdXJZQ1NLQ2JheEZ1a3pqcnpnM2dFQldoaG8zelUyUENPZ2ZJaklvZ2VBRDV0bHZQOGpidGFVbEs2ZS1mS2N0eXJFOE5BNkVIaUFEUmJwWFk2eXRvdmFIZS10c3d1SWxaX2hPMHhzaXdLQkxOS1d6ZVhSNVpBdmxvbkFFOE9KbUhPaXZycURYdVVYSy16YWlHT2xsM1hxOEVKRFJEQkk0UkppdnBUbHBMYklaVWpqR3pkVmdIVW9tSjlGdDFtT2VEVEs3VFZtSDJmSHdTZHRseHNYRi1nS1NlTnN0RHrSAY4CQVVfeXFMTnN6aDlES3JIZ3N0VDJxSTBXakRpNnMzMHhrcEQtZnhKbXNZSl9TbjBWamFZd2paWXdDTUJPb3JuaFlZN1JIQTBNaEE5WXhTaEVaSU4xRl9KN1ZGaEpXLTlYN1dPZ0JwY0JtLUY1UkxPaUZPY05PaXFHQjc1TmNPcDdfb0pQWm5CYnZXcGVUZ0JmSnY4MHRqVExNcndVSVNuTFV1ZzVtYk5rRWJzTG1udTMwOWhWcGRONTg1S01DdHVGTGtWcXU5N3Z4a2R2VVZjbW15NHNXNmF6WDYzX3daYWN4WlY3cEhVT1hHQVZxWGRVLTZuajIxNGZNQk81YjhVNFJjZk9Bd0s0dzFMRDhB?oc=5",
+              "source": "Indiatimes",
+              "summary": "Did backlash over Lucia go too far? GTA 6 writer Alexa D'Agostino quits X as harassment spills over to another woman Indiatimes",
+              "published_at": "2026-11-26T08:00:00+00:00",
               "category": "search",
               "relation": "related",
               "relation_label": "関連",
-              "summary_ja": "ファッション・タイムズUKによると、GTA6でマンディを演じた女優は、作品がGTAだと知らされないまま「セクシーな元恋人」役を依頼されたと語ったという。",
-              "title_ja": "GTA6マンディ役「GTAと知らずオーディション」"
+              "summary_ja": "「GTA6」の登場人物ルシアを巡る反発が過熱し、脚本家アレクサ・ダゴスティーノ氏がXを退会したと報じられている。嫌がらせは別の女性にも及んでいるという。",
+              "title_ja": "GTA6脚本家がX退会、ルシア巡る批判が別の女性にも波及"
             }
           ]
         },
@@ -3757,8 +3932,8 @@
           "title": "【白雪姫のゼグラー激怒】ジョージフロイドの風刺ミュージカルが大炎上！歌手募集の広告に批判が殺到し、会社は一発バンへ！その立案者は反DEIを掲げるあの人物だった・・・",
           "url": "https://www.youtube.com/watch?v=4VL3iDMN7-c",
           "published_at": "2026-11-24T22:00:28Z",
-          "view_count": 329463,
-          "like_count": 5789,
+          "view_count": 329913,
+          "like_count": 5792,
           "comment_count": 492,
           "interest_weight": 0.89,
           "keywords": [
@@ -3782,14 +3957,14 @@
           "comment_keywords": [
             "ジョージフロイド",
             "風刺",
+            "界隈",
             "チャーリーカーク",
             "アメリカ",
+            "嘲笑",
             "黒人",
             "聖人",
-            "嘲笑",
             "批判",
-            "作品",
-            "犯罪者"
+            "作品"
           ],
           "story_en": "A satirical musical album about George Floyd sparked outrage after a casting ad ran in Playbill, which apologized and permanently banned the production company, while Rachel Zegler and other stars condemned it and the project's creator was noted for past anti-DEI lawsuits against the theater industry.",
           "search_entities": [
@@ -3864,6 +4039,18 @@
               "title_ja": "「ジョージ・フロイドのミュージカル」募集を削除"
             },
             {
+              "title": "Amber Riley Rejects Playbill Apology Over George Floyd Musical Row, Says It Should Never Have Given 'Racist' Material Coverage",
+              "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLVY1MUR5X01VM2E5bm1DOTRrc2ZMcEl5SUNiOUZNU1lwdWljVDE0WGJBS3ZHWjZub1p3M2ZiMy1IUFdMcDVkUWZfdVNzM0p3QU1rNVVMRHNWZUc1d0E2MjVFc1ZzbTFIV3JrU3dOTlZaT3lOYnpMTl9VclE3emxUQzlDX3c3OTN5VG5BTzRPUFNxeV9PTEVaMDFjS2FwR0ot?oc=5",
+              "source": "Fashion Times UK",
+              "summary": "Amber Riley Rejects Playbill Apology Over George Floyd Musical Row, Says It Should Never Have Given 'Racist' Material Coverage Fashion Times UK",
+              "published_at": "2026-11-21T08:00:00+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "summary_ja": "俳優のアンバー・ライリーが、ジョージ・フロイドを題材にしたミュージカルを巡る論争で演劇誌Playbillの謝罪を受け入れず、そもそも「人種差別的」な作品を取り上げるべきではなかったと主張したと報じられている。",
+              "title_ja": "アンバー・ライリー、ジョージ・フロイド題材ミュージカル巡るPlaybillの謝罪を拒否"
+            },
+            {
               "title": "‘George Floyd the Musical’ sparks outrage, Playbill apology",
               "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVWxldmxvNUdMN3EtNUpvQmVJeEVCZGdQaGtSZ0FpNkhLNDlXNlBZR1Fqa0dOMXZCdkctc1pEc3lQYkZHS3cyZEllZElzUUFlcmtUQ2x1MmtHcUJLRXJWN2dsVzYxNnhvaUNXRGZYaEdGLU4zaGxaaFM2S0dvZjZ2NGxmU0d3WmxtQUNoNXNBd0xwSHhua1lyVXp3?oc=5",
               "source": "Star Tribune",
@@ -3874,18 +4061,6 @@
               "relation_label": "同じ話題",
               "summary_ja": "演劇情報誌Playbillに掲載された「ジョージ・フロイド・ザ・ミュージカル」関連の告知が批判を呼び、同誌が謝罪したと報じられている。",
               "title_ja": "「ジョージ・フロイド・ザ・ミュージカル」に批判殺到、Playbillが謝罪"
-            },
-            {
-              "title": "‘George Floyd the Musical’ Casting Notice Slammed as ‘Insanely Awful’ and ‘Disgusting’ by Leading Broadway Stars",
-              "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSFhOSXRfUmdoMGhCWmZVY0RhYTVSQ0F5aENNenNTZ1JyUFVPZE9sVWx3UDV3VWNDSW1OZ1hMY2hYMGxsMmlTZ2F5WUdQQmt5MUZHdXpqNHZ0ZWtreTVYWmt4OGRBaXE2UmlwdjJKdUNuQjBMRGRFakFfdlhBanczTDl2ZlN3SVpseHBnS1BTamdhY1pyT2k4RW5QblpfVlBQeWpPbG93RVptMm5KemZKRTcwWk1UY1dNNThqS2pkWERDeDdDU25qWlVMY25hYndvdGdMWHhPTHE4ZVhBRWsw?oc=5",
-              "source": "People.com",
-              "summary": "‘George Floyd the Musical’ Casting Notice Slammed as ‘Insanely Awful’ and ‘Disgusting’ by Leading Broadway Stars People.com",
-              "published_at": "2026-11-20T08:00:00+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "「ジョージ・フロイド・ザ・ミュージカル」の出演者募集告知について、ブロードウェイの著名俳優らが「正気とは思えないほど酷い」「不快だ」と批判したと報じられている。",
-              "title_ja": "ブロードウェイのスターら、フロイド題材ミュージカル募集を「酷い」と非難"
             },
             {
               "title": "Playbill Removes Casting Call for George Floyd Musical Album",
@@ -3900,6 +4075,18 @@
               "title_ja": "Playbill、ジョージ・フロイド題材ミュージカルの出演者募集を削除"
             },
             {
+              "title": "‘George Floyd the Musical’ Casting Notice Slammed as ‘Insanely Awful’ and ‘Disgusting’ by Leading Broadway Stars",
+              "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSFhOSXRfUmdoMGhCWmZVY0RhYTVSQ0F5aENNenNTZ1JyUFVPZE9sVWx3UDV3VWNDSW1OZ1hMY2hYMGxsMmlTZ2F5WUdQQmt5MUZHdXpqNHZ0ZWtreTVYWmt4OGRBaXE2UmlwdjJKdUNuQjBMRGRFakFfdlhBanczTDl2ZlN3SVpseHBnS1BTamdhY1pyT2k4RW5QblpfVlBQeWpPbG93RVptMm5KemZKRTcwWk1UY1dNNThqS2pkWERDeDdDU25qWlVMY25hYndvdGdMWHhPTHE4ZVhBRWsw?oc=5",
+              "source": "People.com",
+              "summary": "‘George Floyd the Musical’ Casting Notice Slammed as ‘Insanely Awful’ and ‘Disgusting’ by Leading Broadway Stars People.com",
+              "published_at": "2026-11-20T08:00:00+00:00",
+              "category": "search",
+              "relation": "same",
+              "relation_label": "同じ話題",
+              "summary_ja": "「ジョージ・フロイド・ザ・ミュージカル」の出演者募集告知について、ブロードウェイの著名俳優らが「正気とは思えないほど酷い」「不快だ」と批判したと報じられている。",
+              "title_ja": "ブロードウェイのスターら、フロイド題材ミュージカル募集を「酷い」と非難"
+            },
+            {
               "title": "West Milford's George Floyd Musical Draws Playbill Apology",
               "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS3JBSHlmZHhna19tMk5hQ2hpNHlValdWMHpJc21ZTjNnVlFWT2ZQZkFNYVhra29ZUXVaZEp2OVN1WWxoaDY2cVRxaGhyeXhSYVNlNjZ1Nzl1RmhhU1MtNVVlR0J6MmxieVVHc2tiNE5TLUQyM05YcE1USl9aNThMRnVlcFN1UWk4YmROLXFid3cyT1NNUnpNWms4d1I5UVF3dDlSY1JuaEtKR2s?oc=5",
               "source": "Hoodline",
@@ -3910,18 +4097,6 @@
               "relation_label": "同じ話題",
               "summary_ja": "Hoodlineによると、ニュージャージー州ウェストミルフォードで上演されたジョージ・フロイド氏を題材とするミュージカルをめぐり、Playbillが謝罪する事態となったという。",
               "title_ja": "ウェストミルフォードのフロイド題材作、Playbillが謝罪"
-            },
-            {
-              "title": "Viola Davis calls out Playbill over 'George Floyd the Musical' listing",
-              "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVTFyZE4ySkdXTFpzelkwdmpMczZVelZlX2pLOUhrOHpzcXB6RVZmbWQ2VTlZS0Z1WFBMX3RHaEZLczJiMkJXQU5RaWhBTGZyb0d3dlNMQmxLVWlOUS1rUFRBdFJkbkIyc0hoRWE3eW5tSEJxTU1wcFBBeWZYZWVaNmd6RjRNWm01VW41MTJ3c3dsSHB6bmlrSHlQSFV6WHFrNEdfT09sUGhqelFyWlZLYXBjTzIyM2U2bEE?oc=5",
-              "source": "rova",
-              "summary": "Viola Davis calls out Playbill over 'George Floyd the Musical' listing rova",
-              "published_at": "2026-11-20T08:00:00+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "俳優のヴィオラ・デイヴィスが、「ジョージ・フロイド・ザ・ミュージカル」の告知を掲載したPlaybillを公然と批判したと報じられている。",
-              "title_ja": "ヴィオラ・デイヴィス、Playbillの掲載を批判"
             }
           ]
         },
@@ -3930,10 +4105,10 @@
           "title": "「有名人枠やめろ！」映画『WILDWOOD』スペイン語吹き替えが大炎上！インフルエンサー起用に批判が殺到し、声優3人を“本物の”声優へ交代へ！",
           "url": "https://www.youtube.com/watch?v=mjt8UBDnk6I",
           "published_at": "2026-11-17T22:00:25Z",
-          "view_count": 321986,
-          "like_count": 5446,
+          "view_count": 322257,
+          "like_count": 5447,
           "comment_count": 1047,
-          "interest_weight": 0.87,
+          "interest_weight": 0.86,
           "keywords": [
             "WILDWOOD",
             "声優",
@@ -3952,7 +4127,18 @@
             "Spain",
             "Film"
           ],
-          "comment_keywords": [],
+          "comment_keywords": [
+            "声優",
+            "プロ",
+            "起用",
+            "インフルエンサー",
+            "芸能人",
+            "仕事",
+            "演技",
+            "俳優",
+            "映画",
+            "作品"
+          ],
           "story_en": "Backlash over the Mexican Spanish dub of Laika's animated film Wildwood, where influencer and celebrity casting drew a 14,000-signature petition and led the distributor to replace three main characters' voices with professional voice actors for a new version released November 12.",
           "search_entities": [
             "Wildwood",
@@ -4013,237 +4199,63 @@
               "title_ja": "ライカ『ワイルドウッド』、興行で『KUBO』超え"
             }
           ]
-        },
-        {
-          "video_id": "pKAFC2zFU00",
-          "title": "地獄の裁判から7年...ジョニーデップが興行収入ランキング1位に返り咲き！新作映画「クリスマス・キャロル 3人のゴーストたち」の評価が観客と批評家で完全に割れてしまう",
-          "url": "https://www.youtube.com/watch?v=pKAFC2zFU00",
-          "published_at": "2026-11-16T22:00:10Z",
-          "view_count": 369953,
-          "like_count": 5771,
-          "comment_count": 438,
-          "interest_weight": 1.0,
-          "keywords": [
-            "ジョニーデップ",
-            "ランキング",
-            "クリスマス",
-            "キャロル",
-            "ゴースト",
-            "裁判",
-            "地獄",
-            "興行収入"
-          ],
-          "keywords_en": [
-            "Johnny Depp",
-            "Ranking",
-            "Christmas",
-            "Carol",
-            "Ghost",
-            "Court decision",
-            "Hell"
-          ],
-          "comment_keywords": [
-            "デップ",
-            "ジョニー",
-            "映画",
-            "アンバー",
-            "人権団体",
-            "ハード",
-            "評論家",
-            "批評家",
-            "キャスト",
-            "クリスマス"
-          ],
-          "story_en": "Johnny Depp's Christmas Carol adaptation Ebenezer: A Christmas Carol opened at No. 1 at the North American box office with about $19 million domestic and $42 million worldwide, marking his first box office chart-topper in years after his defamation trial with Amber Heard, while audience and critic reviews sharply diverged.",
-          "search_entities": [
-            "Johnny Depp",
-            "Ebenezer: A Christmas Carol",
-            "Amber Heard",
-            "A Christmas Carol"
-          ],
-          "source_links": [
-            "https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588",
-            "https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382"
-          ],
-          "overseas_news": [
-            {
-              "title": "The 'Ebenezer' box office numbers prove Johnny Depp's comeback is off to a strong start",
-              "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSnVPazJCazFDQVJhZ0huUjE0bzFyRTRUWXdLdDRHMkVONUNOYXRjMlBxWVVQdGpYSWlrUG5PeDJRWmQ0bDZEZGdJUWVhMk1lWTRVTzBZRFMya3FCalR3azQxcDhhT3plZWlONUg1YlB3NC11Tm5WZ0wta2JXOFZaWjNFVGpTTGdHd1dSYXBKaDRibmhQWERMS0UxYXZxdTZlWnBYRG4teHNFWGdvZnlZRWt5TkU5ZWNVVEZ3?oc=5",
-              "source": "Yahoo",
-              "summary": "The 'Ebenezer' box office numbers prove Johnny Depp's comeback is off to a strong start Yahoo",
-              "published_at": "2026-11-16T08:00:00+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "ジョニー・デップ主演の「Ebenezer」の興行成績が好調で、復帰が力強いスタートを切ったことを示していると報じられている。",
-              "title_ja": "「エベニーザ」好調、デップ復帰は順調な滑り出し"
-            },
-            {
-              "title": "Johnny Depp Tops the Box Office Again With Ebenezer's Opening Weekend",
-              "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1LUzRGWXpzVmZvZ1llSTRYUW4yU1EzT0Nqdk1DZ21CdVZpT0ZMbUFDcEthWnFQeENuWGo5TElabTJKNmszWjZUV0N4Zkg3YTZFd1FvdmRNNG1QN2VxSmRuMUZCVUtxem1yNi1fc1k3UGt2d0FVbmtkYTFyalE?oc=5",
-              "source": "Polygon.com",
-              "summary": "Johnny Depp Tops the Box Office Again With Ebenezer's Opening Weekend Polygon.com",
-              "published_at": "2026-11-16T08:00:00+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "Polygonは、ジョニー・デップ主演の『Ebenezer』が公開初週末の興行ランキングで首位に立ったと報じている。",
-              "title_ja": "デップ再び首位、『エベニーザー』が初登場週末トップ"
-            },
-            {
-              "title": "Johnny Depp's first No. 1 studio opening in eight years arrives as 'Ebenezer' earns $19 million domestically",
-              "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRWlTcGdrSXlnVHRDMGRBR2xreFluODU3aVItXzN0SnQ4aGNuTWNYNU9HU296dE9IZzE5WDBBSjVrYV9JdlBKaUlac3Mxa2ozbmhDcGtycHU1SzFQS1Y2NFNLYm1RcjI0OFRaaTc3em0tbEtaTnE4ZlpHTXFiRnRNM0VfTVNpeF9IcXZ6cjIxNXl2TlE?oc=5",
-              "source": "Latin Times",
-              "summary": "Johnny Depp's first No. 1 studio opening in eight years arrives as 'Ebenezer' earns $19 million domestically Latin Times",
-              "published_at": "2026-11-16T08:00:00+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "ラテン・タイムズによると、『Ebenezer』が北米で約1900万ドルを稼ぎ、ジョニー・デップにとって8年ぶりとなるスタジオ作品の初登場1位になったとしている。",
-              "title_ja": "デップ、8年ぶりのスタジオ作初登場1位　北米1900万ドル"
-            },
-            {
-              "title": "What We’re Watching: ‘Ebenezer’ Brings Christmas Cheer to Box Office with $19 Million Opening Johnny Depp is back atop the box office, as “Ebenezer” opened with $19 million this weekend to lead all movies in North America, according to industry estimates released Sunday. ---> https://www.pasadenanow.com/weekendr/what-were-watching-ebenezer-brings-christmas-cheer-to-box-office-with-19-million-opening/",
-              "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUUt5bThZWjJMaWZVSHh4LUwyOHNtY2ttdzZGZzZKeTQ4cDJWdnRkMHpLTWJjeGt4b0JLMmlILTRJbEdLNE5ITVlXXzlMUG00SENzUXBUcUhkTC1YVjN6cGRzb05lU3pBM3B6bTZZMWhxRS1SZ2NTa2VscEdCN3BCS0Q4Mm9oaWcteTZUMjc4UWhaeThjSzcxQWp1dVIzNFNWSEJjMlQ4N3ZSY2xWZmpPMWNLYWdjYXFCSmpTVlp5TWdLQWlwTWFYWnNGT2o4bERRVWlOMUNZRTBpZw?oc=5",
-              "source": "Facebook",
-              "summary": "What We’re Watching: ‘Ebenezer’ Brings Christmas Cheer to Box Office with $19 Million Opening Johnny Depp is back atop the box office, as “Ebenezer” opened with $19 million this weekend to lead all movies in North America, according to industry estimates released Sunday. ---> https://www.pasadenanow.com/weekendr/what-were-watching-ebenezer-brings-christmas-cheer-to-box-office-with-19-million-openi",
-              "published_at": "2026-11-16T08:00:00+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "業界推計によると、ジョニー・デップ主演の『Ebenezer』が週末の北米興行収入で約1900万ドルを稼ぎ初登場1位となったと報じられている。",
-              "title_ja": "ジョニー・デップ主演『エベニーザー』、1900万ドルで初登場首位"
-            },
-            {
-              "title": "Johnny Depp Officially Scores Big Against New 135-Minute Sci-Fi Thriller Masterpiece at the Box Office",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yR3YtSnAybzFoR2dvVEctYnYzWHI0MGlTQ2F5SFZDT0NlNzJNdVJGQThqOXlvakdCUlQ5YUxvZVZzM0U3Ry02Z2FOUmZueElLUDNfMkp4Wi1kQXRCZGpmVncxc2RUNkRZdm9Oeg?oc=5",
-              "source": "MovieWeb",
-              "summary": "Johnny Depp Officially Scores Big Against New 135-Minute Sci-Fi Thriller Masterpiece at the Box Office MovieWeb",
-              "published_at": "2026-11-16T08:00:00+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "ジョニー・デップの新作が、新公開の135分のSFスリラー作品を抑えて興行成績で大きな結果を残したと伝えられている。",
-              "title_ja": "デップ作品、135分のSFスリラー大作に興行で勝利"
-            },
-            {
-              "title": "Johnny Depp Comeback Movie Ebenezer Scares Up a Startling Box Office Opening",
-              "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZXhKUk1QV1RCM3ZxNlhzUUo5R0FvSXFQR3RDbDdsdWJlMm45ckZzZ21XZVJOR3pDdGpqZ2RSSWl0amNpYV91Q1F4NV9Ja0R2eF9pOXRFSlREd0N3U2ZZNWRxZFF2VWEtRmpmTkhiSlQ3Y3I1SzVHX2FaQ1RCamg4cjg2X1FBb05XMDBfV2ozOXlNOGlldWQ2LVVDYUJqMUpGaURRckc5TDA?oc=5",
-              "source": "IGN",
-              "summary": "Johnny Depp Comeback Movie Ebenezer Scares Up a Startling Box Office Opening IGN",
-              "published_at": "2026-11-16T08:00:00+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "ジョニー・デップの復帰作となる映画『エベニーザ』が、公開初週で目を見張る興行収入を記録したとIGNが報じている。",
-              "title_ja": "ジョニー・デップ復帰作『エベニーザ』、驚きの興行成績で公開"
-            },
-            {
-              "title": "Why Johnny Depp's Ebenezer Blew Everyone Away At The Box Office",
-              "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNblQ3YkpPalZ3QUt0c3EzVllXR3hzU1QwNk9NVjRQalVvV2J6T1d2NlcyWm5Db05Nay05RmRDRk5VNld1S19aNHNvTnRYRlNWSXJsazdJS2lzUEs3MS1IQXRNZlU3emFCX0tLMHRMSFZ5V0xIN2U4QnBoTEJOLWI4NmdScGdpVW9M?oc=5",
-              "source": "Looper",
-              "summary": "Why Johnny Depp's Ebenezer Blew Everyone Away At The Box Office Looper",
-              "published_at": "2026-11-16T08:00:00+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "ジョニー・デップ主演の「Ebenezer」が興行収入で予想を上回る成績を収めた理由を解説する記事。",
-              "title_ja": "デップ主演「エベニーザ」が興行で圧倒した理由"
-            },
-            {
-              "title": "Box Office Global: Johnny Depp's 'Ebenezer' Richer Abroad with $42M Bow",
-              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORF9XTi1kQ0d0SkdCQmNHQV9KeHRZbnl0NFVNM2UxOGZoZzN3NkdLLUoxdDM3UEMxUHVVUW9kc3JjYmt4SnEyTHM1VDVHQjlwQWc0ZUM2SjgyOHMzYThDN0Zna21kU1VURlpKbEVKYjl3UFhVdGNJYTQ1Sm1tc2xodVU2Vmc5WnY5bndQazc4U282dnRFU0hSaWdKSHg?oc=5",
-              "source": "Deadline",
-              "summary": "Box Office Global: Johnny Depp's 'Ebenezer' Richer Abroad with $42M Bow Deadline",
-              "published_at": "2026-11-15T08:00:00+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "デッドラインは、ジョニー・デップ主演『Ebenezer』が海外市場でより好調で、世界公開初週に4200万ドルを記録したと報じている。",
-              "title_ja": "『エベニーザー』海外で好調、世界初週4200万ドル"
-            },
-            {
-              "title": "Johnny Depp’s ‘Ebenezer’ Officially Exceeds Box Office Expectations",
-              "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ1pFZmtNZllRSzNGdkNGeUppVkhldnNLS2gyVFNTek9qenRDcjV5M29WS2c2NEcxMEVUXzdRQnVDRTNsUzNnM0VxS3ZDSFppR2pmTDQ1RGxiSjZHV085bUNkMlZvYWJoM25GTWxQdnpiZXpnV3hoemwyd1MyWVFLcExkZnNTREk?oc=5",
-              "source": "Collider",
-              "summary": "Johnny Depp’s ‘Ebenezer’ Officially Exceeds Box Office Expectations Collider",
-              "published_at": "2026-11-15T08:00:00+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "ジョニー・デップ主演の『エベニーザ』が、事前の興行収入予想を上回る成績を記録したと報じられている。",
-              "title_ja": "デップ主演『エベニーザ』、興行予想を上回る"
-            },
-            {
-              "title": "Johnny Depp comeback movie ‘Ebenezer’ lights up the box office with $42 million",
-              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zZXdRdnpJd3ZxdHRQY3ZQalV1OHNRWUxVNk95Yk5OMTVGWVBscmJ4c1VwT3kzck03Yjlwck9GaUo2YUhRYjRILXByS3MzUV9ndi1tbFVWV3RPZWtIUEVXQ1Y2R1BrUnBVcGJGMzViQmNPVmhwaHl5X2VfZ2RVVk0?oc=5",
-              "source": "Entertainment Weekly",
-              "summary": "Johnny Depp comeback movie ‘Ebenezer’ lights up the box office with $42 million Entertainment Weekly",
-              "published_at": "2026-11-15T08:00:00+00:00",
-              "category": "search",
-              "relation": "same",
-              "relation_label": "同じ話題",
-              "summary_ja": "ジョニー・デップの復帰作『エベニーザ』が興行収入4200万ドルを記録し、好調なスタートを切ったと報じられている。",
-              "title_ja": "デップ復帰作『エベニーザ』、興収4200万ドルの好発進"
-            }
-          ]
         }
       ]
     }
   ],
   "keyword_profile": {
     "すみあお時事": 1.0,
-    "ディズニー": 0.85,
-    "アベンジャーズ": 0.841,
-    "ドゥームズデイ": 0.599,
-    "映画": 0.506,
-    "ファン": 0.426,
-    "興行収入": 0.411,
-    "ウィッシュ": 0.409,
-    "公開": 0.38,
-    "中国": 0.323,
-    "週目": 0.306,
-    "シリーズ": 0.288,
-    "作品": 0.269,
-    "時事": 0.265,
-    "ビリーと魔法のはじまり": 0.259,
-    "MCU": 0.256,
-    "批判": 0.251,
-    "先行上映": 0.233,
-    "ローリング": 0.219,
-    "アニメ": 0.198,
-    "魔法": 0.186,
-    "Jr": 0.185,
-    "配信": 0.185,
-    "ボルトロン": 0.184,
-    "予告編": 0.181,
-    "ドラマ": 0.177,
-    "批評家": 0.175,
-    "デューン": 0.158,
-    "キャスト": 0.156,
-    "キャラ": 0.154
+    "ディズニー": 0.916,
+    "アベンジャーズ": 0.865,
+    "ドゥームズデイ": 0.621,
+    "映画": 0.594,
+    "ファン": 0.425,
+    "ウィッシュ": 0.412,
+    "公開": 0.382,
+    "興行収入": 0.364,
+    "中国": 0.328,
+    "作品": 0.321,
+    "週目": 0.308,
+    "シリーズ": 0.291,
+    "ビリーと魔法のはじまり": 0.26,
+    "MCU": 0.258,
+    "時事": 0.254,
+    "先行上映": 0.24,
+    "批判": 0.232,
+    "ローリング": 0.211,
+    "アニメ": 0.194,
+    "魔法": 0.188,
+    "予告編": 0.182,
+    "ボルトロン": 0.176,
+    "Jr": 0.172,
+    "配信": 0.171,
+    "ドラマ": 0.17,
+    "デューン": 0.164,
+    "エンドゲーム": 0.164,
+    "キャラ": 0.156,
+    "チケット": 0.152
   },
   "keyword_profile_en": {
-    "Disney": 0.85,
-    "Doomsday": 0.599,
-    "Film": 0.506,
-    "Fan": 0.426,
-    "Wish": 0.409,
-    "China": 0.323,
-    "Series": 0.288,
-    "Hexed": 0.259,
-    "MCU": 0.256,
-    "Criticism": 0.251,
-    "Magic": 0.186,
-    "Jr": 0.185,
-    "Webcast": 0.185,
-    "Voltron": 0.184,
-    "Trailer": 0.181,
-    "Drama": 0.177,
-    "Critic": 0.175,
-    "Dune": 0.158,
-    "Cast": 0.156,
-    "Kyara": 0.154,
+    "Disney": 0.916,
+    "Doomsday": 0.621,
+    "Film": 0.594,
+    "Fan": 0.425,
+    "Wish": 0.412,
+    "China": 0.328,
+    "Series": 0.291,
+    "Hexed": 0.26,
+    "MCU": 0.258,
+    "Criticism": 0.232,
+    "Magic": 0.188,
+    "Trailer": 0.182,
+    "Voltron": 0.176,
+    "Jr": 0.172,
+    "Webcast": 0.171,
+    "Drama": 0.17,
+    "Dune": 0.164,
+    "Endgame": 0.164,
+    "Kyara": 0.156,
+    "Ticket": 0.152,
     "Trump": 0.4,
     "White House": 0.4,
     "election": 0.4,
@@ -4288,85 +4300,98 @@
       "published_at": "2026-12-24T13:30:55+00:00",
       "category": "entertainment",
       "coverage": 2,
-      "interest_score": 4.338,
+      "interest_score": 4.415,
       "matched_keywords": [
         "Disney",
         "Doomsday",
         "Film",
         "Marvel"
       ],
-      "title_ja": "ルッソ兄弟「ドゥームズデイは既に監督版」",
-      "summary_ja": "『アベンジャーズ/ドゥームズデイ』の延長版を期待するファンに対し、ジョー＆アンソニー・ルッソ監督は公開版こそが意図した通りの作品で、ディズニーから上映時間の制限もなかったと語ったと報じられている。"
+      "summary_ja": "『アベンジャーズ/ドゥームズデイ』の延長版を期待するファンに対し、ジョー＆アンソニー・ルッソ監督は公開版こそが意図した通りの作品で、ディズニーから上映時間の制限もなかったと語ったと報じられている。",
+      "title_ja": "ルッソ兄弟「ドゥームズデイは既に監督版」"
     },
     {
-      "title": "US, China agree to extend trade truce for six months despite chip tensions",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-      "source": "Reuters",
-      "summary": "US, China agree to extend trade truce for six months despite chip tensions Reuters Trump Secures 6-Month China Trade Truce. Congress May Have Already Ruined It Yahoo Finance U.S., China extend trade truce by six months as Trump weighs AI chip export bill CNBC The World in Brief: America and China extend trade truce; Russia and Ukraine start Christmas ceasefire The Economist U.S., China Extend Trad",
-      "published_at": "2026-12-24T18:42:23+00:00",
+      "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+      "link": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
+      "source": "Al Jazeera",
+      "summary": "The pope also decries the threat of AI and people's 'thirst for profit and success' instead of building together.",
+      "published_at": "2026-12-25T14:29:32+00:00",
       "category": "world",
-      "coverage": 5,
-      "interest_score": 3.962,
+      "coverage": 4,
+      "interest_score": 3.52,
       "matched_keywords": [
-        "China",
-        "Trump",
-        "Russia",
         "Ukraine",
+        "Gaza",
         "AI"
       ],
-      "title_ja": "米中、半導体摩擦でも通商休戦を6カ月延長で合意",
-      "summary_ja": "ロイターなどによると、米国と中国は貿易をめぐる「休戦」を6カ月延長することで合意した。トランプ大統領がAI半導体の輸出規制強化法案を検討する中での動きとされる。"
+      "title_ja": "レオ教皇、クリスマス祝福でガザ・スーダン・ウクライナの苦難に言及",
+      "summary_ja": "レオ教皇がクリスマスの祝福で、ガザ、スーダン、ウクライナでの苦しみを嘆いたと報じられている。あわせてAIの脅威や、共に築くことより「利益と成功への渇き」を優先する風潮にも警鐘を鳴らしたという。"
     },
     {
-      "title": "Avengers Doomsday Director Joe Russo Defends Film as a ‘Kids’ Movie’ After Touting Film as Marvel’s Most Adult",
-      "link": "https://boundingintocomics.com/movies/movie-news/avengers-doomsday-director-joe-russo-defends-film-as-a-kids-movie-after-touting-film-as-marvels-most-adult",
-      "source": "Bounding into comics",
-      "summary": "Just nine days separate two remarkably different descriptions of Avengers: Doomsday from co-director Joe Russo. Before the film arrived in theaters, Russo was touting the latest Marvel Cinematic Universe installment as the most adult movie the studio had ever produced. Now, following a barrage of negative reviews, the director is reminding critics that Marvel movies",
-      "published_at": "2026-12-24T15:30:08+00:00",
-      "category": "entertainment",
-      "coverage": 2,
-      "interest_score": 3.745,
-      "matched_keywords": [
-        "Doomsday",
-        "Film",
-        "Marvel"
-      ],
-      "title_ja": "ルッソ監督、一転「子ども向け映画」と擁護",
-      "summary_ja": "ジョー・ルッソ監督は公開前、『アベンジャーズ/ドゥームズデイ』をマーベル史上最も大人向けと宣伝していたが、酷評を受けた後は「マーベルは子ども向け映画」と述べたと報じられている。"
-    },
-    {
-      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-      "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-      "source": "CNBC",
-      "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
-      "published_at": "2026-12-23T22:12:49+00:00",
-      "category": "business",
-      "coverage": 5,
-      "interest_score": 3.602,
-      "matched_keywords": [
-        "China",
-        "Trump",
-        "AI"
-      ],
-      "title_ja": "米中、通商休戦を6カ月延長　7月10日まで",
-      "summary_ja": "CNBCによると、米中は貿易休戦を7月10日まで延長することで合意した。トランプ大統領はAI半導体の輸出規制を強化する法案を検討しているという。"
-    },
-    {
-      "title": "Joe Russo Says ‘Avengers: Doomsday’ Is a Kids’ Movie, and Marvel Fans Are Not Taking It Well",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwSWFMTkZEb3hDcmV2Zk1hRWhSUzROYVo1MFJnMWdjSWNJcUh0QnBRQUF3ZEo2WDFMZEpTZ3ZVYTNMV3pXTVlSSG8xdkk3T2oxZzNPRzJzMFlsOHcxTjV3TWNR?oc=5",
-      "source": "IMDb",
-      "summary": "Joe Russo Says ‘Avengers: Doomsday’ Is a Kids’ Movie, and Marvel Fans Are Not Taking It Well IMDb The Russo Brothers on ‘Avengers: Doomsday’ The New York Times Joe Russo Says ‘Yes, and?’ to Accusation That the MCU Is Just for Kids Vulture ‘Avengers: Doomsday’ Directors Confront Those Deaths and Bad Reviews: ‘People Forget These Are Kids’ Movies’ and Must Appeal to the ‘10-Year-Old in Us’ Variety J",
-      "published_at": "2026-12-24T07:17:59+00:00",
+      "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM1F2Y3U0aHl6Umt5SEotNUlkMkxDaHRVaGFLN0RQd0EwM3U2RHIwazBTMlU1TTl2cE1zNGFrdkxDQzVMNXFGcHN4NVhBSFpfQ0R0eVFFSXVZOVVWSkJQSlBYUk51dWdyOFBjMVNqVEd4bmJtVDRQRmJvOGxGNS1uMEFFNFBON2VnZnc?oc=5",
+      "source": "Yahoo",
+      "summary": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation Yahoo See more headlines & perspectives on Google News",
+      "published_at": "2026-12-25T12:29:29+00:00",
       "category": "world",
       "coverage": 3,
-      "interest_score": 3.452,
+      "interest_score": 3.454,
       "matched_keywords": [
-        "Doomsday",
-        "MCU",
-        "Marvel"
+        "China",
+        "Trump",
+        "AI"
       ],
-      "title_ja": "「子ども向け映画」発言にマーベルファン反発",
-      "summary_ja": "ジョー・ルッソ監督が『アベンジャーズ/ドゥームズデイ』を子ども向け映画だと述べたことに、ファンが反発していると複数メディアが報じている。監督は酷評や劇中の死についても言及したとされる。"
+      "title_ja": "トランプ氏、対中AI半導体規制法案に署名へ　中国は報復を警告",
+      "summary_ja": "トランプ米大統領が、中国によるAI半導体へのアクセスを制限する法案に署名する見通しと報じられている。これに対し中国側は報復措置を警告しているという。"
+    },
+    {
+      "title": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation",
+      "link": "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/",
+      "source": "The Japan Times",
+      "summary": "The development raises the prospect of renewed trade tensions between the world's two biggest economies.",
+      "published_at": "2026-12-25T15:26:00+09:00",
+      "category": "japan",
+      "coverage": 2,
+      "interest_score": 3.32,
+      "matched_keywords": [
+        "China",
+        "Trump",
+        "AI"
+      ],
+      "title_ja": "トランプ氏、中国のAI半導体入手を制限する法案に署名へ",
+      "summary_ja": "トランプ大統領が中国のAI半導体へのアクセスを制限する法案に署名する見込みで、中国は報復を示唆していると報じられている。世界1位と2位の経済大国間で貿易摩擦が再燃する可能性があるとしている。"
+    },
+    {
+      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+      "published_at": "2026-12-25T16:09:00+00:00",
+      "category": "world",
+      "coverage": 4,
+      "interest_score": 3.168,
+      "matched_keywords": [
+        "Ukraine",
+        "Gaza"
+      ],
+      "title_ja": "レオ教皇、クリスマスの祝福でウクライナ・ガザ・スーダンの子どもに祈り",
+      "summary_ja": "レオ教皇がクリスマスの祝福で、ウクライナ、ガザ、スーダンの子どもたちのために祈ったと報じられている。続く紛争の「闇」に加え、孤独な人々やホームレスの苦しみにも言及したという。"
+    },
+    {
+      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+      "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+      "source": "NPR",
+      "summary": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
+      "published_at": "2026-12-25T07:21:37-05:00",
+      "category": "world",
+      "coverage": 4,
+      "interest_score": 3.168,
+      "matched_keywords": [
+        "Ukraine",
+        "Gaza"
+      ],
+      "title_ja": "レオ14世、クリスマスメッセージで子どもたちの苦難を嘆く",
+      "summary_ja": "レオ14世は恒例のクリスマスメッセージで、ウクライナ、ガザ、スーダンの子どもたちが耐える「闇と寒さ」を嘆いたと報じられている。世界の良心の目覚めを呼びかけたという。"
     },
     {
       "title": "Disney Reverses Course on ‘Avengers: Doomsday’ Post-Credits Paywall After Fan Backlash",
@@ -4376,7 +4401,7 @@
       "published_at": "2026-12-23T13:30:11+00:00",
       "category": "entertainment",
       "coverage": 1,
-      "interest_score": 3.394,
+      "interest_score": 3.166,
       "matched_keywords": [
         "Disney",
         "Doomsday",
@@ -4387,38 +4412,21 @@
       "title_ja": "ディズニー、『アベンジャーズ／ドゥームズデイ』ポストクレジット有料化を撤回"
     },
     {
-      "title": "Avengers: Doomsday needs about $2.53 billion to break even, Forbes analysis estimates",
-      "link": "https://boundingintocomics.com/movies/movie-news/avengers-doomsday-needs-about-2-53-billion-to-break-even-forbes-analysis-estimates",
-      "source": "Bounding into comics",
-      "summary": "Avengers: Doomsday may need to become one of the three highest-grossing movies in cinematic history just to break even at the worldwide box office, according to a new financial analysis published by Forbes. The report comes just one day after an investigation revealed that The Walt Disney Company had exercised a legal accounting loophole to",
-      "published_at": "2026-12-23T16:54:51+00:00",
-      "category": "entertainment",
-      "coverage": 2,
-      "interest_score": 3.302,
-      "matched_keywords": [
-        "Disney",
-        "Doomsday",
-        "box office"
-      ],
-      "summary_ja": "フォーブスの新たな財務分析として、『アベンジャーズ／ドゥームズデイ』は世界興行収入で採算を取るために史上3位以内の成績が必要になる可能性があると報じられた。前日にはディズニーが合法的な会計上の抜け道を使ったとの調査報道も出ていたという。",
-      "title_ja": "『ドゥームズデイ』損益分岐点は約25.3億ドル、フォーブス試算"
-    },
-    {
-      "title": "Avengers Doomsday May Need $2.5 Billion Just to Break Even According to New Forbes Analysis",
-      "link": "https://thatparkplace.com/avengers-doomsday-break-even/",
+      "title": "Disney Put the ‘Avengers: Doomsday’ Post-Credits Scene Behind a Paywall, So One Theater Made Its Own",
+      "link": "https://thatparkplace.com/disney-put-the-avengers-doomsday-post-credits-scene-behind-a-paywall-so-one-theater-made-its-own/",
       "source": "That park place",
-      "summary": "Avengers: Doomsday may need to become one of the three highest-grossing movies in cinematic history just to break even at the worldwide box office, according to a new financial analysis published by Forbes. The report comes just one day after an investigation revealed that The Walt Disney Company had exercised a legal accounting loophole to […] The post Avengers Doomsday May Need $2.5 Billion Just",
-      "published_at": "2026-12-23T16:54:51+00:00",
+      "summary": "While many in Hollywood may be losing sleep over the prospect of artificial intelligence allowing ordinary creators to compete with major movie studios, one small-town projectionist has demonstrated that sometimes all it takes is a paper puppet on a stick. The post Disney Put the ‘Avengers: Doomsday’ Post-Credits Scene Behind a Paywall, So One Theater Made Its Own appeared first on That Park Place",
+      "published_at": "2026-12-25T14:30:37+00:00",
       "category": "entertainment",
-      "coverage": 2,
-      "interest_score": 3.302,
+      "coverage": 1,
+      "interest_score": 3.148,
       "matched_keywords": [
         "Disney",
         "Doomsday",
-        "box office"
+        "Hollywood"
       ],
-      "summary_ja": "ザット・パーク・プレイスは、フォーブスの分析として同作が採算達成に史上3位級の世界興収を要する可能性を伝えた。前日にはディズニーが合法的な会計上の抜け道を使ったとする調査報道があったとしている。",
-      "title_ja": "『アベンジャーズ／ドゥームズデイ』損益分岐に25億ドル必要か"
+      "title_ja": "ディズニーが『アベンジャーズ』ポスト・クレジット有料化、劇場が自作で対抗",
+      "summary_ja": "ディズニーが『アベンジャーズ／ドゥームズデイ』のポスト・クレジット映像を有料化したのに対し、ある小さな町の映写技師が紙の人形を使った自作版を上映したと報じられている。"
     },
     {
       "title": "Russo Brothers Confirm ‘Avengers: Doomsday’ Is Already Their Director’s Cut",
@@ -4428,117 +4436,131 @@
       "published_at": "2026-12-24T13:30:55+00:00",
       "category": "entertainment",
       "coverage": 2,
-      "interest_score": 3.068,
+      "interest_score": 3.117,
       "matched_keywords": [
         "Doomsday",
         "Film",
         "Marvel"
       ],
-      "title_ja": "ルッソ兄弟、公開版が既に監督版と明言",
-      "summary_ja": "ルッソ兄弟は『アベンジャーズ/ドゥームズデイ』について、観客が見たものが意図した通りの版だと説明。延長版を期待する声に応える形で、ディレクターズカットの公開を否定したと報じられている。"
+      "summary_ja": "ルッソ兄弟は『アベンジャーズ/ドゥームズデイ』について、観客が見たものが意図した通りの版だと説明。延長版を期待する声に応える形で、ディレクターズカットの公開を否定したと報じられている。",
+      "title_ja": "ルッソ兄弟、公開版が既に監督版と明言"
     },
     {
-      "title": "‘Doomsday’ Tying With ‘Brand New Day’ As Fastest To Half Billion At Domestic Box Office",
-      "link": "https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127/",
-      "source": "Deadline",
-      "summary": "Typically Christmas Eve is one of the sluggish days at the box office, but when there’s a monster on the marquee, it’s a ho-ho-ho lotta business. Today, within clear sight, Disney/Marvel Studio’s will see Avengers: Doomsday cross $500 million at the domestic box office in its 7th day. Doomsday ties the record as the fastest […]",
-      "published_at": "2026-12-24T17:19:21+00:00",
+      "title": "Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews",
+      "link": "https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/",
+      "source": "Variety",
+      "summary": "“Avengers: Doomsday” dominated at the box office on Christmas Eve, with Disney’s Marvel sequel unwrapping $24.2 million on Thursday from 4,020 North American theaters. “Doomsday” will easily tower over the competition with projections of $115 million to $130 million in its sophomore outing. So far, the comic book epic has grossed $519 million domestically and […]",
+      "published_at": "2026-12-25T18:37:40+00:00",
       "category": "entertainment",
       "coverage": 1,
-      "interest_score": 3.018,
+      "interest_score": 3.081,
       "matched_keywords": [
         "Disney",
         "Doomsday",
         "Marvel",
         "box office"
       ],
-      "title_ja": "『ドゥームズデイ』北米5億ドル、最速タイ",
-      "summary_ja": "デッドラインによると、ディズニー／マーベルの『アベンジャーズ/ドゥームズデイ』が公開7日目で北米興収5億ドルを突破する見込みで、『ブランド・ニュー・デイ』と並ぶ最速記録になるという。"
+      "title_ja": "クリスマスイブ興収、『アベンジャーズ』が2400万ドルで首位",
+      "summary_ja": "ディズニー／マーベルの『アベンジャーズ／ドゥームズデイ』が北米4020館でクリスマスイブに2420万ドルを稼ぎ首位だったと報じられている。公開2週目は1億1500万〜1億3000万ドルと予測され、北米累計は5億1900万ドルに達したという。"
     },
     {
-      "title": "‘Avengers: Doomsday’ and ‘Dune: Part Three’ Push India’s Record Box Office Year Even Higher as Multiplex Execs Bet on Hollywood Growth: ‘The Fandom for Franchises Has Gone to Another Level’",
-      "link": "https://variety.com/2026/film/box-office/avengers-doomsday-india-record-box-office-year-higher-1236984187/",
-      "source": "Variety",
-      "summary": "India’s biggest box office year on record has been built on fuller cinemas as well as costlier tickets, according to executives at multiplex chains PVR Inox and Cinepolis India, who also see Hollywood taking a larger slice of the market. Films released from January through November grossed INR14,471 crore ($1.56 billion), up 24% on the […]",
-      "published_at": "2026-12-24T09:56:33+00:00",
-      "category": "entertainment",
-      "coverage": 1,
-      "interest_score": 2.941,
-      "matched_keywords": [
-        "Doomsday",
-        "Dune",
-        "Hollywood",
-        "box office"
-      ],
-      "title_ja": "インド映画興収が過去最高　ハリウッド作品が牽引",
-      "summary_ja": "バラエティによると、『アベンジャーズ/ドゥームズデイ』や『デューン3』がインドの記録的な興収を押し上げた。1〜11月の興収は1447億ルピー（約15.6億ドル）で前年比24％増という。"
-    },
-    {
-      "title": "US and China agree to extend trade truce by six months",
-      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "published_at": "2026-12-24T14:25:11+00:00",
+      "title": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
+      "link": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action",
+      "source": "© Yamil Lage, AFP",
+      "summary": "China on Friday urged the US to cease all threats of force against Cuba and said it would \"firmly support\" the island in safeguarding its national sovereignty. The comments came after US President Donald Trump said he would decide in the \"next couple of weeks\" whether launching military operations in Cuba was necessary.",
+      "published_at": "2026-12-25T08:22:34+00:00",
       "category": "world",
-      "coverage": 5,
-      "interest_score": 2.842,
+      "coverage": 4,
+      "interest_score": 3.041,
       "matched_keywords": [
         "China",
         "Trump"
       ],
-      "title_ja": "米中、通商休戦を6カ月延長で合意",
-      "summary_ja": "BBCによると、米国と中国は貿易休戦を6カ月延長することで合意した。トランプ大統領が半導体規制の強化を検討しており、中国側が批判している最中の動きだとしている。"
+      "title_ja": "中国、対キューバ「武力の威嚇をやめよ」と米国に要求",
+      "summary_ja": "中国は26日、米国に対しキューバへの武力による威嚇をすべてやめるよう求め、主権を守るキューバを「断固支持する」と表明したと報じられている。トランプ大統領がキューバでの軍事作戦の要否を「数週間以内に」判断すると述べたことを受けたもの。"
     },
     {
-      "title": "U.S. and China agree to extend their trade truce for 6 months",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-      "source": "NPR",
-      "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
-      "published_at": "2026-12-24T01:33:05-05:00",
-      "category": "world",
-      "coverage": 5,
-      "interest_score": 2.842,
-      "matched_keywords": [
-        "China",
-        "tariff"
-      ],
-      "title_ja": "米中、関税休戦を6カ月延長",
-      "summary_ja": "NPRによると、米中は低い関税水準の維持と輸出規制の緩和で合意した。EVや戦闘機、ミサイルの製造に不可欠な中国産レアアースの規制緩和も含まれるという。"
-    },
-    {
-      "title": "U.S. and China agree to extend trade truce by another six months",
-      "link": "https://www.japantimes.co.jp/business/2026/12/24/us-china-trade-truce-six-months/",
-      "source": "The Japan Times",
-      "summary": "The move marks a fresh attempt at detente between the world's two largest economies on trade.",
-      "published_at": "2026-12-24T10:31:00+09:00",
-      "category": "japan",
-      "coverage": 5,
-      "interest_score": 2.693,
-      "matched_keywords": [
-        "China"
-      ],
-      "title_ja": "米中、通商休戦をさらに6カ月延長",
-      "summary_ja": "ジャパンタイムズによると、米中は貿易休戦をさらに6カ月延長することで合意した。世界二大経済大国による通商面での新たな緊張緩和の試みとされる。"
-    },
-    {
-      "title": "Disney’s Live-Action ‘Beauty and the Beast’ Cost Nearly $800 Million Despite Reported $160 Million Budget",
-      "link": "https://thatparkplace.com/disneys-live-action-beauty-and-the-beast-cost-nearly-800-million-despite-reported-160-million-budget/",
-      "source": "That park place",
-      "summary": "When Disney released its live-action remake of Beauty and the Beast in 2017, the film earned nearly $1.26 billion at the worldwide box office against a reported production budget of $160 million. The post Disney’s Live-Action ‘Beauty and the Beast’ Cost Nearly $800 Million Despite Reported $160 Million Budget appeared first on That Park Place .",
-      "published_at": "2026-12-24T14:30:41+00:00",
+      "title": "Avengers Doomsday Director Joe Russo Defends Film as a ‘Kids’ Movie’ After Touting Film as Marvel’s Most Adult",
+      "link": "https://boundingintocomics.com/movies/movie-news/avengers-doomsday-director-joe-russo-defends-film-as-a-kids-movie-after-touting-film-as-marvels-most-adult",
+      "source": "Bounding into comics",
+      "summary": "Just nine days separate two remarkably different descriptions of Avengers: Doomsday from co-director Joe Russo. Before the film arrived in theaters, Russo was touting the latest Marvel Cinematic Universe installment as the most adult movie the studio had ever produced. Now, following a barrage of negative reviews, the director is reminding critics that Marvel movies",
+      "published_at": "2026-12-24T15:30:08+00:00",
       "category": "entertainment",
       "coverage": 1,
-      "interest_score": 2.648,
+      "interest_score": 2.977,
+      "matched_keywords": [
+        "Doomsday",
+        "Film",
+        "Marvel"
+      ],
+      "summary_ja": "ジョー・ルッソ監督は公開前、『アベンジャーズ/ドゥームズデイ』をマーベル史上最も大人向けと宣伝していたが、酷評を受けた後は「マーベルは子ども向け映画」と述べたと報じられている。",
+      "title_ja": "ルッソ監督、一転「子ども向け映画」と擁護"
+    },
+    {
+      "title": "‘One-Punch Man’ Season 3 Part 2 Lands at Crunchyroll, Disney+, Hulu and Netflix as Viz Media Unveils International Streaming Plans (EXCLUSIVE)",
+      "link": "https://variety.com/2026/tv/news/one-punch-man-season-3-part-2-streaming-homes-outside-japan-1236984228/",
+      "source": "Variety",
+      "summary": "“One-Punch Man,” the anime about a hero who can beat anyone with a single blow, has lined up its international streaming homes, with Crunchyroll, Disney+, Hulu and Netflix set to carry the second part of its third season from Jan. 9, the same day it premieres in Japan. Viz Media announced the rollout. There are […]",
+      "published_at": "2026-12-25T09:00:00+00:00",
+      "category": "entertainment",
+      "coverage": 1,
+      "interest_score": 2.893,
       "matched_keywords": [
         "Disney",
-        "Film",
-        "box office"
+        "Japan",
+        "Netflix"
       ],
-      "title_ja": "実写『美女と野獣』、総費用8億ドル近くか",
-      "summary_ja": "2017年公開のディズニー実写版『美女と野獣』は世界興収約12億6000万ドル、公表製作費1億6000万ドルだったが、実際の費用は8億ドル近くに上ったと報じられている。"
+      "title_ja": "『ワンパンマン』3期後半、クランチロールやネトフリで配信へ",
+      "summary_ja": "アニメ『ワンパンマン』第3期後半が、日本と同じ1月9日からクランチロール、Disney+、Hulu、Netflixで国際配信されるとViz Mediaが発表したと報じられている。"
+    },
+    {
+      "title": "Pope Leo highlights suffering in Ukraine, Gaza and Sudan in Christmas address",
+      "link": "https://thehill.com/policy/international/6302231-pope-leo-christmas-address/",
+      "source": "The Hill",
+      "summary": "Pope Leo XIV highlighted the suffering of children in Ukraine, Gaza and Sudan amid war and humanitarian crises in his Christmas Day address, calling for the “awakening” of conscience. “Let us wake up, let us rise and let us recover our awareness of what it means to be human and to act with humanity,” the pope...",
+      "published_at": "2026-12-25T16:10:02+00:00",
+      "category": "us_politics",
+      "coverage": 4,
+      "interest_score": 2.88,
+      "matched_keywords": [
+        "Ukraine",
+        "Gaza"
+      ],
+      "title_ja": "レオ教皇、クリスマス演説でウクライナ・ガザ・スーダンの苦難訴え",
+      "summary_ja": "レオ14世はクリスマスの演説で、戦争と人道危機下にあるウクライナ、ガザ、スーダンの子どもたちの苦しみに光を当てたと報じられている。「目を覚まし、人間であることの意味を取り戻そう」と良心の覚醒を呼びかけたという。"
+    },
+    {
+      "title": "Netflix Quietly Scrubs Widely Mocked AI Scene From Its New David Fincher Film",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSFZuRUFaVUFqcHlxOElOSkVxSzgxbDBQNXZKaE5IVkhqbFJfUDRtWUVpVjFScEZlNnE4aFU5cDF1TkZPc1JESF9LLVpuUElsNjVLM3I1RTBGTnRUejBqVWl6Mk84RUVpOGNPY0UwMDB3NmNqcFl5bTBtcTkwRmZwclhsYjctMGNf?oc=5",
+      "source": "Futurism",
+      "summary": "Netflix Quietly Scrubs Widely Mocked AI Scene From Its New David Fincher Film Futurism Pitt, Tarantino, Fincher: The Hollywood Dream Team Behind ‘Cliff Booth’ WSJ The Adventures of Cliff Booth by Quentin Tarantino review – spot the differences from the film The Guardian Netflix’s ‘Cliff Booth’ Quietly Changes the Infamous AI Backwards Wagon Shot What's on Netflix 'The Further Mis-Adventures of Cli",
+      "published_at": "2026-12-25T12:01:00+00:00",
+      "category": "world",
+      "coverage": 1,
+      "interest_score": 2.853,
+      "matched_keywords": [
+        "Film",
+        "Hollywood",
+        "Netflix",
+        "AI"
+      ],
+      "title_ja": "ネットフリックス、フィンチャー新作のAIシーンを静かに削除",
+      "summary_ja": "ネットフリックスが、デビッド・フィンチャー監督の新作映画で批判を浴びたAI利用とみられるシーンを静かに修正・削除したと報じられている。問題視されたのは荷馬車が逆向きに動く場面だという。"
     }
   ],
   "japan_in_overseas": [
+    {
+      "title": "Imperial provisionally backs 'final' $38.5 billion Altria, Japan Tobacco takeover offer",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYmxQZHRjZEJzTGs2dVpZTHlySXZrZ3JYalFOV2dXcEFYVVVTUDZSNFZKZkpXVlllRTNGdUY4R1pQbHB1NV9FdXhpQW4yYkFmaVVmaTVCcU56bGliejV3N25ldlMyMlN2azlXYlJOOEtPc19rMVY5X2owbTljcjV5R0dSOUlzV2t2ejl4VWppamtqLUdXVzJhLW5RODJ2V3pER19IWWZXME5rWjA0emd5eUpIUjdqWkFvVUZhbWZUaldVLThfTWc?oc=5",
+      "source": "Reuters",
+      "summary": "Imperial provisionally backs 'final' $38.5 billion Altria, Japan Tobacco takeover offer Reuters",
+      "published_at": "2026-12-24T15:13:04+00:00",
+      "category": "search",
+      "coverage": 5,
+      "interest_score": 1.678,
+      "summary_ja": "ロイターによると、英インペリアルは、アルトリアと日本たばこによる385億ドルの「最終」買収提案を暫定的に支持する姿勢を示したという。",
+      "title_ja": "インペリアル、385億ドルの買収提案を暫定支持"
+    },
     {
       "title": "Altria, Japan Tobacco lift Imperial bid to $38 billion with 'final' offer",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaUszMHprQ0VsMVFpbzZiOGRTSFNoS1FocGlBV1FUOXVmSE1DS09VYk0yWjhxQ3pNelZTZ0ROaUdmbXdtR3ZvczJwRDZSMWg0bi1kamVQMkU2R0FSTUwtMGxfTzBlZ3M0NDRvYkZaVnNXc2FtdVRSQjZxUFpOSzBGaUhWV1M4eW5vdE9EcVFWQW9DaEJuNjd4c0dZZUNkRnZQSWNFTnpCYnNGenRaSmcyTVFVcUJGZlFhQjRoTXUtSQ?oc=5",
@@ -4547,7 +4569,7 @@
       "published_at": "2026-12-23T17:19:48+00:00",
       "category": "search",
       "coverage": 6,
-      "interest_score": 1.766,
+      "interest_score": 1.648,
       "summary_ja": "ロイターによると、米アルトリアと日本たばこ産業（JT）はインペリアルへの買収提案額を380億ドルに引き上げ、「最終」提案として示した。",
       "title_ja": "アルトリアとJT、インペリアル買収を380億ドルに引き上げ「最終提案」"
     },
@@ -4559,7 +4581,7 @@
       "published_at": "2026-12-23T14:30:00+00:00",
       "category": "search",
       "coverage": 6,
-      "interest_score": 1.752,
+      "interest_score": 1.634,
       "summary_ja": "米アルトリアと日本たばこ産業(JT)が、英たばこ大手インペリアル・ブランズの買収に向け386億ドル規模の「最終」提案を行ったとウォール・ストリート・ジャーナルが報じている。",
       "title_ja": "アルトリアと日本たばこ、インペリアルに386億ドルの最終提案"
     },
@@ -4571,31 +4593,19 @@
       "published_at": "2026-12-23T13:37:25+00:00",
       "category": "search",
       "coverage": 6,
-      "interest_score": 1.747,
+      "interest_score": 1.63,
       "summary_ja": "米アルトリアと日本たばこ産業が、英インペリアル・ブランズの買収に向けた最終的な提案を行ったとフィナンシャル・タイムズが報じている。",
       "title_ja": "アルトリアとJT、インペリアル買収で最終入札"
-    },
-    {
-      "title": "Imperial provisionally backs 'final' $38.5 billion Altria, Japan Tobacco takeover offer",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYmxQZHRjZEJzTGs2dVpZTHlySXZrZ3JYalFOV2dXcEFYVVVTUDZSNFZKZkpXVlllRTNGdUY4R1pQbHB1NV9FdXhpQW4yYkFmaVVmaTVCcU56bGliejV3N25ldlMyMlN2azlXYlJOOEtPc19rMVY5X2owbTljcjV5R0dSOUlzV2t2ejl4VWppamtqLUdXVzJhLW5RODJ2V3pER19IWWZXME5rWjA0emd5eUpIUjdqWkFvVUZhbWZUaldVLThfTWc?oc=5",
-      "source": "Reuters",
-      "summary": "Imperial provisionally backs 'final' $38.5 billion Altria, Japan Tobacco takeover offer Reuters",
-      "published_at": "2026-12-24T15:13:04+00:00",
-      "category": "search",
-      "coverage": 5,
-      "interest_score": 1.697,
-      "title_ja": "インペリアル、385億ドルの買収提案を暫定支持",
-      "summary_ja": "ロイターによると、英インペリアルは、アルトリアと日本たばこによる385億ドルの「最終」買収提案を暫定的に支持する姿勢を示したという。"
     },
     {
       "title": "Altria and Japan Tobacco table ‘final’ £30bn offer for Imperial",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQjBWbTUyOTVCU2tXWm9rM2h0RmlpZHJEcTBLRy1jYUdvODh4MFUyMWtPREhqYl9fNU8zTkxSNG1ZdUduNjFKZUIwekVVSmFESEVvMjUyRHFwc1Z1WUVqaERMUm4zdXB3WUJYT3VMeS1fcVJOZUJhNnJLTjVBY1ZvUzFSdWRUX2NMbXBtdg?oc=5",
       "source": "City AM",
       "summary": "Altria and Japan Tobacco table ‘final’ £30bn offer for Imperial City AM",
-      "published_at": "2026-12-23T14:35:44+00:00",
+      "published_at": "2026-12-23T15:07:05+00:00",
       "category": "search",
       "coverage": 5,
-      "interest_score": 1.674,
+      "interest_score": 1.564,
       "summary_ja": "米アルトリアと日本たばこ産業が、英インペリアル・ブランズ買収に向け300億ポンド規模の「最終」提案を提示したとシティAMが伝えている。",
       "title_ja": "アルトリアとJT、インペリアルに300億ポンドの「最終」提案"
     },
@@ -4607,33 +4617,9 @@
       "published_at": "2026-12-23T14:38:26+00:00",
       "category": "search",
       "coverage": 5,
-      "interest_score": 1.674,
+      "interest_score": 1.562,
       "summary_ja": "米アルトリアと日本たばこ産業が、英たばこ大手インペリアル・ブランズに対し310億ポンドの「最終」買収提案を行ったとタイムズ紙が報じている。",
       "title_ja": "アルトリアとJT、インペリアルに310億ポンドの「最終」提案"
-    },
-    {
-      "title": "North Korea criticises Japan’s ‘reckless’ new military buildup",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQjNEZ2QwU2hwSjFOMG56MU12dFNrRlNQelY5bktNZUFIS1FyWjlXdDZyVXN1b1hyb3U5TzI3aWdyc2FTMzk0M2hRaVpOQTJtOVM2Mzg1dURNaHJSSVZocVVUbldjNWpySTd3S09sNGxZRlNYdi1fZGl6ZmFHWmYxSmdXY2VScW9tQUFLMVowVGMxdjhaUnZKd0RKNTJWRzlT?oc=5",
-      "source": "The Independent",
-      "summary": "North Korea criticises Japan’s ‘reckless’ new military buildup The Independent",
-      "published_at": "2026-12-24T09:50:00+00:00",
-      "category": "search",
-      "coverage": 3,
-      "interest_score": 1.475,
-      "title_ja": "北朝鮮、日本の「無謀な」軍備増強を非難",
-      "summary_ja": "インディペンデント紙によると、北朝鮮が日本の新たな軍備増強を「無謀」だと批判した。"
-    },
-    {
-      "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
-      "link": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
-      "source": "The Guardian",
-      "summary": "Pyongyang issues statement days after Japan announced a national security overhaul and defence budget increase North Korea has denounced Japan’s new security strategy, describing its planned military buildup as “reckless” and warning the move could make Japan a target, the country’s state news agency reported on Wednesday. In a statement released by the Korean Central News Agency, a foreign minist",
-      "published_at": "2026-12-23T05:12:59+00:00",
-      "category": "world",
-      "coverage": 3,
-      "interest_score": 1.418,
-      "summary_ja": "日本が安全保障戦略の見直しと防衛予算増額を発表した数日後、北朝鮮が国営の朝鮮中央通信を通じて声明を出し、日本の軍備増強を「無謀」と非難、日本自身が標的になり得ると警告したと報じられている。",
-      "title_ja": "北朝鮮、日本の「無謀な」軍拡は緊張高めると非難"
     },
     {
       "title": "Altria, Japan Tobacco Lift Imperial Bid to About £29 Billion",
@@ -4643,21 +4629,33 @@
       "published_at": "2026-12-21T16:59:35+00:00",
       "category": "search",
       "coverage": 4,
-      "interest_score": 1.376,
-      "title_ja": "アルトリアとJT、インペリアル買収額を約290億ポンドに引き上げ",
-      "summary_ja": "ブルームバーグによると、アルトリアと日本たばこ産業（JT）は英インペリアルへの買収提示額を約290億ポンドに引き上げたと報じられている。"
+      "interest_score": 1.27,
+      "summary_ja": "ブルームバーグによると、アルトリアと日本たばこ産業（JT）は英インペリアルへの買収提示額を約290億ポンドに引き上げたと報じられている。",
+      "title_ja": "アルトリアとJT、インペリアル買収額を約290億ポンドに引き上げ"
     },
     {
       "title": "Imperial Brands Turns Down Altria, Japan Tobacco’s Sweetened $37 Billion Bid",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeERzaWFiWGlqbTladUV3QkZ3bHZZV0Vpck1fZHpFVG8zb0MwYndWTDdrN1BQNzNVaFlEa3JuMFNpU3J4bjQ4Ym1uSTZsQ3V6dl9KMVM4NFZ5VGI0QmFpVVlBZlV5TVB3ZlVtMm41TzQyd3gtdnoxcjczbEVJOVI5SFp0RDJRRU9VZkY1dTI2TVFzcmRVLUpBNnR5bktYUFc5MHZZS18xSTBIUQ?oc=5",
       "source": "WSJ",
       "summary": "Imperial Brands Turns Down Altria, Japan Tobacco’s Sweetened $37 Billion Bid WSJ",
-      "published_at": "2026-12-21T15:52:00+00:00",
+      "published_at": "2026-12-21T16:35:14+00:00",
       "category": "search",
       "coverage": 4,
-      "interest_score": 1.371,
+      "interest_score": 1.269,
       "summary_ja": "英たばこ大手インペリアル・ブランズが、米アルトリアと日本たばこ産業による条件を引き上げた370億ドル規模の買収提案を拒否したとウォール・ストリート・ジャーナルが報じた。",
       "title_ja": "インペリアル・ブランズ、アルトリアとJTの370億ドル増額提案を拒否"
+    },
+    {
+      "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUXh5eC14T1p5Uy1ld1Z6RFI0OFJBQXRkSnJQZW4tT2pVRHlHY2FIZVRBSjVmVjM1REQzMTJEVkNCYnM3ZEhBd0FNbVU3MldEbHhDWHlSd2xBQVQzMDZWc1p5ZVZpMnNHYWtzRHZjNUp4YVhRYzRKRkFYNUxiQzNGc2NGYkRsZw?oc=5",
+      "source": "The Block",
+      "summary": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs The Block",
+      "published_at": "2026-12-24T08:25:00+00:00",
+      "category": "search",
+      "coverage": 2,
+      "interest_score": 1.261,
+      "title_ja": "Ondo Financeとみずほ系、日本のETFトークン化を検討",
+      "summary_ja": "ブロックチェーン企業Ondo Financeとみずほ系の資産運用会社が、日本のETFのトークン化を共同で検討すると報じられている。"
     },
     {
       "title": "Japan's 2027 cherry blossom forecast",
@@ -4667,9 +4665,45 @@
       "published_at": "2026-12-23T17:02:47+00:00",
       "category": "search",
       "coverage": 2,
-      "interest_score": 1.292,
-      "title_ja": "2027年の日本の桜開花予想",
-      "summary_ja": "旅行情報サイト「The Points Guy」が、2027年の日本の桜の開花予想を取り上げていると報じている。"
+      "interest_score": 1.206,
+      "summary_ja": "旅行情報サイト「The Points Guy」が、2027年の日本の桜の開花予想を取り上げていると報じている。",
+      "title_ja": "2027年の日本の桜開花予想"
+    },
+    {
+      "title": "Ondo Finance and Asset Management One Partner to Explore Tokenizing Japanese ETFs",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TVkM5QzlTX3RPSmJLZGNLdmc4em1aWGZWeFphX1VYTGkxRE91eGVoSU10NlFnZXhsY1RmdElkZFZKNGxraWJjZkF3Zld5bUNWQmJPQVFrdFp1WWxkMVJKRkhXNTlaZXpPZ1UyYnJsZWk?oc=5",
+      "source": "Ondo Finance",
+      "summary": "Ondo Finance and Asset Management One Partner to Explore Tokenizing Japanese ETFs Ondo Finance",
+      "published_at": "2026-12-23T14:49:47+00:00",
+      "category": "search",
+      "coverage": 2,
+      "interest_score": 1.198,
+      "title_ja": "Ondo Financeとアセットマネジメントone、日本ETFのトークン化で提携",
+      "summary_ja": "Ondo Financeとアセットマネジメントoneが提携し、日本のETFのトークン化を検討すると発表したとしている。"
+    },
+    {
+      "title": "Japan Says US Chip Curbs Could Hurt Others’ Sovereignty",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObmpTb1E5bXpiMHA2NGZNS3BZWnFFUkxyU3NTaG1tWUVTTkt4OTg3MmFBNVlSYVlrR1k4NnBNY1poTGxPQU44dFJnZGtuTURVblU3MEpNUUlmT0QwZjJXSUYtNXVHSVJ1bXhEcXlXOGFOaVVpc1BVN1JoYmp3b3d4Ui1EOGhoX0FGckhKc0hEUnVjNGx5Y21IUkZjSTNKVDBYNWRRMWY2U0Z2a2VCdGNBZTlR?oc=5",
+      "source": "Bloomberg.com",
+      "summary": "Japan Says US Chip Curbs Could Hurt Others’ Sovereignty Bloomberg.com",
+      "published_at": "2026-12-23T09:44:45+00:00",
+      "category": "search",
+      "coverage": 2,
+      "interest_score": 1.179,
+      "title_ja": "日本、米の半導体規制「他国の主権を損なう恐れ」",
+      "summary_ja": "日本政府が、米国による半導体輸出規制が他国の主権を損なう可能性があるとの見解を示したと報じられている。"
+    },
+    {
+      "title": "North Korea threatens to target Japan over 'reckless' military buildup, KCNA says",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZkhIdWV3TGRzQlozTUQ4ZEliR1FXSUNRMDVISU9KTTl3TkRRZHVEU1V0aWZfOGstQTdpaHNVYzJoSGh6dzU4NEFmV3JJQUNmNE5FcnBJY0JMeTU3M1dpQnFJS0o0V2Frb1NXd2NSVjBHQmJacWNJT3pEckdQV01pTkMxd1JWMzVRTU1mMGtwS2Y3QmZHdmVqSk0xUHZMbDUyTl9YbE1INS11aWNTR2RELUxEcm8?oc=5",
+      "source": "Euronews.com",
+      "summary": "North Korea threatens to target Japan over 'reckless' military buildup, KCNA says Euronews.com",
+      "published_at": "2026-12-23T08:12:36+00:00",
+      "category": "search",
+      "coverage": 2,
+      "interest_score": 1.174,
+      "title_ja": "北朝鮮、日本の「無謀な」軍備増強を非難し標的にすると威嚇",
+      "summary_ja": "北朝鮮が、日本の「無謀な」軍備増強を理由に日本を標的にすると威嚇したと、朝鮮中央通信（KCNA）が伝えたと報じられている。"
     },
     {
       "title": "Imperial Brands rejects sweetened $38 billion takeover proposal from Altria, Japan Tobacco",
@@ -4679,45 +4713,21 @@
       "published_at": "2026-12-21T16:14:18+00:00",
       "category": "search",
       "coverage": 3,
-      "interest_score": 1.266,
+      "interest_score": 1.168,
       "summary_ja": "ロイターによると、英インペリアル・ブランズは米アルトリアと日本たばこ産業による増額後の380億ドル規模の買収提案を拒否した。",
       "title_ja": "インペリアル、アルトリアとJTの380億ドル買収案を拒否"
     },
     {
-      "title": "Japan accelerates military buildup as North Korea poses ‘even graver’ threat",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQUFTN3lleEY5RzZVRGM2OFBkTEVTM0RJaG50QWpFMkxWNTlYME5fYzg4OVA4TEJsNEQtbjc0bXMtYml3Q1Q3bk8xSjdvLVVpbVZDNDREempaLXBnallsWFFpOVlUTkNpNWRmOFg5MGsxSFlvajByN1ZlRUczVV9xOVFrLTVtREVuUFpVSEZCNTRYT3ZCUjlfUFNTaDVrRk14dC1hWkFPdWlNdw?oc=5",
-      "source": "NK News",
-      "summary": "Japan accelerates military buildup as North Korea poses ‘even graver’ threat NK News",
-      "published_at": "2026-12-21T09:14:43+00:00",
-      "category": "search",
-      "coverage": 3,
-      "interest_score": 1.237,
-      "summary_ja": "日本が北朝鮮による脅威を「さらに深刻」と位置づけ、防衛力の増強を加速させているとNKニュースが報じている。",
-      "title_ja": "日本、北朝鮮の脅威「一層深刻」として軍備増強を加速"
-    },
-    {
-      "title": "What Japan’s Updated National Security Strategy Means for Southeast Asia",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbWZTUDNkQ2VjSGE4Vl8xT3FrWXpVQkhheTJ0WXhwTEVBRnllNGduclRtMnd3N1dPaElSVUxZYmpsWDRmV3FIdkpJMDI1RnhuUlV6NkJNWFVZQ0xOUVRRTExMN1dQMzlibTV4ekFmT01SUUVRZW1KdFdyNUhsRDlQM0FRTzZkUjd5Q1Jla0xvMDRXWUdXdnBmU1NEbUtsak1Jc0xIc3JDbw?oc=5",
-      "source": "The Diplomat – Asia-Pacific Current Affairs Magazine",
-      "summary": "What Japan’s Updated National Security Strategy Means for Southeast Asia The Diplomat – Asia-Pacific Current Affairs Magazine",
-      "published_at": "2026-12-22T15:58:36+00:00",
+      "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYWhkYlJZWVRfcHk3cjFMZDBKaWFEaUM0SEV0QU8zYU50OC0yQXZseHRMekdOYXc5OE5ONzQwQ3ZGcFdwb1FFUWFjVmxFM0hvYklFMW9oTWZlcmFXY2JFa2RyVE9Fb0tEanNoWUozNEZILWJRMUxvU0NhTzB6X1FKSlRnOVMtbmJpUjdadXQwTENYZ0YyMHc?oc=5",
+      "source": "The Guardian",
+      "summary": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup The Guardian",
+      "published_at": "2026-12-23T05:15:00+00:00",
       "category": "search",
       "coverage": 2,
-      "interest_score": 1.201,
-      "summary_ja": "ザ・ディプロマット誌が、日本が改定した国家安全保障戦略が東南アジア地域にとって何を意味するのかを分析している。",
-      "title_ja": "日本の新国家安全保障戦略が東南アジアに与える影響"
-    },
-    {
-      "title": "Magnitude 7.2 earthquake strikes off northern Japan",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWllVSVp4RkNZRzE4cnozU1VNelVEZldlYkJvRkY4bnJVdTBQbUxiam8zd0w0SWFvdEozNThVbmdScnN2UmhBalN3YVFVWkJFR1Y0VG9MTnM0YXRUOWZpdXdiOTQ2MWNvblB5bjdHNXFoTXR1czc5eGNFWEJqY1hMSWpzMFMzYXVJVG1SemJ4WQ?oc=5",
-      "source": "Euronews.com",
-      "summary": "Magnitude 7.2 earthquake strikes off northern Japan Euronews.com",
-      "published_at": "2026-12-18T14:50:55+00:00",
-      "category": "search",
-      "coverage": 4,
-      "interest_score": 1.047,
-      "summary_ja": "複数の海外メディアが、日本北部の沖合でマグニチュード7.2の地震が発生したと報道。気象庁の発表として、北海道東部で揺れが観測されたとしている。",
-      "title_ja": "北日本沖でM7.2の地震　北海道東部で揺れ"
+      "interest_score": 1.163,
+      "title_ja": "北朝鮮、日本の「無謀な」軍備増強が緊張高めると非難",
+      "summary_ja": "北朝鮮が日本の軍備増強を「無謀」だとして、地域の緊張を高めていると非難したと英ガーディアンが報じている。"
     }
   ]
 }
