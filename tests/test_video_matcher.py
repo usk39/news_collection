@@ -10,6 +10,9 @@ from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
+from datetime import datetime, timedelta
+
+from config import VIDEO_MATCH_DAYS_AFTER, VIDEO_MATCH_DAYS_BEFORE
 from src import claude_client, video_matcher
 from src.json_cache import JsonCache
 from src.report import build_markdown_report
@@ -20,6 +23,15 @@ HEXED_VIDEO = {
     "description": "参考: https://boundingintocomics.com/hexed-box-office/ \nTwitter: https://x.com/pukujiji",
     "published_at": "2026-11-30T09:00:00+00:00",
 }
+
+
+_PUB = datetime(2026, 11, 30)
+# 動画公開日 (2026-11-30) を基準にした検索期間 (config の設定に追従する)
+WINDOW = (
+    (_PUB - timedelta(days=VIDEO_MATCH_DAYS_BEFORE)).strftime("%Y-%m-%d"),
+    (_PUB + timedelta(days=VIDEO_MATCH_DAYS_AFTER + 1)).strftime("%Y-%m-%d"),
+)
+DATE_OPS = f"after:{WINDOW[0]} before:{WINDOW[1]}"
 
 
 def _art(title, link, source="X", date="2026-11-29T10:00:00+00:00", summary="", category="world"):
@@ -53,7 +65,7 @@ class SourceLinksTest(unittest.TestCase):
 
 class SearchHelpersTest(unittest.TestCase):
     def test_search_window_around_publish_date(self):
-        self.assertEqual(video_matcher.search_window("2026-11-30T09:00:00+00:00"), ("2026-11-16", "2026-12-08"))
+        self.assertEqual(video_matcher.search_window("2026-11-30T09:00:00+00:00"), WINDOW)
         self.assertIsNone(video_matcher.search_window(""))
 
     def test_specific_entities_drops_words_common_in_pool(self):
@@ -106,7 +118,7 @@ class FindNewsWithoutClaudeTest(_Base):
             plan, news = video_matcher.find_news_for_video(HEXED_VIDEO, ["Hexed", "Disney", "Wish", "Film"], POOL)
         self.assertEqual(plan["by"], "keywords")
         # 記事プールで珍しい固有名詞 (Hexed, Wish) を両方含む記事を検索する
-        self.assertEqual(self.queries, ['"Hexed" "Wish" after:2026-11-16 before:2026-12-08'])
+        self.assertEqual(self.queries, [f'"Hexed" "Wish" {DATE_OPS}'])
         links = [a["link"] for a in news]
         self.assertIn("p5", links)
         self.assertIn("g1", links)
@@ -155,7 +167,7 @@ class FindNewsWithClaudeTest(_Base):
             plan2, news2 = video_matcher.find_news_for_video(HEXED_VIDEO, ["Hexed"], POOL)
 
         self.assertEqual(plan["by"], "claude")
-        self.assertEqual(self.queries[0], "Hexed box office Wish after:2026-11-16 before:2026-12-08")
+        self.assertEqual(self.queries[0], f"Hexed box office Wish {DATE_OPS}")
         self.assertEqual(calls_first, 2)  # 検索計画 + 照合
         self.assertEqual(len(fake.calls), 2)  # 2回目はキャッシュのみ
         self.assertEqual(news, news2)

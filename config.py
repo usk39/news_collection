@@ -217,6 +217,21 @@ JA_SUMMARY_BATCH_SIZE = 15
 # 1回の実行で新たに翻訳する記事数の上限 (費用の上限。キャッシュ済みの記事は数えない)
 JA_SUMMARY_MAX_ARTICLES = int(os.environ.get("JA_SUMMARY_MAX_ARTICLES", "150"))
 
+# ------------------------------------------------------------------
+# X (旧Twitter) の投稿・引用に関連するニュース
+# ------------------------------------------------------------------
+# 投稿を取得するアカウント (@ なし)
+X_USERNAME = os.environ.get("X_USERNAME") or "pukujiji"
+# X API v2 のベアラートークン (X Developer Portal で発行。従量課金のクレジットが必要)
+X_BEARER_TOKEN = os.environ.get("X_BEARER_TOKEN", "")
+X_API_BASE = "https://api.x.com/2"
+# X API を使わない場合: アカウントを RSS に変換したフィードのURL (RSSHub など)
+X_FEED_URL = os.environ.get("X_FEED_URL", "")
+# 何日前までの投稿を対象にするか
+X_LOOKBACK_DAYS = 7
+# 1回の実行で照合する投稿数の上限 (新しい順)
+X_MAX_POSTS_PER_RUN = 30
+
 # 翻訳結果などのキャッシュ保存先
 CACHE_DIR = os.environ.get("NEWS_COLLECTION_CACHE_DIR", "cache")
 WIKIPEDIA_API_URL = "https://ja.wikipedia.org/w/api.php"

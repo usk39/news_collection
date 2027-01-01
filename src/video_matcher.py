@@ -47,6 +47,7 @@ _NON_SOURCE_DOMAINS = (
     "youtube.com", "youtu.be", "twitter.com", "x.com", "instagram.com", "tiktok.com",
     "facebook.com", "threads.net", "discord.gg", "discord.com", "patreon.com", "amazon.co.jp",
     "amazon.com", "amzn.to", "lin.ee", "line.me", "bit.ly", "linktr.ee", "pixiv.net",
+    "open.spotify.com", "spotify.com", "music.apple.com", "music.youtube.com",
 )
 _URL_RE = re.compile(r"https?://[^\s<>\"'）)」]+")
 
@@ -71,11 +72,14 @@ def extract_source_links(description: str) -> list[str]:
 # 1. 検索計画
 # ------------------------------------------------------------------
 PLAN_SYSTEM_PROMPT = """\
-You help a Japanese YouTube scriptwriter find the English-language news coverage behind a video.
-The video (in Japanese) introduces a story from overseas news: US/UK politics, Hollywood and
-entertainment, video games, culture-war controversies and so on.
+You help a Japanese YouTube scriptwriter find the English-language news coverage behind a video
+or an X (Twitter) post. The video or post (usually in Japanese, sometimes quoting an English post)
+is about a story from overseas news: US/UK politics, Hollywood and entertainment, video games,
+culture-war controversies and so on.
 
-From the video title and description, produce:
+From the title (or post text) and description (or quoted post and links), produce:
+- newsworthy: false when the text is not about any specific news story (e.g. announcing the
+  channel's own new video or livestream, greetings, personal chatter, ads); true otherwise.
 - story_en: one English sentence describing the specific story the video covers.
 - entities: 2-6 specific names as they would appear in English headlines: people, films, shows,
   games, companies, organisations, places, events. Convert Japanese titles of foreign works to the
@@ -92,11 +96,12 @@ guess.
 _PLAN_SCHEMA = {
     "type": "object",
     "properties": {
+        "newsworthy": {"type": "boolean"},
         "story_en": {"type": "string"},
         "entities": {"type": "array", "items": {"type": "string"}},
         "queries": {"type": "array", "items": {"type": "string"}},
     },
-    "required": ["story_en", "entities", "queries"],
+    "required": ["newsworthy", "story_en", "entities", "queries"],
     "additionalProperties": False,
 }
 
@@ -116,8 +121,8 @@ def plan_search(video: dict, en_keywords: list[str]) -> dict:
         return cache[video["video_id"]]
 
     user = (
-        f"Video title: {video['title']}\n\n"
-        f"Description (excerpt):\n{(video.get('description') or '')[:1200]}\n\n"
+        f"Title / post text: {video['title']}\n\n"
+        f"Description / quoted post and links (excerpt):\n{(video.get('description') or '')[:1200]}\n\n"
         f"Keyword hints (machine-translated): {', '.join(en_keywords) or '(none)'}"
     )
     try:
@@ -128,6 +133,7 @@ def plan_search(video: dict, en_keywords: list[str]) -> dict:
     if not data:
         return _fallback_plan(en_keywords)
     plan = {
+        "newsworthy": bool(data.get("newsworthy", True)),
         "story_en": data.get("story_en", "").strip(),
         "entities": [e.strip() for e in data.get("entities", []) if e.strip()][:6],
         "queries": [q.strip() for q in data.get("queries", []) if q.strip()][:3],
@@ -171,7 +177,8 @@ def search_google_news(query: str, window: tuple[str, str] | None) -> list[dict]
 # 3. 判定
 # ------------------------------------------------------------------
 JUDGE_SYSTEM_PROMPT = """\
-You check whether English news articles cover the same story as a Japanese YouTube video.
+You check whether English news articles cover the same story as a Japanese YouTube video or
+X (Twitter) post.
 
 For each candidate article, decide its relation to the video's story:
 - "same": the article reports the same specific event or story the video is about.
@@ -215,7 +222,7 @@ def _judge_with_claude(video: dict, plan: dict, candidates: list[dict]) -> dict[
             for i, a in enumerate(pending)
         )
         user = (
-            f"Video title (Japanese): {video['title']}\n"
+            f"Video title / post text (Japanese): {video['title']}\n"
             f"Story: {plan.get('story_en') or '(unknown)'}\n"
             f"Key names: {', '.join(plan.get('entities', [])) or '(none)'}\n\n"
             f"Candidate articles:\n{payload}"
@@ -276,6 +283,7 @@ def find_news_for_video(
     en_keywords: list[str],
     feed_pool: list[dict],
     top_n: int = MAX_OVERSEAS_NEWS_PER_VIDEO,
+    skip_if_not_news: bool = False,
 ) -> tuple[dict, list[dict]]:
     """動画1本について (検索計画, 同じ話題・関連の海外記事リスト) を返す。
 
@@ -283,6 +291,8 @@ def find_news_for_video(
     同じ話題 → 関連 の順、それぞれ動画公開日に近い順に並べる。
     """
     plan = plan_search(video, en_keywords)
+    if skip_if_not_news and plan.get("newsworthy") is False:
+        return plan, []
     entities = plan.get("entities", [])
     if not entities and not plan.get("queries"):
         return plan, []

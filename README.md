@@ -3,7 +3,8 @@
 「すみれ＆あおいの時事ニュース」(`@sumiaojiji`) と「プク太の世界時事ニュース」(`@pukujiji`) の2つのYouTubeチャンネルを対象に、
 
 1. **プク太の世界時事ニュースの動画で取り上げている話題と「同じ話題」「関連する」海外ニュース** (**海外ニュースサイト**のみ)
-2. **両チャンネルの視聴者が興味を持ちそうな / 実際に興味を持っているニュース** (海外で話題のニュース・海外メディアが報じる日本・国内トレンド)
+2. **X (@pukujiji) が投稿・引用・リポストした話題と「同じ話題」「関連する」海外ニュース**
+3. **両チャンネルの視聴者が興味を持ちそうな / 実際に興味を持っているニュース** (海外で話題のニュース・海外メディアが報じる日本・国内トレンド)
 
 を自動で収集し、Markdown / JSON のレポートとして出力するツールです。台本作成 (すみれ・あおいの時事ニュース解説動画) のネタ探しを効率化することを目的としています。
 
@@ -38,12 +39,21 @@
 1. **話題の特定**: 動画タイトル・概要欄から、話題の要約 (英語)・英語の固有名詞 (人名・作品名・企業名など)・検索語を作ります。
    - `ANTHROPIC_API_KEY` があれば Claude が担当し、日本語の作品名を英語の原題に直すなどして検索語を組み立てます (結果は動画ごとに `cache/video_plans.json` に保存し、再計算しません)。
    - なければ、キーワードを英訳 (① `config.KEYWORD_TRANSLATIONS` ② 英数字語はそのまま ③ 日本語版Wikipediaの言語間リンク) したものを使います。
-2. **候補集め**: 英語版 Google News を **動画公開日の14日前〜7日後** の期間で検索し、海外各社RSSの最新記事からも固有名詞を含む記事を集めます (国内ニュースサイトは検索しません)。
+2. **候補集め**: 英語版 Google News を **動画公開日の前後** (`VIDEO_MATCH_DAYS_BEFORE` 日前〜`VIDEO_MATCH_DAYS_AFTER` 日後) の期間で検索し、海外各社RSSの最新記事からも固有名詞を含む記事を集めます (国内ニュースサイトは検索しません)。
 3. **判定**: 各候補を「同じ話題」(動画と同じ出来事を報じた記事)「関連」(同じ人物・作品・騒動の続報や背景)「無関係」に分け、前の2つだけを載せます。
    - `ANTHROPIC_API_KEY` があれば Claude が判定します (記事ごとに `cache/video_judgements.json` に保存し、毎日の実行では新しい候補だけを判定)。
    - なければ固有名詞の一致で判定します。海外記事全体によく出てくる語 ("Criticism", "Film" など) だけの一致は採用せず、珍しい固有名詞を含んで2語以上一致した記事 (または "Godzilla Minus Zero" のような複数語の固有名詞が一致した記事) だけを「関連」とします。この方式では「同じ話題」かどうかまでは判定できません。
 
 あわせて、概要欄に載っているリンク (SNS・YouTube・通販・短縮URLは除く) を「参照元の可能性」として表示します。
+
+### X (@pukujiji) の投稿・引用に関連する海外ニュース (レポート2章)
+プク太さんの X アカウントの直近7日間の投稿・引用・リポストについて、1章と同じ仕組み (話題の特定 → 英語版 Google News 検索 → 「同じ話題」「関連」の判定) で海外ニュースを探します。引用・リポスト元の投稿の本文や、投稿内の記事リンクも話題の特定に使います。
+
+- **対象外の投稿**: YouTube 動画の告知 (1章と重複するため) と、短すぎる投稿は照合しません。Claude を使う場合は、あいさつ・雑談・配信告知など「特定のニュースの話ではない」と判定した投稿も除きます。
+- **投稿の取得方法** (どちらか一方を設定。どちらもなければこの章は「未設定」と表示されます):
+  1. **X API** (`X_BEARER_TOKEN`): [X Developer Portal](https://developer.x.com) でアプリを作り、ベアラートークンを発行してクレジットを購入します。X API は従量課金で、投稿の読み取り1件あたり数円程度です。前回取得した投稿より新しいものだけを読み取り、取得済みの投稿は `cache/x_posts.json` に残すので、毎日の実行で同じ投稿に何度も課金されません。
+  2. **RSS フィード** (`X_FEED_URL`): [RSSHub](https://docs.rsshub.app) など、X のアカウントを RSS に変換するサービスのフィードURLを指定します。無料で使えるものもありますが、X 側の仕様変更で止まりやすく、引用元の本文は取得できません。
+- 対象アカウント・期間・件数は `config.py` の `X_USERNAME` / `X_LOOKBACK_DAYS` / `X_MAX_POSTS_PER_RUN` で変更できます。
 
 ### 視聴者が興味を持ちそうな / 持っているニュース
 「視聴者の関心プロファイル」を次の3つから作ります。
@@ -109,6 +119,7 @@ python collect_news.py
 python collect_news.py --max-videos 10 --output-dir output
 python collect_news.py --no-domestic   # 国内トレンド (レポート4章) を省略して海外ニュースだけ収集
 python collect_news.py --no-ja-summary # 海外記事の日本語訳・要約を省略
+python collect_news.py --no-x          # X の投稿に関連するニュースを省略
 ```
 
 実行すると `output/` 配下に以下が生成されます。
@@ -118,9 +129,10 @@ python collect_news.py --no-ja-summary # 海外記事の日本語訳・要約を
 
 レポートの構成:
 1. 動画と同じ話題・関連する海外ニュース (プク太の世界時事ニュースの動画ごと)
-2. 海外で話題 × 視聴者が興味を持ちそうなニュース
-3. 海外メディアが報じる日本
-4. 国内で話題 × 視聴者が興味を持ちそうなニュース (`--no-domestic` を付けた場合は出力されません)
+2. X (@pukujiji) の投稿・引用に関連する海外ニュース (投稿ごと)
+3. 海外で話題 × 視聴者が興味を持ちそうなニュース
+4. 海外メディアが報じる日本
+5. 国内で話題 × 視聴者が興味を持ちそうなニュース (`--no-domestic` を付けた場合は出力されません)
 
 視聴者の関心キーワードプロファイルはスコアリングの内部でのみ使い、Markdownレポートには載せません (`latest.json` の `keyword_profile` / `keyword_profile_en` で確認できます)。
 
@@ -133,6 +145,7 @@ python collect_news.py --no-ja-summary # 海外記事の日本語訳・要約を
 | `CHANNELS` | 対象チャンネルのハンドル・チャンネルID一覧。`related_news: True` のチャンネルだけ1章 (同じ話題・関連する海外ニュース) の対象 |
 | `VIDEO_MATCH_DAYS_BEFORE` / `VIDEO_MATCH_DAYS_AFTER` | 1章の検索期間 (動画公開日の何日前〜何日後) |
 | `VIDEO_MATCH_MAX_CANDIDATES` | 1章で動画1本あたり判定にかける候補記事の最大数 |
+| `X_USERNAME` / `X_LOOKBACK_DAYS` / `X_MAX_POSTS_PER_RUN` | X の対象アカウント・対象期間 (日)・1回に照合する投稿数 |
 | `MAX_VIDEOS_PER_CHANNEL` | チャンネルごとに遡る動画数 |
 | `NEWS_LOOKBACK_DAYS` | 動画関連ニュースの検索期間 (日) |
 | `MAX_GENERAL_TRENDS` | 一般トレンドニュースの保持件数 |
@@ -151,7 +164,7 @@ python collect_news.py --no-ja-summary # 海外記事の日本語訳・要約を
 
 `.github/workflows/collect_news.yml` で毎日1回 (JST 22:00) 自動実行するワークフローを用意しています。国内トレンドは不要なため、自動実行では `--no-domestic` を付けて海外ニュースだけを収集しています。
 
-1. リポジトリの Settings → Secrets and variables → Actions に `YOUTUBE_API_KEY` と `ANTHROPIC_API_KEY` を登録 (どちらも任意)
+1. リポジトリの Settings → Secrets and variables → Actions に `YOUTUBE_API_KEY`・`ANTHROPIC_API_KEY`・`X_BEARER_TOKEN` を登録 (いずれも任意)。X API の代わりに RSS フィードを使う場合は、同じ画面の Variables タブに `X_FEED_URL` を登録
 2. ワークフローが自動実行され、`output/latest.md` / `latest.json` がリポジトリにコミットされます (キーワード英訳・日本語要約のキャッシュは Actions のキャッシュに保存) (手動実行は `workflow_dispatch` から可能)
 
 ローカルの cron で動かす場合は以下のようなエントリでも実行できます。
@@ -173,6 +186,7 @@ news_collection/
 │   ├── overseas_news.py      # 海外ニュースサイト収集・スコアリング
 │   ├── translator.py         # キーワード英訳 (辞書 + Wikipedia)
 │   ├── video_matcher.py      # 動画と同じ話題・関連する海外記事の検索・判定
+│   ├── x_collector.py        # X の投稿・引用・リポストの取得 (X API / RSS)
 │   ├── ja_summarizer.py      # 海外記事の日本語訳・要約 (Claude API)
 │   ├── claude_client.py      # Claude API 呼び出しの共通処理
 │   ├── json_cache.py         # 実行をまたぐキャッシュ

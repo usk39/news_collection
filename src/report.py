@@ -57,6 +57,58 @@ def _fmt_count(value) -> str:
     return f"{value:,}" if isinstance(value, int) else "-"
 
 
+_X_KIND_LABELS = {"post": "投稿", "quote": "引用", "repost": "リポスト"}
+
+
+def _shorten(text: str, limit: int = 200) -> str:
+    text = " ".join((text or "").split())
+    return text if len(text) <= limit else text[: limit - 1] + "…"
+
+
+def _add_x_section(add, x: dict, section: int) -> None:
+    username = x.get("username", "")
+    add(f"## {section}. X (@{username}) の投稿・引用に関連する海外ニュース")
+    add("")
+    if not x.get("enabled"):
+        add(
+            "_X の投稿を取得する設定がありません。GitHub の Secrets に `X_BEARER_TOKEN` (X API) を登録するか、"
+            "`X_FEED_URL` (RSSHub などのフィード) を設定すると収集されます。_"
+        )
+        add("")
+        return
+    add(
+        f"@{username} が投稿・引用・リポストした話題について、海外ニュースサイトの記事を探しています。"
+        "動画の告知やニュースではない投稿は対象外です"
+        + (f" (今回 {x['skipped']} 件を除外)。" if x.get("skipped") else "。")
+    )
+    add("")
+    if not x.get("posts"):
+        add("(対象の投稿なし)")
+        add("")
+        return
+    for p in x["posts"]:
+        kind = _X_KIND_LABELS.get(p.get("kind"), "投稿")
+        add(f"#### [{kind}] {(p.get('created_at') or '')[:10]} <{p['url']}>")
+        if p.get("text"):
+            add(f"- 本文: {_shorten(p['text'])}")
+        ref = p.get("referenced")
+        if ref:
+            add(f"- {kind}元 (@{ref.get('author', '')}): {_shorten(ref.get('text', ''))} <{ref.get('url', '')}>")
+        if p.get("story_en"):
+            add(f"- 話題 (英語): {p['story_en']}")
+        if p.get("links"):
+            add("- 投稿内のリンク:")
+            for url in p["links"]:
+                add(f"  - <{url}>")
+        if p.get("overseas_news"):
+            add("- 海外ニュース:")
+            for a in p["overseas_news"]:
+                add(_fmt_article_line(a, indent="  ", label=a.get("relation_label")))
+        else:
+            add("- 海外ニュース: 同じ話題・関連する記事は見つかりませんでした")
+        add("")
+
+
 def build_markdown_report(result: dict) -> str:
     lines: list[str] = []
     add = lines.append
@@ -107,8 +159,16 @@ def build_markdown_report(result: dict) -> str:
                 add("- 海外ニュース: 同じ話題・関連する記事は見つかりませんでした")
             add("")
 
-    # --- 2. 海外トレンド ---
-    add("## 2. 海外で話題 × 視聴者が興味を持ちそうなニュース")
+    section = 2
+
+    # --- 2. X の投稿・引用に関連するニュース ---
+    if "x_posts" in result:
+        _add_x_section(add, result["x_posts"], section)
+        section += 1
+
+    # --- 海外トレンド ---
+    add(f"## {section}. 海外で話題 × 視聴者が興味を持ちそうなニュース")
+    section += 1
     add("")
     add(
         "海外ニュースサイトの最新記事を「両チャンネルの視聴者の関心 (再生数で重み付けした動画テーマ・"
@@ -121,8 +181,9 @@ def build_markdown_report(result: dict) -> str:
         add("(データなし)")
     add("")
 
-    # --- 3. 海外が報じる日本 ---
-    add("## 3. 海外メディアが報じる日本")
+    # --- 海外が報じる日本 ---
+    add(f"## {section}. 海外メディアが報じる日本")
+    section += 1
     add("")
     for a in result.get("japan_in_overseas", []):
         add(_fmt_overseas_line(a, "interest_score"))
@@ -130,9 +191,9 @@ def build_markdown_report(result: dict) -> str:
         add("(データなし)")
     add("")
 
-    # --- 4. 国内トレンド (--no-domestic で収集しなかった場合は章ごと省く) ---
+    # --- 国内トレンド (--no-domestic で収集しなかった場合は章ごと省く) ---
     if result.get("domestic_enabled", True):
-        add("## 4. 国内で話題 × 視聴者が興味を持ちそうなニュース")
+        add(f"## {section}. 国内で話題 × 視聴者が興味を持ちそうなニュース")
         add("")
         for a in result.get("general_trends", []):
             add(_fmt_article_line(a, "interest_score") + f" _[{a.get('category', '')}]_")

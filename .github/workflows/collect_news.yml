@@ -33,6 +33,9 @@ jobs:
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # X (@pukujiji) の投稿取得: X API のトークン、または RSSHub などのフィードURL (どちらも任意)
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          X_FEED_URL: ${{ vars.X_FEED_URL }}
         # 国内トレンド (日本語Google News) は不要なので常に省く
         run: python collect_news.py --no-domestic
 

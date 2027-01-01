@@ -5,6 +5,7 @@
 1. 両チャンネルの直近動画 (と再生数・人気コメント) を取得
 2. related_news を有効にしたチャンネル (プク太の世界時事ニュース) の動画ごとに、
    同じ話題・関連する海外ニュースを探す (src/video_matcher.py)
+   X (@pukujiji) の投稿・引用・リポストについても同様に探す (src/x_collector.py)
 3. 再生数で重み付けした動画テーマ + 視聴者コメントから「視聴者の関心プロファイル」を作成
 4. そのプロファイルを使って、視聴者が関心を持ちそうなニュースを国内・海外それぞれ収集
    さらに「海外メディアが報じる日本」も収集
@@ -13,6 +14,7 @@
 
 使い方:
     export YOUTUBE_API_KEY=xxxxx   # 任意。未設定でもRSSで動画取得できる (コメント分析は不可)
+    export X_BEARER_TOKEN=xxxxx    # 任意。X の投稿・引用に関連するニュース (または X_FEED_URL)
     export ANTHROPIC_API_KEY=xxxxx # 任意。動画と記事の照合の精度向上と、海外記事の日本語訳・要約
     python collect_news.py
 """
@@ -27,9 +29,11 @@ from config import (
     CHANNELS,
     INTEREST_SEED_KEYWORDS_EN,
     MAX_VIDEOS_PER_CHANNEL,
+    X_MAX_POSTS_PER_RUN,
+    X_USERNAME,
     OUTPUT_DIR,
 )
-from src import ja_summarizer, translator, video_matcher
+from src import ja_summarizer, translator, video_matcher, x_collector
 from src.keyword_extractor import extract_keywords
 from src.overseas_news import (
     collect_japan_in_overseas,
@@ -56,6 +60,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--output-dir", type=str, default=OUTPUT_DIR, help="レポート出力先ディレクトリ")
     parser.add_argument("--no-domestic", action="store_true", help="国内トレンドニュース (日本語Google News) の収集を省略")
     parser.add_argument("--no-overseas", action="store_true", help="海外ニュースの収集を省略")
+    parser.add_argument("--no-x", action="store_true", help="X の投稿・引用に関連するニュースの収集を省略")
     parser.add_argument(
         "--no-ja-summary", action="store_true", help="Claude API による海外記事の日本語訳・要約を省略"
     )
@@ -131,6 +136,40 @@ def collect_for_channel(
     )
 
 
+def collect_for_x_posts(feed_pool: list[dict]) -> dict:
+    """X アカウントの投稿・引用・リポストごとに、同じ話題・関連する海外ニュースを探す。"""
+    result = {"username": X_USERNAME, "enabled": x_collector.is_enabled(), "posts": [], "skipped": 0}
+    if not result["enabled"]:
+        logger.info("X_BEARER_TOKEN / X_FEED_URL 未設定のため、X の投稿に関連するニュースはスキップします。")
+        return result
+
+    logger.info("X (@%s) の投稿に関連するニュースを収集中...", X_USERNAME)
+    posts = x_collector.get_recent_posts()
+    candidates = [p for p in posts if x_collector.is_candidate(p)][:X_MAX_POSTS_PER_RUN]
+    result["skipped"] = len(posts) - len(candidates)
+    for post in candidates:
+        item = x_collector.post_as_item(post)
+        ja_texts, en_texts = x_collector.keyword_texts(post)
+        keywords = extract_keywords(" ".join(ja_texts)) if ja_texts else []
+        en_names = [n for t in en_texts for n in x_collector.english_names(t)]
+        en_keywords = list(dict.fromkeys(en_names + translator.translate_keywords(keywords)))
+        plan, news = video_matcher.find_news_for_video(item, en_keywords, feed_pool, skip_if_not_news=True)
+        if plan.get("newsworthy") is False:
+            result["skipped"] += 1
+            continue
+        result["posts"].append(
+            {
+                **post,
+                "story_en": plan.get("story_en", ""),
+                "search_entities": plan.get("entities", []),
+                "overseas_news": news,
+            }
+        )
+        logger.info("  %s: 固有名詞=%s / 海外%d件", post["url"], plan.get("entities", [])[:4], len(news))
+    x_collector.save_cache()
+    return result
+
+
 def build_en_profile(profile_ja: dict[str, float]) -> dict[str, float]:
     """日本語の関心プロファイルを英訳し、固定のシードキーワードで補完する。"""
     profile_en: dict[str, float] = {}
@@ -159,6 +198,10 @@ def main() -> None:
         by_channel.append(channel_result)
         all_weighted.extend(weighted)
 
+    x_result: dict = {"username": X_USERNAME, "enabled": False, "posts": [], "skipped": 0}
+    if not args.no_overseas and not args.no_x:
+        x_result = collect_for_x_posts(feed_pool)
+
     profile_ja = build_weighted_profile(all_weighted)
     logger.info("関心キーワードプロファイル: %s", list(profile_ja)[:15])
 
@@ -181,9 +224,11 @@ def main() -> None:
         if ja_summarizer.is_enabled() and not args.no_ja_summary:
             logger.info("海外記事の日本語訳・要約を作成中 (Claude API)...")
             # スコア上位の一覧から順に翻訳されるよう、トレンド → 日本 → 動画関連の順で渡す
-            article_lists = [overseas_trends, japan_in_overseas] + [
-                v["overseas_news"] for ch in by_channel for v in ch["videos"]
-            ]
+            article_lists = (
+                [overseas_trends, japan_in_overseas]
+                + [v["overseas_news"] for ch in by_channel for v in ch["videos"]]
+                + [p["overseas_news"] for p in x_result["posts"]]
+            )
             count = ja_summarizer.annotate_japanese(article_lists)
             logger.info("  新規に翻訳した記事: %d件", count)
         elif not args.no_ja_summary:
@@ -193,6 +238,7 @@ def main() -> None:
         "generated_at": datetime.now(timezone.utc).astimezone().isoformat(timespec="seconds"),
         "channels": [{"name": c["name"], "handle": c["handle"]} for c in by_channel],
         "by_channel": by_channel,
+        "x_posts": x_result,
         "keyword_profile": profile_ja,
         "keyword_profile_en": profile_en,
         "domestic_enabled": not args.no_domestic,
