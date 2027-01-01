@@ -1,4 +1,4 @@
-# ニュース自動収集レポート (2026-12-31T20:21:00+00:00)
+# ニュース自動収集レポート (2027-01-01T10:24:27+00:00)
 
 対象チャンネル: すみれ&あおいの時事ニュース【すみあお時事】 (@sumiaojiji), プク太の世界時事ニュース (@pukujiji)
 
@@ -9,38 +9,41 @@
 ### プク太の世界時事ニュース (@pukujiji)
 
 #### 動画: [米テレビ局が日本が手掛けた名作アニメ「フロスティ・ザ・スノーマン」から歴史上の人物の名前を削除！？各方面からの批判が殺到しすぎた結果、方針撤回でオリジナル版を再放送してしまう](https://www.youtube.com/watch?v=__GUwsKZRX4)
-- 公開日: 2026-12-30 / 再生数: 213,842 / 高評価: 6,198 / 視聴者関心度: x0.56
+- 公開日: 2026-12-30 / 再生数: 238,225 / 高評価: 6,428 / 視聴者関心度: x0.63
 - 話題 (英語): NBC quietly cut a reference to Christopher Columbus from its broadcast of the classic Christmas special Frosty the Snowman, then restored the original line in a later airing after backlash from viewers, Italian American groups and a Republican New York City councilman.
 - 検索した固有名詞: NBC, Frosty the Snowman, Christopher Columbus, Rankin/Bass, New York City Council
-- 概要欄に記載のリンク (参照元の可能性):
-  - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
-  - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
 - 海外ニュース:
-  - 【関連】**[NBC、「フロスティ・ザ・スノーマン」からコロンブス場面を削除](https://news.google.com/rss/articles/CBMivgFBVV95cUxOUHV0STZobUVIdDNUUjVSZkRPbHB3MDJHcnBjbGQ5ZDdPWGNsWUt6aWhIYUg0MW1uWS02RzhDUVZJbmUtZHZwa0M4d0dTVjJTYUJ2TzJ1QkFQcGZPV1hFMGYwaGNKZGU1eVlsejloR09BYnpwUC1aamY2bjQ5VjF4V0JoZWllalZXUkM3QmZGYkI2TGVIajMwdDlGYjlJZTI3b1FnX28zb3Z3eUp4dG9STmFsa1F6Qm0wYWtRRjFB?oc=5)** - NewsBreak: Local News & Alerts (2026-12-29T10:26)
+  - 【同じ話題】**[NBC、「フロスティ・ザ・スノーマン」からコロンブス場面を削除](https://news.google.com/rss/articles/CBMivgFBVV95cUxOUHV0STZobUVIdDNUUjVSZkRPbHB3MDJHcnBjbGQ5ZDdPWGNsWUt6aWhIYUg0MW1uWS02RzhDUVZJbmUtZHZwa0M4d0dTVjJTYUJ2TzJ1QkFQcGZPV1hFMGYwaGNKZGU1eVlsejloR09BYnpwUC1aamY2bjQ5VjF4V0JoZWllalZXUkM3QmZGYkI2TGVIajMwdDlGYjlJZTI3b1FnX28zb3Z3eUp4dG9STmFsa1F6Qm0wYWtRRjFB?oc=5)** - NewsBreak: Local News & Alerts (2026-12-29T10:26)
     - 原題: NBC edits out Christopher Columbus from Frosty the Snowman
     - 要約: 米NBCがクリスマス定番アニメ「フロスティ・ザ・スノーマン」からクリストファー・コロンブスへの言及部分を編集で削除したと報じられている。
-  - 【関連】**[NBC、コロンブス削除に批判殺到で方針撤回](https://news.google.com/rss/articles/CBMisAFBVV95cUxPbmllZUZybW9sT1EtYzhwSnJrWEVBdTI0WHlPQnp3ZFFUSEpmeFFFcHd2NzdXcm9aT1pmODRYWC1FOTktaVJ5dXN2dXNfejJXeE1MN1lNTXl2TUk2Q1d4YTVzdHZScVVQd3BGajZxSXQ2S2RhbVBhdm9oUkJLMkF0SDJtSzhVek9zSURwM1BEcnVIMmdOYVhGd2liOHU1Snl0UU5rLVpEdk1HWHVPbjYxVQ?oc=5)** - The Daily Wire (2026-12-24T18:19)
+  - 【同じ話題】**[NBC、コロンブス削除に批判殺到で方針撤回](https://news.google.com/rss/articles/CBMisAFBVV95cUxPbmllZUZybW9sT1EtYzhwSnJrWEVBdTI0WHlPQnp3ZFFUSEpmeFFFcHd2NzdXcm9aT1pmODRYWC1FOTktaVJ5dXN2dXNfejJXeE1MN1lNTXl2TUk2Q1d4YTVzdHZScVVQd3BGajZxSXQ2S2RhbVBhdm9oUkJLMkF0SDJtSzhVek9zSURwM1BEcnVIMmdOYVhGd2liOHU1Snl0UU5rLVpEdk1HWHVPbjYxVQ?oc=5)** - The Daily Wire (2026-12-24T18:19)
     - 原題: NBC Does 180 After It’s Ripped For Christopher Columbus Edit In Christmas Classic
     - 要約: NBCがクリスマス定番作品からコロンブスの場面を削除したことで批判を浴び、対応を一転させたと報じられている。
 
 #### 動画: [「作者が◯んでいれば…」←はぁ？米大手紙がドラマ版「ハリーポッター」公開に合わせてJKローリングを猛批判！常軌を逸したこの記事に批判が殺到する事態に](https://www.youtube.com/watch?v=YyeSGxx46lI)
-- 公開日: 2026-12-29 / 再生数: 266,732 / 高評価: 5,537 / 視聴者関心度: x0.7
+- 公開日: 2026-12-29 / 再生数: 274,633 / 高評価: 5,605 / 視聴者関心度: x0.72
 - 話題 (英語): The New York Times published a column criticizing J.K. Rowling and questioning whether fans can enjoy Harry Potter, timed to the launch of HBO's Harry Potter TV series, sparking backlash online.
 - 検索した固有名詞: J.K. Rowling, Harry Potter, The New York Times, HBO, HBO Max
-- 概要欄に記載のリンク (参照元の可能性):
-  - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
-  - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
+- 視聴者コメントの頻出語: 作者, 界隈, JK, アニメ, ヤバ, メディア, トランスジェンダー, 作品, 筆者, 教育
 - 海外ニュース:
+  - 【同じ話題】**[NYT、ローリング氏をワインスタインらと並列　ハリポタは記録的ヒット](https://news.google.com/rss/articles/CBMickFVX3lxTFBsVGVvanlvN2FvNVVPdzFWbzJobjlTM0x3cXpYcG9mUWNlNnpvN1ltN25WSWVYUUpFX2ZFYzNyUTBoc2U5WndHUF9sSlE3RGdWUW1zMXBPeGk2XzZOLTViRk0xYlRrSGw3UzkzVmMxSUtpQQ?oc=5)** - Fandom Pulse (2026-12-28T15:22)
+    - 原題: The New York Times Puts J.K. Rowling Alongside Weinstein, Cosby and R. Kelly as Harry Potter Breaks Records
+    - 要約: ニューヨーク・タイムズがJ・K・ローリング氏をワインスタイン、コスビー、R・ケリーと並べて取り上げたと報じられている。同時にハリー・ポッターの新作は記録的な人気を集めているという。
+  - 【同じ話題】**[ハリー・ポッターと揺れる言論](https://news.google.com/rss/articles/CBMilAFBVV95cUxPcmFhdkF5bGhteGRQaWNPcWlnYWZhMG8tNFdDYk0wdVJxNk9PY3Q2Y1hMWVdycXplTkowb285TURfdmN3dTYyR09IT1ZfNHctcHExbUlzbFpjNVBmY09rTF85Wi1HMWhwTGg0UWV5LXllZ1BONnk0a3RaWFlXZmxYSmhWOEQzT1dfMUNLaE9jVDJSOUdS?oc=5)** - The New York Times (2026-12-26T08:00)
+    - 原題: Harry Potter and the Volatile Discourse
+    - 要約: ニューヨーク・タイムズが、ハリー・ポッターをめぐる論争の過熱ぶりを取り上げている。
   - 【関連】**[HBO版ハリポタは大ヒット、ローリング氏ボイコットは不発](https://news.google.com/rss/articles/CBMiigFBVV95cUxON2JQX2J6UW9HWmI1ejZDUXAxZFRPMkJqdVVNcWxVcEZLSUdyT21oTnZxZ1k4NHpkNU1ZQmhjOHUtUXNkOS1FNlpkaHRzNnFWNGVfeGRIRWFOaF9KZWwxM013VHFyUDdncFNIdTJITjJGX3I5RWhLbUNSVFdKZ2V1Nm5la2duek9ZbEE?oc=5)** - The New York Times (2026-12-30T00:21)
     - 原題: HBO’s ‘Harry Potter’ Is a Huge Hit. The J.K. Rowling Boycott Is Not.
     - 要約: ニューヨーク・タイムズは、HBOの新「ハリー・ポッター」が大きな成功を収める一方、J・K・ローリング氏に対するボイコットの呼びかけは広がっていないと報じている。
-  - 【関連】[Harry Potter Backlash Escalates as NYC Bar Reports Death Threats After Playing HBO Show](https://thatparkplace.com/harry-threats/) - That park place (2026-12-30T23:24)
-  - 【関連】**[NYT、ローリング氏をワインスタインらと並列　ハリポタは記録的ヒット](https://news.google.com/rss/articles/CBMickFVX3lxTFBsVGVvanlvN2FvNVVPdzFWbzJobjlTM0x3cXpYcG9mUWNlNnpvN1ltN25WSWVYUUpFX2ZFYzNyUTBoc2U5WndHUF9sSlE3RGdWUW1zMXBPeGk2XzZOLTViRk0xYlRrSGw3UzkzVmMxSUtpQQ?oc=5)** - Fandom Pulse (2026-12-28T15:22)
-    - 原題: The New York Times Puts J.K. Rowling Alongside Weinstein, Cosby and R. Kelly as Harry Potter Breaks Records
-    - 要約: ニューヨーク・タイムズがJ・K・ローリング氏をワインスタイン、コスビー、R・ケリーと並べて取り上げたと報じられている。同時にハリー・ポッターの新作は記録的な人気を集めているという。
-  - 【関連】[Harry Potter Snape Actor Paapa Essiedu Claims Alan Rickman Is Guiding His Performance From Beyond the Grave](https://thatparkplace.com/harry-potter-snape-actor-paapa-essiedu-claims-alan-rickman-is-guiding-his-performance-from-beyond-the-grave/) - That park place (2026-12-31T16:39)
-  - 【関連】[J.K. Rowling Sparks Backlash Over Two-Word Response to LGBTQ Parody Account After ‘Harry Potter’ Premiere](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdU5hZjA3RXdoMzVPNGJUMzc3dGJHNXd2Ums3cVVySXNVV2tOZDc2Q3Fnb0FkRmQ4YUdhUFozbnl4M1lXQTJGUnNpNWFYczJzUUhnWE1sbC1ncTZDdGV2S0hMYUU4b0t1bWNzMDNmS1FfYmFXSWNVVmZXTVpnSnRreGZyWFJ1YjFvT1l2V0ZfQnRqbHBUMG1rZTBQTDZqREN2ZHhoSUQwUE05SnVKMm4xOS05TG5IaE9kYUNnT2xMUmR2QnY3aDVnR21Vd3VrU3NNTElreVJENzZlcjZNLURsOHBuTGx3R0pwZWRqX1hlWmpubWlsV2c?oc=5) - NewsBreak: Local News & Alerts (2026-12-27T04:52)
-  - 【関連】[What HBO's 'Harry Potter' Cast Has Said About (and Against) J.K. Rowling's Controversial Views](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeXV5RWRoU3Y2NmJNNm9zdU5YVlB2M1FNQXNQZE1IM0pQbTZvaTVsTlVla2N6SVVUTUQ3NjJmNWozU2FnR2hpVkhNT2ZsM2pIRkwwTzhnU0d2bDVWMlRqcUJFc3lQcmRuQVVoOExtVjQteG95Sjk2VnRoR0NWZ0RMRjRaYXZwMmJa?oc=5) - Inside the Magic (2026-12-26T22:06)
+  - 【関連】**[HBO版『ハリー・ポッター』が大ヒット　ローリング氏ボイコットは不発](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5GUGtJWGZuSDNxdU1qWGM4VjJEY2lVOEFURktfbThobUFpRFBnRFg4LU9ONmRLa1FnWFQw?oc=5)** - Howl.Link (2026-12-30T08:00)
+    - 原題: HBO’s ‘Harry Potter’ Is a Huge Hit. The J.K. Rowling Boycott Is Not. – DNYUZ
+    - 要約: HBOの新作『ハリー・ポッター』シリーズが好調な一方、J.K.ローリング氏をめぐるボイコットは広がっていないと報じられている。
+  - 【関連】**[『ハリポタ』製作者、ローリング氏批判の中で「優しさ」を呼びかけ](https://news.google.com/rss/articles/CBMixgFBVV95cUxPanVpQTkxTVZJSVB4TjVpYVBWV2JtbDZzZ0hlT3hRUDdVZFBEUy1JendibWhQT0JYLW9mVmllNzViNDhaMEJmWHZNZjJKcHdFNHdlWDNDQVE1TFliekFiNnNoTUZkOHh5MU9WdDRXc0ZQZGQxem0tZGVLUW9UaEJRSXI4UW83SXhJSXhoS1oxT1VUNHRvUXJwYTlmd2k4NUlKc19LYnNlclNhbVY1UzRwcUJRT0p3V0VONjgyd2ItekJkNEVaWlE?oc=5)** - NewsBreak: Local News & Alerts (2026-12-30T22:50)
+    - 原題: ‘Harry Potter’ Producer Wants ‘Kindness’ Back Amid J.K. Rowling Backlash
+    - 要約: J.K.ローリング氏への反発が続く中、『ハリー・ポッター』のプロデューサーが「優しさ」を取り戻したいと語ったと報じられた。
+  - 【関連】**[ゲイバーで新『ハリー・ポッター』を上映したら](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSkVjS1lHMjBHSG9RbjhIWERMdk5mNU1DYXJxbTlHTzdMdUZMYmdMcHJlaTkxVnJVSm10MlAtWC1FaG9oeVJUMWZwM19nTHBnVEU5NFNQRGxkNF9FaFhmbjVxb0JNVEhHMXItWjBLVHVlREdqd1lRRVIyUmFmN0dibUoxLUl4U0R4TE1r?oc=5)** - The New York Times (2026-12-31T00:08)
+    - 原題: What Happened When a Gay Bar Aired the New ‘Harry Potter’ Series
+    - 要約: ニューヨーク・タイムズが、あるゲイバーで新しい『ハリー・ポッター』シリーズを放映した際の反応を取り上げている。
   - 【関連】**[ローリング氏、HBO版を絶賛し旧映画に皮肉「今回は正しくやれた」](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdlFwaHJVMVJ1VUFDckJPR01heHFnaVc2R0xuR1JCRWh2UUxMQXVHd2EwcFdNU2Z3R0tBQ21XZTRSWS1pV2cwMHpwR2pHbmhaNkhfTnprMWk0MjFCX2xKSGVWWU5XUU5xRnA5RlAyV1JmVWJmWU1lTThaOUNVRTlOZkRLTQ?oc=5)** - Comic Book Resources (2026-12-26T21:37)
     - 原題: J.K. Rowling Hypes Up HBO's Harry Potter & Shades Original Movies: 'This Time, We Did it Right'
     - 要約: J・K・ローリング氏がHBOの新「ハリー・ポッター」を称賛し、「今回は正しくやれた」と述べて旧映画シリーズを暗に批判したと報じられている。
@@ -55,142 +58,230 @@
     - 要約: J・K・ローリング氏がHBOの新しい「ハリー・ポッター」を評価する一方、過去の映画シリーズをそれとなく批判したと報じられている。
 
 #### 動画: [勢い急失速！？「アベンジャーズ/ドゥームズデイ」の興行収入ドロップ率がシリーズ史上ワーストへ。大幅下落を記録した結果、アナリストが予測する最終興行収入は・・・](https://www.youtube.com/watch?v=L-awJUtJWsY)
-- 公開日: 2026-12-28 / 再生数: 311,752 / 高評価: 4,992 / 視聴者関心度: x0.82
+- 公開日: 2026-12-28 / 再生数: 317,762 / 高評価: 5,005 / 視聴者関心度: x0.83
 - 話題 (英語): Avengers: Doomsday suffered a record second-weekend box office drop of about 68% domestically and 76.3% overseas, the worst in the Avengers series, with analysts now projecting a $2-2.1 billion final global total amid doubts it will clear $2 billion.
 - 検索した固有名詞: Avengers: Doomsday, Marvel Studios, Avengers: Endgame, Disney, China
-- 視聴者コメントの頻出語: 映画, ドゥーム, 評価, ファン, キャラ, サノス, 前売, 面白, VIVANT, コミ
-- 概要欄に記載のリンク (参照元の可能性):
-  - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
-  - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
+- 視聴者コメントの頻出語: 映画, ドゥーム, キャラ, 評価, 面白, マルチバース, プク, 前売, MCU, VIVANT
 - 海外ニュース:
-  - 【関連】[Avengers: Doomsday China Box Office: MCU Epic Set To Fall Nearly 73% Short Of Avengers: Endgame's Lifetime Haul!](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTXE0RDhPdUxlWHA5cWVKZ2RaNDdIUERVVllaSnMxdXVIRml2ME5XUmFUUHhRRG5kWmJBbkNtU3dVN2NBRzh1X2NvMFNiOEJjUTcxc1dsaG10Z3lzbXBrS21pRVNzUDhBb0Z2blZXNE42RFRKUk5Vemp0cnhJcnFhd0VQYWxOb3otY3duUGRVaHdGVmQ1b2hGc0E5NlJDbFljdkotTVFzRVpWMHNtRS1aNFY2UGU1azloWUFOeXdHZEZlc2FBSklaV1phbXd4R29OeER2M0ZNLWY?oc=5) - Koimoi (2026-12-23T11:01)
+  - 【同じ話題】**[『アベンジャーズ/ドゥームズデイ』2週目興収68%減](https://news.google.com/rss/articles/CBMiekFVX3lxTE1jNzZLVlJ1MnZKSWhpc3ZoSXFuN180d0h2R1d1NnNPajVyaGxpZHpjamNBR1hvQmtwOHlGWW0xa0NPYkg2X2VKNUdhYzFyRGFQdDd1UGhyaGJfTGF5NnlXZXFqclJPbWkzWDR0NDlLY1dqZUphTzFwNmNB?oc=5)** - Collider (2026-12-28T20:30)
+    - 原題: ‘Avengers: Doomsday’ Officially Drops By 68% in Second Weekend at the Box Office
+    - 要約: 米映画メディアColliderは、『アベンジャーズ/ドゥームズデイ』の北米興行収入が公開2週目に68%減少したと報じた。
+  - 【同じ話題】**[『アベンジャーズ/ドゥームズデイ』2週目68%減](https://news.google.com/rss/articles/CBMitAFBVV95cUxNQVZZeTBtS2lhb3d2QzAySVoybkNST1l2WUJXcVZpX1FkbThkZGNDT1FyVkVSb0VIMEdzQkMzcnJfb0J1RkZjclBFaUFhUnYweHAxTzU2dUNqY1V3S1VyVllGNGE3V0lXMlhBRjBzWUd1cmkwQ0Zrb0d2ZzNvdVcwbllYLUVLTXFELXFyQ1JGUElqaVhWTGRFZmRhMkEzRExjUnVyTmxpRlcya0h5VF9NSGN4UFg?oc=5)** - Yahoo (2026-12-28T18:54)
+    - 原題: Avengers: Doomsday falls 68% in U.S. second weekend, a steeper drop than The Last Jedi
+    - 要約: 『アベンジャーズ/ドゥームズデイ』の米国2週目興行収入が68%減となり、『最後のジェダイ』より大きな下げ幅だったと報じられている。
+  - 【同じ話題】**[『アベンジャーズ/ドゥームズデイ』興収は失速か首位維持か](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdFFrSzUzZWc2ejlYOUZrd0Y2RzI4ZEFsLXkzQVROWmlrVHBrS3c0ajd6UnE5V3lRaEJLRDB3aEhLaHZ1NUc3SjkxazJOQTEtV2JhNVZLeXZnTF96MHktOWlrRERVR1M2X1BRQzRXQ1dwbmR2OHZ4UWpqZ214eW9jbVB1ZTJ3VWdsbGp2UDBHSEUzd1REZkhjTEJLLXBnU1ZGMWE3SUJfcDhIeG1HRDZIeS1QMElGQ2MtdzlR?oc=5)** - USA Today (2026-12-28T17:30)
+    - 原題: 'Avengers: Doomsday' box office – Did it drop or stay on top?
+    - 要約: USAトゥデイが、『アベンジャーズ/ドゥームズデイ』の興行成績が落ち込んだのか首位を守ったのかを検証している。
+  - 【同じ話題】**[『ドゥームズデイ』68%減でも実態は別との見方](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWkZMVktaMmpmaE1OZ243MG01MFFUdzMzalJrUUV3ZTJwbGFkYW1SU2VCSDBTWkd2ZWhlVmVJWHAtX0NTdmFaZks0MGdEck5iMFRmM0NTLTlJQTFyQnJTc2l6UnVVUHYwZUdWLVgyNVc2V3FZR2FhRkNCMEhUbWxNTmQ2RE93Q1VJM2M1cUdZRFppUWw5Ym01Rk45bnBNVmRaMFhuZlNOUUVGUVNC?oc=5)** - Murphy's Multiverse (2026-12-28T16:08)
+    - 原題: ‘Why ‘Avengers: Doomsday’s 68% Second-Weekend Drop Doesn’t Tell the Whole Story
+    - 要約: Murphy's Multiverseは、『アベンジャーズ/ドゥームズデイ』の2週目68%減という数字だけでは実態を示していないと論じている。
+  - 【同じ話題】**[『ドゥームズデイ』世界興収15億ドル突破](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUkNrNi1hdDdiZk8wRDVvMEpPZEZtdmJybWp0OXZDSkU3RkxTV2c1WUhIVGVmMUxVUHJpQll6Q0ZJZGdVQ0Q2N0lRTndBcC1EN29xSVh0VjdqZkk2OWY5R01mSmxyV2JOSkpIaGlnMjFFc1oxbUdhbmZ5UXN2VUNXVVRNR01JZExrQi1Od3dwck0wSWR4YWsyaVlOdnlsV1pwZm9Jdjc5bmY2R0J6Y0s3WmJrd29ELWNMbFJhQU0zajRXdEhXbE5tUmhJR19QTEFBN3dCM2pB?oc=5)** - Screen Daily (2026-12-28T11:39)
+    - 原題: ‘Avengers: Doomsday’ hits $1.5bn worldwide on second weekend; ‘Jumanji: Open World’ debuts on $114m
+    - 要約: 『アベンジャーズ/ドゥームズデイ』が公開2週目で世界興収15億ドルに到達し、『ジュマンジ: オープンワールド』は1億1400万ドルで初登場したと報じられている。
+  - 【同じ話題】**[『アベンジャーズ／ドゥームズデイ』2週目68%減、ディズニーに警鐘](https://news.google.com/rss/articles/CBMiogFBVV95cUxNdWFucnFFVVFPVG1Ia3ZLU29OR0xKT054V0N0RGlVdDMtaFpNSVJyUWl4clZmdWJlTVRNd3pzS3BuN0UzZDRBaEtjOXAyZmRBRVJVaG9oQ0o1VHZoaEl5aUxHTFNmS3dkY0EwalhQem1uMGlyT0xKeGxOYUV0VUNGTDBObWRHaGJfTTI5d190SFNJRU4yR2tuS01nY0lsal9kWlE?oc=5)** - Yahoo Finance (2026-12-29T12:46)
+    - 原題: Avengers: Doomsday Fell 68% in Its Second Weekend. That’s a Warning for Disney’s Studio Profits
+    - 要約: 『アベンジャーズ：ドゥームズデイ』の北米興行が公開2週目に68%減となり、ディズニーの映画事業の利益にとって警告となる兆候だとYahoo Financeが報じている。
+  - 【同じ話題】**[『アベンジャーズ／ドゥームズデイ』公開2週目の興行成績は](https://news.google.com/rss/articles/CBMizAFBVV95cUxPUVdDZnVZb25MX0tMdHd3N2hmek9Ub0NRVV83Qzh5UlRKN0l6NXRfNTVQY3A5V1RONTc5b1NPWGRldnZLb1g4Z0p5Wk5jTkRTQ0Y0Ymk1LWNpVV9obnYwZnlWcEZmVmhGVWZ4VWhYVVh3OWFqaC0tMzZTSUtDZ3NDNEpwQ0pzYVl1S1RyMGJOcS1FUHN2SklIektlOEF4OEhCQkJ6OWQ2aXU0MjFjRjJXbVdfMk9Dbm1qcGhJSDdsY3NZQ0VRNzVERlVIVWY?oc=5)** - NewsBreak: Local News & Alerts (2026-12-28T01:05)
+    - 原題: How 'Avengers: Doomsday' held up at box office in its second weekend
+    - 要約: 映画『アベンジャーズ／ドゥームズデイ』の公開2週目の週末興行収入の推移が報じられている。
+  - 【同じ話題】**[『ドゥームズデイ』2週目66%減、『フォースの覚醒』記録に届かず](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZTllRUlBNXBjdTA5SWwwRVpQRmY1Vk9uaVhyMzZRTUcyalpNWk1mX2YtS2ZEMUloRTl4LXlIaEp3RWxWcHQ5b3Q1TUl6djVZbmdlM0t2QVdpOVJWV3p0YlRndFRBalVSZk8ySFBwREVmY2ZwdFRwOE53dzlrRng1YVVGY1NSM1Z4ZzV2dHlFTXhRWk1aOV9oWjVKODRMaE1HNU9jRmE1UWxhamJwSk1sWU9mdVFPS1ctSTBoVUJhQUtWVURwRm9MT0libmxDcVpZUE0wUjVR?oc=5)** - Men's Journal (2026-12-28T00:05)
+    - 原題: 'Avengers: Doomsday' Is On Track for a 66% Second-Weekend Drop and Will Fall Short of 'The Force Awakens' Record
+    - 要約: Men's Journalは、『アベンジャーズ/ドゥームズデイ』が公開2週目に66%減となる見込みで、『スター・ウォーズ/フォースの覚醒』の記録には届かないと報じた。
+  - 【同じ話題】**[『ドゥームズデイ』2週目68%減も首位キープ](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRW5NZmpxMC1ZdmdjWE52aWdsNElPNnk2Z0l6LTdlX09JZzRZQnJCODAyMkZFZjNMSWpNQnlJeTBGamNTejVBZmdKV0M2Q1Nab3dXenp0M0RFMWEwQ0lhT0Zvd2h6cjE5ZGhiSF9nVGpPYkMzc1dOLVRPZ3J3dnh4R3Uyai1MRnUteDZJY01RbjUtaXpKQUZjbTV4VXhlVXA1c3VzMFU5WHhjejBWVG51dEJmV24wOTRa?oc=5)** - Forbes (2026-12-27T23:31)
+    - 原題: ‘Avengers: Doomsday’ Dives 68% At Weekend 2 Box Office, But Stays No. 1
+    - 要約: フォーブスは、『アベンジャーズ/ドゥームズデイ』の興行収入が2週目に68%落ち込んだものの、週末興行で1位を維持したと報じた。
+  - 【同じ話題】**[『アベンジャーズ／ドゥームズデイ』首位維持も、2週目はスパイダーマンに及ばず](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQclgtaWVzdHZ1UUlJblJSeG40bFVGbjVwZWJPSXc5TmI5ejdFenMyNjNPNmQ4M1NNMVY3ZjY2b1NFVmhSRWJJazZ3QWx1TWZ4RTloc09qSlUwYjlhU0tXMm81QlphZE95M01oZTQ0ZWVqb1ZvZE5SeDZlY25qMENOYjZkUHRWQmNCS2dySmdtX2FRVHRINWd5QV8yR1VkTXhXTHNXUmF0MG9oeTdER3RpWXh0Mm1UbUJQMjlyVWowODYzU3hGS1BFajJldGdzeUVrdGFpOWtpb0twUTdTVVBpSkd2RGZlcjg?oc=5)** - IGN (2026-12-27T20:27)
+    - 原題: Avengers: Doomsday Keeps Top Spot in Theaters but Falls Behind Spider-Man in Weekend 2 at the Box Office
+    - 要約: IGNによると、『アベンジャーズ／ドゥームズデイ』は週末興行で首位を維持したものの、公開2週目の成績はスパイダーマン作品を下回ったと報じられている。
 
 #### 動画: [原作に忠実とは何だったのか？HBOドラマ版「ハリーポッター」の配信がいよいよスタート！第2話に登場したスネイプを巡り議論が再燃。今度は原作者JKローリングがこれに参戦しファンが激怒してしまう事態に](https://www.youtube.com/watch?v=FE4QNjwtt_A)
-- 公開日: 2026-12-27 / 再生数: 364,334 / 高評価: 5,379 / 視聴者関心度: x0.96
+- 公開日: 2026-12-27 / 再生数: 367,533 / 高評価: 5,390 / 視聴者関心度: x0.97
 - 話題 (英語): J.K. Rowling defended Paapa Essiedu's casting as Severus Snape in HBO's new Harry Potter series, saying this time they got it right, reigniting fan backlash after the show's premiere.
 - 検索した固有名詞: J.K. Rowling, Paapa Essiedu, Severus Snape, Harry Potter, HBO
-- 視聴者コメントの頻出語: スネイプ, 黒人, 先生, ハリー, 演技, 原作, 役者, ローリング, ドラマ, 俳優
-- 概要欄に記載のリンク (参照元の可能性):
-  - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
-  - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
+- 視聴者コメントの頻出語: スネイプ, 黒人, 先生, ハリー, 演技, 原作, 役者, ローリング, 俳優, 作品
 - 海外ニュース:
-  - 【関連】**[J.K.ローリング、HBO版ハリポタのスネイプ役批判に反論](https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxNEY4QUZHblZDbm1yODlGdnAyUHo4dVB5a1hXdnRaeHFwVlIwTTdDOVZMZXFrVlM4OUxyMFMySVUwVC1WTXZXNTAzWVo4OWhoRmZCRGhzRmN5ZEZiTnJhWU5SNFNDdw?oc=5)** - MovieWeb (2026-12-27T19:19)
+  - 【同じ話題】**[J.K.ローリング、HBO版ハリポタのスネイプ役批判に反論](https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxNEY4QUZHblZDbm1yODlGdnAyUHo4dVB5a1hXdnRaeHFwVlIwTTdDOVZMZXFrVlM4OUxyMFMySVUwVC1WTXZXNTAzWVo4OWhoRmZCRGhzRmN5ZEZiTnJhWU5SNFNDdw?oc=5)** - MovieWeb (2026-12-27T19:19)
     - 原題: J.K. Rowling Officially Takes On the New Snape Casting Backlash After HBO's 'Harry Potter' Premiere
     - 要約: MovieWebによると、HBOの『ハリー・ポッター』ドラマ初回放送後に起きた新スネイプ役のキャスティング批判に対し、作者J.K.ローリングが正式に反論したという。
-  - 【関連】**[ローリング、スネイプ役エシエドゥを擁護「リックマンの物まねは不要」](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbXZocWRCZTVnd1BSaVpsQzdPaTdIeWNwYVkyTE1KQlpxYXlpUGtIZmstVEh5R3pEV1hfMzFBcDlnbzZ6NkFIS28tVWtxa3VNbEpQQ0xVQlFwTldsNUk3MnJ3WjFibU8td2ZLZjlKdDNqbmlONTBFX2JFVTlfVVRqT2pabjdrb0Z1OFRlYXA4ai0xRzdDYVVIbGs0Zzc4cjBjc0QyYjV0VHhCNXB1c2RwLUpiUTEtSUcxYXhCcnBBTHoxbHIyWjhZUmdSdWtZTU9CcllpdVNzRGJWcWhoYnZ4dkMwVFd5bENhV20xc0NB0gH-AUFVX3lxTE9BMGN0ZHZPVk82ME5rZ2hCQU5FdkV4X0tJZVJQRDRvelBGa0ZGbEluZkdrdjE4bzYwYzMtUkRiR053cUlvZUlZOXNrZGkyeTRadFk5MGZDdk9rNHFNMUJRd2ZpekR6b281eExab0UySlBudHlBWXlJbHVRVzZWWnA4LWZfZXdCSW5kUk5ReE10allyMGJJQUNmX3RmQUR0SFBRXzNGMW5MT3psY3JKUTVGekNINHQzMnJuUlAySUhXSFF3TkR0Y0FiYjg4VmFWZUpDWldNR2dGQXg5YmFtRW1obU1Bc2RQYjRxLXNsRTFJTWpIRE5NaFQtUmlRcWZn?oc=5)** - Gulf News (2026-12-28T04:33)
+  - 【同じ話題】**[ローリング、スネイプ役エシエドゥを擁護「リックマンの物まねは不要」](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbXZocWRCZTVnd1BSaVpsQzdPaTdIeWNwYVkyTE1KQlpxYXlpUGtIZmstVEh5R3pEV1hfMzFBcDlnbzZ6NkFIS28tVWtxa3VNbEpQQ0xVQlFwTldsNUk3MnJ3WjFibU8td2ZLZjlKdDNqbmlONTBFX2JFVTlfVVRqT2pabjdrb0Z1OFRlYXA4ai0xRzdDYVVIbGs0Zzc4cjBjc0QyYjV0VHhCNXB1c2RwLUpiUTEtSUcxYXhCcnBBTHoxbHIyWjhZUmdSdWtZTU9CcllpdVNzRGJWcWhoYnZ4dkMwVFd5bENhV20xc0NB0gH-AUFVX3lxTE9BMGN0ZHZPVk82ME5rZ2hCQU5FdkV4X0tJZVJQRDRvelBGa0ZGbEluZkdrdjE4bzYwYzMtUkRiR053cUlvZUlZOXNrZGkyeTRadFk5MGZDdk9rNHFNMUJRd2ZpekR6b281eExab0UySlBudHlBWXlJbHVRVzZWWnA4LWZfZXdCSW5kUk5ReE10allyMGJJQUNmX3RmQUR0SFBRXzNGMW5MT3psY3JKUTVGekNINHQzMnJuUlAySUhXSFF3TkR0Y0FiYjg4VmFWZUpDWldNR2dGQXg5YmFtRW1obU1Bc2RQYjRxLXNsRTFJTWpIRE5NaFQtUmlRcWZn?oc=5)** - Gulf News (2026-12-28T04:33)
     - 原題: JK Rowling defends Paapa Essiedu as Snape in HBO's Harry Potter series: 'We don't need an Alan Rickman tribute act'
     - 要約: Gulf Newsは、HBO版『ハリー・ポッター』でスネイプを演じるパーパ・エシエドゥについて、J.K.ローリングが「アラン・リックマンの模倣は必要ない」と述べて擁護したと伝えている。
-  - 【関連】**[ローリング、スネイプ役エシエドゥの起用を擁護し演技を称賛](https://news.google.com/rss/articles/CBMilgNBVV95cUxPUU9CS21mZFhoMGpmVHZ0aFFCRnFLdnhMNW9LOFBPSXdReFB3VFRRUTFENlVoQTdreEE2Uml6ZGEyZ2tkMGpoTUlVbTB6UGZSNmFqQmxIR2dUS21KNjFPSEpRNnVOYW5QcFJ1MEZsaVlqRTJTanhkREExRGstZkFoSmE1cTFxMktrcC0zZno5NUpvWC15dk1DMmVjLTFONm5fQzhkM2JGOTdjOTJQSlVaMXZDeW12N2pVSTRjTk1lRkljUkRDLWlVUDkyZjBvXzdMUmQ5Rjg4bVU3SnNaRVA5RjNLY2VKZ2ptZHZWMWJNc1FqS3E0VGZOSlJkRy16ZmVHWmdVcUE0dDU2ZE83VDdTNzdteHUtQTI5c3NsMlRnS3VDNlh1NGp6alZ4S0w3TEMxRlE1Z3pqQXM1T2tEdmR3SEl0YVRjSnE0eGE2NkM1NVpVMGlnUEhSYUFxNjdYSTYzOHd2alQxY3JhaEFyMlR2VXY3WEpaQWxoejlXXzdLQmF6QkE0SnNOUG1mYVNmUXBYOU9oQUt3?oc=5)** - NewsBreak: Local News & Alerts (2026-12-27T14:50)
+  - 【同じ話題】**[ローリング、スネイプ役エシエドゥの起用を擁護し演技を称賛](https://news.google.com/rss/articles/CBMilgNBVV95cUxPUU9CS21mZFhoMGpmVHZ0aFFCRnFLdnhMNW9LOFBPSXdReFB3VFRRUTFENlVoQTdreEE2Uml6ZGEyZ2tkMGpoTUlVbTB6UGZSNmFqQmxIR2dUS21KNjFPSEpRNnVOYW5QcFJ1MEZsaVlqRTJTanhkREExRGstZkFoSmE1cTFxMktrcC0zZno5NUpvWC15dk1DMmVjLTFONm5fQzhkM2JGOTdjOTJQSlVaMXZDeW12N2pVSTRjTk1lRkljUkRDLWlVUDkyZjBvXzdMUmQ5Rjg4bVU3SnNaRVA5RjNLY2VKZ2ptZHZWMWJNc1FqS3E0VGZOSlJkRy16ZmVHWmdVcUE0dDU2ZE83VDdTNzdteHUtQTI5c3NsMlRnS3VDNlh1NGp6alZ4S0w3TEMxRlE1Z3pqQXM1T2tEdmR3SEl0YVRjSnE0eGE2NkM1NVpVMGlnUEhSYUFxNjdYSTYzOHd2alQxY3JhaEFyMlR2VXY3WEpaQWxoejlXXzdLQmF6QkE0SnNOUG1mYVNmUXBYOU9oQUt3?oc=5)** - NewsBreak: Local News & Alerts (2026-12-27T14:50)
     - 原題: J.K. Rowling has defended Paapa Essiedu’s casting as Professor Severus Snape in HBO’s new Harry Potter series following criticism from some fans over the character’s appearance. The author praised the 36-year-old actor’s perfor...
     - 要約: HBOの新『ハリー・ポッター』シリーズでスネイプ役に起用されたパーパ・エシエドゥ（36）について、外見をめぐる一部ファンの批判が出る中、J.K.ローリングが起用を擁護し演技を称賛したと報じられている。
-  - 【関連】**[ローリングがスネイプ配役批判に言及（読者コメント欄）](https://news.google.com/rss/articles/CBMiowFBVV95cUxPYzBXendvS1BBc2tMeHNiVnRHNHZoeDVjR1B3NGtZWTRSWDVDRXJCUjR6QklRdlZoNGpzc3JibkRKeUxxNVRGdTBON3d6TU1POW05aGNNd3pabUlLMVFoVmoyWHg3aXpLVjl6cG9PYmdHemhfUU9oUTVTYnZPazhJbFVvMFVZNzA5czdxZzVBbTRIYXJfRFZjWDhYNDNwckFXbVE4?oc=5)** - Inside the Magic (2026-12-27T14:42)
+  - 【同じ話題】**[ローリングがスネイプ配役批判に言及（読者コメント欄）](https://news.google.com/rss/articles/CBMiowFBVV95cUxPYzBXendvS1BBc2tMeHNiVnRHNHZoeDVjR1B3NGtZWTRSWDVDRXJCUjR6QklRdlZoNGpzc3JibkRKeUxxNVRGdTBON3d6TU1POW05aGNNd3pabUlLMVFoVmoyWHg3aXpLVjl6cG9PYmdHemhfUU9oUTVTYnZPazhJbFVvMFVZNzA5czdxZzVBbTRIYXJfRFZjWDhYNDNwckFXbVE4?oc=5)** - Inside the Magic (2026-12-27T14:42)
     - 原題: Comments for J.K. Rowling Addresses Snape Casting Backlash After Paapa Essiedu’s ‘Harry Potter’ Debut
     - 要約: Inside the Magicは、パーパ・エシエドゥの『ハリー・ポッター』初登場を受けたキャスティング批判にJ.K.ローリングが言及した記事と、それに対する読者の反応を掲載している。
-  - 【関連】**[J.K.ローリング、スネイプ役パーパ・エシエドゥを擁護](https://news.google.com/rss/articles/CBMioAFBVV95cUxOWWNnYVpwb2tVOTgzdmkzN01fTnZ3QmFqZk0wNUN4VXBHcmdjSmpua3RRUk9rX1Rlb0hqaHBxSERkVWR0RldmZ1hvLWEtN3dzY0R1ZG1TdjNHWGpjcnN0dGdGSUN6cU9RdU40YkZ4UUV0YnZXbGRIOUMwaG1udHM2dldRU2dyWFVkRWM4WUtCMjhHalY5XzJiemNPcGxvUUJa?oc=5)** - The South Shore Press (2026-12-27T14:08)
+  - 【同じ話題】**[J.K.ローリング、スネイプ役パーパ・エシエドゥを擁護](https://news.google.com/rss/articles/CBMioAFBVV95cUxOWWNnYVpwb2tVOTgzdmkzN01fTnZ3QmFqZk0wNUN4VXBHcmdjSmpua3RRUk9rX1Rlb0hqaHBxSERkVWR0RldmZ1hvLWEtN3dzY0R1ZG1TdjNHWGpjcnN0dGdGSUN6cU9RdU40YkZ4UUV0YnZXbGRIOUMwaG1udHM2dldRU2dyWFVkRWM4WUtCMjhHalY5XzJiemNPcGxvUUJa?oc=5)** - The South Shore Press (2026-12-27T14:08)
     - 原題: J.K. Rowling Defends Paapa Essiedu as Severus Snape
     - 要約: The South Shore Pressは、セブルス・スネイプ役に起用されたパーパ・エシエドゥをJ.K.ローリングが擁護したと報じている。
-  - 【関連】**[ローリング、新スネイプを擁護 HBO版放送開始](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qWkwtVTdWT2FhOHNGeVZxS0pGZHBFWWo3RzNRRFRtWlFyV2VVTE9Fakg1QXlvNm1pQTA1c010N0VoSm93V2tDLXNXQUt6QjBfV2EtYjV2ZEN3ZXZDOFBFVzVRV29RaUU?oc=5)** - IMDb (2026-12-28T11:29)
+  - 【同じ話題】**[ローリング発言に『ハリポタ』ファン反発](https://news.google.com/rss/articles/CBMie0FVX3lxTE04bWF4R1ljbVo1bmVfY2ozS3pVTHc4RlJzNFZfN1luSGFsaUZPMjVsUWNWalRHS1A5M1pSZVRGN1ZoMDRtV2Q4VjlLanJaYUkwcXBsb0t1OW1PTUpmOVQ2RFBTYWFkb1d0cmprekNWVzZVaWFZRmRDblBGcw?oc=5)** - Yahoo Lifestyle Canada (2026-12-28T08:15)
+    - 原題: Harry Potter fans push back as J.K. Rowling's ‘This time, we did it right' remark about HBO remake sparks online debate: ‘What an insult to the memory of Alan Rickman'
+    - 要約: J.K.ローリングがHBOのリメイク版について「今回はうまくやった」と述べたことにファンが反発し、「アラン・リックマンの思い出への侮辱だ」との声が上がるなど論争になっていると報じられている。
+  - 【同じ話題】**[ローリング、新スネイプを擁護 HBO版放送開始](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qWkwtVTdWT2FhOHNGeVZxS0pGZHBFWWo3RzNRRFRtWlFyV2VVTE9Fakg1QXlvNm1pQTA1c010N0VoSm93V2tDLXNXQUt6QjBfV2EtYjV2ZEN3ZXZDOFBFVzVRV29RaUU?oc=5)** - IMDb (2026-12-28T11:29)
     - 原題: J.K. Rowling defends the new Snape and celebrates the premiere of HBO’s ‘Harry Potter’ series
     - 要約: J.K.ローリングがHBOのドラマ版『ハリー・ポッター』の新しいスネイプ役を擁護し、シリーズのプレミアを祝ったと報じられている。
-  - 【関連】**[ローリング、新スネイプを支持「アランは象徴的、パーパもそうなる」](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYXBwMk50YVVyZ0dabW5OVUZzMmxERWdaUmY5clBpcXR2dXk4TTRRRDhXbjlGYWlYbzlzVzdQUlZpVFFVU2NlMnd3bHZhaUJITkt2aHgzNEJSaFh6YUtRMVJ6bWpQUi02R1JsUnAwY2JKRmdfWXVSVDkxT2g4WTdpcVpVd2UwaGJLZDhOM2NQc3JKakFVazJtVTJHSzFkVi1LNnVVN3B3VGpQVUoxMFlXYkF2bk1NZFdTUGVKZlFTSTRKMmMwUUJlV05SdGxrTVNTaldrX3RUMC1sR25vSTZsV0pn0gHvAUFVX3lxTE1wSnFzdUZzVmRkZlhXT1BLb0hlU1NpRU1MbFBuLThmbThreHdPcWVqYm1wcTM4T19KZGtScEZCMDg3Y25zemVwYVpqblk0VUV2RFpUYWVEVldjaDY3a1lIZzByOGhucVRlbTkwMDhoVVVjb2RWeEVQUjdLbG5jaXNiMEhUZldZdFB6cWhhT29oUGM3dWdnMEN1T3V4aXhXd29Ldi1zdHJfUndBLW9UVWg1X3RKcUpBVmZsWUc5VFBUSkhQUEpFcUFMUnJ1ZnVlang1ZTllRG00Q3pDdFBKS25HRXRpYkRoX0x1a1QtUVpr?oc=5)** - Outlook India (2026-12-27T07:10)
+  - 【同じ話題】**[ローリング、新スネイプを支持「アランは象徴的、パーパもそうなる」](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYXBwMk50YVVyZ0dabW5OVUZzMmxERWdaUmY5clBpcXR2dXk4TTRRRDhXbjlGYWlYbzlzVzdQUlZpVFFVU2NlMnd3bHZhaUJITkt2aHgzNEJSaFh6YUtRMVJ6bWpQUi02R1JsUnAwY2JKRmdfWXVSVDkxT2g4WTdpcVpVd2UwaGJLZDhOM2NQc3JKakFVazJtVTJHSzFkVi1LNnVVN3B3VGpQVUoxMFlXYkF2bk1NZFdTUGVKZlFTSTRKMmMwUUJlV05SdGxrTVNTaldrX3RUMC1sR25vSTZsV0pn0gHvAUFVX3lxTE1wSnFzdUZzVmRkZlhXT1BLb0hlU1NpRU1MbFBuLThmbThreHdPcWVqYm1wcTM4T19KZGtScEZCMDg3Y25zemVwYVpqblk0VUV2RFpUYWVEVldjaDY3a1lIZzByOGhucVRlbTkwMDhoVVVjb2RWeEVQUjdLbG5jaXNiMEhUZldZdFB6cWhhT29oUGM3dWdnMEN1T3V4aXhXd29Ldi1zdHJfUndBLW9UVWg1X3RKcUpBVmZsWUc5VFBUSkhQUEpFcUFMUnJ1ZnVlang1ZTllRG00Q3pDdFBKS25HRXRpYkRoX0x1a1QtUVpr?oc=5)** - Outlook India (2026-12-27T07:10)
     - 原題: J.K. Rowling Backs Paapa Essiedu As Snape In HBO’s Harry Potter Series: ‘Alan Was Iconic. Paapa Will Be, Too'
     - 要約: Outlook Indiaによると、J.K.ローリングはHBO版『ハリー・ポッター』のスネイプ役パーパ・エシエドゥを支持し、「アランは象徴的だった。パーパもそうなる」と語ったという。
-  - 【関連】**[ローリング、HBOが加えたスネイプ初登場シーンの変更を絶賛](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRm5UaVNfamFJcU5US2huUjBqRXRuOWQxanJsVC1zRjQ1VHhkNlBLd3N4dTR1a3M0M1FfbEJVVTNSNWlMbDQ4OVdwYmtCcnpPcWY1dW5hcFFBTzdnSDVCRmtQVnIzWkRkWWllOEtzUU0xaDNvQ3pOT21CSWdvUTNoVjJndHVJb2FuSjEzaEl0VWY?oc=5)** - Yahoo (2026-12-28T17:30)
+  - 【同じ話題】**[ローリング、HBOが加えたスネイプ初登場シーンの変更を絶賛](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRm5UaVNfamFJcU5US2huUjBqRXRuOWQxanJsVC1zRjQ1VHhkNlBLd3N4dTR1a3M0M1FfbEJVVTNSNWlMbDQ4OVdwYmtCcnpPcWY1dW5hcFFBTzdnSDVCRmtQVnIzWkRkWWllOEtzUU0xaDNvQ3pOT21CSWdvUTNoVjJndHVJb2FuSjEzaEl0VWY?oc=5)** - Yahoo (2026-12-28T17:30)
     - 原題: J.K. Rowling Loves the Change HBO Made to Snape’s First ‘Harry Potter’ Scene
     - 要約: Yahooは、HBO版『ハリー・ポッター』でスネイプの初登場シーンに加えられた変更について、J.K.ローリングが気に入っていると報じている。
-  - 【関連】**[ローリング、エシエドゥのスネイプ初登場後の配役批判に言及](https://news.google.com/rss/articles/CBMilwFBVV95cUxOMjFlb2c2b3ZfYzFpR3lKZ0lENENnU1Z1cEFBWDJNQ3RjRWMySXRleXlfeGZ5My1mMXJtWW5nc3RySjV1TWVYYkNIMGtpNllFX2pFMWt0OU9XYkFjUUJiRTlnb0g2RUNFUnpvdXNIemIyZzFOeUk1Uy1NZTNuOVg2blpvU2J6bjZTSE5HcGJudUd1T0EyMzF3?oc=5)** - Inside the Magic (2026-12-26T22:18)
+  - 【同じ話題】**[ローリング、エシエドゥのスネイプ初登場後の配役批判に言及](https://news.google.com/rss/articles/CBMilwFBVV95cUxOMjFlb2c2b3ZfYzFpR3lKZ0lENENnU1Z1cEFBWDJNQ3RjRWMySXRleXlfeGZ5My1mMXJtWW5nc3RySjV1TWVYYkNIMGtpNllFX2pFMWt0OU9XYkFjUUJiRTlnb0g2RUNFUnpvdXNIemIyZzFOeUk1Uy1NZTNuOVg2blpvU2J6bjZTSE5HcGJudUd1T0EyMzF3?oc=5)** - Inside the Magic (2026-12-26T22:18)
     - 原題: J.K. Rowling Addresses Snape Casting Backlash After Paapa Essiedu’s ‘Harry Potter’ Debut
     - 要約: Inside the Magicによると、パーパ・エシエドゥがスネイプ役としてデビューした後に起きたキャスティング批判について、J.K.ローリングが見解を示したという。
-  - 【関連】[Harry Potter Fan Recreates Book-Accurate Snape After J.K. Rowling’s Paapa Essiedu Praise](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWFRyZUVRa3doZndGOVBqelA0OWxzZmo5NEZwbFhoT3Rrcl9TdW1OdmZRUWpseGx5TFhscm9hOG5nemREeEpRajd2R3NYVHQyWk1ES0FVZldUUWRuakFlYjY2T2RKNHZfWENfaUNiWW5yZmx6OHZpbjN3Q0xmT3RJOWh4Z2o0N0JL?oc=5) - FandomWire (2026-12-28T22:39)
 
 #### 動画: [エンドゲーム並でもまだ足りない！？「アベンジャーズ/ドゥームズデイ」の総製作費が約12億6500万ドルになるとForbesが試算し、ディズニー、マーベルの焦りが裏付けられる事態に...](https://www.youtube.com/watch?v=l1iBdONhUVg)
-- 公開日: 2026-12-24 / 再生数: 259,794 / 高評価: 5,434 / 視聴者関心度: x0.68
+- 公開日: 2026-12-24 / 再生数: 260,529 / 高評価: 5,438 / 視聴者関心度: x0.68
 - 話題 (英語): Forbes estimates that Marvel's Avengers: Doomsday carries a total production cost of about $1.265 billion, meaning it may need roughly $2.5 billion at the box office to break even, after Disney used a UK legal loophole to avoid disclosing its budget during filming.
 - 検索した固有名詞: Avengers: Doomsday, Forbes, Disney, Marvel, Avengers: Endgame, Beauty and the Beast
-- 概要欄に記載のリンク (参照元の可能性):
-  - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
-  - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
 - 海外ニュース:
-  - 【関連】[How Avengers: Doomsday Easily And Unnecessarily Unraveled Years Of Work](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMmM2bXZfZlV3MWd6b2pSVC11YTZreHJqZHpGVjhnYklOYVd1dDdscjJIb3paaEp6T0R6am9LUlFkcGhlWlBYZ1Y0LTB3bklHU1ZTVldubXRHRGFUZkFKaHZleEJXODNwM2FaQW9xU2NyY0JzTzltQlNuTUpuYUlyOXhSbm1TSENfZTRsb1ROTTBHUC16V1BsM2hSS3h1cFdwYmhIUExpREhSSW5sakdjbWl6RF9mbTBJM3BFWC15MVhDNzQ?oc=5) - Forbes (2026-12-24T16:57)
-  - 【関連】**[フォーブス：「アベンジャーズ／ドゥームズデイ」製作費12.65億ドル、損益分岐は25億ドル](https://news.google.com/rss/articles/CBMingFBVV95cUxOOF9wdGhrR0cxakFsR21iUFhpalFETnRZSm9iVGNhLVkyQ3FmS1pyZHJmbVFVT2RRSGphdmU3OGk1U21kOWpyOWVXVzd2c3lrT0stQUJYbmZZbk9ROGk4VnZXUmhIeVFtQUJOb0tHcS1Pb3U5WlBDY1RJbjlLQmhwaUJ4T2lzUG1VeGdzT1Jfa0E0MmF4RGtuYzFDXzU3d9IBowFBVV95cUxOM25BVVRTRXBMaWYxWUxLZHBCaTVGeHZ4VGt5RkxNSWdGUEpyclBiOEZqUEI1ZFFkYkVJeEYyajNIYlk4RXlFazlBS0FVeFE3YWl6Nk5qWVdXT2NFQzBnZ3BIUEZlbGpWSnJXRUpXbC1ScktiYldqQi0yMmZBSkVoMXBCS2VnOGF0ZnJBZUk2MXo1ekF4azBUZGdyeXd0dmlVcWRj?oc=5)** - Gagadget.com (2026-12-24T12:26)
+  - 【同じ話題】**[フォーブス：「アベンジャーズ／ドゥームズデイ」製作費12.65億ドル、損益分岐は25億ドル](https://news.google.com/rss/articles/CBMingFBVV95cUxOOF9wdGhrR0cxakFsR21iUFhpalFETnRZSm9iVGNhLVkyQ3FmS1pyZHJmbVFVT2RRSGphdmU3OGk1U21kOWpyOWVXVzd2c3lrT0stQUJYbmZZbk9ROGk4VnZXUmhIeVFtQUJOb0tHcS1Pb3U5WlBDY1RJbjlLQmhwaUJ4T2lzUG1VeGdzT1Jfa0E0MmF4RGtuYzFDXzU3d9IBowFBVV95cUxOM25BVVRTRXBMaWYxWUxLZHBCaTVGeHZ4VGt5RkxNSWdGUEpyclBiOEZqUEI1ZFFkYkVJeEYyajNIYlk4RXlFazlBS0FVeFE3YWl6Nk5qWVdXT2NFQzBnZ3BIUEZlbGpWSnJXRUpXbC1ScktiYldqQi0yMmZBSkVoMXBCS2VnOGF0ZnJBZUk2MXo1ekF4azBUZGdyeXd0dmlVcWRj?oc=5)** - Gagadget.com (2026-12-24T12:26)
     - 原題: Forbes: Avengers: Doomsday cost $1.265bn and needs $2.5bn to break even
     - 要約: 米フォーブスの分析として、マーベル映画「アベンジャーズ／ドゥームズデイ」の費用が12億6500万ドルに達し、採算を取るには興行収入25億ドルが必要だと報じられている。
-  - 【関連】[A Joe Russo Update About An ‘Avengers: Doomsday’ Director’s Cut](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ015X09Mc2p2U3R3eUlRV3YyQTFRTUJ6QWRQcUVMY0VPQTRhOFJyQWwxekpUUnRYVW80Ukgzb2dONFlCbGVqUUNNUjNyU0dOdEh3Wktpd3l6NEpzRkJERU9hMHU3MlFBY01RTEVPTEVJNDZGRTZjaTRlQnowT3FpdXItbl9xcDI0NjZxYk5VRndLSUtGbjN0TU9VYjhVOFU5VElZMWN0dnZkT2JJMVVr?oc=5) - Forbes (2026-12-23T08:00)
-  - 【関連】**[なぜ「ドゥームズデイ」は最低25億ドル稼ぐ必要があるのか](https://news.google.com/rss/articles/CBMizAFBVV95cUxNOXJlaHczX2pjLXRVRG5GdW5mQlJuWllnMENHVjJGTDdxdjJzUnU0OVRoNXpBa1JSd2lGcGpxbG5kcUhGM1JBWExDbldCM3NONFI3QkFuQVk3bXhGNHJQTVNQcjVfekNmVmlUdjZ0ajRCVy1sZXByUjJqbnZzLW5VSnczVUZuVDc2V0kyejZjS0ZOckJYZFVRYTBCZV96cDZwTEpncm5BelNjUzZ3MC14TWhQQUh5LXlhZUF6OG0zYWNDX0Q1d0s4Q19yQUI?oc=5)** - Forbes (2026-12-22T08:00)
+  - 【同じ話題】**[『アベンジャーズ／ドゥームズデイ』25億ドル必要説を否定](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaVFxdld2ZnBneUo4OXRQM1p0bzV5VHd5S05jSXg2TWdYQXRQdXZsYTRQUmNra0ZlNk5xdEdfMmJObGswZXNzN0FFRFlEcFJDTndjcGt5SkFKaGhmR19lYlpkbnZYS1F2Q0MxZTNyV1dHeWFOaHJuOGxuMTdHWVBUU3NXcXRUWHpfYUFRcHZxdGhLMXA4ajVrem5tcTZTVHZLNEFHWDRQTkdUNDBvTlE0Z3ZfQnY0bE9tU242ZnpMa1RBWVdUdnYyUWh4azVMNVcxTTVtWncyaDZldDh3UWdneFRWeF9RXzZYZnpR?oc=5)** - ComicBookMovie.com (2026-12-24T09:28)
+    - 原題: No, Avengers: Doomsday Doesn't Need To Earn $2.5 Billion To Break Even — Here's What's Really Going On
+    - 要約: 米映画サイトが、『アベンジャーズ/ドゥームズデイ』の損益分岐点が興行収入25億ドルだとする説は誤りだとして、実際の事情を解説している。
+  - 【同じ話題】**[『ドゥームズデイ』、損益分岐に25億ドル必要との報道](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOV01ZVloxU1V5QWtWOC03SHNLTV9GdzNFeTc2bjB6QkUwZk9WVVlzb0xuN05Pc1BfN1F1S3N0SXpMSkpzM3JCa3BsNTFzZ2VaVVNtQy1wdXNsYmhjWEFUc2ZMVk5Zay1ybGNCQWJaN3ZiYzVTcjFpQVgzd0c0SVBLa0h4eVJPc0J1eUZLUDluLThSU0ZnTVlhUGh5bUdkdGJfSkpZQjdOUmdGSG9MTjlUWk54eUtXRkdneUN5akxHY1A2QnhuOVpMZklRdzFRc0ZKaVRBdWRibzVBZ2IzRXNYOHduVDA5dmRL?oc=5)** - ComicBookMovie.com (2026-12-24T01:00)
+    - 原題: Avengers: Doomsday Budget Report Claims Movie May Need To Make $2.5 Billion Just To Break Even
+    - 要約: ComicBookMovie.comは、製作費に関する報告として、『アベンジャーズ／ドゥームズデイ』が採算を取るには25億ドルの興行収入が必要になる可能性があると伝えている。
+  - 【同じ話題】**[「アベンジャーズ／ドゥームズデイ」、マーベルの損益分岐点はいくらか](https://news.google.com/rss/articles/CBMirwFBVV95cUxNa3hLZGE5cFp2a3RYWFRGT0pxb3IzN203SGJGWUVJN25LT2piZTZvbmM2SkVnRS1VYzdReHNvZU1qUzFEUzhVQkRob2FOX0pRb29sVE9wbVR0ejhOM05mR3R4SkxtZEZGVjFYUzl6VkNIdnB1SkhGa3BhQjlLc1VpU0UzYUlpVWw1Q0c0eFZja2JSaVBTQmJEZGJwRGx2M2dkQ1c5czdQVGlBMl96Sko40gGrAUFVX3lxTE8wdGdNS1pLWEhWRUQ4OTlhVzZwTWNVTWFqczlGdUJFUDNERHZfVVEwQTJrcGhGaXNtTnk3d2hvRy1LeHpEQVN5SHg5ek5PdVVfOFVaR0lGTzNpTUhWQldlOXJMRnN3cFhSWVpuM1hDcUNNVnZrUVhrMDlGQkJiREtvREJJVFcxNVl4clZ6VThnekZfQkxpd0lfSVJaeGwteXJEWm1lVWRlNUJocw?oc=5)** - The News International (2026-12-23T13:46)
+    - 原題: 'Avengers: Doomsday' box office: How much does Marvel need to break even?
+    - 要約: ニューズ・インターナショナルが、マーベル最新作「アベンジャーズ／ドゥームズデイ」の興行収入と、採算ラインに必要な金額を取り上げている。
+  - 【同じ話題】**[『ドゥームズデイ』史上最高額の製作費か](https://news.google.com/rss/articles/CBMixAFBVV95cUxPR1ZHQXZXVS1xdU5hZmtlZzltTE9ZYmxmVU5KWU5NaWxMWnI4SG00TW5uTHlDRFNudXBQbnhVb2VOM1lkQm91OWYtYnpfUFN5YVk2dW15Y1BhLTFwOW9lb1Z1U0RJcDhLV09YVFhvTGtwTUJEd0hva3pLTjRJSTBhQ3Qyd0RLODhDbTU3eWZNc0NCTDNGUjdrWXN3cXRTZ2NWQTVqTkV1YzBnZW1jNzJ3QTU4dzFGUWh6aDM4N2ZMNUV5dHpQ?oc=5)** - Yahoo (2026-12-23T08:00)
+    - 原題: Avengers: Doomsday's reported budget makes it the most expensive movie of all time
+    - 要約: 報じられている製作費から、『アベンジャーズ/ドゥームズデイ』が史上最も高額な映画になるとされている。
+  - 【同じ話題】**[『ドゥームズデイ』損益分岐に25億ドル必要か](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcm5VTXNxSWxGQ0pQVEpMRlo1ZkdzU3BCM25TXzZqSC1jdmF3WW84eUpRZVRrOUVRV2ZEWnRncU5tUG5ZUGxDSENPS0FyczBSMkVvWWsteWxNN0NFcUNhSGFNX1Y0R2xUaFUwdnl4a0t6TWY3WUxhanp0VlFmSHZFZ0F4SHFBckJwWHdLTkVWdUZVcUlPVHMtbDdwaXA0THJ4LUhxUkR5OGE5bElNdklBSlA5WC11VFJjLVp1NXkyZGptWXAzcWE1bFQ4SFdrdV90YjRV0gHYAUFVX3lxTFBha3M1cndiRXQ0WnhjT3RqRWNJc1lTLUZKVnFfR0tMOWpUSkZqb3pFZTljcWFBNGtGWmNZSnBOX0VhR2RZX0VxNjQ5N0EybEVrQmtSU1R3alVVTFJIc0ZDN1JMamQ4T3dlRE1PcU9rWENXRjBJR0cxYnlmOGNiVDZuaXYwbEx2dGNVWkU0a0RnM0VUZW9NRl9YME42eWRBN20yRnhFXzk3WGRVLVl0dHA5aVZsclo2YnkwWGF5SGFwRlg2M1VQMGZWbG5Ucm1HX1VtVmhCa09ZNw?oc=5)** - MensXP (2026-12-23T08:00)
+    - 原題: Avengers: Doomsday Needs $2.5 Bn To Just Break Even; 'Secret Wars To Be The Last Film With Multiverses'
+    - 要約: 『アベンジャーズ/ドゥームズデイ』は採算ラインに25億ドルが必要と報じられ、続く『シークレット・ウォーズ』がマルチバースを扱う最後の作品になるとされている。
+  - 【同じ話題】**[ディズニー、「ドゥームズデイ」の実際の製作費を隠したい](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZWNsUWU1MUtmNEdqT3VQR1Q0S0lUTVY1SFNaQ0lnbmkzOWhEbjIyQ21XTGdQZlpEWGhwOU5HVkJDUTZ3T2FXWFF5bEUxN1NyLXNNc2VKUE0yUWRPY1dSVHcyaGtqdFVVUDg1a3lRSThHUWNadVlfRmZDcFkzeEtXaEVpRVNSeHM3enVEZzV3cGYwNkxfODgzby1OdElvMW1IOHhUbkJCTQ?oc=5)** - Pajiba (2026-12-22T15:00)
+    - 原題: Disney Wants to Hide How Much 'Avengers: Doomsday' Really Cost
+    - 要約: 映画サイトPajibaが、ディズニーが「アベンジャーズ／ドゥームズデイ」の実際の製作費を公表したがっていないと伝えている。
+  - 【同じ話題】**[「予算も画面の外」ディズニー、法の抜け穴で製作費を非公開に](https://news.google.com/rss/articles/CBMivAFBVV95cUxNaW1Sb01lazE2eFhubkFlSk5NMFR4dXpHcXUzT2VEWkp6NWVWRVdmVVZldGlTUDVPMGVTaXdzbmtwWGtUT2lVc2lWZmNUUW9BYWFyTGp1SlRfNy1SYmtnWklfSVNpNHFpTEc1eGZjV1Rsd0pkaS1Ld2pUUkx0MzFIRWhma2VRSEFQZTBraFBzb3Y4WjV0RVlOYWc5ZkhnRWgxSTRKVHdGZUZRVDU3Q3lwU1otbGI4UzhXWFBMSdIBwgFBVV95cUxOa21TY0dUaUZ1aWd3OTZ0MERRQnozVm84YUZqTHpZcUR3c1Jqa29KbnJ3Qm9fZjh3UHdFbjBaS1kwdGMtcUFuX205Zlo5aUU1bmN4emt5ZWRLOE0yR3h1dHlMeG1mQmlCNnBNUGczUDVOVUU5YkJXV2dtTm5MSzRfdlI1WndOZjVielpWcE9wcWFWN241UmZBUXFraVBQVndnd3owdEZ3QlQ2T3o1VWhoOF8tbDA2NHNRSk9NbDVRZDcwZw?oc=5)** - iDiva (2026-12-22T09:32)
+    - 原題: ‘Even The Budget Was Off-Screen’ Disney Used Legal Loophole To Hide Avengers: Doomsday’s Real Budget
+    - 要約: iDivaは、ディズニーが法的な抜け穴を使って「アベンジャーズ／ドゥームズデイ」の実際の製作費を隠したと報じている。
+  - 【同じ話題】**[なぜ「ドゥームズデイ」は最低25億ドル稼ぐ必要があるのか](https://news.google.com/rss/articles/CBMizAFBVV95cUxNOXJlaHczX2pjLXRVRG5GdW5mQlJuWllnMENHVjJGTDdxdjJzUnU0OVRoNXpBa1JSd2lGcGpxbG5kcUhGM1JBWExDbldCM3NONFI3QkFuQVk3bXhGNHJQTVNQcjVfekNmVmlUdjZ0ajRCVy1sZXByUjJqbnZzLW5VSnczVUZuVDc2V0kyejZjS0ZOckJYZFVRYTBCZV96cDZwTEpncm5BelNjUzZ3MC14TWhQQUh5LXlhZUF6OG0zYWNDX0Q1d0s4Q19yQUI?oc=5)** - Forbes (2026-12-22T08:00)
     - 原題: Why ‘Avengers: Doomsday’ May Need To Gross At Least $2.5 Billion Just To Break Even
     - 要約: フォーブスが、「アベンジャーズ／ドゥームズデイ」が損益分岐に達するには少なくとも25億ドルの興行収入が必要となる理由を解説している。
-  - 【関連】[‘Avengers: Doomsday’ Already Crosses $1 Billion At Worldwide Box Office](https://news.google.com/rss/articles/CBMitwFBVV95cUxPZHlxMU96VmY1Skh0R05ZRm8ycUdUMV9OX0pIanI1Y0xEQzQ0R2FMSkVINmtOWG1HMjJCVDBPbDc4SFpiRmtfZHFPOUtEX2IwOVdURXhpdFR6VktUREVVN1kzZS1CWTFJbDJVbjlCbHVNX0xwQjNqSkpybzZzRDJJSTMtMV8xSkdwcENUOHZnTlFnUmQwd0w5SjctcUhpZ05TMDFsY1JRd3dxdzNzcmdWREZSdExRZEU?oc=5) - Forbes (2026-12-22T08:00)
-  - 【関連】[‘Avengers: Doomsday’ Rotten Tomatoes, IMDB Audience Scores Drop](https://news.google.com/rss/articles/CBMirwFBVV95cUxNV3RvWFUxaENrU1VPRUFyV3lURUJoaXQtaE9HRk12VlpZU1FYUmpEQXFyZlY3b1FDZVVrdEpTNnlhdUxaUnRTQWhDY1o3SUJncVQ3ZFVDcFZNT3Z0Wm53c25jUEdxbXF6bE9vX2RDYmZ0RjlESC04TGdLT1Z6SlN0TFF3dmpXc1A2Wk9jSEE2S0hRNVJidDRKc1lxOWY2MF9hWDVrbVl1YzZYanFQeVk0?oc=5) - Forbes (2026-12-22T08:00)
-  - 【関連】[The Status Of ‘Shang-Chi 2’ After His ‘Avengers: Doomsday’ MVP Role](https://news.google.com/rss/articles/CBMiswFBVV95cUxNRVhyT1BRWUZvOW5OMkhPU3A2ZkliYkhwc2otY2s1elo0aFRmUnYyN1lEa2x1T0lXT3BwdkVTZFd2MUx6YUN5VExFOEdkaFdscFhQclJ6eEJDUWVPZThIT3Q0ZTFoZGlXRHFLQ19SZU1RUlNJZmd6X2NNWDRRMm1zREU0c3h4NDFfeTZlY2FwODhCekZ1RXltR2t4dGVtV0VwZXVNSzlTd2ZsNXUteTdxLWdqUQ?oc=5) - Forbes (2026-12-22T08:00)
-  - 【関連】[A List Of Who’s Dead, Alive Or Captured After ‘Avengers: Doomsday’](https://news.google.com/rss/articles/CBMisgFBVV95cUxQZDNvR3Y0WFF6end4RWxLTGg4cEtJM2ZhRzNoSmtCZ2g0V2o5R3gzMUpfTTQ5M1JKMFFNdS1YbWFYU1ByQ0ZLUjY3dlFTWXdvaHBDaFNPdU9yVjMzaWcyTTN3a1pWYmxrRFJpNG5HMkRqS3FwajVxUUpkZ0I4LUtOSzRPZzlGLXR0cWxXcHJoMnVURERjN1ZtX0JIT21DRVEtQ201MnVSLWoyX0c5TWR3emhn?oc=5) - Forbes (2026-12-21T08:00)
-  - 【関連】[‘Avengers: Doomsday’ Is A Mess And I Liked It More Than ‘Endgame’](https://news.google.com/rss/articles/CBMimgFBVV95cUxNUFFZX1dxZkluQkhPbVhJT1dUcFpVbS1SODJNdGFORmotSXVtZGQxZzl1MTJEOEd5anVKZTJPYUlOVWpyYU9aVlhuejVFRVJ4eDZVdGhvOE1TMWhIdlNyaDQwMXlucFd1ejFzQnBnRE9paTFnQzNYSGFta2oxekJKTjJsZ0RqX0ZRbkxncWtHTEkwOV8zMkp0eElR?oc=5) - Forbes (2026-12-20T08:00)
-  - 【関連】[‘Avengers: Doomsday’ Sets Domestic Box Office Record For Biggest Opening Weekend After Grossing $365 Million](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPcGt0Q1NFYi0xeXVNTjdpY2VMWkRtcjZwZ0JtRnpvVHRha0hIaTVWbU44dUNUb3Fxd2JaY2hQWktmNVhiR1JvbnQwRTZIWVY1Tm45RGdsSDQxbExIZDJCWFV3LXNiOUVzV1JIT1lSc3VaZjBiZ0hwd0lNckQ5TUowaExELTRWY3N6VkZjOWpmRlNMZWVRdk1JQ2xNcFBPdURpem5zMGJRZ3ZfbjFFXzBUMmNxZUxfb2Q3R1NiM2l4dHFwLWphcjZEYVhYU0xYRUJ5OVZ5WDczN3BkQlp4Y1dLYV9EeU1aTVZGcVowaUl5MFB2eVE?oc=5) - Forbes (2026-12-20T08:00)
+  - 【同じ話題】**[初週末3.65億ドルでも、なぜディズニーは製作費を隠すのか](https://news.google.com/rss/articles/CBMijAJBVV95cUxOVnI5bkJfbkJmeVFILTRUR2YxQnBid0t6VEY3TkZJdWFkSlRmSDRNWVM4bnZreEJaQzFUWEZlVWJ3ODJOZGc2WVNrbnQxQmotQ3VYQnlORmtTUjhnWjUzT0JzWUYzT1NxbmhySkZaLUI1LWhFTmdKOFJPOVJPNjJtWFgwVXlXR05yOTlnY05YZXhfRmIwTzI5eDFMS1B5cGhPcm9vSXF6VHo5TzcwU3hmMUhYQk1FNk1FQWJSUWxLOC1LNVNlZ3VjZlE2aXlwejE3b2VvclZBZzBUUkhEZzFyVlFrQUZFSG9QYWtUZHhsamM5LW5tNW1mTXZ5VHdWS0h6SEtFS05nSjJnUVR60gGSAkFVX3lxTE1vOHcyTm5pNGhrOTUtYVp6ZXdVdlhpb1ZXUVYwSWpDY2Z0R3BKM3Nsb3NRM3VBX1FhRkNEMHBlUEdLaFJvWXhSaC1KRUN5QmV5Wi14b1NITU9PNG85QzBldXhjRUxpSzBYdEhBTHJaM1Npa0l0a0RkTlNFc0xQdHF6Z0FDWlhQR0tqbll2R04xVWZlMTFGSFZvRUtFdmFwUGljaHdwQXJ2NnFuV1YyaW9UbHNmVWtNcHpjRkhDTlBCUG5fSGhMZm5FTWpXOElvc2psa0x0dzBmVm5hR1F0U3dKSVpoVC1BQ2dCcENjOFQxam1QUEszck9teTgxYy1jZmpnTW02OWhnQXhqT2JhbzRqM0E?oc=5)** - Times Now (2026-12-22T08:00)
+    - 原題: Avengers Doomsday: Despite Grossing $365 Million On 1st Weekend, Why Is Disney Hiding Budget Of Marvel Film?
+    - 要約: タイムズ・ナウは、「アベンジャーズ／ドゥームズデイ」が公開初週末に3億6500万ドルを稼いだ一方、ディズニーが製作費を明かさない理由を論じている。
 
 #### 動画: [「任天堂ありがとう！」映画「ゼルダの伝説」の予告編が初公開に！ポリコレ要素のない実写化に海外ニキら大歓喜してしまう。一方でKotakuは・・・](https://www.youtube.com/watch?v=7CkJ0hNtrZQ)
-- 公開日: 2026-12-23 / 再生数: 498,314 / 高評価: 8,769 / 視聴者関心度: x1.31
+- 公開日: 2026-12-23 / 再生数: 500,086 / 高評価: 8,771 / 視聴者関心度: x1.31
 - 話題 (英語): The first trailer for Nintendo and Sony's live-action The Legend of Zelda movie was released, drawing praise online for its faithful, non-'woke'/DEI-free take, while outlets like Kotaku and some fans criticized the casting and lack of diversity.
 - 検索した固有名詞: The Legend of Zelda, Nintendo, Kotaku, Bo Bragason, Benjamin Evan Ainsworth, Sony Pictures
-- 視聴者コメントの頻出語: ゼルダ, ポリコレ, リンク, ディズニー, ファン, ゲーム, ハンター, レベル, コタク, イメージ
-- 概要欄に記載のリンク (参照元の可能性):
-  - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
-  - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
+- 視聴者コメントの頻出語: ポリコレ, ゼルダ, ディズニー, ファン, ゲーム, ハンター, リンク, レベル, コタク, イメージ
 - 海外ニュース:
-  - 【関連】**[映画『ゼルダの伝説』予告、ファンがゲームと比較](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVWcwN1oyUEJNbkR5aEZqU2pjVm9vSU5SOE5xU2NnWnhUTmtITkpuYTZpRHQxRnQ5MC1UejB0NXE1TFlNNUZiYzNXSUVLdVlkcGR2aDJOR1FvNjBGZUV2YkxxcnBNNzZxYWtrc0hKWktVMTJQYmp2VlNUNTFWRVNoMUUyS2ZvZEh2TF9zSWdVaEZtX3d0WjZqNHRwNmZUcmU1cS1PYUVZYXQ?oc=5)** - Yahoo (2026-12-23T21:29)
-    - 原題: Fans Can't Help But Compare "The Legend Of Zelda" Movie Trailer To The Game
-    - 要約: 実写映画『ゼルダの伝説』の予告編について、ファンが原作ゲームと比較せずにはいられないと話題になっていると報じられている。
-  - 【関連】**[『ゼルダの伝説』実写版、初の公式予告を公開](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNU2F1Q1M2aUhXdnhwZlJ0c1N1LTdRUlZOZWFHS1F6YmtCazBhWXJiT0pOaWt4bHVIYVBnSTltWHp5SUFOeDExT2dIYkxYdnhtYjBPTXdqMUFpcXZDSnZUSTVqYXlURm10SWsxWjhycHFELWxXNE9SS3YyMHZiM1gzWFRFSHcwNjJTSGZ3aG0ycnh4TE9GdkZFcHM5ZWRmd2JlZ3B6cXRhejdsNXpNSUlja1c1LTlDVXZ6WHRYa3ZrQ0RJTDhNWTg1NTl6UmxTandoQUE?oc=5)** - Facebook (2026-12-23T15:28)
+  - 【同じ話題】**[実写『ゼルダの伝説』予告編公開　ハイラルの姿が初披露](https://news.google.com/rss/articles/CBMixwFBVV95cUxOYTVvSzJXRGhiTkZnei1CUXNNWXlzMEF3bnU2WHdqSmZPazZseDBnR0wwSTlkN293bE9nZ095UmhkRW1KRUw5RVA2NlZOU2kyb1d2dTdZSHlWbGtGNm8zbGtydzJ1Rjg4TnFEUnJjeVFUT255NlRST1BQVEc3RkRxMGJBQmtSYVpFWWN3MVlkY2dXTDBsUHFKNjI2LUZMOFFheUFVWjdRT0NxaTZRMVo1aE5hVmRGVFBwczRzRGxKTThJSmduSklB?oc=5)** - NintendoReporters (2026-12-23T16:00)
+    - 原題: The Legend of Zelda Movie Trailer Offers Its First Look at Live-Action Hyrule | General News
+    - 要約: 映画『ゼルダの伝説』の予告編が公開され、実写版ハイラルの世界が初めて映し出されたと報じられている。
+  - 【同じ話題】**[『ゼルダの伝説』実写版、初の公式予告を公開](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNU2F1Q1M2aUhXdnhwZlJ0c1N1LTdRUlZOZWFHS1F6YmtCazBhWXJiT0pOaWt4bHVIYVBnSTltWHp5SUFOeDExT2dIYkxYdnhtYjBPTXdqMUFpcXZDSnZUSTVqYXlURm10SWsxWjhycHFELWxXNE9SS3YyMHZiM1gzWFRFSHcwNjJTSGZ3aG0ycnh4TE9GdkZFcHM5ZWRmd2JlZ3B6cXRhejdsNXpNSUlja1c1LTlDVXZ6WHRYa3ZrQ0RJTDhNWTg1NTl6UmxTandoQUE?oc=5)** - Facebook (2026-12-23T15:28)
     - 原題: PTV. . #PTVNewsTonight | ‘The Legend of Zelda’ live-action film adaptation drops 1st official trailer
     - 要約: フィリピンのPTVニュースが、『ゼルダの伝説』の実写映画化作品の初公式予告編が公開されたと報じている。
-  - 【関連】**[ゼルダ初予告、皆が同じ感想を口にする](https://news.google.com/rss/articles/CBMigAFBVV95cUxOUXFYcXNpdDlSUkRQQ2ZCV3FvdzZnV2k3SDIyaUR2eG1WU1ZPU29PSXpZYU44MFEyNTFFNjJaaXV1bEw0clN0c1RMdW9mSGhqZktFOW1xV3p0LUJZcm1RbGRLZ2FwT1JDSzh5SmtaeVRTOGVJbngwRnFueW1rZGVYRw?oc=5)** - Looper (2026-12-23T14:31)
+  - 【同じ話題】**[実写『ゼルダの伝説』予告公開　2027年4月公開へ](https://news.google.com/rss/articles/CBMitAFBVV95cUxPYkNtTlRtVkp0WDd3VTMwaU8zdVlrU3JFWkxTUmNUNnQzblR0QW5sR2xhMlVaVnpEdTVmUi01RmdfUjFOWE1Bd1dIQ09MOGFYaTVTOHpHVENDWWJfMFhuSVJwWFc1N1FEREw3eVNPSEw0OHItT1hKWGpJU3dXRnlqcUM0TXJHYnVyYWxmdGh5RzdoNURYRFQzQXhYWWx6aWVSNjRyUmdaR0NkOUozTzJnOGxlYlM?oc=5)** - UrduPoint (2026-12-23T10:55)
+    - 原題: The Legend of Zelda Live-Action Trailer Drops; Releases April 2027
+    - 要約: 実写映画『ゼルダの伝説』の予告編が公開され、2027年4月に公開予定とされている。
+  - 【同じ話題】**[映画『ゼルダの伝説』予告、ファンがゲームと比較](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVWcwN1oyUEJNbkR5aEZqU2pjVm9vSU5SOE5xU2NnWnhUTmtITkpuYTZpRHQxRnQ5MC1UejB0NXE1TFlNNUZiYzNXSUVLdVlkcGR2aDJOR1FvNjBGZUV2YkxxcnBNNzZxYWtrc0hKWktVMTJQYmp2VlNUNTFWRVNoMUUyS2ZvZEh2TF9zSWdVaEZtX3d0WjZqNHRwNmZUcmU1cS1PYUVZYXQ?oc=5)** - Yahoo (2026-12-23T08:00)
+    - 原題: Fans Can't Help But Compare "The Legend Of Zelda" Movie Trailer To The Game
+    - 要約: 実写映画『ゼルダの伝説』の予告編について、ファンが原作ゲームと比較せずにはいられないと話題になっていると報じられている。
+  - 【同じ話題】**[ゼルダ初予告、皆が同じ感想を口にする](https://news.google.com/rss/articles/CBMigAFBVV95cUxOUXFYcXNpdDlSUkRQQ2ZCV3FvdzZnV2k3SDIyaUR2eG1WU1ZPU29PSXpZYU44MFEyNTFFNjJaaXV1bEw0clN0c1RMdW9mSGhqZktFOW1xV3p0LUJZcm1RbGRLZ2FwT1JDSzh5SmtaeVRTOGVJbngwRnFueW1rZGVYRw?oc=5)** - Looper (2026-12-23T08:00)
     - 原題: The Legend Of Zelda's First Trailer Has Everyone Saying The Same Thing
     - 要約: 映画情報サイトLooperは、『ゼルダの伝説』実写映画の初の予告編に対し、視聴者から共通した反応が相次いでいると伝えている。
-  - 【関連】[Will Link actually speak in The Legend of Zelda live-action movie?](https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5OU5Kc1h1cGZMcVp0aUtWOWJGdjZHMGhBWHpualk5OXpTRTZCRF9zRENieXFiTVdnSnU5R05YQWI3c3J0eHRCMUlneTZEaXJlMmY3NllKS2hiM3Nu?oc=5) - 게임메카 (2026-12-24T07:25)
-  - 【関連】**[映画のリンクも無言、40年の伝統維持　2027年4月30日公開](https://news.google.com/rss/articles/CBMihgFBVV95cUxPb2tGNjI1YzNheEN1cmRyZVpkRl9CQk1aRGxPMkZxeWxBem43YmVjVjkxZVRsMHZLNG9fY0t1R3F2NThiODJkeU9pS0xKelhHVm5fVmJ5Y0Q3UVc4LXZhNG0xNkR6TFd6WXhaaHJNb2RydVJNVVNBTC1LRVY3OFBxeHBJRFMzd9IBiwFBVV95cUxPNlBtb1pfcExLTFVITjN1cDNWUU5IdTFkU0FSemtsSFJZdHlLUG0yM1BxeXVVbTN1WENlRWtSamNjb3lMWXNOT3doZWRwUU1jWGp2elFQWFVzWUxVNF8ycVpVYXZBNTFhaHlYNmNIYXV0VDZsTVBraDYwWEx4ME56blg4ZWZpU2Q0VWhN?oc=5)** - Wccftech (2026-12-23T09:30)
-    - 原題: Link Stays Silent in The Legend of Zelda Movie’s First Trailer, Keeping a 40-Year Mainline Tradition Intact Ahead of April 30, 2027
-    - 要約: Wccftechは、『ゼルダの伝説』実写映画の初予告編で主人公リンクが喋らず、シリーズ40年の「無言の主人公」の伝統が保たれていると伝えている。公開は2027年4月30日とされる。
-  - 【関連】**[『ゼルダの伝説』予告編、ソニーのロゴで幕開け](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9EVVNzSV9EVnFLLVZ1aloxTDB2UmQtQXN0dlMxcURVVWVaOGR6UkZfdC1zb25YQzZZNi1XZF8xOS1nUFl2bkZiWjdDZ0dnQ1U?oc=5)** - オタク総研 (2026-12-23T00:00)
+  - 【同じ話題】**[『ゼルダの伝説』映画予告編　キャスト・公開日・隠し要素](https://news.google.com/rss/articles/CBMiakFVX3lxTE15TUl3ejVVREpQY0tBTzBMNllFVUNqMHpaa3VzUTlWVlBHV1lnVzJ4ZTVxeUx2RDRwRGpHUkNnU1dubjIya2tNb0xRaUFRTk1yenRtUnViTzZyaVFqQ0pKb0VOVFROZXhLVVE?oc=5)** - BBN Times (2026-12-23T00:27)
+    - 原題: The Legend of Zelda Movie Trailer: Cast, Release Date and Hidden Details
+    - 要約: 映画『ゼルダの伝説』の予告編について、出演者や公開日、映像に隠された細部が取り上げられている。
+  - 【同じ話題】**[『ゼルダの伝説』予告編、ソニーのロゴで幕開け](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9EVVNzSV9EVnFLLVZ1aloxTDB2UmQtQXN0dlMxcURVVWVaOGR6UkZfdC1zb25YQzZZNi1XZF8xOS1nUFl2bkZiWjdDZ0dnQ1U?oc=5)** - オタク総研 (2026-12-23T00:00)
     - 原題: ‘The Legend of Zelda’ trailer opens with SONY logo
     - 要約: オタク総研によると、実写『ゼルダの伝説』の予告編がソニーのロゴから始まる形で公開されたと報じられている。
-  - 【関連】**[ゼルダ映画予告、幻想的な世界が灰色で味気ないとの指摘](https://news.google.com/rss/articles/CBMisgFBVV95cUxQcFhCY3Z2b2QwQ2NkODNOYTZBVE93Sk5UQThOWlJ2WllSTWpKOTUyTUsxekR2WUprVUM1SXVnME1nTWJRRkJZWkpfN0RFbGdjR1VrUWdxZm9VSkQ2SXdBSVJPbGRvb0NGaVNSZl9xbWRpbkZjX21ZNy1vN001SUpIdnZnUWZzY2dvOWtTNVN2ZTU4akhaMk1HMmc0Rnp6YkM2eHAtd1NIY0tsd2gxc2JPVTR3?oc=5)** - Kotaku (2026-12-22T20:18)
+  - 【同じ話題】**[ゼルダ映画予告、幻想的な世界が灰色で味気ないとの指摘](https://news.google.com/rss/articles/CBMisgFBVV95cUxQcFhCY3Z2b2QwQ2NkODNOYTZBVE93Sk5UQThOWlJ2WllSTWpKOTUyTUsxekR2WUprVUM1SXVnME1nTWJRRkJZWkpfN0RFbGdjR1VrUWdxZm9VSkQ2SXdBSVJPbGRvb0NGaVNSZl9xbWRpbkZjX21ZNy1vN001SUpIdnZnUWZzY2dvOWtTNVN2ZTU4akhaMk1HMmc0Rnp6YkM2eHAtd1NIY0tsd2gxc2JPVTR3?oc=5)** - Kotaku (2026-12-22T20:18)
     - 原題: The Legend Of Zelda Movie Trailer Makes A Whimsical World Look So Grey And Joyless
     - 要約: Kotakuは、『ゼルダの伝説』実写映画の予告編について、ゲームの童話的で明るい世界観が灰色で楽しさに欠ける映像になっていると批判的に伝えている。
-  - 【関連】**[「ゼルダの伝説」初予告、「ブレス オブ ザ ワイルド」の影響示唆](https://news.google.com/rss/articles/CBMiggFBVV95cUxQaTFNQXA4bEQtQVRvWnFwUmY3dVp6dmVwMzBVREppX1FJVktsTWQ1dWhfZEh3RlFIYlZEbzNLTUlVU2FIaGdneFN2aUtrc3h5YnQyd3hJa0p0bXpyNFBZT3FmRnQxdDdBZWF0ZnZ4LTFDb1ZTRkdXRU5aVzFVR2R5bHFB?oc=5)** - Hip-Hop Wired (2026-12-22T19:10)
-    - 原題: First Trailer For 'The Legend of Zelda' Hints It Will Draw Inspiration From 'Breath of the Wild' & More
-    - 要約: 実写映画「ゼルダの伝説」の最初の予告編が、「ブレス オブ ザ ワイルド」などの作品から着想を得ている可能性を示していると報じられている。
-  - 【関連】[The Legend Of Zelda Movie Trailer Takes Aim](https://news.google.com/rss/articles/CBMie0FVX3lxTE5qVTBHd19WWFlSaW1xSW9yWm5CLUlFcVhMTUREalF6R2hlc1dlc2pQQTRPSS1Tdmh2Y25UTnFkWTdHeVk3LVg4MVpDdWctTlo0QWNYRHRXSGszYkY1RTYxUVdYYUJlS0ZUM2RDZktVV08tNklTNGs5ejJpbw?oc=5) - Anime Superhero News (2026-12-22T19:06)
-  - 【関連】**[「ゼルダの伝説」映画予告にファン絶賛「完璧に仕上げた」](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOTFrTjk3ZHEzQWNVS2Q5Y25sa1lLRE45RjhYeFpGRHRUM2RTTG5CcDJIMVNXczF1T0xhWFhMclNXb1JxcXk3UTI3dHpvczl0V2RCSlNTNUJFV1hWX0wyV2k1YVRURGdFWm1XWlFrLVZIa1JieGxqRTYzcjFqU2Iwa0Nkc2ZqVVlTQnctQ2R3?oc=5)** - International Business Times UK (2026-12-22T18:27)
+  - 【同じ話題】**[『ゼルダの伝説』映画の予告編が話題に](https://news.google.com/rss/articles/CBMie0FVX3lxTE5qVTBHd19WWFlSaW1xSW9yWm5CLUlFcVhMTUREalF6R2hlc1dlc2pQQTRPSS1Tdmh2Y25UTnFkWTdHeVk3LVg4MVpDdWctTlo0QWNYRHRXSGszYkY1RTYxUVdYYUJlS0ZUM2RDZktVV08tNklTNGs5ejJpbw?oc=5)** - Anime Superhero News (2026-12-22T19:06)
+    - 原題: The Legend Of Zelda Movie Trailer Takes Aim
+    - 要約: 映画『ゼルダの伝説』の予告編が公開され、注目を集めていると報じられている。
+  - 【同じ話題】**[「ゼルダの伝説」映画予告にファン絶賛「完璧に仕上げた」](https://news.google.com/rss/articles/CBMijgFBVV95cUxPOTFrTjk3ZHEzQWNVS2Q5Y25sa1lLRE45RjhYeFpGRHRUM2RTTG5CcDJIMVNXczF1T0xhWFhMclNXb1JxcXk3UTI3dHpvczl0V2RCSlNTNUJFV1hWX0wyV2k1YVRURGdFWm1XWlFrLVZIa1JieGxqRTYzcjFqU2Iwa0Nkc2ZqVVlTQnctQ2R3?oc=5)** - International Business Times UK (2026-12-22T18:27)
     - 原題: 'The Legend of Zelda' Movie Trailer Impresses Fans on X: 'They Absolutely Nailed It'
     - 要約: 実写映画「ゼルダの伝説」の予告編がX上のファンから好評で、「完璧にやり遂げた」といった声が上がっていると報じられている。
 
 #### 動画: [【本公開も中止の危機】「デューン 砂の惑星 PART3」が中国の逆鱗に触れ先行上映やイベントが次々と中止に。本上映も危ぶまれる事態に陥り期待を下回った興行成績に追い打ちか...](https://www.youtube.com/watch?v=aLl8jrmdHCQ)
-- 公開日: 2026-12-22 / 再生数: 271,905 / 高評価: 4,977 / 視聴者関心度: x0.72
+- 公開日: 2026-12-22 / 再生数: 272,171 / 高評価: 4,980 / 視聴者関心度: x0.71
 - 話題 (英語): Dune: Part Three faces trouble in China after its costume designer cited the Dalai Lama as an inspiration for Paul Atreides' look, prompting cancelled premieres and preview screenings and doubts over its December 31 release, while BBC retracted a report that the distributor had apologised.
 - 検索した固有名詞: Dune: Part Three, Dalai Lama, China, BBC, Jacqueline West
-- 概要欄に記載のリンク (参照元の可能性):
-  - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
-  - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
 - 海外ニュース:
-  - 【関連】[Who is Jacqueline West? The Dune costume designer whose Dalai Lama remark reportedly hit the film in China](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcGYyNXhsbFQ2ZDhIRHlSeEdENHY3WG9vYnpVZ0t0WWVvZ1FtSXJfc3BhSWpfRXQtOFR6VGtzZnFiOGlqQnk3dFFMUG1IZW9LOVRESU1RbUFiRHdGanI4ZDgtSXlRbG9SSW5uZkp3b2IxYlJtSmQ2ZFdBM2s5RS1oR3l3aVUzTkJqQ0h5OEF2c0Q0UVJMVElmbUpWMUdKTFpW?oc=5) - Nacionale (2026-12-19T08:00)
-  - 【関連】[‘Dune: Part Three’ Opens Third in China After Dalai Lama Row, Leads Early New Year’s Day Sales](https://variety.com/2026/film/box-office/dune-part-three-opens-third-china-leads-new-years-day-presales-1236987020/) - Variety (2026-12-31T17:00)
+  - 【同じ話題】**[中国、ダライ・ラマ言及で『デューン3』行事を中止](https://news.google.com/rss/articles/CBMipAFBVV95cUxPMUlJdzF6eTdqbjJuTWJHTXNSYTFqV2hiaFlFZjV3dmJZYmdodjBLenFHT3JKdkFZSE9xVjF0ZDdoUnNCUGFkUWhGcDY4MVFJQktGczMteTAwSVUyTTNJU1BHNjRkOXBqWUhVVXpmNWVJN0FaMU41R1oyLXZqXzN2VTRNdUU2U01IZ01kQ1RHTWlfb1NWc1ZwMXlvSXlNRHJVZHNVZQ?oc=5)** - France 24 (2026-12-22T09:34)
+    - 原題: China: 'Dune: Part Three' cancellations over Dalai Lama mention
+    - 要約: ダライ・ラマへの言及をめぐり、中国で映画『デューン パート3』関連のイベントが中止されたとフランス24が伝えている。
+  - 【同じ話題】**[中国はなぜ「デューン3」イベントを中止したのか　ダライ・ラマ巡る騒動](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV05XOVo1Q01JRnZZQ3U3UjljQmNiNUFIdGVVWnpCMWFHdWl6M0R3OGVvUlRaYnBZWEhKT2V3YVJraWd4VVU0MzNxTG9BbHBTTVBNYWxaempYSzVKWDFpaWxVTEtwZlNVNHhMTFZpbjJGS0gtTkpkX2tiYnpBS2c2dWNoSGY1dWJFNjhJU2d4THdRcWxIZmpBS3d3MUt3MWpIVUxzcnNhbzJnYkk?oc=5)** - The Independent (2026-12-22T08:00)
+    - 原題: Why has China cancelled Dune: Part Three events? Dalai Lama row explained
+    - 要約: 英インディペンデントが、中国で映画「デューン　砂の惑星PART3」の関連イベントが中止された経緯と、ダライ・ラマを巡る論争について解説している。
+  - 【同じ話題】**[BBC、「デューン3」中国配給元の謝罪報道を撤回](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMzl5bk9hSHZDN2FlOEJaXzM3YjVubnQ2NXpsazlKVkJ0MTlmcVZGQlZCZ2lFbmwtYXZUQVBOaGRiS0ZqTWRkeTNGZGtwNDl3WGNtY003M21iYUlnWXJVUDVneGt6ZUc1LXJxcG9tcTUxMUZLRFNzRXF0WTFKVnpuWGVUcE1aU1FtbHgzdmJRUmNTWThvWHgxbWJtcjlpWEhCeFpxcS1KTWh6ZS1JU1U2ZFowbWUxaWlQRm1lUkV1VnlNaDVPYVJING12VXpHWGE4OXB4b1JB?oc=5)** - South China Morning Post (2026-12-21T08:00)
+    - 原題: BBC retracts report that Chinese distributor of Dune: Part Three apologised for costume designer’s remarks about Dalai Lama-inspired robe
+    - 要約: BBCが、映画「デューン Part Three」の中国配給会社が衣装デザイナーのダライ・ラマに着想を得た衣装をめぐる発言について謝罪した、とする報道を撤回したとサウスチャイナ・モーニング・ポストが伝えている。
+  - 【同じ話題】**[中国、『デューン3』のプレミアと先行上映を中止](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93?oc=5)** - Reuters (2026-12-21T08:00)
+    - 原題: China cancels premiere, early screenings of "Dune: Part Three" over reported Dalai Lama link
+    - 要約: ダライ・ラマとの関連が指摘されたことを受け、中国で映画『デューン パート3』のプレミアと先行上映が中止されたとロイターが伝えている。
+  - 【同じ話題】**[中国、『デューン3』のダライ・ラマ敬意表現は「政治的一線」越えと批判](https://news.google.com/rss/articles/CBMiugFBVV95cUxNbUJqdzJfX1BQNDVrUDQyQkw0OHc4dDNRNy1iRFk3NVd4OG1YN09QSmw3VEo5Z2liNnU4UndLWVR3LV9ZRlJmdDhQYlRzbXBMREYyVGFGdmdpUkdKeHNYUlU0T2JneVdHWEJJSDFZUHMxbU5iR3ZkY0Z2WVM3Y1gzUXVwQkhINFJhMkhIa2N0UjBISTc2NDlfYlRUb192bFZfYlBaUFBidml3NzRYRU1DUWg5VWVtV1hRbkE?oc=5)** - New York Post (2026-12-21T08:00)
+    - 原題: China accuses ‘Dune: Part Three’ of crossing ‘political red line’ with homage to Dalai Lama
+    - 要約: 中国側が、映画『デューン パート3』にダライ・ラマへのオマージュが含まれるとして「政治的レッドライン」を越えたと批判していると米ニューヨーク・ポストが報じている。
+  - 【同じ話題】**[ダライ・ラマ言及で『デューン3』の中国公開が危うく](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYmh0eVhZenQxU1BCTFdFYVdhZzRDd01LR3VGQ1owd2lYZGJFQlRiTkwwZ0NSS0xTWEdIdi1vQXdtUUthX0xTN1BZV1dxUHVrVng3LWt6M0J1M1VNYWZfWkU3bGpEakdHV3pXV0FWbVFPOTM5TC1YV2drTC0xdGJ3OWNmZ0pzVU1nNDJjejJWTDh6a0FzbWJGNDdrVTNnOS1MdTA2amhZaGV3VVRBNG4taDRTSmNKLVV1QVM4ekJWQmZNMWhmdEY3VWluT1NkTkRzcC1qS1FSaVNEYTBN?oc=5)** - Le Monde.fr (2026-12-21T08:00)
+    - 原題: 'Dune: Part Three' release in China in jeopardy over Dalai Lama reference
+    - 要約: ダライ・ラマへの言及をめぐり、映画『デューン パート3』の中国での公開が不透明になっているとルモンドが報じている。
+  - 【同じ話題】**[中国、ダライ・ラマ巡る問題で『デューン3』先行上映中止](https://news.google.com/rss/articles/CBMinAFBVV95cUxOR3pVSHdCRURub0tiSXotS1V6S3Q2NEZYdUhXLXNMSFN3cTFlX2xhRWhoTi1CV2pJa2dDdk5pTWtCMEJycTFMTFhwMU44ZFlEZXFnNG5LeW5jaUh4TnpMdnFNNjZ4YkFtWG1hNmhWVXBtZnRFVWRkN1ZEWWo3aXVqTnY1T3doRjEwT2M0QXJnNTJKb2czYWJJX2pCbUc?oc=5)** - Yahoo (2026-12-21T08:00)
+    - 原題: China cancels ‘Dune: Part Three’ advance screenings amid Dalai Lama controversy
+    - 要約: 中国でダライ・ラマを巡る論争を受け、映画『デューン 砂の惑星 PART3』の先行上映が取りやめになったと報じられている。
+  - 【同じ話題】**[中国、ダライ・ラマ衣装発言で『デューン3』プレミア中止](https://news.google.com/rss/articles/CBMie0FVX3lxTFBfc29xNFlLR25ycnY4WjBKSGc0bTBDZDJ2V0oxakZua0NHNlJMNWo2NzJWTm95Xy1ER0ZLMlk0WFBWQ3FFRGcyWUFxM3NOMnhOOU9qYUpLbEJxNm1aOS1nenl4bkktNTdlZDJoV1M2ZklpZXFQV2NyMEdIaw?oc=5)** - Quartz (2026-12-21T08:00)
+    - 原題: China cancels Dune: Part Three premiere over Dalai Lama costume remark
+    - 要約: ダライ・ラマに関する衣装をめぐる発言を受け、中国が映画『デューン パート3』のプレミア上映を中止したとクオーツが報じている。
+  - 【同じ話題】**[「デューン」配給元は謝罪したのか BBCが報道撤回](https://news.google.com/rss/articles/CBMitwFBVV95cUxOYXF2eVltTGExcDZmekdmSEVWbEVydUlGb1NKRWtaQ25lazRDUC1rRjlRTFFMSnNCZVNaNWFoeVU5MUlDSlhUc3FvZzlMNmxQRFdDU0RGRkNyVWRhQURTZjdfNE4zcWhybERKSGhabGtHWnA4TGUxSUxQelZad2VPUWJKS0RsZ1QyelFJc1lsSVBXMW9iTHFvcXF6T2N4cDlTR2sycTh3eXpXTW4yei1aMnY3R1FsNDTSAbcBQVVfeXFMTWp1SGdxbVJzTnNQeldiSFAwYVVIR2U2UGxiWC0tSEQzbUpJOEYwZzMzM3hoS2hGRXdUNDVQRzVTNWM2T05INFpaUFpxVUZXN2JZVjhPQ3BoTnZKS2RoWXhHS0tuRTN0WGc1c1JtZ0hSTTBYdmFQZjVGZ2p2MEN1Ti0zOUxxdlF2NjEzNEszWURIUElzVmM4czNFNHphcFRQZ095VWs0UGNaUGlvVE5PblA0azR1YUg4?oc=5)** - South China Morning Post (2026-12-20T08:00)
+    - 原題: Did ‘Dune’ distributor apologise over Dalai Lama robe row? BBC retracts report
+    - 要約: ダライ・ラマ風の衣装をめぐる騒動で、「デューン」の配給元が謝罪したとするBBCの報道が撤回されたとサウスチャイナ・モーニング・ポストが伝えている。
+  - 【同じ話題】**[中国が『デューン3』先行上映中止、ダライ・ラマ風衣装が原因か](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPd1ZiSDVGR3Uyel94b0xDY1c5M2VKWjZ5dzdTOFdxeHVBRTZNa2JOaEI1ZlhuSDhFVjg1YVRINS0yd0NWWnlNZ1JrZW9KWkNrZGVRTnA3WGt6U0k3UEpBNFVUZldIWWRUek5BRml0cXE4emltVHdvSFF1OURfNnRVSWdETFl2X0ZYd1RXaVprdFVyTGJqRXgtM1NKZnpONkFuR3ViaUtmYmwtZ096cHJxcktlcnoxejAzT3I0bEwyRlM0SFhLdTQ3OG94bFc2UWxr?oc=5)** - Korea JoongAng Daily (2026-12-20T08:00)
+    - 原題: China cancels 'Dune: Part Three' previews, Dalai Lama-inspired costume reportedly to blame
+    - 要約: 中国が映画『デューン　砂の惑星PART3』の先行上映を中止し、ダライ・ラマから着想を得た衣装が原因とみられると韓国紙コリア中央デイリーが報じている。
 
 #### 動画: [絶賛？酷評？「アベンジャーズ/ドゥームズデイ」の初週末興行収入が下方修正されたにも関わらず北米で歴代最高記録を樹立！中国では大量の払い戻しが発生したと報じられる事態に・・・](https://www.youtube.com/watch?v=wkllHxWyIHE)
-- 公開日: 2026-12-21 / 再生数: 357,223 / 高評価: 5,270 / 視聴者関心度: x0.94
+- 公開日: 2026-12-21 / 再生数: 357,583 / 高評価: 5,271 / 視聴者関心度: x0.94
 - 話題 (英語): Avengers: Doomsday opened to about $975 million worldwide and a record domestic debut despite downward revisions, while China reportedly saw over a million ticket refunds on opening day amid poor audience reception.
 - 検索した固有名詞: Avengers: Doomsday, Marvel Studios, China, Disney
-- 視聴者コメントの頻出語: 映画, 大使, ダメ, カット, アベンジャーズ, 興行収入, ドゥーム, エンドゲーム, 信頼, 結局
-- 概要欄に記載のリンク (参照元の可能性):
-  - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
-  - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
-- 海外ニュース: 同じ話題・関連する記事は見つかりませんでした
+- 視聴者コメントの頻出語: 映画, 大使, ダメ, カット, アベンジャーズ, 興行収入, 信頼, 結局, コミック, 完全版商法
+- 海外ニュース:
+  - 【同じ話題】**[『ドゥームズデイ』北米歴代最高の初動、世界では歴代2位](https://news.google.com/rss/articles/CBMiigFBVV95cUxQakY4YVRMOW42eUd1MDhSWjBvc3BwdmFFRmRwanZBNENzOGNNbE90OXdERUMtYlotcnNaT3BVUWVhRlpxNERuNDdTdC1KU3dKLXIwLUdQSG8zWGNVN2VaNTBGeE1wUjNoR1doUVROenlLOTZKd2liaGw0ZUxaYVFFR3V5S2wzNWxWSWc?oc=5)** - The Walt Disney Company (2026-12-20T08:00)
+    - 原題: 'Avengers: Doomsday' Sets All-Time Domestic Opening Record, Second-Biggest Global Debut Ever
+    - 要約: ディズニーは、『アベンジャーズ／ドゥームズデイ』が北米で史上最高のオープニング興収を記録し、全世界でも歴代2位の初登場成績となったとしている。
+  - 【同じ話題】**[ディズニー、懐疑論一蹴　『ドゥームズデイ』記録的滑り出し](https://news.google.com/rss/articles/CBMihgFBVV95cUxPWmpPLXl1SnJ5UExzVU53RWhnNllvSjNwN3l5T2lWOTFCWWhnM0lmRWlxMVoxTklCREREamI5bHFNZjM0bWJIcmpiQmctV2dhTnl1U1lNcXZyWTJ6NTJndXg3N2RMUzBsaFE3NG1RR0dtZ3JpT21MbjBTUm96WGxHdHBualg3QQ?oc=5)** - Barron's (2026-12-20T08:00)
+    - 原題: Disney Beats Doubters With Record-Smashing Debut for ‘Avengers: Doomsday’
+    - 要約: 米バロンズは、ディズニーの『アベンジャーズ／ドゥームズデイ』が記録破りの公開初動を記録し、事前の懐疑的な見方を覆したと報じている。
+  - 【同じ話題】**[『ドゥームズデイ』米国オープニング記録更新、3億6500万ドル](https://news.google.com/rss/articles/CBMijAFBVV95cUxOWHBGU3JoRTZ2SjMwUDZ4ZmNNWWl2OWpPaEllaUMyLVhZeUFaU0JnaFBTb3RHdkpSTUFEZThDR1dkWm9oR1BqRkM1LW1BZTBKbmY4dktsSkd0d21KRGQzc01TVGxHLU9fczN3cUJpOWUtOThHR1JLdW1ITzJ0WHFiT3psODJGQmdCVnVEeg?oc=5)** - Entertainment Weekly (2026-12-20T08:00)
+    - 原題: ‘Avengers: Doomsday’ shatters all-time opening weekend record in the U.S. with $365 million jubilee
+    - 要約: Entertainment Weeklyは、『アベンジャーズ／ドゥームズデイ』が全米公開初週末に3億6500万ドルを稼ぎ、歴代最高記録を更新したと報じている。
+  - 【同じ話題】**[週末興行：『ドゥームズデイ』が史上最高の初週末](https://news.google.com/rss/articles/CBMikwFBVV95cUxPM1ZBaWhJQkFma21zZzVEaTFCN3BxYlNObEVXdHdpbXZiRnRXYXprOFVNcE5WVFNvMGJvR1hKeVJqcVVQemxJcUZ0cGc1QWdFc1BvMTBESnlCazFDcWRVaUw2eldWQVZNR25IT2ZJdWszNFJTRWdyd1R6aTFvOG01X0RNeF9sWHZQMWFfMXJndjRnb2c?oc=5)** - Rotten Tomatoes (2026-12-20T08:00)
+    - 原題: Weekend Box Office: Avengers: Doomsday Scores the Biggest Opening Weekend of All Time
+    - 要約: Rotten Tomatoesは、週末の北米興行で『アベンジャーズ／ドゥームズデイ』が史上最大のオープニングを記録したと伝えている。
+  - 【同じ話題】**[『ドゥームズデイ』記録的オープニングで首位](https://news.google.com/rss/articles/CBMioAFBVV95cUxQRjZsYW5WTGVudW0tQjI2U3h0RDlqOFlYbXN3UXJTN2JNSTdFeTU1c25Ca0JHc3ZmTTlsTDN1aG93dVRxTGF2TDJDdHRLYTFZSUdGeUJSSkhwN09YcVR4d2g0ckgzVkRvZ2N1c0ZUeXhtMmZWOERiNmMzczh6SnFGSFl2T3VZNV9XV3JFZmpyb2otQjR5U1c3a0xRX2lEdGxr?oc=5)** - People.com (2026-12-20T08:00)
+    - 原題: ‘Avengers: Doomsday’ Beats Out ‘Dune: Part Three’ to Rule Box Office in Record-Breaking Opening Weekend
+    - 要約: 『アベンジャーズ/ドゥームズデイ』が『デューン パート3』を抑え、記録破りのオープニング週末で興行首位となったと報じられている。
+  - 【同じ話題】**[「アベンジャーズ／ドゥームズデイ」中国で返金殺到、検索550%増](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeHYtMkdXVE90RTFUT1VDOGdEb1UwY1Y1Um40SlFqc29RWUVaTDBJdXFyRW9VRnAwdV9oLWJSUnZmcnNiODRJS1pILWJJam1YV0syd0U3a0JTdmd1YVAtY3R0SEppeVY0Z1E0STBVNHNTNGt3LXVRRnpxUHRERHhCblQ1amdhMjBmQk1fQlBsQ0ZhY1h4bjBCZTVhT0tRa3NqQ3NobUw0WWVwR1dfYUExRFlDbnZpWnFNNTh5Y0VDR1ZtWVEwbUU0VmtjVUlZZHN5OER3STFsRUdWdDYtSUhSeTZnUFpJUdIB6wFBVV95cUxOWWlBMThLQ0FjWVN5MjN2Yi03SzJSNW8xbmRJZ3Zpd3lyMXdjVFowSm51R0FXb20wMDFJS2cxWHRJb0pzQUY0QWpVa0tmM1lPenZLeUxCVnN2RHBNbWtSZ0JyWmU2cmRyQzZoYnJvTXZ0UEpKWl9kc0Frczd4ZlpSamRMOGl3MDRwbkRXQlNVX3ZrN1VQSGt3ODJtTEdITl9TbkQ5X3ZyaDJyeksxMW4taFVCRlB6S0M2SmFUZXNVZ3Y5c2w1UWNscHZLS0ZzYWNPMmRtSmg5YUpaTnlPMGNxZ1F1bDBjLWRWbURj?oc=5)** - NewsX (2026-12-18T10:39)
+    - 原題: Avengers: Doomsday Faces Refund Storm In China, ‘Doomsday Refund’ Searches Jump 550%; Why Are Viewers Backing Out?
+    - 要約: マーベル映画「アベンジャーズ／ドゥームズデイ」をめぐり、中国で事前購入チケットの返金が相次いでいるとNewsXが報道。「ドゥームズデイ 返金」の検索が550%急増したとし、観客が離れる理由を伝えている。
+  - 【同じ話題】**[「アベンジャーズ／ドゥームズデイ」中国で100万件超の返金と報道](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbDV6Rjh6bF9udVhTalNwbmNoSlRiUmcyZDgzZEpuWGRfZVFNUGg2M1RxUnI4WloxanJ1bjRjMU1Gcy1EcXFFZGQybzIxZXZBY3ZEVmZiV1B6TGEyMTBfakVMbFJCT3gwTDI0Um5qNi1HcXM2VVp3eUhYeFpOWjJ0WEhqZkY4QmpzdGN2WS1rYWpTM0ZrYTdpbnVwNzMtQ3cwTW9UM294TGozSGNkcmlfVEg1X1c?oc=5)** - Türkiye Today (2026-12-18T08:12)
+    - 原題: 'Avengers: Doomsday' hit by over 1M reported refunds in China before US debut
+    - 要約: トルコのTürkiye Todayは、米国公開前の「アベンジャーズ／ドゥームズデイ」について、中国で100万件を超えるチケット返金が報告されていると伝えた。
+  - 【同じ話題】**[『ドゥームズデイ』中国で107.7万枚払い戻し、予測も下落](https://news.google.com/rss/articles/CBMi0gJBVV95cUxPdWdyaVFiRWZtSUREUmZnemxUVENuRGp1WGdpQTlqSEVpRG5rLVExSHZPUzZlZkd0Vm5VSmdaYkh0XzMwWUdFV0dtakxJbXZ4ZWtoal8zSEdOMlQ1eWlZWTMwZHB5Nk83YW5oOV84Y0dCNk8wVmkwZDhVTXBnR3MyVDgwbFIxdFNfVmxiWDBDc0o2TWE1WWg4aTFRWTM3dC1vR2VndUJUaUZtNDVzOENXSVNHQWVKRURxVk1FSGg2U0ZPMFJ5OWlhRnJpVGdPdFVqVTFQT3J2VnB5LUJXMEViWDB5R0d3SmJNVFY2Z3pYcGZmRV9yRE9qSWRjcnlXYlVHb3Vpd0ZrdlRIY1lMN3NfTFB0Z1BBeXRGQkZhZFVjdklkOVpNVW5kSG9oWjU3MFhyZ1N1YWJhQl9GRXd6UUtqWkkxZXZka0tjcnkxMHFTdUs4d9IB1wJBVV95cUxQT2pyTEFlVWVJMU8tWkpSb1R4SjZZMFpEMVVyQ0JsWEYwMGZQWlIzVDFHMEwtTk53YU5lM1M1WVVlOTJBQ1R6R3RVcWs1TDJRalkydUFuVllxY2ZuSWNJa2hFb1ZNVHlNYlduR2tncGVUSkJ3bW9kNHFiQXFxWVhaRjN5MHVSWWNKVUlQRmt5aFNtbmIyM3A5cWlBTERuMnc0UUF1TFlqeDJkbXFWSTZCcXNHOEF4OW5wLXY3d1ZmV3l2ZlVKZkVMMEhpdlRpeDY3TnYzejkxSDJIMXA0WnJuMjRQUWRHWmdhc184UlZpUTJ2SnRvaU9rQXFiRjF5V0FNZGZ1TnQxY3dOVGxDTTRpTXlOTzVqU3piazd0U1ZSbWpYSWNGMEFaWVR0RnlXLVN1ell4VDJCbUVYRmhhYVJURDg2cUlVRTAyNzdzMkk3eGl5SERQNkVv?oc=5)** - The Times of India (2026-12-18T08:00)
+    - 原題: 'Avengers: Doomsday' hit by 1.077 million ticket refunds in China as box office estimates fall by nearly
+    - 要約: 中国で『アベンジャーズ／ドゥームズデイ』のチケット107万7000枚が払い戻され、興行収入予測も大きく下がったと報じられている。
+  - 【同じ話題】**[『アベンジャーズ／ドゥームズデイ』中国で苦戦、返券率16%](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOb0txWU1haGhQMVgyVF9lUEZYczVqekNFbXpuRm1jam9ldlFzbTV5U0xrWGphOTY2bF9hV3lIWmNFenpPd0VaRTFvUEEwdzFxUHBPdmFuWnNVSGNvZE5kbGF4c1dqZHk4ZVJkcFhvaW5DdDVjZXdGUkNlTUxHeFBYR1lJdHZUSVA5amtTWDdoMDBKU3JnSjZxMk5FanJ4MHU5UUl4RFVBM0dzbVVEZlM0emQ4ZnItZHN0dExHRWRXQUZUd9IBygFBVV95cUxPdXR2V1NfTkJZWl9YdGdTeHhVWkNjbzMtQTBTbmhsbkRsMDdfUGwwS24yZFhFTzVkWHhWS0NMVU95emxJSUZFQUtRS0JjYmZUWnhUNFVmZWdDWS1QdC1rU2VHUk9GaS1hbjRwNkZzZC1IWTY5emlfcDE3OTFYaTdILWt3RVFYcU16cTNRc05SRk1pWEc5QVh1cUJPNHY1bVMxUzhKODNfeDBsODhhT09TNHBaNVk0ckFWSDFvS0UwZktDeVdiYU0xc0Jn?oc=5)** - NDTV (2026-12-18T08:00)
+    - 原題: Avengers: Doomsday Faces Trouble In China With 16% Ticket Refund Rate
+    - 要約: 映画『アベンジャーズ／ドゥームズデイ』が中国市場で苦戦していると報じられている。チケットの払い戻し率が16%に達しているという。
+  - 【同じ話題】**[『ドゥームズデイ』中国で100万件の払い戻し　口コミ低迷](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLWZIOExmallMRk9kamtMeUdNQ0FZbFJXUHhsM3JnWDZYVWFjeFNQV0x5TTZWaG0yVGVIQjFyb3dzT0lucEFwa1N6YXFWUmk5NkE5clFpdkx5RW9qNUFia3BHOGVadkxsQkotdzRqanUtY3FIYU56TTd6RWdBQWVCYVNPZElQTFRySGVPemIxUXB0YzN6N29JZFM2cEhCUHE3dFJfWVV1YjB6bzVOZWdZVFpsZlFBNjhkd2d0dFF5b2taclFFM210eNIBzgFBVV95cUxORzdFVFBpOW8tb2JSYkhFVHVrS1RfTlYxS0JBaEpZQzFpYVVNU0Fmc2k3STZCZDVCMFZHM1BzX1lqLWMxQ25PR0V3QU9paUwyaG5NS1B4NGpEbm9JdEhfc3Yta0J4YTZiRXVaNzJCZDB5eUlobU53Mm5iTjJUaXZnZkQydENxbElkMlMwZEItX0d2RllMT3FOcEpUd2ZoeWxYcllIckR5bTVtNnZnMGhYWmV0ZVJSWXhJTVVkanY2VE1qcTZxTzU4VDdOUGRIdw?oc=5)** - India Today (2026-12-18T08:00)
+    - 原題: Avengers: Doomsday sees 1 million ticket refunds in China amid poor word of mouth
+    - 要約: インディア・トゥデイによると、中国で『アベンジャーズ／ドゥームズデイ』のチケット払い戻しが100万件に達したとされ、口コミ評価の低迷が背景にあると報じられている。
 
 #### 動画: [「もはやただの悪魔」ネットフリックス映画「ナルニア：魔術師のおい」の第2弾予告編が公開になり遂にアスランの声と全貌が初お披露目！覚悟していたファンの想像を遥かに上回る酷さで声優変更を求める声も](https://www.youtube.com/watch?v=HfeeefZ2S0c)
-- 公開日: 2026-12-20 / 再生数: 391,752 / 高評価: 6,043 / 視聴者関心度: x1.03
+- 公開日: 2026-12-20 / 再生数: 392,237 / 高評価: 6,046 / 視聴者関心度: x1.03
 - 話題 (英語): The second trailer for Greta Gerwig's Netflix film The Chronicles of Narnia: The Magician's Nephew revealed Meryl Streep's voice and look for Aslan, sparking fan backlash and a petition to recast the lion with a male actor.
 - 検索した固有名詞: Netflix, The Chronicles of Narnia: The Magician's Nephew, Aslan, Meryl Streep, Greta Gerwig, Forbes
-- 視聴者コメントの頻出語: アスラン, ライオン, 目覚, 威厳, 自分, ゴミ, ウェルカム, レインボーカラー, ニャーニャー, ネイティブ
-- 概要欄に記載のリンク (参照元の可能性):
-  - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
-  - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
+- 視聴者コメントの頻出語: アスラン, ライオン, メリル, ストリープ, 威厳, 自分, 目覚, 意味, ゴミ, ウェルカム
 - 海外ニュース:
   - 【同じ話題】**[Netflix新『ナルニア』、アスラン役の再キャスト求める署名](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWjRnSWw2dll1Q1ZTX1pvR3BQOE84UkVDeTNDRWRMc0pHTkVORGNXZEhteGZSQm1ZRERWSkxKYjhmX0d1NWhETWZYaElieWRWb0VzREpZdGV1WWtkRDVvN19uTm44VWk3Y3FOeXE2bnpnU3l3aXhrcXpnZlhSOHEySWpzd1hidnk2TkhOQ0xNSUI4MGRsZ2FOX0hPUGM2elY2Z2RSTFN3?oc=5)** - ScreenRant (2026-12-19T08:00)
     - 原題: Netflix’s New Narnia Movie Petition Demands Aslan Recasting As Greta Gerwig Praises Meryl Streep
@@ -207,6 +298,9 @@
   - 【同じ話題】**[ガーウィグ監督、アスラン役のストリープ起用を擁護](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVE5TTGFQTEhTVkJ2VXY3emRhYjNOYmNXTkVrMG95V2QyX2lvZUlkY0pDVU1fT0xTYlZ6NTAxZVdKMzl6VDdrUkYxWkIwbUE0TW5JQkxxS3FZSVFEZGZQbUt2LUtFRzY5Uk1nRFpvSGJ5S0RtaDlPS2o1ZnJRRkZ3NUVMcUwwSEdIc04tUVhfbWZZSmRfdFFvM2QyQ05EeVkyZk1TLTdXdFN5QjA2QWd1X0ZTY3dGZlNqbUxWcGEycjRNSkozS1NjRXI1X2dtMXg2TUwwOXlYd0NETlM0Smk2Qjhsd1FTMDE4dm45S0pmTEhBUlNXYnJXSUN2bHN1UQ?oc=5)** - primetimer.com (2026-12-17T08:00)
     - 原題: Greta Gerwig defends Meryl Streep’s casting as Aslan in ‘Narnia’ after trailer sparks backlash and calls for Netflix to recast the role
     - 要約: 『ナルニア国物語』の予告編公開後に批判が集まり、Netflixに配役変更を求める声が出る中、グレタ・ガーウィグ監督がメリル・ストリープの起用を擁護したと報じられている。
+  - 【同じ話題】**[ガーウィグ監督、ストリープのアスラン演技を「驚異的」と称賛](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMm5JQ0Q0UFNMY2ozeWs5SWNJdzdvbHdKX2VPQmUtZ2RYMV85RWg2aVdUeUNBREpqYmFtblFfYkRfLS1iMFpQMXh3UHg2Y01rNTh0MWV4N0NGcDQyZkcwdmRLRlVrWmxIeTJ0VkZGaDNidVdGWERPNVlCZy1NaG10YnlWMUlQWmVqcWFMM3g3cmFNOE9rQ3JZaTNDRjctUFoxaHhHaFlNemJwMkxGbC1DbWRxR0VRNTloT1JLcnlLVFRQUdIBxwFBVV95cUxPZk1oRUw1YlpaWmVxaHBsczd4RTkzVGh0dW1FOTFZa3FSZmozYTdzNnE1Tnh6eVRudUxlNnBfOUlyeG1TZG54NkM0b003RjR1MGt2QWhKamplY3gxYW93V1pwc2JkRDctMUMtRGpTY3lubEJDN2ZfZDVqa09SM2VLMUxYSDVtb2VVa3JuZ29TT2lOdnlyRkpVTDk5MGVJS2xIR2VwNzRMM2FFQTkzV3F5Y1pxQTBHRW1tamV3VGN2bWRIMGl6ZExz?oc=5)** - Fox News (2026-12-17T08:00)
+    - 原題: 'Narnia' director Greta Gerwig touts Meryl Streep's 'astonishing' voice performance as male lion Aslan
+    - 要約: 『ナルニア国物語』のグレタ・ガーウィグ監督が、雄ライオン・アスランを演じたメリル・ストリープの声の演技を「驚異的」と評価したと報じられている。
   - 【同じ話題】**[ストリープのアスランの声、ファンは「エクソシスト」を連想](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ2txZ2s3clFfeDlMSXF3cjRYOFZyYkEyaHVOME9PZDBRZWFKUXlqeHpFenZ5eVV2WjlpcXlodUVzWmNaRXRNOGhGbGttZ09PZnZraFZLNmNGdDBMVW10M1g4UV9PaXVJQ0hHeUd1M3FES0VTQ2xXc0tGT2hNemdHTW84ejNuamRBaS1YVFdfT1BtMUVYOHg1YlhLclBsYXFvSWJiRTI3UnJmZm1EMXBVcG90eXFwUy03dHJKczVFYm5RUGlGMktJ0gHDAUFVX3lxTE1hMHBVblgxYkt5aUVlZHNnWHQ3MUphbUt3bkN2RDNOcWtpZHJjUmdVMmY4ZWpjYzhyTndNaGppTS1tU0xWdk54clpvVWVaM1VmTVRrWVE2MXJrMFhJTWhRWDNqcUpTeTh6YWlOckxlTm1HM253YjFJVVdJTFNkdnd3Y0lkNnp3ZVVSa3p5alpEX0NwcHdNUU53S05Qamw3aEVRZWludl9MckNKVGt1QzVqbjdOSFpsSGtWdjdRY0JxU2p6MA?oc=5)** - The News International (2026-12-17T08:00)
     - 原題: Netflix Narnia trailer: Meryl Streep's Aslan voice leaves fans thinking of 'The Exorcist'
     - 要約: Netflix『ナルニア国物語』の予告編で聞かれたメリル・ストリープのアスランの声について、ファンから映画『エクソシスト』を思わせるとの声が上がっていると報じられている。
@@ -219,52 +313,49 @@
   - 【同じ話題】**[新予告公開でファン激怒　ストリープのアスランに賛否](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSWpaT2dnTXBpcy1DWFRrVmM0Nk9PXzkyZGs0ZW5QU2lpUm82S1hfVTI3ZHZRYW5KRUgtQ2tZdHV5VUFNc2Uxa1NrRUgybHlqOE9MMk9PQklYRVJGS3ZqdVNMR3ppX0oyaER1eWVlMDF6TnZqaU00RXZUZHUySlhWeEJtdGQzMlhPTHdsXy0waFFURXZIcVNUczdsbGJ4TGRPS2ZNUm40Z2JIWUhvOXF0WUtZaF9hRlhONlBiZ2JuNzZhd1RKc3RHM1c5aWMzdjdLZEcwbi1VcDFaS1N4NGhmWERmQUN3QdIB6wFBVV95cUxQTXplQWJJM1hlZTlNX2xsc2hwZlh1ekc1VWVja3doLVJYNUljTWdVcm90T3M1dUhPM0RueGlUSUI4d1RsRXhqRmZKRnRQWkJzSDc0WFBhZElFRGFSV1pRdm1tbXVvMjkzd08xSXkwcEphNzdDWFFBZkJRTms0aVNiakpOMlc4bnlkZzBDTElrcV85aktCeVpJNGllU3RTLWNOVlUxNUdrNUtieFJkVmVPek9hcFlLbUJRbS0zb2QxalhGekNfTWc2VGUtRVFHR0djNWxKZEN2UXlHSms5bGo2M0JDbXdod0JjWG9R?oc=5)** - India Today (2026-12-17T08:00)
     - 原題: Meryl Streep's Aslan leaves Narnia fans raging as Greta Gerwig releases new trailer
     - 要約: ガーウィグ監督が公開した『ナルニア』新予告編で、メリル・ストリープが声を務めるアスランに対しファンから強い反発が出ているとインディア・トゥデイが伝えている。
-  - 【同じ話題】**[ネトフリ『ナルニア』新予告、ストリープのアスラン役に賛否](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQejF0NEdSaFBXa1ZzOHFuYVF2U1M3c3NjVE5IcWhjdDBRbVkyVmVmRUlzdHNLY3A0dUJkU1ZDc01OT3U2bTZoc2JxV2JaUk9iYndhTnRNbVRMWThQalVKOXBoZUFobWliSTE3T2pXUW9RVUdwMEhxTkF3X3A3clZXMzRsVGpmblh0WEd2SlkzWEtFaldpU3VyTEIyTzRWbFdiejNjS2haQ0lOUEU4dGt0SVFvbF9rN216LU1RT293Uy04alpYYlZLSGFlWDJJenRVVk5zTU45SXY2c210ZEZsYXE1ZWlqTXRMNTd4clB4TnZUQQ?oc=5)** - Crosswalk.com (2026-12-17T08:00)
-    - 原題: Hear Meryl Streep as Aslan for the First Time in Netflix’s New ‘Narnia’ Trailer—Fans Are Divided
-    - 要約: Crosswalk.comは、Netflix版『ナルニア国物語』の新予告編でメリル・ストリープ演じるアスランの声が初公開され、ファンの間で評価が割れていると伝えている。
 
 #### 動画: [シリーズではなくMCU最低へ！？「アベンジャーズ/ドゥームズデイ」評価が下げ止まらず、中国での興行収入予測が大幅下方修正。一方で初週末のチケット売上はというと・・・](https://www.youtube.com/watch?v=26mgz9yx0PI)
-- 公開日: 2026-12-17 / 再生数: 553,070 / 高評価: 5,972 / 視聴者関心度: x1.46
+- 公開日: 2026-12-17 / 再生数: 553,258 / 高評価: 5,972 / 視聴者関心度: x1.45
 - 話題 (英語): Avengers: Doomsday's Rotten Tomatoes score has fallen to 45%, the lowest of any MCU film, with Disney shares dipping and China box office projections cut, even as global presales top $500 million and a roughly $900 million opening weekend is forecast.
 - 検索した固有名詞: Avengers: Doomsday, Marvel Cinematic Universe, Rotten Tomatoes, Disney, China
-- 視聴者コメントの頻出語: エンドゲーム, ディズニー, キャラ, 映画, アベンジャーズ, ファン, マーベル, ヒーロー, ドラマ, サノス
-- 概要欄に記載のリンク (参照元の可能性):
-  - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
-  - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
+- 視聴者コメントの頻出語: エンドゲーム, ディズニー, ヒーロー, アベンジャーズ, キャラ, ドラマ, ファン, 映画, シリーズ最低, ライト
 - 海外ニュース:
-  - 【関連】[Avengers: Doomsday's Rotten Tomatoes Audience Score Is A Win For Marvel Amid Brutal Reviews](https://news.google.com/rss/articles/CBMimgFBVV95cUxQb19rVDFkTUFXZ1pjMHk2ZDBnZkxKWmhpc1dpekZ6WWdLMUdTOGVmQkVxWVdKR3g3V1g5RVpITFpEOTN1VUExX3JsT1QtaUVyOTlGNndVenRiNzhySHFFM3FNMDQ3cDR4TWI3ZE13aEhaRUNZQTZxQnlsbjc1WjM1SGo4X2ZjU1hoWkxHS3dLUXNZT09XVk5VMnhB?oc=5) - SlashFilm (2026-12-18T08:00)
-  - 【関連】[‘Avengers: Doomsday’ Has Record Rotten Tomatoes Critic-Audience Divide](https://news.google.com/rss/articles/CBMiugFBVV95cUxOd0ZKLVVDRTV5a1hlMk5XX2F3M1M0b29aTl9wdFVtUy1Ram9lMGJKZjd1VE8wMVdEM0xlRk5yUGo0clE0Tk8tRzZCNTR4Qm4yWlA3am93Uk5maUpGd1dhT2ZNdG5HQVpqYXo3S2ZGQUZxajRKZERWRmRLNm1UZWQtSHpJMldUVVV2Skd3aHcwRXgzTlVwak94eHFlNHZELUZsVzQtd0VzZ2RUVTVjWThPS3I2dGJOWHg1YlE?oc=5) - Forbes (2026-12-18T08:00)
-  - 【関連】**[『アベンジャーズ／ドゥームズデイ』の評価、マーベルに最悪の事態](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaWRnckZOZ0twcThoMk4zaVpmT2hWVHRZSUVNMDMzZjY5NzgxV0NiSmJ2TlZUbTE5NHR2NzNFa3Y0WldyMFg2MkE1TlhFb3BpUU1jd3ZKZGMzVVZIak5FVkdJd1M4Z2V4Z1NSbC0yaHdQY1R4S3BRZGVlaGxrX2tySzAwOHJpNVg5NHZF?oc=5)** - The Direct (2026-12-18T08:00)
+  - 【同じ話題】**[『アベンジャーズ／ドゥームズデイ』の評価、マーベルに最悪の事態](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaWRnckZOZ0twcThoMk4zaVpmT2hWVHRZSUVNMDMzZjY5NzgxV0NiSmJ2TlZUbTE5NHR2NzNFa3Y0WldyMFg2MkE1TlhFb3BpUU1jd3ZKZGMzVVZIak5FVkdJd1M4Z2V4Z1NSbC0yaHdQY1R4S3BRZGVlaGxrX2tySzAwOHJpNVg5NHZF?oc=5)** - The Direct (2026-12-18T08:00)
     - 原題: Avengers: Doomsday’s Historic Rotten Tomatoes Score Is The Worst Case Scenario For Marvel Studios
     - 要約: 映画『アベンジャーズ／ドゥームズデイ』のロッテン・トマトでのスコアが歴史的な低評価となり、マーベル・スタジオにとって最悪のシナリオだと報じられている。
-  - 【関連】[Avengers: Doomsday’s Rotten Tomatoes Audience Score Unveiled Following Historic MCU Record](https://news.google.com/rss/articles/CBMifEFVX3lxTE8zcXRWbnRYaE1aX3VXRnNjck5tMEVHMmZBdXM0Y3hTNU5vX2NMc0lEdWxybUZEejRrakNTWDBOUkY1UUdJQXo1VlhoRlBnWXpwUm80aklUUk42LVJ3RGVNbmRySXhzaDhFVXZ2TWRkeXNDQkpicHI4OGNhTDk?oc=5) - ScreenRant (2026-12-18T08:00)
-  - 【関連】**[『ドゥームズデイ』のRT評価、マーベルに打撃](https://news.google.com/rss/articles/CBMikAFBVV95cUxPYUJlcldrSDY5Z3VaZHZnaVlSMjhkay1haVBSZVJzbUEzY3FmYWNLdWoyLXFfR1pQaml3dlNVWTFCR0dOSTc0NGlEQ3pITGc0eVB1TnBNbVJsR2lsUC1ReDVGRVNpbDlUOWMxcDhfUjRjUzg5bjhXdkQ4VVhjcmNGV0lBM19SVUtJYlBLUEF3bS0?oc=5)** - Looper (2026-12-18T08:00)
+  - 【同じ話題】**[批評家が新アベンジャーズを酷評「ばかげている」](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVkhlTkRaLVB0ZUk5U0pxM3o2Vm1BRDdlZHBlQlFsYTZiQzVvTmpBNzk0MnlxTTFUT09pS1AzbF80X3AyRFd2U2o2am1pLWpBZ2hCUmhHM0VmNEowdnhRVURqYm1Ka2hOQ1ZMcXRpZXlyZ0dhU3Vsa29VVE5zY0s2TjdBM2g4RE5teldGM1YzdFFUMG1aV3U1cWxkbDhteEt6RUxsZWYyd05MR0xaemlJSHZYT1AyYTFYX0NJLUpmaHI?oc=5)** - The Independent (2026-12-18T08:00)
+    - 原題: Avengers: Doomsday reviews slam ‘ridiculous’ film with terrible Rotten Tomatoes score
+    - 要約: インディペンデントは、『アベンジャーズ／ドゥームズデイ』が批評家から「ばかげている」と酷評され、ロッテン・トマトでも低スコアになったと伝えている。
+  - 【同じ話題】**[『ドゥームズデイ』のRT評価、マーベルに打撃](https://news.google.com/rss/articles/CBMikAFBVV95cUxPYUJlcldrSDY5Z3VaZHZnaVlSMjhkay1haVBSZVJzbUEzY3FmYWNLdWoyLXFfR1pQaml3dlNVWTFCR0dOSTc0NGlEQ3pITGc0eVB1TnBNbVJsR2lsUC1ReDVGRVNpbDlUOWMxcDhfUjRjUzg5bjhXdkQ4VVhjcmNGV0lBM19SVUtJYlBLUEF3bS0?oc=5)** - Looper (2026-12-18T08:00)
     - 原題: Avengers: Doomsday's Rotten Tomatoes Score Is A Disaster For Marvel
     - 要約: 映画サイトLooperは、『アベンジャーズ/ドゥームズデイ』のロッテン・トマト評価がマーベルにとって厳しい結果になっていると報じている。
-  - 【関連】**[批評家が新アベンジャーズを酷評「ばかげている」](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVkhlTkRaLVB0ZUk5U0pxM3o2Vm1BRDdlZHBlQlFsYTZiQzVvTmpBNzk0MnlxTTFUT09pS1AzbF80X3AyRFd2U2o2am1pLWpBZ2hCUmhHM0VmNEowdnhRVURqYm1Ka2hOQ1ZMcXRpZXlyZ0dhU3Vsa29VVE5zY0s2TjdBM2g4RE5teldGM1YzdFFUMG1aV3U1cWxkbDhteEt6RUxsZWYyd05MR0xaemlJSHZYT1AyYTFYX0NJLUpmaHI?oc=5)** - The Independent (2026-12-18T08:00)
-    - 原題: Avengers: Doomsday reviews slam ‘ridiculous’ movie with terrible Rotten Tomatoes score
-    - 要約: インディペンデントは、『アベンジャーズ／ドゥームズデイ』が批評家から「ばかげている」と酷評され、ロッテン・トマトでも低スコアになったと伝えている。
-  - 【関連】**[ディズニー株下落　新アベンジャーズが低評価](https://news.google.com/rss/articles/CBMiowFBVV95cUxOSElqd2lhc1NoWWlmMWFpNkFIN3A3ZXZ3OXRWRnVYVDhRM3FvUHJVOGY1ckZOREJkblFfVFpDMzNyZEdoblF1ZEVyUURmUnk5TDhzWmtqZHJ6RjR5WXgtQXZjSTFmZ21TYTYwN2RnVmdaRjh3VWVucnhTa1hIb0Jhd1kteE9JNkNpLW9JRjZSSWRtemdSNXd6S3ZvUk9pYXhMTTQw?oc=5)** - Yahoo Finance (2026-12-17T08:00)
+  - 【同じ話題】**[ディズニー株下落　新アベンジャーズが低評価](https://news.google.com/rss/articles/CBMiowFBVV95cUxOSElqd2lhc1NoWWlmMWFpNkFIN3A3ZXZ3OXRWRnVYVDhRM3FvUHJVOGY1ckZOREJkblFfVFpDMzNyZEdoblF1ZEVyUURmUnk5TDhzWmtqZHJ6RjR5WXgtQXZjSTFmZ21TYTYwN2RnVmdaRjh3VWVucnhTa1hIb0Jhd1kteE9JNkNpLW9JRjZSSWRtemdSNXd6S3ZvUk9pYXhMTTQw?oc=5)** - Yahoo Finance (2026-12-17T08:00)
     - 原題: Disney stock drops after 'Avengers: Doomsday' scores a record low on Rotten Tomatoes
     - 要約: ヤフーファイナンスは、映画『アベンジャーズ／ドゥームズデイ』がロッテン・トマトで記録的な低スコアとなり、ディズニー株が下落したと報じている。
-  - 【関連】**[「アベンジャーズ」新作が低評価、ディズニー株6%近く下落](https://news.google.com/rss/articles/CBMijAFBVV95cUxOU3hsaERQR2lzYm9lLWJWV0VLM1BCb2dBY2RMRExzTk5lV3loM3otSjhnUmtKN3FjbzhGc2JQOVpFRW5RZEhJaEhLNGo3WU9FZjl6RDFJTUlFVFFWM1NTcU53NFdDdElLLVd6dHAxYl9WdC05QWhDQ2xwcjlaUnFwcTFOVTNfeEdaajdHeQ?oc=5)** - MoneyWise.com (2026-12-17T08:00)
+  - 【同じ話題】**[「アベンジャーズ」新作が低評価、ディズニー株6%近く下落](https://news.google.com/rss/articles/CBMijAFBVV95cUxOU3hsaERQR2lzYm9lLWJWV0VLM1BCb2dBY2RMRExzTk5lV3loM3otSjhnUmtKN3FjbzhGc2JQOVpFRW5RZEhJaEhLNGo3WU9FZjl6RDFJTUlFVFFWM1NTcU53NFdDdElLLVd6dHAxYl9WdC05QWhDQ2xwcjlaUnFwcTFOVTNfeEdaajdHeQ?oc=5)** - MoneyWise.com (2026-12-17T08:00)
     - 原題: 'Avengers: Doomsday' hits record-low 42% on Rotten Tomatoes — Disney stock drops nearly 6% in 48 hours as analysts weigh in
     - 要約: 「アベンジャーズ：ドゥームズデイ」がロッテン・トマトで42%と過去最低水準の評価となり、48時間でディズニー株が6%近く下落したとMoneyWiseが報じている。
-  - 【関連】**[新アベンジャーズ、MCU史上最低の評価に](https://news.google.com/rss/articles/CBMiowFBVV95cUxPSUROU2twWXozak5hdDExSE50dEpnQ01nQThZVXhDNWx5TTc3VTU0d24zQVZGT0lDM00tdUhIeklTQTFYc2ZSeUJ6Qi1zWVl2b0M1U1ZiTjNhMEtNX0kwVUw1TWxGVmJ0cWM0c1g4Yzh5UzNMWW5nWnVWd1pvZnVrLURCRkIyT3RnblRteVdzU0pLUG1oVVgwWmI5cWd5c3kybWRJ?oc=5)** - Complex (2026-12-17T08:00)
+  - 【同じ話題】**[新アベンジャーズ、MCU史上最低の評価に](https://news.google.com/rss/articles/CBMiowFBVV95cUxPSUROU2twWXozak5hdDExSE50dEpnQ01nQThZVXhDNWx5TTc3VTU0d24zQVZGT0lDM00tdUhIeklTQTFYc2ZSeUJ6Qi1zWVl2b0M1U1ZiTjNhMEtNX0kwVUw1TWxGVmJ0cWM0c1g4Yzh5UzNMWW5nWnVWd1pvZnVrLURCRkIyT3RnblRteVdzU0pLUG1oVVgwWmI5cWd5c3kybWRJ?oc=5)** - Complex (2026-12-17T08:00)
     - 原題: 'Avengers: Doomsday' Earns MCU's Lowest 'Rotten Tomatoes' Score Ever
     - 要約: Complexは、『アベンジャーズ／ドゥームズデイ』がロッテン・トマトでマーベル・シネマティック・ユニバース史上最低のスコアを記録したと報じている。
-  - 【関連】**[新アベンジャーズ、MCU史上最低評価作に](https://news.google.com/rss/articles/CBMihAFBVV95cUxONm54MU5VVlZuVzM3NEI3c2Q5S1U3M25WVWRHSWYyd21wZEhicXA4Q3ZkalpsWHBwU2wxSWVRTUVsS3ZiUkZCRC1mU2ZIUnNVSW02eUk4cEdpQjg1WGxpZ0haSjl5djNOZWk3bEk4Rzc3VWNGNnU5MW41SFItdmRlaUlPbkc?oc=5)** - Collider (2026-12-17T08:00)
+  - 【同じ話題】**[新アベンジャーズ、MCU史上最低評価作に](https://news.google.com/rss/articles/CBMihAFBVV95cUxONm54MU5VVlZuVzM3NEI3c2Q5S1U3M25WVWRHSWYyd21wZEhicXA4Q3ZkalpsWHBwU2wxSWVRTUVsS3ZiUkZCRC1mU2ZIUnNVSW02eUk4cEdpQjg1WGxpZ0haSjl5djNOZWk3bEk4Rzc3VWNGNnU5MW41SFItdmRlaUlPbkc?oc=5)** - Collider (2026-12-17T08:00)
     - 原題: ‘Avengers: Doomsday’ Is Officially the Worst-Reviewed MCU Movie of All Time on Rotten Tomatoes
     - 要約: Colliderは、『アベンジャーズ／ドゥームズデイ』がロッテン・トマトで歴代MCU作品中最も評価の低い作品となったと報じている。
+  - 【同じ話題】**[『ドゥームズデイ』RT予想39%　MCU史上最低の見通し](https://news.google.com/rss/articles/CBMigAFBVV95cUxOOVhFRU1zMmJaTzBmNWY2cURwT3ZsVkF4Wm83N2ZRTnl2bTJrcFR5VDdVbC1RbWN6TXBiQmltX3d6dTdhbXpFMnlnel8weDM4Qzc0QUtxQ1JBRjcwNWFjRGN3UUhXNDVYaTFnVHpacGlaVl9qZ19aN3VIX1Myd0FBZw?oc=5)** - Kalshi News (2026-12-17T08:00)
+    - 原題: 'Avengers: Doomsday' Rotten Tomatoes odds: Traders forecast 39%, lowest in MCU history
+    - 要約: 予測市場Kalshiで、『アベンジャーズ／ドゥームズデイ』のロッテン・トマト評価がMCU史上最低の39%になるとトレーダーが見込んでいると報じられている。
+  - 【同じ話題】**[新アベンジャーズ、MCU最低評価に転落](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZlpGelB5SGlMdzMyTXNhb2RGd3NWVk9hQzJDMk9nMWJrZlo1cmtxMnoyMUtfMmNqdGFWQlhBbE1zTmowTGpVSXpxaW9JOVRCTnpxTnpwcElrRThKYjFWOGhnM0FnaHBVNndyMXJCTDFtX0hSVjFfdlN5YlBnb2E2TXhMVmFCSkVsLWx6VXNnNm9kX3hJNWJpWFpVZkJycDhrZ05ERkkyQXRRQWh6MmxPaEwtNXNTUUtvRTVoOURrdHM2VTB4T1E1amZjdkVtSHBKc2xnM21JLUdNMEtVU3djb2Q3a0tPSGhHRUNnY2VBcDBDd1gzTHln?oc=5)** - GamesRadar+ (2026-12-17T08:00)
+    - 原題: Avengers: Doomsday is now the lowest-rated MCU release on Rotten Tomatoes, below Ant-Man 3 and Secret Invasion
+    - 要約: GamesRadar+は、同作のロッテン・トマト評価が『アントマン3』や『シークレット・インベージョン』をも下回り、MCU最低になったと報じている。
+  - 【同じ話題】**[『アベンジャーズ／ドゥームズデイ』が低評価記録](https://news.google.com/rss/articles/CBMisAFBVV95cUxNSy10V0VYVEVwN19UTVk5enFoVUVRakM3MXBhSzVYLU9YcTlvNDFHSGV6d0U5NWliZWxKa2pXUXBDc0d3dVNLWFRDUXlnbDJQOFg5OW1Hc2JjNW9RckZweDdZc25ZTXNDRVVJUFVFMWNVek1LdGVHRjQwR2hlcHU0MmZsUUtaMEEzSURTTDZiajJ4NU0wVVR3YXprazk4MmtoUFQwYWR1VnEwMWFHNE1kNw?oc=5)** - Forbes (2026-12-17T08:00)
+    - 原題: ‘Avengers: Doomsday’ Sets A Rotten Tomatoes Review Score Record
+    - 要約: フォーブスは、同作がロッテン・トマトの批評スコアで記録を更新する低評価となったと伝えている。
 
 #### 動画: [【シリーズ最低】マーベル最新作「アベンジャーズ/ドゥームズデイ」のレビューが解禁！ロッテントマトやメタクリティックで最低スコアを大幅に更新してしまう。絶賛、そして酷評が入り乱れる異例の事態に...](https://www.youtube.com/watch?v=Pg78eZgKm0Q)
-- 公開日: 2026-12-16 / 再生数: 478,496 / 高評価: 5,842 / 視聴者関心度: x1.26
+- 公開日: 2026-12-16 / 再生数: 478,738 / 高評価: 5,842 / 視聴者関心度: x1.26
 - 話題 (英語): Critic reviews for Marvel's Avengers: Doomsday dropped with a series-low 49% Rotten Tomatoes score and mixed Metacritic reception, sparking debate over gushing premiere reactions and access media.
 - 検索した固有名詞: Avengers: Doomsday, Marvel Studios, Rotten Tomatoes, Metacritic
-- 視聴者コメントの頻出語: MCU, マルチバース, アベンジャーズ, ネタバレ, ハリウッド, ファン, アメコミ, ディズニー, デップー, ヒーロー
-- 概要欄に記載のリンク (参照元の可能性):
-  - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
-  - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
+- 視聴者コメントの頻出語: マルチバース, MCU, アメコミ, アベンジャーズ, ネタバレ, ハリウッド, ファン, デップー, ヒーロー, マーベル
 - 海外ニュース:
   - 【同じ話題】**[『アベンジャーズ／ドゥームズデイ』、MCU最低評価に　公開前](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVjZNZ1FPR1UxTlU2b25Rb05rVE1PUkVPYkROWmJTekg0QXhFN05TeEVlODdxbXg3aWwxZ1hISVRsZjhDcGZxTGxmVG1EcnNRd2V4cVd1bEdSa1gzQ0c4UDFuRlloMmE5cmxqLW1sWnl4cHdvWXVxR1lJcjBEUGdhd0JTdVZQa0E0bkZ2UGVaZEtNS01tZ0k2eEFKNmdqMFJaRTFMRUdVWnZWX1JLRGFyTFJmbVVUNF8yT1BZRVQxdllSTFRncERCT2tLNXh6SnBadmttWHdlT3RlWktQS1Y0eUdCeTBxNnRGcGg2YkFVVHk5bVE?oc=5)** - ComicBookMovie.com (2026-12-17T08:00)
     - 原題: Avengers: Doomsday Is Now Marvel Studios' Lowest-Rated Movie On Rotten Tomatoes Ahead Of $400M Opening
@@ -284,9 +375,9 @@
   - 【同じ話題】**[『ドゥームズデイ』、公開前夜に45%とMCU最低スコア](https://news.google.com/rss/articles/CBMingFBVV95cUxOaG5HMTdIV3JvS3ZXQmtHWHNYdEpraFkwRVBYZ3dXdWZSYVU2RXo4ckhsMVgwdmk3VG9QY2ZCQm5BRE5DWkRURzl5dVpZTTRpalBDUkhESERBX3FhMVFEZWtzcjdCQWt1OHJsZms4RU9KVGlUTEpuQnNkaFVaWk1CNGdHbzl0QUtxVGMtV3QybE4zMTcwd3Z5ckpkNGxrUQ?oc=5)** - Variety (2026-12-16T08:00)
     - 原題: ‘Avengers: Doomsday’ Sinks to MCU’s Lowest Rotten Tomatoes Score Ever at 45% on Night Before First Showtimes
     - 要約: バラエティによると、『アベンジャーズ／ドゥームズデイ』は初回上映前夜の時点でRotten Tomatoes45%となり、MCU史上最低のスコアに落ち込んだとしている。
-  - 【同じ話題】**[『ドゥームズデイ』RT評価45%、シリーズ最低](https://news.google.com/rss/articles/CBMiugFBVV95cUxPb2dqZjhuelRvTHh2TXBZS3JfZ3lUUElQMHVWSFBxdHhzbVdPV2lqUndDZ1VYYnRlLUFGZEZzbXNrMDZURmw1dW4wbk1LNnJLTEl3RVhzQWFKMGJ2SXFVTWhrWGhRRG9mMU5vZzFxLU1NeU9HMTZKN2FFLTRwMnowbW9abUktMGZhM2t6VTZBY000LTlsNXl0bkxKVS1lU1c5TlJzamFGT0pDX3hfeG5yV3RTWUZ3MTN6UHc?oc=5)** - Yahoo (2026-12-16T08:00)
-    - 原題: Avengers: Doomsday hits 45% on Rotten Tomatoes, the lowest score for any Avengers film
-    - 要約: 『アベンジャーズ：ドゥームズデイ』が映画批評サイト、ロッテン・トマトで45%の支持率にとどまり、アベンジャーズシリーズで最低の数字になったと報じられている。
+  - 【同じ話題】**[『ドゥームズデイ』酷評の理由を6点で解説](https://news.google.com/rss/articles/CBMikAFBVV95cUxNWWVYYkQ0U0h3QXd6V1VsZlQ1SElGdWR2S0oybVdmYV9TSGZ2XzliUjlKazJENnV4bFhrQS1FSndQOFY4T005MjBYc1NZTDNIdXdhWDNNdURLNnlEa21IQXljMm02dUYyLXVUeG0tVzctSFdlQ20zemo5MVV4V25ZTVJzTjQ4T05ZMHpfNnBwY3E?oc=5)** - ScreenRant (2026-12-16T08:00)
+    - 原題: Avengers: Doomsday's Record-Breaking Rotten Tomatoes Score Explained: 6 Reasons The Reviews Are Bad
+    - 要約: ScreenRantが、『アベンジャーズ／ドゥームズデイ』の記録的に低いRotten Tomatoesスコアについて、批評が芳しくない6つの理由を解説している。
   - 【同じ話題】**[『ドゥームズデイ』、マーベル最低評価作の仲間入りか](https://news.google.com/rss/articles/CBMipwFBVV95cUxPQUJkc3ZVV0RReVkwVGFOa0JCeExCaWNVVlVQVmM2MUtUV2ZaMlVMRmVlaGZMNXVIdWlQdUlpRVdic0h4Y2ZyNEtJX0MxdWdFS0JxZ0U4VF9UZS10M0o4SVB3U3owX2plQWFVcUw0eXdHQUdBbkVnVUlXaG1TSjVRczhRU250VW91YzFyTEY5QmtBWFQ0QmhhaWN3SnY5cTZtaWVHSGxvWQ?oc=5)** - Parade Magazine (2026-12-16T08:00)
     - 原題: 'Avengers: Doomsday' Joins Lowest-Rated Marvel Movies List as Its Rotten Tomatoes Score Raises Eyebrows
     - 要約: 『アベンジャーズ／ドゥームズデイ』のロッテン・トマトのスコアが低く、マーベル作品の中でも低評価作品の一つに数えられていると報じられている。
@@ -298,46 +389,47 @@
     - 要約: 映画サイトLooperは、『アベンジャーズ/ドゥームズデイ』のロッテン・トマト評価がマーベルにとって厳しい結果になっていると報じている。
 
 #### 動画: [「ウィッシュ」すら遠のく...「ビリーと魔法のはじまり」悲惨な興行収入の落ち込みを記録し、3週目でディズニー最新作公開を中止する映画館が続出してしまう](https://www.youtube.com/watch?v=wywJEepkwFE)
-- 公開日: 2026-12-15 / 再生数: 639,200 / 高評価: 6,793 / 視聴者関心度: x1.68
+- 公開日: 2026-12-15 / 再生数: 640,372 / 高評価: 6,795 / 視聴者関心度: x1.68
 - 話題 (英語): Disney's $200 million animated film Hexed suffered a record 65.1% second-weekend box office drop and was pulled from 555 North American theaters in its third week, with a projected final global gross of $130-150 million, drawing comparisons to Wish and Pixar's Elio.
 - 検索した固有名詞: Hexed, Walt Disney Animation Studios, Wish, Elio, Disney
 - 視聴者コメントの頻出語: ディズニー, キャラ, 主人公, アニメ, 表情, 面白, 人気, 子供, クソ, シナリオ
-- 概要欄に記載のリンク (参照元の可能性):
-  - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
-  - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
 - 海外ニュース:
-  - 【関連】**[ディズニー『Hexed』、65.1%減で555館打ち切り](https://news.google.com/rss/articles/CBMiugFBVV95cUxQS2VWeENTN3VxM2o3OG5lVThZSlZLR0VjcjRQZVdfelJJbHQzclp2QWx4ZkdmdG85NVEyQnZXR0p5SWxoUGFBMGdHOEg2clJJNlpWcTlhVG9HV0pUSnVyQ0FpT3ZlbHNwY1Znd3BhckVfRUItTnFXSXZabFFlaE9EWlVycE9xTFpDci1pZ0hwcUpsWjhXamF1SHdvTElqWlk3MHlEOFNXV3BESlNpZm0xWUpnd01PaXVrSkE?oc=5)** - Yahoo (2026-12-15T08:00)
+  - 【同じ話題】**[ディズニー『Hexed』、65.1%減で555館打ち切り](https://news.google.com/rss/articles/CBMiugFBVV95cUxQS2VWeENTN3VxM2o3OG5lVThZSlZLR0VjcjRQZVdfelJJbHQzclp2QWx4ZkdmdG85NVEyQnZXR0p5SWxoUGFBMGdHOEg2clJJNlpWcTlhVG9HV0pUSnVyQ0FpT3ZlbHNwY1Znd3BhckVfRUItTnFXSXZabFFlaE9EWlVycE9xTFpDci1pZ0hwcUpsWjhXamF1SHdvTElqWlk3MHlEOFNXV3BESlNpZm0xWUpnd01PaXVrSkE?oc=5)** - Yahoo (2026-12-15T08:00)
     - 原題: Disney’s ‘Hexed’ Pulled From 555 Theaters After a 65.1% Drop, the Biggest for a Disney Animated Movie
     - 要約: ディズニーのアニメ映画『Hexed』が興行収入65.1%減となり、555館で上映終了となったと報じられている。同社アニメ作品で最大の落ち込みだという。
-  - 【関連】**[ディズニー『Hexed』、公開3週目に555館減](https://news.google.com/rss/articles/CBMikgFBVV95cUxOMjZnOTNzSDF5RWFSREhDVkdNdUN6NFBVRjliS1YxZlNvLWZURDA0bHVnT0N3bEtrRUVKMmlVT1VicVNZblV5aFlJVV9vRWpXMXlvYUdtcVFLZDVyS0taeDN6MHNRczJyczNMdm5ubFExendqMWNqVWhpNVpIb3dMZEcwS3hENHNjSlZKZGc0UUdEZw?oc=5)** - Pirates and Princesses (2026-12-13T08:00)
+  - 【同じ話題】**[ヘイリー・スタインフェルド主演ディズニー作、500館超で上映終了](https://news.google.com/rss/articles/CBMipAFBVV95cUxQeS1PRnpqQ2tQN29yNk8wTjk2c2NoMS1uZk8wdmpFb09WRGNMLTVqelV5TDVSaTMxQkFWaHYtOG8tUmtIcjU2aXpLR1BoUWl4c2ZTYkdxTXJLVWxDNUFlM3Z3RVRvQ3lEeFVoWW5xcW9MQ0ptbnpINlBYa0JfamRlQ0JRb202QU9weFdqUVdod2RWVGRidklNMXNaR0hYUEhWS1BqedIBqgFBVV95cUxOYWhlSHRHRFBiT0c3REpjaHd3bU1aQ0lVZ1gydTNOY2xTcXFFYkJjWHZCSHFnRzFhRzZpeHdiWm40YXJVOV9xWWYxR3BWajg0S0lJenlwR2FoSFJiS0VYYkc2RVJrdkVmcEF3RHRNeWhzZkIyOFFXbUVJUmV4Tk1mMVV1Z3o4VXZuZEFJMVNmX1FsakdtVXR2Zmc2bGdqeHpZOG0xeThjcGNNdw?oc=5)** - ComingSoon.net (2026-12-15T08:00)
+    - 原題: Hailee Steinfeld’s Disney Misfire Removed From 500+ Theaters After Box Office Crash
+    - 要約: ComingSoon.netによると、ヘイリー・スタインフェルド出演のディズニー作品が興行的に失速し、500以上の劇場で上映が打ち切られたという。
+  - 【同じ話題】**[ディズニーの不振ファンタジー、500館超で上映終了](https://news.google.com/rss/articles/CBMie0FVX3lxTE9jTXdPbFl6ZUF1QkFBdDBNY1l2TUtfN0R6cWNVb3lJRUJaSFFmdTVQVFJhaHduc1BYbXJvbGQ1OWlLanMtU1poSldXZnM1RTNDbERaUmNVTTgxLU1JSFlfeVhCdXUxRWdnbUpjQXBRUmtKbTkxdlVUNnU3OA?oc=5)** - Collider (2026-12-14T08:00)
+    - 原題: Disney’s Fantasy Misfire Officially Removed From 500+ Theaters Ahead of ‘Avengers: Doomsday’
+    - 要約: 『アベンジャーズ／ドゥームズデイ』公開を前に、ディズニーの不振ファンタジー作品が500館以上で正式に上映終了となったとColliderが伝えている。
+  - 【同じ話題】**[『Hexed』世界興収1億800万ドル、製作費2億ドル規模](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQakw4ZkhOVUp4TnZmeERUbl9aQklKTG9DTWVzYldQT3NUNzhRU3JlT0d2Tm5iNkJPM0V2VEhOVGJWcVNtY21SR2xFTnNlNFc0dWNoYWRWVUptcjMtMHpVN3gtdndqbzdWeEcxbXZiODFlcTlyLTVoejRKNkc2YnVKYzZhbTdCRDZQUWFVYkl2RDZmRnc5SVczaUk3Um80anpybmZUUVp4VW04OTBoRWtNTlhLN2FnYTRGNDFSdXNVQnpvTUwxVUZQUXhrQUlieklhb3JuWXF5R1M?oc=5)** - Inside the Magic (2026-12-14T08:00)
+    - 原題: 'Hexed’ Sits at $108 Million Worldwide After 555-Theater Drop Against Reported $200 Million Budget
+    - 要約: 555館の上映減を受け、『Hexed』の世界興収は1億800万ドルにとどまっているという。報じられている製作費2億ドルを大きく下回る水準だとされる。
+  - 【同じ話題】**[ディズニー『Hexed』、公開3週目に555館減](https://news.google.com/rss/articles/CBMikgFBVV95cUxOMjZnOTNzSDF5RWFSREhDVkdNdUN6NFBVRjliS1YxZlNvLWZURDA0bHVnT0N3bEtrRUVKMmlVT1VicVNZblV5aFlJVV9vRWpXMXlvYUdtcVFLZDVyS0taeDN6MHNRczJyczNMdm5ubFExendqMWNqVWhpNVpIb3dMZEcwS3hENHNjSlZKZGc0UUdEZw?oc=5)** - Pirates and Princesses (2026-12-13T08:00)
     - 原題: Disney’s Hexed loses 555 theaters in its third week out
     - 要約: ディズニー映画『Hexed』が公開3週目に上映館を555館減らしたと報じられている。
-  - 【関連】**[ディズニー最新作『Hexed』、大コケの様相](https://news.google.com/rss/articles/CBMibEFVX3lxTFBwaXBrMlpQVHNFUWFrUHRqZmZXclpsaE0xR25OU2pIamFIaGxBRHFWUTZBa1pQc3hZc2x4UjhmQ1lHeTk5dWhXMHhSTi1kY2U1VzVoWkxRbGp2VmxfS2prR1RDX1VkUUtqeXFHQg?oc=5)** - Ready Steady Cut (2026-12-12T08:00)
+  - 【同じ話題】**[ディズニー最新作『Hexed』、大コケの様相](https://news.google.com/rss/articles/CBMibEFVX3lxTFBwaXBrMlpQVHNFUWFrUHRqZmZXclpsaE0xR25OU2pIamFIaGxBRHFWUTZBa1pQc3hZc2x4UjhmQ1lHeTk5dWhXMHhSTi1kY2U1VzVoWkxRbGp2VmxfS2prR1RDX1VkUUtqeXFHQg?oc=5)** - Ready Steady Cut (2026-12-12T08:00)
     - 原題: Disney’s Latest Movie Has Been ‘Hexed’ And Is Looking Like a Major Flop
     - 要約: ディズニーの最新映画『Hexed』が興行的に大きな失敗となりそうだと、Ready Steady Cutが報じている。
-  - 【関連】**[2億ドルの『Hexed』、555館減 記録的な興行急落](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRzFGWTJwRGNib25SSHhGOW9JRkR0bXpzUTBrN0otUnZBMlU2YTBpeWxDRDd0S1ozYmE2MDlmYlRnMkl5LUV1eHdDbHhqdThKbHhLdGotSmktdUZjWG1YMXkweWwzMHFQMVNVX1hmb1Myc05UUlREWHpSc0N6ejNBTGVVWDVrcjlHNmFUQUY3V2NuOFpsMFlhM2tiTWdoVkJHLXZGay0xYUtWQQ?oc=5)** - Softonic (2026-12-12T08:00)
+  - 【同じ話題】**[2億ドルの『Hexed』、555館減 記録的な興行急落](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRzFGWTJwRGNib25SSHhGOW9JRkR0bXpzUTBrN0otUnZBMlU2YTBpeWxDRDd0S1ozYmE2MDlmYlRnMkl5LUV1eHdDbHhqdThKbHhLdGotSmktdUZjWG1YMXkweWwzMHFQMVNVX1hmb1Myc05UUlREWHpSc0N6ejNBTGVVWDVrcjlHNmFUQUY3V2NuOFpsMFlhM2tiTWdoVkJHLXZGay0xYUtWQQ?oc=5)** - Softonic (2026-12-12T08:00)
     - 原題: Disney’s $200 million Hexed now loses 555 theaters: a record box office drop
     - 要約: 制作費2億ドルとされるディズニー映画『Hexed』が、記録的な興行収入の落ち込みにより上映館を555館減らしたとSoftonicが伝えている。
-  - 【関連】**[ディズニー『Hexed』、記録的な落ち込みで555館から打ち切り](https://news.google.com/rss/articles/CBMibkFVX3lxTFBKVmJrWm93cGNxWXVOaktZREtMQ1BXNVZZaUZCSUdGUUVIUWdCM3NmeVlXclY3YmF4VG1DWGJGR09zODVINzFGNmJMblVRdVdhQ2Y0NEdOVTFPeWgxWU5zWXR5MDIzOEQySHJ1Rmd3?oc=5)** - Totally The Bomb (2026-12-12T08:00)
+  - 【同じ話題】**[ディズニー『Hexed』、記録的な落ち込みで555館から打ち切り](https://news.google.com/rss/articles/CBMibkFVX3lxTFBKVmJrWm93cGNxWXVOaktZREtMQ1BXNVZZaUZCSUdGUUVIUWdCM3NmeVlXclY3YmF4VG1DWGJGR09zODVINzFGNmJMblVRdVdhQ2Y0NEdOVTFPeWgxWU5zWXR5MDIzOEQySHJ1Rmd3?oc=5)** - Totally The Bomb (2026-12-12T08:00)
     - 原題: Disney’s Hexed Just Got Pulled From 555 Theaters After a Record-Breaking Drop
     - 要約: ディズニーの新作映画『Hexed』が、興行収入の記録的な急落を受けて555の劇場から上映を取り下げられたと報じられている。
-  - 【関連】[Why Are Disney's New Animated Movies Like 'Hexed' Failing?](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcDB4RTZueFZDVHNhMC1fOHgwOHpNU1NISVJwUmlXM2k1Z0FwRTZYcGM4STBXN2lsTFVsaWhRaDUxZnM5dmIwQlhvRWlnVmYySnJwUVJKS1Q4WWt2bUZma2FhTE16cmdaSnliLVR5VXpOUEdFdDFMc0pmX2JGMmUxb2dLVVVYVGtkZUFCZWtEUVVDa192NGtiOVpB?oc=5) - Pajiba (2026-12-11T08:00)
-  - 【関連】**[ディズニー新作アニメ『Hexed』、興行不振の見通しと報道](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUGJfTmVuTktqZzFLWDVBa3h5d3kwNS1xSTh0czhLalRETHpxMlJ3bmw3VEw0ZWw1bnlhRC1MNUJ0aGVySUI1UTIzQlJHV0ota190cWNGeF9PX0R5NmJIaTZITjFGdUdyRFIya3NlWlR3ck1Zc2REcGtzUV9kLUExNXFlRUJ4MldKdmVkUjlVaDE5cVNmQVhMQ05pbFA5S1VNY0NXT2xvd3dfNVY5?oc=5)** - Zoom TV (2026-12-11T08:00)
+  - 【同じ話題】**[ディズニーの2億ドル失敗作、前例ない急落で555館から撤去](https://news.google.com/rss/articles/CBMiekFVX3lxTE42UGYyVTc3Rm9wOE9mTXdrc0RSRHo5THk5WlBQYzM1Mjd1cFdMSHVFeU9ZOVZXNkQzbFBRbE14VnZVLTdzSFVQX0dxZlJHMmNzYk4wWndRWEhGU3RkY2NfWGUwNlgtSkg1Z1ViV0Y5eFhQeHh1Uy13eG5R?oc=5)** - ScreenRant (2026-12-12T08:00)
+    - 原題: Disney's $200 Million Flop Removed From 555 Theaters After Unprecedented Box Office Drop-Off
+    - 要約: ScreenRantは、制作費2億ドルのディズニー作品が前例のない興行収入の落ち込みを受け、555劇場での上映を打ち切られたと報じた。
+  - 【同じ話題】**[ディズニー新作アニメ『Hexed』、興行不振の見通しと報道](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUGJfTmVuTktqZzFLWDVBa3h5d3kwNS1xSTh0czhLalRETHpxMlJ3bmw3VEw0ZWw1bnlhRC1MNUJ0aGVySUI1UTIzQlJHV0ota190cWNGeF9PX0R5NmJIaTZITjFGdUdyRFIya3NlWlR3ck1Zc2REcGtzUV9kLUExNXFlRUJ4MldKdmVkUjlVaDE5cVNmQVhMQ05pbFA5S1VNY0NXT2xvd3dfNVY5?oc=5)** - Zoom TV (2026-12-11T08:00)
     - 原題: Disney’s Animated Feature Hexed Faces Financial Struggle With Projected Box Office Shortfall
     - 要約: 米Zoom TVは、ディズニーのアニメ映画『Hexed』が興行収入の伸び悩みにより採算面で苦戦する見通しだと報じている。
-  - 【関連】**[ディズニー『Hexed』、製作費2億ドル下回る興収へ](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQmRTNUd5ZzlZOUZaLUZoWTBEV2g2WGlseXR5T1RDbnJhSmZBWVVGeW1pT0lFU3VQbkhfckhBZFRFcjNiM09rRm91MGhTUTc5Vk9xMW4wTng5NDZjbzl5eDVWYkhIV2JDVnV2bnBiaTVvR3JVdGxiS3hwbHBWQ3FuNGNkVHBjV2lBV3lCWFhHb1BpS0hxTHVYMDIyT25XV0RNcGRoeEszbVF5bnZPZ0VxTlY5T1ZLcnVNdkNUNTVDTDdaNmNaRktZcGVuZWF5YjBzeWhwV01DSkY4Zk9LQkpqakFwNmJhdDQ?oc=5)** - Koimoi (2026-12-10T08:00)
-    - 原題: Hexed Box Office: Disney’s $200 Million Animated Gamble Heads For A Worldwide Finish Below Its Production Budget
-    - 要約: ディズニーのアニメ映画『Hexed』が、2億ドルとされる製作費を下回る世界興行収入に終わる見通しだとKoimoiが報じている。
-  - 【関連】[Disney Animation reportedly remade 80% of Hexed before release](https://news.google.com/rss/articles/CBMimwFBVV95cUxOeURsRkZ6ZmR4MlcxRmxsM3VmZ244VjFXM1R4NmNMcnF2UzR6cjJTeW9hOGZiS1hxb0xTUmt5c3VrQU1ERlNkeTJId2lreUlhRHZ5eWxNeG00UDl6Z0d5cXdWREdOQ2NlOEVQYWNBYk9HWkJCNHNQQzIzSmR3ZVIwTGZybmZZUEcyQmVzX2c5LTU4ZFhWbUdYR3J2WQ?oc=5) - Pirates and Princesses (2026-12-10T08:00)
 
 #### 動画: [目覚めすぎ注意！ゲームアワード2026の受賞スピーチが物議を醸し主催者への非難が殺到！？ゲーム開発者がハードのボイコットを呼びかける事態にファンも呆れてしまう](https://www.youtube.com/watch?v=I7PflK2t7d8)
-- 公開日: 2026-12-14 / 再生数: 365,689 / 高評価: 5,857 / 視聴者関心度: x0.96
+- 公開日: 2026-12-14 / 再生数: 365,844 / 高評価: 5,857 / 視聴者関心度: x0.96
 - 話題 (英語): At The Game Awards, several winners used their acceptance speeches to call for Palestinian liberation, with the developer of Big Walk urging a boycott of Xbox, sparking backlash against the organisers and viral reactions from a Spyro promotional figure in the audience.
 - 検索した固有名詞: The Game Awards, Big Walk, Xbox, Spyro, Geoff Keighley
-- 視聴者コメントの頻出語: ゲーム, パレスチナ, フリーチベット, メッセージ, イベント, 解放, 拍手, 政治的, 支持, 業界
-- 概要欄に記載のリンク (参照元の可能性):
-  - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
-  - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
+- 視聴者コメントの頻出語: ゲーム, パレスチナ, フリーチベット, メッセージ, イベント, 解放, 拍手, ラリ, 政治的, 支持
 - 海外ニュース:
   - 【同じ話題】**[マイクロソフト、ゲームアワードでのXboxボイコット呼びかけに反応](https://news.google.com/rss/articles/CBMijwFBVV95cUxOaFc2VVEyU1IyZFFVNGhidXRPdHdLVzlCQmlOdEx0LWIxT0tzUDVCU01CMG1MZ3Zhd2dWOWVIUXBoVlpNNHNVNnpIQVpndkRGd3luNWh2dy1SVUx6X3Y2WU9wTXVrRmhGNTdrQmFGcVBaVUdDZ1FpVnhqX05mQUZDakVBd0RNWXZZSWZvaS1UTQ?oc=5)** - SavePoint Gaming (2026-12-14T08:00)
     - 原題: Microsoft Responds to Big Walk Developer’s Xbox Boycott Call at The Game Awards 2026
@@ -371,12 +463,9 @@
     - 要約: The Game Awardsで『Big Walk』開発者が「フリー・パレスチナ」を掲げXboxのボイコットを呼びかけ、マイクロソフトが応答したとTalkEsportが報じている。
 
 #### 動画: [【海外の反応】「アベンジャーズ／ドゥームズデイ」のイベントでロバート・ダウニーJr.がアジア系のシム・リウを無視したのではないかと大炎上！ファンの間で激論が交わされる事態に](https://www.youtube.com/watch?v=E2alSDVHn24)
-- 公開日: 2026-12-10 / 再生数: 245,356 / 高評価: 4,853 / 視聴者関心度: x0.65
+- 公開日: 2026-12-10 / 再生数: 245,669 / 高評価: 4,853 / 視聴者関心度: x0.65
 - 話題 (英語): A viral video from an Avengers: Doomsday event appears to show Robert Downey Jr. walking past and ignoring Asian co-star Simu Liu, sparking online debate and recalling similar criticism from the 2024 Oscars, though insiders deny any feud.
 - 検索した固有名詞: Robert Downey Jr., Simu Liu, Avengers: Doomsday, Marvel Studios, Oscars
-- 概要欄に記載のリンク (参照元の可能性):
-  - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
-  - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
 - 海外ニュース:
   - 【同じ話題】**[シム・リウ、撮影現場の実情を語る](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbVZTbU5jUlJHcS0xZ0tPZzVxVW5kWGNTRUFzamNnU1ZCWC16aU14c2dKQUpNZTNLdFdySXg1ZFI0Uy1qWU96ZDJETExma3FSLXd2czlEakUtZWNWY0tWakFhOXdQV0ZqVEEzSDBIWWhQa1dWeGQxd1E4aGhIZWp2Q1d4VUUtT1p3S3lxc0NLTjFtMVZ6bGxYcWpVRTl4VVM5RlhhU25zZFRYZw?oc=5)** - UNILAD (2026-12-10T08:00)
     - 原題: Simu Liu shares what it was really like on the Avengers: Doomsday set after Robert Downey Jr. 'snub' claims
@@ -384,12 +473,12 @@
   - 【同じ話題】**[RDJ、シム・リウだけハグ回避か　批判浴びる](https://news.google.com/rss/articles/CBMiowFBVV95cUxNLXpVZzBBNU5WZl9jYy1mNVd3cDlSWkNVVnZnRkpta0g2TkFNV01qamZfaVRvMFRoUDFfRU5jM2hVMGJmVHdCdnVINDkzX0c5RDh5Y1B1SGo4U2o4TXlUVXM2NVd2QnJWS1E4ZGxoZjU3Q2R2R3RuYnZIaUlpWmF3RElVbGtCTFBGRHZQdlQ4YXczczBxMVR5Z19JdmNzSGhxU1JZ?oc=5)** - Yahoo (2026-12-10T08:00)
     - 原題: Robert Downey Jr. Faces Backlash After Appearing to Skip Simu Liu While Hugging Co-Stars
     - 要約: ロバート・ダウニー・Jr.が共演者とハグを交わす中、シム・リウを飛ばしたように見えたとして批判を受けていると報じられている。
+  - 【同じ話題】**[ダウニー・Jr.、アベンジャーズ催しでシム・リウを素通りか](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaFlIQzVIc3JCbjdCazdtSFI2MVBlcURHWGVwSHVva2VWRkZGUFU0b1JkdFVJczNwRWkyMTNpNlRLUWpOQ2VnekFkWGhVSmRldFd4c0YwSjV4ZERsNGh3a0hjVGFJdk9CaWp1SjBVV1NMVGpyQVhwODBONDMxUFNFT1RfVjF4bmJMUlBrckxyWTNQN3BiSWRibUxDSWw3OElrM1F2Nmp2YjlZRFZ6blZwRUdDS2otdGg5?oc=5)** - NewsBreak: Local News & Alerts (2026-12-09T19:44)
+    - 原題: Robert Downey Jr. appears to snub Simu Liu at Avengers event
+    - 要約: アベンジャーズ関連イベントで、ロバート・ダウニー・Jr.がシム・リウを無視したように見えたと報じられている。
   - 【同じ話題】**[RDJ、シム・リウを「無視」か　批判受ける](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWmhZQ3NMX0FDZU9ZUDdyMWdVS3dmMXZKZXMyRGF4cmVwR21rV3U4dUp1ZW5TaUxrdXVXZFpXY2xmLVNjdUw5SnM3cXo2WGlkbjFnT1R0ejFyRWxNRjFMTzg2cTRkcHNvUG9xVkh6cmlyWGFZeElzazZYVjBqT3BYRnZYOVVnRzZ3N01BLWFIVm1ZeEtyMXFWWEFGTTRObXVtZzdWYVhEZVFOMmU2b2dFUVFMRDdFWm80Y1B2RVZ5RGd2OERGakRxME0wMGgzdmczbXpscTYtX0EyTjhRX2ZMSFVhMmhTWGs?oc=5)** - NewsBreak: Local News & Alerts (2026-12-09T10:51)
     - 原題: Robert Downey Jr. Faces Backlash After Appearing to Snub Simu Liu at ‘Avengers: Doomsday’ Event
     - 要約: NewsBreakによると、ロバート・ダウニー・Jr.が『アベンジャーズ／ドゥームズデイ』のイベントでシム・リウを無視したように見えたとして、批判を浴びているという。
-  - 【同じ話題】**[ダウニー・Jr.、アベンジャーズ催しでシム・リウを素通りか](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaFlIQzVIc3JCbjdCazdtSFI2MVBlcURHWGVwSHVva2VWRkZGUFU0b1JkdFVJczNwRWkyMTNpNlRLUWpOQ2VnekFkWGhVSmRldFd4c0YwSjV4ZERsNGh3a0hjVGFJdk9CaWp1SjBVV1NMVGpyQVhwODBONDMxUFNFT1RfVjF4bmJMUlBrckxyWTNQN3BiSWRibUxDSWw3OElrM1F2Nmp2YjlZRFZ6blZwRUdDS2otdGg5?oc=5)** - NewsBreak: Local News & Alerts (2026-12-09T10:48)
-    - 原題: Robert Downey Jr. appears to snub Simu Liu at Avengers event
-    - 要約: アベンジャーズ関連イベントで、ロバート・ダウニー・Jr.がシム・リウを無視したように見えたと報じられている。
   - 【同じ話題】**[シム・リウ、RDJの「冷遇」後にキャスト間の緊張を示唆](https://news.google.com/rss/articles/CBMiygFBVV95cUxNa0l4VDVGSzFfcno5X3RGUURJMDQwdUZrSVpQdmU4SkZ1Q1VxT2E3MWp1UC00c3FnNkYzcVVGam5kenJDcmlhNUtjcVRNOFpzZWhKZUU5VUpZTE55blFydW9nRnpDMXV6R0gxeTRLUDZhSWVWME5nbU9SUDNpUmR1YkdmSl9hd1pRNkhjRUhNYTJQYXZpMU5QVzNYSHY0UmR0d09pM200NEVpS0J4M3hNMWNFSlZzUW1lUzlCVjZyTXQtaFZkNG1aMzdR?oc=5)** - Page Six (2026-12-09T08:00)
     - 原題: ‘Avengers: Doomsday’ star Simu Liu hints at cast tensions after brutal red carpet ‘snub’ from Robert Downey Jr.
     - 要約: ページ・シックスによると、『アベンジャーズ／ドゥームズデイ』出演のシム・リウが、レッドカーペットでロバート・ダウニー・Jr.に無視されたとされる一件の後、出演者間の不和をにおわせた。
@@ -410,51 +499,47 @@
     - 要約: ロバート・ダウニー・Jr.とシム・リウが映るとされる動画の経緯を解説する記事。『アベンジャーズ／ドゥームズデイ』のロンドンでのイベントや12月18日公開予定に触れている。
 
 #### 動画: [「ほとんど作り直してた」ディズニー最新作「ビリーと魔法のはじまり」の興行収入が2週目で急落！？あの「ウィッシュ」「ストレンジワールド」をも下回りゲームセット。ゴタゴタすぎる制作の舞台裏も報じられる](https://www.youtube.com/watch?v=xKZZKKkywBA)
-- 公開日: 2026-12-08 / 再生数: 534,747 / 高評価: 6,367 / 視聴者関心度: x1.41
+- 公開日: 2026-12-08 / 再生数: 535,141 / 高評価: 6,368 / 視聴者関心度: x1.41
 - 話題 (英語): Disney's new animated film Hexed fell 64% in its second weekend at the North American box office, dropping below Wish and Strange World, amid reports that about 80% of the movie was remade in the nine months before release, with the protagonist's gender and the director changed, as director Fawn Veerasunthorn moves on to the 2028 film Clay.
 - 検索した固有名詞: Hexed, Disney, Wish, Strange World, Fawn Veerasunthorn, Clay
-- 視聴者コメントの頻出語: ディズニー, 作品, 主人公, キャラデザ, 思想, ゴリ, コケ, モブ, 魔法, 映画
-- 概要欄に記載のリンク (参照元の可能性):
-  - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
-  - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
+- 視聴者コメントの頻出語: ディズニー, 主人公, 作品, キャラデザ, 思想, ビジュアル, ゴリ, コケ, モブ, 魔法
 - 海外ニュース:
-  - 【関連】**[ディズニー新作『Hexed』、8割を作り直すも不振](https://news.google.com/rss/articles/CBMitgFBVV95cUxNTFpJZDR0NUlwTnR1c19nQUlTTFU5clEydWJZd3NrcU5DRjluUTdRZVEtbldnSDdFRnJzb2FLOTJuWUE3RERoc0VVOExnYWh6RTdJQVl1Q3RTQ3o1QWlNS0NSZFF3OVhRbWlyZEJQUEZBbVMwbnM5Rm1HRDdmOGNrNlRPMnhqZlBsS0pTaU1LTjNzN3d0YzYxblVMaVl3Vjh4QzYxaU5xdHdQMjkycV9XekpxVXlPdw?oc=5)** - WDW News Today (2026-12-09T08:00)
+  - 【同じ話題】**[ディズニー新作『Hexed』、8割を作り直すも不振](https://news.google.com/rss/articles/CBMitgFBVV95cUxNTFpJZDR0NUlwTnR1c19nQUlTTFU5clEydWJZd3NrcU5DRjluUTdRZVEtbldnSDdFRnJzb2FLOTJuWUE3RERoc0VVOExnYWh6RTdJQVl1Q3RTQ3o1QWlNS0NSZFF3OVhRbWlyZEJQUEZBbVMwbnM5Rm1HRDdmOGNrNlRPMnhqZlBsS0pTaU1LTjNzN3d0YzYxblVMaVl3Vjh4QzYxaU5xdHdQMjkycV9XekpxVXlPdw?oc=5)** - WDW News Today (2026-12-09T08:00)
     - 原題: Disney Animation Reportedly Overhauled 80% of 'Hexed' But it Wasn't Enough to Save the Movie
     - 要約: ディズニー・アニメーションが新作『Hexed』の約80%を作り直したと報じられている。だが、それでも作品を救うには至らなかったとWDW News Todayは伝えている。
-  - 【関連】**[ディズニー新作アニメ『Hexed』、公開数カ月前に8割作り直しか](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdVR0X0RIX2Zmd2stYjNqZ3RUelZOQ3FBOWJIemw2RGc0NEhzeE5mNHh6UTRVcE5vMVRFM25zS2JmX1dSNkxLSi12eXlOVlFUVEYtMV96eGdJc2NFQjFOOVo4bW1jSzA5Y19xSGhMRUN0UldjbnkzUmxIZGtORG9pM1REVXdLU25KLXRwdlAtSHpDbk44TXMwN3V6V2RIWlhTRkxjdm1hMnJJT0ZQQjJLakV6WlhuQ0FqMTgxc0YxRUFubWVNckIwMUY0S0pfY2RWUEVNVmxB?oc=5)** - Toonado.com (2026-12-08T08:00)
+  - 【同じ話題】**[ディズニー新作アニメ『Hexed』、公開数カ月前に8割作り直しか](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdVR0X0RIX2Zmd2stYjNqZ3RUelZOQ3FBOWJIemw2RGc0NEhzeE5mNHh6UTRVcE5vMVRFM25zS2JmX1dSNkxLSi12eXlOVlFUVEYtMV96eGdJc2NFQjFOOVo4bW1jSzA5Y19xSGhMRUN0UldjbnkzUmxIZGtORG9pM1REVXdLU25KLXRwdlAtSHpDbk44TXMwN3V6V2RIWlhTRkxjdm1hMnJJT0ZQQjJLakV6WlhuQ0FqMTgxc0YxRUFubWVNckIwMUY0S0pfY2RWUEVNVmxB?oc=5)** - Toonado.com (2026-12-08T08:00)
     - 原題: Hexed: Disney Reportedly Overhauled 80% Of Its Latest Animated Movie Just Months Before Its Box Office Flop
     - 要約: ディズニーが興行不振となった最新アニメ『Hexed』について、公開のわずか数カ月前に作品の約80%を作り直していたと報じられている。
-  - 【関連】**[ディズニー『Hexed』、製作費2億ドル下回る興収へ](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQmRTNUd5ZzlZOUZaLUZoWTBEV2g2WGlseXR5T1RDbnJhSmZBWVVGeW1pT0lFU3VQbkhfckhBZFRFcjNiM09rRm91MGhTUTc5Vk9xMW4wTng5NDZjbzl5eDVWYkhIV2JDVnV2bnBiaTVvR3JVdGxiS3hwbHBWQ3FuNGNkVHBjV2lBV3lCWFhHb1BpS0hxTHVYMDIyT25XV0RNcGRoeEszbVF5bnZPZ0VxTlY5T1ZLcnVNdkNUNTVDTDdaNmNaRktZcGVuZWF5YjBzeWhwV01DSkY4Zk9LQkpqakFwNmJhdDQ?oc=5)** - Koimoi (2026-12-10T08:00)
+  - 【同じ話題】**[ディズニー『Hexed』、製作費2億ドル下回る興収へ](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQmRTNUd5ZzlZOUZaLUZoWTBEV2g2WGlseXR5T1RDbnJhSmZBWVVGeW1pT0lFU3VQbkhfckhBZFRFcjNiM09rRm91MGhTUTc5Vk9xMW4wTng5NDZjbzl5eDVWYkhIV2JDVnV2bnBiaTVvR3JVdGxiS3hwbHBWQ3FuNGNkVHBjV2lBV3lCWFhHb1BpS0hxTHVYMDIyT25XV0RNcGRoeEszbVF5bnZPZ0VxTlY5T1ZLcnVNdkNUNTVDTDdaNmNaRktZcGVuZWF5YjBzeWhwV01DSkY4Zk9LQkpqakFwNmJhdDQ?oc=5)** - Koimoi (2026-12-10T08:00)
     - 原題: Hexed Box Office: Disney’s $200 Million Animated Gamble Heads For A Worldwide Finish Below Its Production Budget
     - 要約: ディズニーのアニメ映画『Hexed』が、2億ドルとされる製作費を下回る世界興行収入に終わる見通しだとKoimoiが報じている。
-  - 【関連】**[『Hexed』2週目64%減、『ウィッシュ』を下回る](https://news.google.com/rss/articles/CBMimgFBVV95cUxQVEVKMHYyT0lHLXFBdElJZTNJUXM2RE9wdThjU0pKTlVFM05pT29zWVg5MjNJOVVrYm5MTGxneDVXbW1wdjhLRlg4MUZZWW1kOFFYY3JVUm50UmE0OEJMQ0ItT2dtNWx4V3hVYkVlaWk0UWRlRHREdl9ONFJRa19ST0xpbnEzcTQwV3dDbnIwaGFpaUV3N18tQV9R?oc=5)** - Cartoon Brew (2026-12-07T08:00)
+  - 【同じ話題】**[『Hexed』2週目64%減、『ウィッシュ』を下回る](https://news.google.com/rss/articles/CBMimgFBVV95cUxQVEVKMHYyT0lHLXFBdElJZTNJUXM2RE9wdThjU0pKTlVFM05pT29zWVg5MjNJOVVrYm5MTGxneDVXbW1wdjhLRlg4MUZZWW1kOFFYY3JVUm50UmE0OEJMQ0ItT2dtNWx4V3hVYkVlaWk0UWRlRHREdl9ONFJRa19ST0xpbnEzcTQwV3dDbnIwaGFpaUV3N18tQV9R?oc=5)** - Cartoon Brew (2026-12-07T08:00)
     - 原題: Disney’s ‘Hexed’ Drops 64% In Weekend Two, Trails ‘Wish’
     - 要約: Cartoon Brewは、ディズニーの『Hexed』が公開2週目に64%減となり、過去作『ウィッシュ』の成績を下回ったと報じている。
-  - 【関連】**[ディズニー『Hexed』、興行成績がさらに悪化](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaWFOMGtBYjVYS0xiVVYxZlpESFl3c3BodmRpb2EweHdKb1ZWaG9Vd0RRVFpBQ1RJYWZmTFdjOUtNQUdORTI0X1VZbkduWmdJaTBZLUU2VjRUeEI5LUhkM1pQYXRFbE91NURnOTJjbU1rTEgwakRSNm1McXFyTE1pZjg2Nzc?oc=5)** - SlashFilm (2026-12-07T08:00)
+  - 【同じ話題】**[ディズニー『Hexed』、興行成績がさらに悪化](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaWFOMGtBYjVYS0xiVVYxZlpESFl3c3BodmRpb2EweHdKb1ZWaG9Vd0RRVFpBQ1RJYWZmTFdjOUtNQUdORTI0X1VZbkduWmdJaTBZLUU2VjRUeEI5LUhkM1pQYXRFbE91NURnOTJjbU1rTEgwakRSNm1McXFyTE1pZjg2Nzc?oc=5)** - SlashFilm (2026-12-07T08:00)
     - 原題: Things Have Gone From Bad To Worse For Disney's Hexed At The Box Office
     - 要約: SlashFilmは、ディズニーのアニメ『Hexed』の興行収入が一段と落ち込み、状況が悪化していると報じている。
-  - 【関連】**[ディズニー『Hexed』、感謝祭興行で3位](https://news.google.com/rss/articles/CBMid0FVX3lxTE45b3l5TDZqSHlJU2xTYkhUUFVXV01tYjVHQm5vbGw4Mi1Zd2QzeUpycXRaOXh3ekN6U0x1Wmdxa0FjX0E1Z3FKRUN2UmZsYkJjMEFOcVlfckhWbGRwaWhUVkRLVEJ6cDBENTJsR3RNZm5XU2ZkM1Zr?oc=5)** - LaughingPlace.com (2026-12-07T08:00)
+  - 【同じ話題】**[ディズニー『Hexed』、感謝祭興行で3位](https://news.google.com/rss/articles/CBMid0FVX3lxTE45b3l5TDZqSHlJU2xTYkhUUFVXV01tYjVHQm5vbGw4Mi1Zd2QzeUpycXRaOXh3ekN6U0x1Wmdxa0FjX0E1Z3FKRUN2UmZsYkJjMEFOcVlfckhWbGRwaWhUVkRLVEJ6cDBENTJsR3RNZm5XU2ZkM1Zr?oc=5)** - LaughingPlace.com (2026-12-07T08:00)
     - 原題: Disney's "Hexed" Drops 64% in Its Second Weekend
     - 要約: LaughingPlace.comは、ディズニーの新作『Hexed』が感謝祭期間の北米興行収入ランキングで3位につけたと報じている。
-  - 【関連】**[週末興行：『ハンガー・ゲーム』首位、『Hexed』は4位720万ドル](https://news.google.com/rss/articles/CBMinwFBVV95cUxQV0ZoUkFSXzg4VUllam1nLURYMUgwZnJsU1JsY09ySnNDWDBpcGhfSUJfZW9Fc2NnMjJxX2dDTTVnOXhFT3g2T0RqekI5ZkREUk9CWDRBa2cxLXFmREdWanBrX1hyazc4Nk91VkNjVW16WGhFWkp2d3RWeDBVOWJoOFFqUkdoWmRjOXBTblBhWnBybDFpejU0ZFBtVFB6VGs?oc=5)** - The Main Street Mouse (2026-12-07T08:00)
+  - 【同じ話題】**[週末興行：『ハンガー・ゲーム』首位、『Hexed』は4位720万ドル](https://news.google.com/rss/articles/CBMinwFBVV95cUxQV0ZoUkFSXzg4VUllam1nLURYMUgwZnJsU1JsY09ySnNDWDBpcGhfSUJfZW9Fc2NnMjJxX2dDTTVnOXhFT3g2T0RqekI5ZkREUk9CWDRBa2cxLXFmREdWanBrX1hyazc4Nk91VkNjVW16WGhFWkp2d3RWeDBVOWJoOFFqUkdoWmRjOXBTblBhWnBybDFpejU0ZFBtVFB6VGs?oc=5)** - The Main Street Mouse (2026-12-07T08:00)
     - 原題: Weekend Box Office: Hunger Games Wins Again as Disney’s Hexed Slips to Fourth With $7.2 Million
     - 要約: 北米週末興行収入で『ハンガー・ゲーム』が再び首位となり、ディズニーの『Hexed』は720万ドルで4位に後退したと伝えられている。
-  - 【関連】**[『Hexed』、公開2週目の北米興収は720万ドル](https://news.google.com/rss/articles/CBMimAFBVV95cUxPU293Rjh2S2dYemwxMGltM3hnUnFiTTZmTjV0QVJYVWc5NHlSQ09pYnVBelhySG53UlJzN0dtUFZleERSeENTdWtOQndJQnoyQXBMb1VBSDhaNGlGbnMzU0lVYk0wX0M2cno5TXVFdFdWZ2lFNkRXTXlTckJ2MnpCbExEMklLZzR3M29iRWRCVmRLa3M2ZWY4YQ?oc=5)** - Daps Magic (2026-12-07T08:00)
+  - 【同じ話題】**[『Hexed』、公開2週目の北米興収は720万ドル](https://news.google.com/rss/articles/CBMimAFBVV95cUxPU293Rjh2S2dYemwxMGltM3hnUnFiTTZmTjV0QVJYVWc5NHlSQ09pYnVBelhySG53UlJzN0dtUFZleERSeENTdWtOQndJQnoyQXBMb1VBSDhaNGlGbnMzU0lVYk0wX0M2cno5TXVFdFdWZ2lFNkRXTXlTckJ2MnpCbExEMklLZzR3M29iRWRCVmRLa3M2ZWY4YQ?oc=5)** - Daps Magic (2026-12-07T08:00)
     - 原題: ‘Disney’s Hexed’ Earns $7.2 Million Domestically on Second Weekend
     - 要約: ディズニーの『Hexed』が公開2週目の週末に北米で720万ドルを稼いだと報じられている。
-  - 【関連】[China Box Office: DC’s ‘Clayface’ Takes Top Spot Ahead of Disney’s ‘Hexed’ in Sluggish Market](https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ3B1RWdOTldibVhnUHFPUUo2QkhTWlZNaEM4d19jaVpFXzMtVGJCbjFGNWhYWXM1Z3M1N0wwX2RYNTc3RkpxUFhXeHRjTnYwQ0xBRUlMRnE1ZkhSTXBqS3F2UWphTTkwOE9jMUlidmhSM0I1am42X1A2VlBZZ0tBQ1BlMmNHbjR0WTc5WlJHNlZqN3k1UWJOQUpNU2g4ME9wd24xVlNURFdhRWpXX1g3RS1WZm8?oc=5) - Yahoo (2026-12-07T08:00)
-  - 【関連】**[『Hexed』、『ウィッシュ』超える2週目の落ち込み](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSlJtbG5RU0hmZkFwTFBYVS1EWVBjMDF1N0g5bFRmLUpxSTdQTHVoZHljMlhKZ0dmUVBkN0g5VmtreDdOcjF2X1hDdVdhX2dBblFyRTg3Wm5wZjVzb05rdDdGYmluSVh0alVFMzdUMTJHOE5UMW54aTB5X1R1Yi16NE5uM1o0SUl5ODc0bzMwUFRXbWJ1MHNzMXpBblJudlBoWWxLekhEelRpWHdLR2hsWnpWSElkMzdYRDZwTEtJTVY?oc=5)** - disneydining.com (2026-12-06T08:00)
+  - 【同じ話題】**[『Hexed』2週目64%減、世界興収8510万ドル](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNnFJb0JJeDVaN1c2MHNRaXJHUk80YVllRjc4Q1ZVVGVJSVh1X0p5cThOTHVqSVJ2QjAtejZtVGFxZTNRbXY3MnN3bG9tWUlPbGtlQ3ozSGFvcU9VYUZvNmZiUzhTQmxaTkc2S1BpUWd5U1pQN0sxV2hTYWV1akdJeEI4UHItNTczYlppem9kUFlhQldGanVCemx6TnZ4OGZFeHdiTVNrS2RYcEVkbmlpZmR3MA?oc=5)** - stupidDOPE (2026-12-07T08:00)
+    - 原題: Hexed Falls 64% in Second Weekend to $85.1M Worldwide | Disney Box Office
+    - 要約: ディズニーの『Hexed』が公開2週目に64%減少し、全世界累計の興行収入は8510万ドルになったと報じられている。
+  - 【同じ話題】**[『Hexed』、『ウィッシュ』超える2週目の落ち込み](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSlJtbG5RU0hmZkFwTFBYVS1EWVBjMDF1N0g5bFRmLUpxSTdQTHVoZHljMlhKZ0dmUVBkN0g5VmtreDdOcjF2X1hDdVdhX2dBblFyRTg3Wm5wZjVzb05rdDdGYmluSVh0alVFMzdUMTJHOE5UMW54aTB5X1R1Yi16NE5uM1o0SUl5ODc0bzMwUFRXbWJ1MHNzMXpBblJudlBoWWxLekhEelRpWHdLR2hsWnpWSElkMzdYRDZwTEtJTVY?oc=5)** - disneydining.com (2026-12-06T08:00)
     - 原題: Disney’s ‘Hexed’ Suffers a Steeper Second-Weekend Drop Than ‘Wish’ and ‘Strange World’
     - 要約: ディズニーの『Hexed』の公開2週目の減少幅が、過去の不振作『ウィッシュ』や『ストレンジ・ワールド』より大きかったと伝えられている。
 
 #### 動画: [【反省ゼロ】「アベンジャーズドゥームズデイ」のイベントに参加していたクリスヘムズワースに男が飛びかかる！？その正体は昨年アリアナグランデに飛びついたあの配信者だった](https://www.youtube.com/watch?v=Fzd-vlynCTA)
-- 公開日: 2026-12-06 / 再生数: 432,947 / 高評価: 5,306 / 視聴者関心度: x1.14
+- 公開日: 2026-12-06 / 再生数: 433,125 / 高評価: 5,307 / 視聴者関心度: x1.14
 - 話題 (英語): Serial prankster Johnson Wen, who was jailed in Singapore for rushing Ariana Grande at the Wicked premiere, lunged at Chris Hemsworth during an Avengers: Doomsday event in Australia.
 - 検索した固有名詞: Johnson Wen, Chris Hemsworth, Ariana Grande, Avengers: Doomsday, Australia
-- 視聴者コメントの頻出語: 迷惑系, プラットフォーム, BAN, インフルエンサー, 自分, SNS, ダメ, イベント, カメラマン, 同罪
-- 概要欄に記載のリンク (参照元の可能性):
-  - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
-  - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
+- 視聴者コメントの頻出語: 迷惑系, BAN, プラットフォーム, インフルエンサー, 自分, 以上, ダメ, カメラマン, インスタ, 同罪
 - 海外ニュース:
   - 【同じ話題】**[ジョンソン・ウェン、ヘムズワースとグランデ騒動の張本人](https://news.google.com/rss/articles/CBMirwFBVV95cUxOb0tyRmpQOEVQZ2NvODJHX3l0X3pTYVpjVW9ndzNDN2dPZ29JSXU0T2JwWHp0UUFIYXU0N2lib0RNdVhpb1JRaHdzSmdNNXhiV0RaX2hBM1NUSTBndnlDd1c4UXlqdWdGTEYzYU8tT1dYeGp0VXQ1dkFlbEhIZUtETThlUHc4WU9yNzhVM3NOaVZzckhyQU5PZlZSYnBzU1F0eGVVekNENGhUX1VMRXNv?oc=5)** - The Shade Borough (2026-12-06T08:00)
     - 原題: JOHNSON WEN: THE MAN BEHIND THE SHOCKING CHRIS HEMSWORTH AND ARIANA GRANDE INCIDENTS
@@ -488,13 +573,9 @@
     - 要約: クリス・ヘムズワースやアリアナ・グランデらに突進したとされる常習的なレッドカーペット乱入者、ジョンソン・ウェンの人物像を伝えている。
 
 #### 動画: [【イタリア激怒】Netflixが映画で世界的な文化遺産をネタにした結果、莫大な賠償金の支払い命令が下る！？さらに新作ドラマでは配信停止を求める署名が20万件以上集まり大騒動に・・・](https://www.youtube.com/watch?v=HQFj_LY6fTQ)
-- 公開日: 2026-12-03 / 再生数: 272,615 / 高評価: 5,411 / 視聴者関心度: x0.72
+- 公開日: 2026-12-03 / 再生数: 273,146 / 高評価: 5,411 / 視聴者関心度: x0.72
 - 話題 (英語): An Italian court ordered Netflix to pay damages for using Michelangelo's statue of David commercially without authorisation in the film 6 Underground, while a new Netflix series called The Body faces a boycott petition with over 200,000 signatures.
 - 検索した固有名詞: Netflix, 6 Underground, Michelangelo's David, Galleria dell'Accademia, Florence, The Body
-- 視聴者コメントの頻出語: イタリア, アメリカ, 自国, 文化, 無断使用, 権利, ネトフリ, 歴史, 他国, ジョーク
-- 概要欄に記載のリンク (参照元の可能性):
-  - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
-  - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
 - 海外ニュース:
   - 【同じ話題】**[ネットフリックスに45万ドル賠償命令、『6アンダーグラウンド』のダビデ像ジョークで](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb0syWkpLUzRMWTNXUXo2Y0ZCRVRlQVNOMXUxQlhXUmU3dm1Fd09hbmtHaWNSX19mVUdGcGk4TzBTbUhIQzlYWU1YNjNfN2dMQVRnbDI5OFdHakc3N0Z5WlZfcXJTdERyVWNnUU5Ga2NhZUl0X0w0bkZZV3plZThVbjhGYXpwWGJnVm5ycENKcld0OFdXUktVblAzcGwyZ1R6OS1mWndVd01KcWRNSGZCVGVaamdPSVli?oc=5)** - Wide Open Country (2026-12-03T15:50)
     - 原題: Netflix Ordered to Pay $450,000 Over a Joke About Michelangelo’s David in ‘6 Underground’
@@ -528,45 +609,47 @@
     - 要約: イタリアの裁判所が、ミケランジェロのダビデ像をめぐる映画中の冗談を理由にNetflixに罰金を科したと報じられている。
 
 #### 動画: [【ポリコレ騒動】Amazonが日本のアニメ「百獣王ゴライオン」を実写映画化！そのトレーラーが公開されるとオリジナルとかけ離れたキャスティングやデザインに批判が殺到！長年待ちわびたファンたちが落胆へ](https://www.youtube.com/watch?v=TuBLjysjsq0)
-- 公開日: 2026-12-02 / 再生数: 382,979 / 高評価: 5,795 / 視聴者関心度: x1.01
+- 公開日: 2026-12-02 / 再生数: 383,467 / 高評価: 5,795 / 視聴者関心度: x1.01
 - 話題 (英語): The teaser trailer for Amazon Prime Video's live-action Voltron film starring Henry Cavill, based on the Japanese anime Beast King GoLion, drew fan backlash over its diverse DEI-minded casting, character redesigns and streaming-only release.
 - 検索した固有名詞: Voltron, Henry Cavill, Amazon Prime Video, Beast King GoLion
 - 視聴者コメントの頻出語: ゴライオン, ボルトロン, アニメ, フィリピン, 実写化, 作品, ボルテス, 日本人, リスペクト, 原作
-- 概要欄に記載のリンク (参照元の可能性):
-  - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
-  - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
 - 海外ニュース:
-  - 【関連】**[映画『ボルトロン』初の予告公開　巨大ロボとヘンリー・カヴィル](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVXpoTWs5VFZfWFpvd2dHS2ZhWnZDTk9NVUo0MkxVTFhzVXk3bnlWM21WbVhUNUR3ZzhOSzJOdmR0cHo1cGRHT2h5MEdodnczZlRWZU9icUs4MmRqMFZTaHhpb3cyVlYzeVdOQUVKZ0dycmlRYnRMQTJxcTFqekRxYWwxN2c0aWs4Uzhnc3BUcG9qTFRZcG91ZjhqRlJYeFRHRFdHXzRQd29MTjdENnVMX0JCZmY0bTlzaDlpM25OSmNFaXcyZmxOek1fb2RaZXEtOG5BWWpsVXJsMFpPbnA4SW53MXUxdmNLdjZ3VDNn?oc=5)** - Space (2026-12-03T08:00)
+  - 【同じ話題】**[映画『ボルトロン』初の予告公開　巨大ロボとヘンリー・カヴィル](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVXpoTWs5VFZfWFpvd2dHS2ZhWnZDTk9NVUo0MkxVTFhzVXk3bnlWM21WbVhUNUR3ZzhOSzJOdmR0cHo1cGRHT2h5MEdodnczZlRWZU9icUs4MmRqMFZTaHhpb3cyVlYzeVdOQUVKZ0dycmlRYnRMQTJxcTFqekRxYWwxN2c0aWs4Uzhnc3BUcG9qTFRZcG91ZjhqRlJYeFRHRFdHXzRQd29MTjdENnVMX0JCZmY0bTlzaDlpM25OSmNFaXcyZmxOek1fb2RaZXEtOG5BWWpsVXJsMFpPbnA4SW53MXUxdmNLdjZ3VDNn?oc=5)** - Space (2026-12-03T08:00)
     - 原題: 'Voltron' movie gets its 1st teaser trailer, packed with giant mechs, '80s nostalgia, and Henry Cavill (video)
     - 要約: 実写映画『ボルトロン』の最初のティーザー予告が公開された。巨大メカや80年代の懐かしさ、ヘンリー・カヴィルの姿が盛り込まれていると報じられている。
-  - 【関連】[‘Voltron’ cast and characters: meet the stars of Prime Video’s live-action film, from Henry Cavill to Alba Baptista](https://news.google.com/rss/articles/CBMilAFBVV95cUxNUEhCTUVwMkNUcS1zN01wU2FTRV83aHVQWEh0R2xLejBURl9hclo4S1BDTG1GbFFWNnQ1eHhIYTM4NGdIMVdXMXlHd285Q1FVM3JpUU1QVm8tX19RZWxNRXZDRzV6MHMwSkFYSXFaMnA1OXNhZy1uY1hJcDdNZVZuYV9GM2NyaG05bHJHTWRJUjZpNmY1?oc=5) - Tatler Asia (2026-12-03T08:00)
-  - 【関連】**[カヴィル版『ボルトロン』にファンから反発の声](https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3czZBMTBsemRrbHdiQ1ExaUxob3phMzE5bnBjcTBCclRNU2FHMmNsRnVxZXFJQXlyTGkzaEZ3czNpNVozbmdkNGN1TkNJbVNHV2RqU2V2UTJTZ3JH?oc=5)** - Cosmic Book News (2026-12-02T08:00)
+  - 【同じ話題】**[カヴィル版『ボルトロン』にファンから反発の声](https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3czZBMTBsemRrbHdiQ1ExaUxob3phMzE5bnBjcTBCclRNU2FHMmNsRnVxZXFJQXlyTGkzaEZ3czNpNVozbmdkNGN1TkNJbVNHV2RqU2V2UTJTZ3JH?oc=5)** - Cosmic Book News (2026-12-02T08:00)
     - 原題: Henry Cavill’s Voltron Sparks Fan Backlash: More Woke Slop From Amazon
     - 要約: Cosmic Book Newsは、ヘンリー・カヴィル主演のAmazon製作『ボルトロン』に対し、一部ファンから批判的な反応が出ていると報じている。
-  - 【関連】[Henry Cavill's Voltron Movie Is 2027's Replacement For Prime Video's 140-Minute Space Opera Hit](https://news.google.com/rss/articles/CBMijgFBVV95cUxPS056WVdvMVhBTFFiV25KQllMZ2lHNl9hcC01NDgybF8tTXRJSWpSOWdnSEFPWUtGTk50M2Y4SERLZGJpNWFkaUZYdnExbTBEVzJJUkM2S0NwWG1VRWFoNEhERFdOSF96SUwzYzBIRE1mSVRrQkNTR1hoY0h5NXgyVm5PV2x4UllGTDFPZmdn?oc=5) - ScreenRant (2026-12-02T08:00)
-  - 【関連】**[実写版「ボルトロン」特報公開、ヘンリー・カヴィル初登場](https://news.google.com/rss/articles/CBMibkFVX3lxTE5uSVlMbmtlWXNXOEJQZENIMEhxelR5Q0Jqd25UakFRQklTY0VJTTV1QkdQVUtGaTF5bUNyNzRzRFZmRmE0REdrRGJoV2luQk4tUWx5WG4tTENIdlpkVnFjeHpjdDJGOE1ubTIzZnJR?oc=5)** - CultureCues (2026-12-02T08:00)
+  - 【同じ話題】**[実写版「ボルトロン」特報公開、ヘンリー・カヴィル初登場](https://news.google.com/rss/articles/CBMibkFVX3lxTE5uSVlMbmtlWXNXOEJQZENIMEhxelR5Q0Jqd25UakFRQklTY0VJTTV1QkdQVUtGaTF5bUNyNzRzRFZmRmE0REdrRGJoV2luQk4tUWx5WG4tTENIdlpkVnFjeHpjdDJGOE1ubTIzZnJR?oc=5)** - CultureCues (2026-12-02T08:00)
     - 原題: Voltron Teaser Trailer: First Look at Henry Cavill in Prime Video’s Live-Action Movie
     - 要約: Prime Videoの実写映画「ボルトロン」のティーザー予告が公開され、出演するヘンリー・カヴィルの姿が初めて披露されたと報じられている。
-  - 【関連】[Voltron: Everything we know about Henry Cavill's live-action film](https://news.google.com/rss/articles/CBMixwFBVV95cUxPVDA5M0VfSEFXX1pmVEhoV3N0RmR6bDhobHJyWU95ZGtuMVlMWllKdVNJY2F2THN2LU5tVGNNR1BHNV9JaThqczRuakU4SjFjOUd3U3J4cTVFYXNsYXFkMVp4cGZzQW5BZWtjcDg1UGJidWwtbHU1R0ZDWlpFYnBERFpRaGwxYnoyUWotclNSYzBYU1NZSllnWGE1ZlJ0dFpxeVNGWTFwc2ZqdzdPRnhWcXZscEUtUFh6Y0FseUFRcmk0cXF0YktF?oc=5) - www.thenationalnews.com (2026-12-04T08:00)
-  - 【関連】**[初の『ボルトロン』予告、カヴィル主演の実写SF復活](https://news.google.com/rss/articles/CBMia0FVX3lxTE5NUWJZNzhOODNWTDFJbjFZN1d4TE9DdnRVN0VuZGUwSVVaelQtVUg2SldXSWtlZ1M0elFIQnVNQzZDX2hKME96V3JidndKcXlTWmxDZFoxaVFNQWs3X1hYdmFCNFgwMlZtOEJ3?oc=5)** - Polygon.com (2026-12-01T08:00)
+  - 【同じ話題】**[初の『ボルトロン』予告、カヴィル主演の実写SF復活](https://news.google.com/rss/articles/CBMia0FVX3lxTE5NUWJZNzhOODNWTDFJbjFZN1d4TE9DdnRVN0VuZGUwSVVaelQtVUg2SldXSWtlZ1M0elFIQnVNQzZDX2hKME96V3JidndKcXlTWmxDZFoxaVFNQWs3X1hYdmFCNFgwMlZtOEJ3?oc=5)** - Polygon.com (2026-12-01T08:00)
     - 原題: First 'Voltron' Trailer Officially Shows Henry Cavill Leading a Live-Action Sci-Fi Revival
     - 要約: 実写SFとしてよみがえる『ボルトロン』の初予告編が公開され、ヘンリー・カヴィルが主演を務める姿が示されたと報じられている。
-  - 【関連】**[カヴィル版『ボルトロン』、初公開画像に早くも批判](https://news.google.com/rss/articles/CBMilwFBVV95cUxQaWFqZEhpdFZZQ0VqbktfZVdDaVFtYWlOMG5MeHMtNk8yVDhZS0pNUjBmVVZQODBNbkwtOWhVVHNEUUpEUDQyaWFvdGhQNXFaVjlDMXlTRldlNUdDV3BVeTZjUVNUNWwxMzZ3bm56Y0FYQnZ0XzVVX2JTcktMSmpsRlZ6ODRPMXY5MEt6aDhxTWhCbjBpMXhz?oc=5)** - Complex (2026-12-01T08:00)
+  - 【同じ話題】**[カヴィル版『ボルトロン』、初公開画像に早くも批判](https://news.google.com/rss/articles/CBMilwFBVV95cUxQaWFqZEhpdFZZQ0VqbktfZVdDaVFtYWlOMG5MeHMtNk8yVDhZS0pNUjBmVVZQODBNbkwtOWhVVHNEUUpEUDQyaWFvdGhQNXFaVjlDMXlTRldlNUdDV3BVeTZjUVNUNWwxMzZ3bm56Y0FYQnZ0XzVVX2JTcktMSmpsRlZ6ODRPMXY5MEt6aDhxTWhCbjBpMXhz?oc=5)** - Complex (2026-12-01T08:00)
     - 原題: Henry Cavill’s ‘Voltron’ Is Already Catching Heat Over Its First-Look Images
     - 要約: ヘンリー・カヴィル出演の実写『ボルトロン』が、公開された初の場面写真をめぐり早くも批判を浴びていると報じられている。
-  - 【関連】[‘Voltron’ Teaser Trailer Unveils Henry Cavill’s Live-Action Space Epic](https://news.google.com/rss/articles/CBMic0FVX3lxTE96Vlcza0gzamtwU05HMGxGMjdpX0duMkxsRDQxRjlEN3RiTHhsYUF6LUlMVmpLODdoc2lNWVBxSjFxRmxZLXNHUXNZS25tOXdacWpjWG9mb0VsSTB0X21KWEZiT2dGTEFkVU1pVFhySUltVWM?oc=5) - EURweb (2026-12-01T08:00)
-  - 【関連】**[『ボルトロン』予告公開 カヴィル&ブラウン初披露](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUlBxRWptMnZMN0VRa1dQYjh1aU5tSmZVWFVlM241SXFMZWNKUWVGejNfSVpHTXRqQ3UxWUFwM0lvMHF0eEZvejFTeGpwMXNBTnl3VUR1QWk5VzgzSEJjaEtrcmpwUHhGS2ZGb0I4TmRGZ01IenZzdTJfcmpBT21ndnRjRHpaOHpvQk5wOEoxVGpSUm13eDRxSEJzakxJZERiT29GUG1SVi1PX1puR1NkYlRRdDlocFNFd2V5UHd4c0s3cENJdy1LNlQ4a3o4b01NLTBtSExGMWZoRFYxd25DRG1YZUVtWnk4T2VZWnlmNA?oc=5)** - Yahoo (2026-12-01T08:00)
+  - 【同じ話題】**[『ボルトロン』予告公開 カヴィル&ブラウン初披露](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUlBxRWptMnZMN0VRa1dQYjh1aU5tSmZVWFVlM241SXFMZWNKUWVGejNfSVpHTXRqQ3UxWUFwM0lvMHF0eEZvejFTeGpwMXNBTnl3VUR1QWk5VzgzSEJjaEtrcmpwUHhGS2ZGb0I4TmRGZ01IenZzdTJfcmpBT21ndnRjRHpaOHpvQk5wOEoxVGpSUm13eDRxSEJzakxJZERiT29GUG1SVi1PX1puR1NkYlRRdDlocFNFd2V5UHd4c0s3cENJdy1LNlQ4a3o4b01NLTBtSExGMWZoRFYxd25DRG1YZUVtWnk4T2VZWnlmNA?oc=5)** - Yahoo (2026-12-01T08:00)
     - 原題: 'Voltron' trailer offers first look at Henry Cavill, Sterling K. Brown in live-action '80s reboot
     - 要約: 1980年代アニメの実写リブート版『ボルトロン』の予告編が公開され、ヘンリー・カヴィルとスターリング・K・ブラウンの姿が初めて明らかになったと報じられている。
+  - 【同じ話題】**[「ボルトロン」予告公開、80年代アニメが実写化](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSlhTNUlSRzYxRE9GbXdNSUc2TW1iMmFsa1dDLVNmZGdXQlJqMDRudFJ5aEg3Z05RN3pDa3FacW90RV9jejBsRWZIOFVMeWlxUVR5WlVqZkhkZXlqeGRqYUVYenM3OWtMWHpnTzlyc1FxSmVZdmdCYVE0OU5WS19ONWhSOHdPTldw?oc=5)** - SlashFilm (2026-12-01T08:00)
+    - 原題: Voltron Trailer: Henry Cavill Brings The Beloved '80s Cartoon To Live-Action On Prime Video
+    - 要約: ヘンリー・カヴィル主演で、80年代の人気アニメ「ボルトロン」をPrime Videoが実写化する作品の予告編が公開されたとSlashFilmが伝えている。
+  - 【同じ話題】**[『ボルトロン』予告編、カヴィル主演の実写版を初公開](https://news.google.com/rss/articles/CBMikgFBVV95cUxNTkRFVkdUaldaaU9BNmxYZmgzNFZQeVhfZjF4TU9YYTRLRFA4OEpwMW9NUFBFd0RqcnFRejNqU1R0YlQ2eENuWW5xY1VTVmVzRDVnZ1pVcG5tUmtScFVfcVB0aW43VFVvOFFGd29udWNhYWJLOXB0ZlRmWjBsbW04MTZlUHdVWkE3alZmVVd5cGVCUQ?oc=5)** - Gizmodo (2026-12-01T08:00)
+    - 原題: 'Voltron' Trailer: First Look at Live-Action Henry Cavill Movie
+    - 要約: ギズモードは、ヘンリー・カヴィル出演の実写映画『ボルトロン』の予告編が公開され、初めて映像が明らかになったと伝えている。
+  - 【同じ話題】**[カヴィルはアルリン王 実写『ボルトロン』新予告](https://news.google.com/rss/articles/CBMif0FVX3lxTE02djhDZERwbGgxSFdHYUstVVR2VzVLblRISXBiMHB3dk1YZmI1MEZFaTJEaHJPbTRoOEt6cno0RnNpVFVjeERfWGxYYjBfaThxMWtnUUJQNGsxRzQ2X1lEV1cyaHpESmhZT3AtbXltU2R5SnZBRi15MXZ4cnlPYnM?oc=5)** - Consequence of Sound (2026-12-01T08:00)
+    - 原題: Henry Cavill Is King Alrin in New Live-Action Voltron Trailer: Watch
+    - 要約: 実写版『ボルトロン』の新予告編が公開され、ヘンリー・カヴィルがアルリン王を演じることが明らかになったと伝えられている。
+  - 【同じ話題】**[実写版『ボルトロン』、初予告編が到着](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV1VFa3hDNWk0YzFVOG5wdGpBZmZVdkJETEhZMlA1ckE3V3FacjVadXQzM2xmMkdDRDFraHkwaVRtUDItcENEclQ5LVVJYjZTdjFacHRENm5xYlBIUWtWRWE5UHZCNEl5dF9fVDU1VTNDODNRR3VsdUVrb1hDNFViVjIzQkhUbkIzbzFr?oc=5)** - The Main Street Mouse (2026-12-01T08:00)
+    - 原題: Form Blazing Sword! Henry Cavill's Live Action Voltron Movie Just Got Its First Trailer
+    - 要約: The Main Street Mouseによると、ヘンリー・カヴィル主演の実写映画『ボルトロン』の最初の予告編が公開された。
 
 #### 動画: [【全米で論争】家族向けパレードにR指定映画のミュージカルが登場し、批判が殺到！出演俳優がこれに逆ギレし実態が悪化してしまう・・・](https://www.youtube.com/watch?v=U-3gyVMnEFE)
-- 公開日: 2026-12-01 / 再生数: 379,411 / 高評価: 6,065 / 視聴者関心度: x1.0
+- 公開日: 2026-12-01 / 再生数: 380,700 / 高評価: 6,067 / 視聴者関心度: x1.0
 - 話題 (英語): The Rocky Horror Show cast's racy performance at the Macy's Thanksgiving Day Parade drew backlash as inappropriate for a family event, and actor Kevin McHale hit back at critics, calling them losers and dismissing the outrage as conservative performative anger.
 - 検索した固有名詞: Rocky Horror Show, Macy's Thanksgiving Day Parade, Kevin McHale
-- 視聴者コメントの頻出語: パレード, 子供, 多様性, 自由, パリ, ゾーニング, リベラル, 思想, 自分, 五輪
-- 概要欄に記載のリンク (参照元の可能性):
-  - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
-  - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
+- 視聴者コメントの頻出語: パレード, ゾーニング, 子供, 多様性, 出来, 自由, リベラル, 思想, 自分, 中間選挙
 - 海外ニュース:
   - 【同じ話題】**[マクヘイル、『ロッキー・ホラー』衣装批判を一蹴](https://news.google.com/rss/articles/CBMihAFBVV95cUxNT1RPNzl6cnpJVVk2VVVFaWNYQVcwX244VnJjeTlqNVlLUU1KSm5zZHlnRjR2UjlhRVNubDNqbXB0aUE4WkRyV21wRUJRVTMycVFld21aN05oUFNLckExQk1sT1ZyeEU3dzV2U2l2MGs1VVp2NS13UFRReTdZamxXZGV3VVE?oc=5)** - PinkNews (2026-11-30T08:00)
     - 原題: Kevin McHale slams Rocky Horror Macy’s parade backlash after outfit outrage
@@ -580,9 +663,6 @@
   - 【同じ話題】**[マクヘイル、『ロッキー・ホラー』パレード公演への批判に反応](https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ3FpcHItcldsNjBrQ1ZFbzZYVElMblFTdnM0TDhKZHVJb0FLRTBGUUQ4aEd5eGNBY1Q5TWRISVhxZ0ZESEdPSS0xXzctWXo0S1Q3Nk4zcktIa1BmVDlhTThUZGV0aXdPcC11LVBKWm1QSDhJQTVxZV9JcEFZZkVXYS04OFlFV0hQeDlSTjdwQ1M3b00zYnFfZFV0SDVWN0tPcEN3NWtmUXZmTm1qTHlJUmpjcFQ5QTRsbV9CMkRDR01HcXF3dTlGb2dBY1k?oc=5)** - BroadwayWorld (2026-11-29T08:00)
     - 原題: Kevin McHale Responds To Criticism Of THE ROCKY HORROR SHOW’s Macy’s Parade Performance
     - 要約: ケビン・マクヘイルが、メイシーズ感謝祭パレードでの『ロッキー・ホラー・ショー』公演に寄せられた批判に対し反応したと、ブロードウェイ専門メディアが報じている。
-  - 【同じ話題】**[『glee』出演ケビン・マクヘイル、『ロッキー・ホラー』批判者に反撃「負け犬」](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOaENvV3FaV1FqRW1hT25iY2dqdmtaakZJQ3p4M3g0ZE4zZktabFVoZXBkMGowazlUTjhOQXIyM0JVQXU2NzNIOEdNTEFTVTJraUVyOHRPWXQ4N0MwTVBkTXJUMXBQM3ZyeGt3N0pSeGpIdDF0dks3dmJIWjd3TTN6b04yZjN5a3p0bHphdXJkLXIySHUzTWgwbjQ0M3ZRbUFZWFBMWU5hVEFHMjhFMmd0eWRKUTRnR2RIXy1sZ1hTRUZnVk1QaklmRFBNZW0zeC0zWl9vZGNRME1XU1ZDdF9Ra20zcUZuZTJGaXFsWlBrUDdWWDg?oc=5)** - primetimer.com (2026-11-29T08:00)
-    - 原題: 'Glee' alum Kevin McHale fires back at critics of 'Rocky Horror's' Macy's Thanksgiving Day parade performance, slams them as 'losers'
-    - 要約: 米メイシーズ感謝祭パレードでの『ロッキー・ホラー・ショー』のパフォーマンスへの批判に対し、『glee』出身の俳優ケビン・マクヘイルが反論し、批判者を「負け犬」と切り捨てたと報じられている。
   - 【同じ話題】**[ケビン・マクヘイル、「ロッキー・ホラー」演出へのMAGA側の「偽りの怒り」を批判](https://news.google.com/rss/articles/CBMipAFBVV95cUxPSUdCYlRYR1VlWTFEZ0tSamhVTWMzcURwTXZobHg4Z2FhTFAyWFR3UkpxVXlxelBja2lJR1lzYnNIVWlITVhqLXJ4Yjdmc2pDcXdqcGFjUW1vdWV4bGVVS0hFdUI2aUdPYm1qWWhQTEF2MTJSUFdld1VsbE51MGxfSndLNS14UGFFSUxQeG1obGRrZjhRMUppZFhaMFFjUWdvdDVnSA?oc=5)** - TheWrap (2026-11-29T08:00)
     - 原題: Kevin McHale Calls Out MAGA 'Faux Outrage' Over 'Rocky Horror' Macy's Parade Performance
     - 要約: 米TheWrapによると、俳優ケビン・マクヘイルが、メイシーズ感謝祭パレードでの『ロッキー・ホラー・ショー』のパフォーマンスに対するMAGA支持層の反発を「偽りの怒り」だと批判したと報じられている。
@@ -598,15 +678,15 @@
   - 【同じ話題】**[NBC、感謝祭中継の「ロッキー・ホラー」演出に批判](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNV1NFT0NveHNidFBTdVl3SmJrSWFMLXRjMEY5Y2JRekJDZ09aU015bEtOOE5MTmRyclc3c3M5RWVJcHZNQ1VSbklpZ003ZEFueE44dFR1VlJGY3lrY185NlZCS3VSOUR1SE9zQkV4eE4xSENSVUE0dTNyOGQxOTBoVEMzTzJJWGFaUi1BdWpLSDZxc01uQU9oa20xQVFObEp5QUtXSDA3U1ZlWjFyWWpyTUxmek9qdFR0bEdQM3hmYjhzeW8yWkdnTzdFQlVvdk1zYjBIdXlKdzVMVXl1QW1HR21ZMFhsWThRZHhPbmhPSDJuLXhWbVFN0gH8AUFVX3lxTE54UGFWdXZxXzdxdDdVZDFFd0pQZ3Y4Qm5CZUs1aHZxR0JGdVlaQ004amY4VzhlalJ4VnlLYVVraDB0M0Z6cmZOeTVMLWp5bUx2bWVqMXYzelNNNy12N1RMTXp0ZXRzSnpDcWZWQ3RaQVVzVnRoT3VnaENfaWp6Y3BZYkw2Y1ZhUEt3T1BKaV82MnB1U0tsd2dTbEF5WUktYnRWVTVrVDI4OTRCSWF5Z1hiOUg5VXozb2dnSE1RTzBTOE1CY3RxTVFzdmk1ZE15S2FzOU0wcFRqVE91VkVFbThTOS12a0VKRUpNYU5VSVZhenNXdzN1S2FVX1BoZw?oc=5)** - uInterview (2026-11-29T08:00)
     - 原題: NBC Faces Backlash For Airing Racy ‘Rocky Horror Show’ Performance During Macy’s Thanksgi...
     - 要約: NBCがメイシーズ感謝祭パレード中継で『ロッキー・ホラー・ショー』の際どいパフォーマンスを放送し、批判を浴びていると報じられている。
+  - 【同じ話題】**[『ロッキー・ホラー』主演マクヘイル、パレード後にMAGA批判者を非難](https://news.google.com/rss/articles/CBMipwFBVV95cUxNdXlFaXR0TE1jYzV2SjBLN2t3NFg1NWZhNHRyQ3dVSkRyQklhN0J3RkZxdU5tM0d1dGp5VVdyRXA4ZVR5X0hUYjA4RTZySlZEbXkzTS1sdHNMYS1Wdk9oTlh1YVd2S1g1NkdVV3FwdmFlTUlvRUFCdlpXWmdLdFk5MThTNHZGT3BlWXlZeVFVamthS0FUT3J5QXZUZnMwUzVRQUwwWXBBVQ?oc=5)** - Variety (2026-11-29T08:00)
+    - 原題: 'Rocky Horror' Star Kevin McHale Slams MAGA Critics After Macys Parade
+    - 要約: 米バラエティ誌は、メイシーズ感謝祭パレード出演後、『ロッキー・ホラー』主演のケビン・マクヘイルがMAGA系の批判者を強く非難したと伝えている。
 
 #### 動画: [いよいよ公開！ディズニー最新作「ビリーと魔法のはじまり」の興行収入が壊滅...水準はあの悪夢「ウィッシュ」と同等で絶望的なスタートとなってしまう・・・](https://www.youtube.com/watch?v=D1kE_hRzfxg)
-- 公開日: 2026-11-30 / 再生数: 764,685 / 高評価: 7,064 / 視聴者関心度: x2.02
+- 公開日: 2026-11-30 / 再生数: 764,882 / 高評価: 7,065 / 視聴者関心度: x2.01
 - 話題 (英語): Disney's new original animated film Hexed opened to about $32 million over the five-day Thanksgiving weekend against a $200 million budget, a debut on par with the flop Wish.
 - 検索した固有名詞: Hexed, Disney, Wish, Thanksgiving
-- 視聴者コメントの頻出語: ディズニー, プリンセス, 面白, アラジン, 攻撃的, 他責的, ジャングル, ハリポタ, 自分, 最近
-- 概要欄に記載のリンク (参照元の可能性):
-  - <https://open.spotify.com/intl-ja/track/03sleYJORuQIdrO3UgcOFu?si=360a3d294ef74588>
-  - <https://music.apple.com/jp/song/%E8%A4%90%E8%89%B2%E3%81%AE%E7%99%BD%E9%9B%AA%E5%A7%AB/1820244382>
+- 視聴者コメントの頻出語: ディズニー, プリンセス, 面白, アラジン, 攻撃的, 他責的, ジャングル, レベル, ハリポタ, 自分
 - 海外ニュース:
   - 【同じ話題】**[『Hexed』興行　ディズニー2作の初週を上回るが世界では？](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVFhpWklfVmE0TmphV3ZuLVptRkNQeDZzWWdTdEJyUU1kQjZZVWRxemFLdjlMSXB0em03TkpCSWN3MWZleDRlLXMzVlN0Nm1KSklMZGVrcWtRM3hWcnE3MnBLR3Izb1d5S1hjSkQ2SlViV0pyWkxNcDlFZU1WMU5ZVU12OHA0SWJMc3VHeDVxcGdyTkhEV0tuTmlEeWN4ZmNnMGhIV3o2S0pWVW52TXp0NEVmOWEzYmNXTHRHcWpLaGF3MUtwd1hOWEtGQklwRTFHZllrVA?oc=5)** - Koimoi (2026-12-01T08:00)
     - 原題: Hexed Box Office: Beats Disney's Strange World & Wish In Opening Weekend, But Can It Outgross Them Worldwide?
@@ -639,60 +719,215 @@
     - 原題: ‘The Hunger Games’ dominates Thanksgiving box office while Disney’s ‘Hexed’ starts slow
     - 要約: APは、感謝祭週末の北米興行収入で『ハンガー・ゲーム』シリーズが首位を独占し、ディズニーの『Hexed』は出だしが鈍かったと報じている。
 
-## 2. 海外で話題 × 視聴者が興味を持ちそうなニュース
+## 2. X (@pukujiji) の投稿・引用に関連する海外ニュース
+
+@pukujiji が投稿・引用・リポストした話題について、海外ニュースサイトの記事を探しています。動画の告知やニュースではない投稿は対象外です (今回 9 件を除外)。
+
+#### [引用] 2026-12-31 <https://x.com/pukujiji/status/2138654503037710431>
+- 本文: おお、すごい そしていい写真だー よかったです☺️
+- 引用元 (@1rebocchi): トム・フェルトン出演時期を完全に勘違いしてて観に行けないってへこんでたときにプクちゃん(@pukujiji)の動画で正しい期間を知ることができてほんっと助かったし、現地行ったらダニエル・ラドクリフも一人芝居やっててすごい内容と演出だった 2026年最高の思い出はプク太さんのおかげですありがとう😭 <https://x.com/1rebocchi/status/2138646907522072701>
+- 話題 (英語): A fan recounts seeing Tom Felton's limited Broadway run in Harry Potter and the Cursed Child and catching Daniel Radcliffe in a one-man stage show.
+- 海外ニュース:
+  - 【関連】**[ルパート・グリント、ブロードウェイ版「呪いの子」でロン役に復帰](https://news.google.com/rss/articles/CBMivAFBVV95cUxNeU9tN2pGNzA0dk9JNEZDTUlNWkFNNHhkMTJ6SHF5OWJUak94WWRmSlRKaHpsbEcwWGlnZVJ3NE9JUHVVMVdHTHhoX2ZVQ2pSM281ZmxWRVN4czFTdlJObHFWcU1BSEFCQUNMZ0duczN0NkRqb2dVekk1MkpXemQ1dXppQ0RJQ20zdXp0dFVaQ0RnNG1NclJNVVZtT0YzemF6b2kxTXRUdTlwdjRYMnNvSjQtUmQ1elRuX2xWYg?oc=5)** - TicketNews (2026-12-30T02:01)
+    - 原題: Rupert Grint to Return as Ron Weasley in Broadway’s ‘Harry Potter and the Cursed Child’
+    - 要約: 「ハリー・ポッター」シリーズでロン・ウィーズリーを演じたルパート・グリントが、ブロードウェイ公演「ハリー・ポッターと呪いの子」で同役を演じると報じられた。
+  - 【関連】**[ラドクリフ、「呪いの子」出演を否定 その理由語る](https://news.google.com/rss/articles/CBMid0FVX3lxTE5jZlNldVBXSHo1NmhneWRka1JsYzVoeHpOT2dHNy1qMDhWWldsTmpiZWJtRXRjeExZQ1ZWeEhPY2VWYmZmR1ctNE1RSlAyYjlkMUJ2LTFVRFJtckhMdmNqV1IycWxidVc3Z0hnNjVuUkUtMGRPRjFz?oc=5)** - stupidDOPE (2026-12-29T17:51)
+    - 原題: Daniel Radcliffe Harry Potter Return: Why He Ruled Out Cursed Child on the Sam Roberts Show
+    - 要約: ダニエル・ラドクリフがラジオ番組「サム・ロバーツ・ショー」で、舞台「呪いの子」でのハリー・ポッター役復帰を否定し、その理由を語ったと報じられている。
+  - 【関連】**[グリント出演「呪いの子」公演日程・チケット価格とロンの出番は](https://news.google.com/rss/articles/CBMiekFVX3lxTE5nX0lMNTZqX3N1MFhaSXp2dlJYWDgzeWpxMzZaNkpfQ3d4TWdlbjhtbmo2SExQczBhdGJ4M3JzeDBCTktuYVpMNEpwMGJpR3JLS3pFWVA0d3FQZjlLQmowQTdYVElVeWRmS0dKSjB1ajZzc3JUNTJVZlFR?oc=5)** - EkSukoon (2026-12-27T09:37)
+    - 原題: Rupert Grint in Cursed Child on Broadway: Dates, Ticket Prices and How Big Ron’s Part Really Is
+    - 要約: EkSukoonは、ルパート・グリントが出演するブロードウェイ版「ハリー・ポッターと呪いの子」について、公演日程やチケット価格、ロン役の比重を解説している。
+  - 【関連】**[ラドクリフ、ブロードウェイでのハリー役再演を否定](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ2M4dE9vOFhvcjduNGJhX3U2cHFZeFB3dl9iVWkxZm84ekRLaW1SZmJqSEVNQXIycDNiVjFFandfdmloYy0zeVlPS045LXdFWEtTaUZxUC1QTEN5Mk9IM0xTcHpvbVhSN3N2WGM5RHk0QlNuLWMzeWxsZXJPaS1TT3VNbHJFTmRRS01YRF9xNjNRdEhoWnQ1cHp1TmM1VFhVSE93eUxFbmQ?oc=5)** - AsiaOne.com (2026-12-24T11:05)
+    - 原題: Daniel Radcliffe rules out reprising his Harry Potter role on Broadway, Entertainment News
+    - 要約: ダニエル・ラドクリフが、ブロードウェイ舞台でハリー・ポッター役を再び演じる可能性を否定したとAsiaOneが伝えた。
+
+#### [引用] 2026-12-31 <https://x.com/pukujiji/status/2138526694302773704>
+- 本文: これにて2026年の動画は最後になります Xの皆さんも、今年大変お世話になりました！ また来年もよろしくお願いします！ よいお年を🐡
+- 引用元 (@pukujiji): 🚨米テレビ局が日本が手掛けた名作アニメ「フロスティ・ザ・スノーマン」から歴史上の人物の名前を削除！？ 各方面からの批判が殺到しすぎた結果、方針撤回でオリジナル版を再放送してしまう ご視聴はこちら👇 <https://x.com/pukujiji/status/2138415830941741057>
+- 話題 (英語): A US TV network edited a historical figure's name out of the classic Rankin/Bass animated special 'Frosty the Snowman' during its holiday broadcast, then reversed course after a backlash and aired the original uncut version.
+- 海外ニュース:
+  - 【同じ話題】**[NBC、コロンブス削除に批判殺到で方針撤回](https://news.google.com/rss/articles/CBMisAFBVV95cUxPbmllZUZybW9sT1EtYzhwSnJrWEVBdTI0WHlPQnp3ZFFUSEpmeFFFcHd2NzdXcm9aT1pmODRYWC1FOTktaVJ5dXN2dXNfejJXeE1MN1lNTXl2TUk2Q1d4YTVzdHZScVVQd3BGajZxSXQ2S2RhbVBhdm9oUkJLMkF0SDJtSzhVek9zSURwM1BEcnVIMmdOYVhGd2liOHU1Snl0UU5rLVpEdk1HWHVPbjYxVQ?oc=5)** - The Daily Wire (2026-12-24T18:19)
+    - 原題: NBC Does 180 After It’s Ripped For Christopher Columbus Edit In Christmas Classic
+    - 要約: NBCがクリスマス定番作品からコロンブスの場面を削除したことで批判を浴び、対応を一転させたと報じられている。
+
+#### [引用] 2026-12-31 <https://x.com/pukujiji/status/2138523328948167115>
+- 本文: JKはトランスが差別されるならデモに参加する、トランスは人権であり住居、雇用でも差別されるべきではないと言ってる人物ですよ 男性に虐待されたトランス女性にも連帯を表明していたはずです トランスを擁護する自分とは立場が違うとはどういうことでしょうか？ 無名な方ではないんですから最近知ったというならJKがどういった立場を取っているのかをしっかり文脈を精査してもう少し調べた方がいいと思います
+- 話題 (英語): A debate over J.K. Rowling's stated position on transgender rights, with defenders noting she has said she would march if trans people were discriminated against in housing or employment while critics say her views are anti-trans.
+- 海外ニュース:
+  - 【関連】**[ハリポタ製作者「優しさと反いじめを取り戻す」と表明](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNTndDYUZOWkJlT0NOREdKdXVFeG9UNnBTQml3SjkzRkhFcmNvRG85dHJ5ZE5mWE4yZ0FkQ3p0UmJnRzljMF9tZkFQd0t3TnR6RVcxeWhxdHVTSnRhRXUxWFJKWkFZQzYxSDZWUWlxZklmbThfRGRCMWNnVkZBWHR6OXExMVBXaUtmaUZXZDVtYTJlcEtSVFRNOWtrOXp0UXpHUXppXzFXaDNtMWUya3JQYUoxMERJMWlDS0RpSHFWTDZWZWFJYUszYlFQcUFEalRSaklUZ1A1S3VpOGExYU00RmJ6YzRhc0dtTm1mUFRpb1R2S1JOR0trYnMyYTNlbHJpdjh0RDIzak4?oc=5)** - Female First (2026-12-31T08:32)
+    - 原題: Harry Potter Producer Vows to Put 'Kindness and Anti-Bullying' Back Into Franchise as J.K. Rowling Controversy Overshadows Record-Breaking HBO Debut
+    - 要約: HBO版「ハリー・ポッター」が記録的な滑り出しを見せる一方、J・K・ローリングを巡る論争が影を落とす中、製作者が作品に「優しさと反いじめ」の精神を取り戻すと語ったと報じられた。
+  - 【関連】**[「POSE」女優、ゲイのハリポタファンを批判](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUnhCSVBiZk9DbTFvN1NtOUR0dk9OWkY4TGNEeC1LR2M5aTMtQmhjazhQMHlqNXBEQVIyVUtjSlFIUGktSXZ2ZnlidnRMbE9KR0tURWFVd3hRR04wNEFMa21LLUNxRTFOT1NKUllhSXlhbGFqN05iXzNjNC1fQ0MxejVNMVNjT0p0OUlUQWtOQ3V1cHlPQ1k4aUt6RXZQQTJNRUNBeWI0Y2N2SHJEMkdOdnBFTDBON2t6VDBXNzViaWh5WkJRRjY2aF8tVy1HSWZTM2w1TDBR?oc=5)** - NewsBreak: Local News & Alerts (2026-12-30T22:45)
+    - 原題: ‘Pose' Star Angelica Ross Blasts Gay ‘Harry Potter' Fans Amid J.K. Rowling Controversy
+    - 要約: ドラマ「POSE」出演のアンジェリカ・ロスが、J・K・ローリングを巡る論争の中で、ゲイの「ハリー・ポッター」ファンを批判したと報じられている。
+  - 【関連】**[HBO版ハリポタ出演陣、ローリングについて何を語ったか](https://news.google.com/rss/articles/CBMickFVX3lxTE1IX1I3OWpQekRGV2xPVmhMUWF3WEpIbkZJMFdTS01HSEdzQmFFWXpvMHZZRzBvUG03OGVtWjU5a2hyQUg5SzZQSzh0b0kxUG8wVTdaa2dEazdBaV9mSWRDVzhrZ2MzWm12OHRUYVZBMzl2Zw?oc=5)** - Gayety (2026-12-30T18:42)
+    - 原題: ‘Harry Potter’ HBO Cast on J.K. Rowling: What They’ve Said
+    - 要約: メディアGayetyが、HBO版「ハリー・ポッター」の出演者たちがJ・K・ローリングに関してこれまでに語った発言をまとめている。
+  - 【関連】**[ローリング氏、トランス関連パロディ投稿への返信で批判噴出](https://news.google.com/rss/articles/CBMitAFBVV95cUxPOU56YVdLVDRYYU1uWlFwa2xZdzNOUGVkRlh3ekY4V2dqYW13UjhBMGd6eWNROERyR2d0TnlQd3RBTUZFclF3THJranM0NDdRb2V2eEFUVnhlYnFubWtUN2xQRENwdzlfMG84MXJKTlFLdDhzRFFoOS0tX0E4U1ZyT2QxVDFuZUI0M2U0YTJfLUVhYVdXZ2xxdE5mMmVNUzRyN3VPeFN2dUV2SS1wWHNNTnotZG0?oc=5)** - Yahoo (2026-12-30T11:00)
+    - 原題: ‘Hyperbole, hysteria and an absence of critical thinking’: J.K. Rowling sparks outrage with reply to trans parody account
+    - 要約: J・K・ローリングがトランスジェンダーに関するパロディアカウントへ返信したことで強い反発が起きていると報道。「誇張とヒステリー、批判的思考の欠如」との表現が取り上げられている。
+  - 【関連】**[ローリング氏のトランス権発言、著名人24人の反応](https://news.google.com/rss/articles/CBMitAFBVV95cUxQN29Mc0pzd2o5ekhXWmxCTFRRUXNTMVNXeE5mUS1MSmZlZnBvdnMtWGR2Nk10cDdEa1lWNFQzV0p5MlBFcndnbU54YXhkRWpwRExVR2JHbHBobEJkRjUyTUN3dUY5NEU5b2dnY3JuVFlkZ0xlWVR2UVJQNGVDMEIzUkoyQUJDa0czV3kwb0lYUWlRb3RKWkZGdkk3cUhyekVldGRQMlFQR3o2ZlFfWGlrLWdmQUQ?oc=5)** - dukagjini.com (2026-12-30T02:01)
+    - 原題: 24 Stars on J.K. Rowling’s Trans-Rights Views, From ‘Harry Potter’ Alumni to HBO-Reboot Holdouts
+    - 要約: J・K・ローリングのトランスジェンダーの権利を巡る見解について、「ハリー・ポッター」出演経験者からHBO版への出演を拒む俳優まで、24人の著名人の発言をまとめた記事。
+  - 【関連】**[ローリング氏の見解に言及した著名人24人 HBO版出演拒否者も](https://news.google.com/rss/articles/CBMimgFBVV95cUxOOVczRXBOemVqLVBIY3FGZS1RT3lCLW5vYWJCN2ZjbG5Pdk9mVFROcVFMZWdrSEE4bzU5TmwxaVNxazhCRFhCczE0alBnN1YyOWpMSmtKellXTWlCaWxydnpKVmREQ2EtTTh4eFdxdEJhamtuTmszV0hiVW5MaTBlOGRNSEdFczZTbERTblRSN1pOdjJuc3FBZFJB?oc=5)** - Just Jared (2026-12-30T01:27)
+    - 原題: 24 Stars Who Have Spoken Out About J.K. Rowling’s Views on Trans Rights, Including Those Who Won’t Work on HBO’s ‘Harry Potter’ Series
+    - 要約: Just Jaredは、J・K・ローリングのトランスジェンダーの権利に関する見解について発言した著名人24人を紹介。HBO版「ハリー・ポッター」への出演を拒否した人物も含まれるとしている。
+  - 【関連】**[HBO版ハリポタは大ヒット、ローリング氏ボイコットは不発](https://news.google.com/rss/articles/CBMiigFBVV95cUxON2JQX2J6UW9HWmI1ejZDUXAxZFRPMkJqdVVNcWxVcEZLSUdyT21oTnZxZ1k4NHpkNU1ZQmhjOHUtUXNkOS1FNlpkaHRzNnFWNGVfeGRIRWFOaF9KZWwxM013VHFyUDdncFNIdTJITjJGX3I5RWhLbUNSVFdKZ2V1Nm5la2duek9ZbEE?oc=5)** - The New York Times (2026-12-30T00:21)
+    - 原題: HBO’s ‘Harry Potter’ Is a Huge Hit. The J.K. Rowling Boycott Is Not.
+    - 要約: ニューヨーク・タイムズは、HBOの新「ハリー・ポッター」が大きな成功を収める一方、J・K・ローリング氏に対するボイコットの呼びかけは広がっていないと報じている。
+  - 【関連】**[キット・ハリントン、ローリング氏の問題「思いやりと機微が必要」](https://news.google.com/rss/articles/CBMiugFBVV95cUxPM1RfV2NjdEVKYy1RMWhsTVJyRHVnV3BOa1pvNTJBcWpoZ1B6SG1UcHJMSWNDbXRTMFlyb3ZMMWdiRDlqUEdDOU9fVXl5dTVma1ZuVi1HN1NQXzExUnN0dWQ3T1lPS0ZJM0RWbXY2X1MzWFU0NTVQbFBRRGxVdG5IRHRiWlBnNlM3YjM1Q3ZxREpJakt5aDhQbFVyUkpzUGxOOXQtMk9vNk1pUnRCNndwc2o0Q0htc2VrLUE?oc=5)** - Los Angeles Times (2026-12-29T02:09)
+    - 原題: Kit Harington says discussing J.K. Rowling's anti-trans views requires 'compassion' and 'nuance'
+    - 要約: 俳優キット・ハリントンが、J・K・ローリングの反トランス的な見解を論じるには「思いやり」と「ニュアンス」が必要だと述べたとロサンゼルス・タイムズが報じた。
+  - 【関連】**[ハリントン、ローリング問題で明言避け批判される](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeS1WV19vdFR0MDJ0anRESFhsdk9tdkF4S2JkSGlYXzIxRU90blRBUF9qX3R6THJwLVlTbGZqOHF1QUR3OUxiTXE0Xy1rY3ZIbHN1U1lIa3h3ck9fMFd5RnlJM3FrM0E1N0FiTEFpZmZsclJicG5OaDV4d24yQmR4a1Vrd2k1by15VFZDekZJbF9fM1gxVVp4Qy12V3RPV1J3WnRyYlAwWTNDdw?oc=5)** - TheWrap (2026-12-28T18:58)
+    - 原題: Kit Harington Slammed for Dodging J.K. Rowling’s ‘Trans Hate’ Ahead of ‘Harry Potter’ Season 2
+    - 要約: HBO版「ハリー・ポッター」シーズン2を前に、キット・ハリントンがJ・K・ローリングの「トランス憎悪」について明言を避けたとして批判を浴びていると報じられた。
+  - 【関連】**[ローリング氏、2語の返信で新たな反トランス論争](https://news.google.com/rss/articles/CBMilwFBVV95cUxObTBMb3pyVXQ0M25wTDB2Z1I2R21aRlBfN3RZZlpjT3BWbmxIUkNGc1l1aU5xMEdINnJFUW9HcGx3NnBvRkVHRlF5MDd2T3o1Y1NPWUpCY3p5RENkMWdxS1pXRGR4QXFHZDZvVGNaYV9wMWN4emNxTDVjZkI3cHM5NG4waE9PUk0xcWZsVDNsZkNqN3VJM3JF?oc=5)** - Yahoo (2026-12-28T16:49)
+    - 原題: J.K. Rowling Under Fire for Two-Word Reply in Fresh Anti-Trans Controversy
+    - 要約: J・K・ローリングがSNSで行った2語の返信が、新たな反トランス的言動として批判を集めていると報じられている。
+
+#### [リポスト] 2026-12-30 <https://x.com/pukujiji/status/2138135536393125947>
+- リポスト元 (@CafeDeDuy): I guess while I have Japanese Disney fans here - with some judgmental about how Hiro was portrayed at the parks. Here’s an old video from 2014-2015. I continued to with the role to about 2018? My las… <https://x.com/CafeDeDuy/status/2138122443437068522>
+- 話題 (英語): A former Disney parks performer who played Hiro Hamada from Big Hero 6 responds to Japanese Disney fans criticizing how the character is portrayed at the parks, sharing an old video of his appearances from 2014-2018.
+- 海外ニュース: 同じ話題・関連する記事は見つかりませんでした
+
+#### [リポスト] 2026-12-29 <https://x.com/pukujiji/status/2138051212767633861>
+- リポスト元 (@TMZ): Clint Eastwood's daughter Francesca shares final photo she took of dad. ❤️‍🩹 <https://x.com/TMZ/status/2137975714397741123>
+- 話題 (英語): Clint Eastwood's daughter Francesca Eastwood shared the last photo she took of her father following his death.
+- 投稿内のリンク:
+  - <https://www.tmz.com/2026/12/29/clint-eastwood-daughter-francesca-posts-last-photo-of-dad/>
+- 海外ニュース:
+  - 【同じ話題】**[フランチェスカ・イーストウッド、亡き父クリントの貴重な写真公開](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSXVDZWhRWTMxcmlmTzQyRVlKVE5tWXl4UkZkb0RGSjZXWDZJWDVGRllMdXFOREs4TGtoczY1c3Zsc3lKNnlxeWhfelduU1hvV2FjUnJaVGpCSlFhdVFiZ1U2bUg1LUlfVEtyUmI3UE1aeXVMOXhpUk9ucTZ0RGVOZGlfY0tjR1B2SkhCZkIxaTZZeDRTMzBzTEhKQTUyazNkMFpSS3BfTWhIM3loYTFIRXF5UEh0MHda?oc=5)** - USA Today (2026-12-30T00:32)
+    - 原題: Francesca Eastwood shares rare photo of late father Clint Eastwood
+    - 要約: 俳優・監督クリント・イーストウッドさんの娘フランチェスカさんが、亡き父の貴重な写真を公開したとUSA Todayが報じています。
+  - 【同じ話題】**[フランチェスカ、クリント・イーストウッドの最後の写真を公開](https://news.google.com/rss/articles/CBMibEFVX3lxTE5scElQQi1zQ2VCSUFCUm9DQmdGR3gzcldsdGpjZUtwSnF3YXJ3SnJhekpKbml0Q2xjdkRESURHeUN6cUdTUDBxcDltVVVRVUlqdWZWZmRSMlNya2lRZkZIOENpREU0cGIxTWxibg?oc=5)** - Peradaban.id (2026-12-29T21:20)
+    - 原題: Francesca Eastwood Shares Clint Eastwood's Final Photo
+    - 要約: フランチェスカ・イーストウッドさんが、父クリント・イーストウッドさんの「最後の写真」を公開したと報じられています。
+  - 【同じ話題】**[娘が語る「父は私だけのものではなく世界のもの」最後の一枚公開](https://news.google.com/rss/articles/CBMiZkFVX3lxTE42WDF2a1NmUTB5WEI4R1V4SVZtc3c3c0M3Y3B6djBGdU8yRGNCcUJVbXdhWXlvNkd2ZTRXSjFwX2llRlJiS3JmQUI3SERhR3lud1g4czQ2WHlTalItblc4QThZVjV3UQ?oc=5)** - IMDb (2026-12-29T20:01)
+    - 原題: Francesca Eastwood Reveals Last Photo She Took of Dad Clint Eastwood: “He Doesn’t Just Belong to Me, He Belongs to the Whole World”
+    - 要約: フランチェスカ・イーストウッドさんが父クリントさんを撮った最後の写真を公開。「父は私だけのものではなく、世界全体のもの」と語ったと伝えられています。
+  - 【同じ話題】**[娘が公開、クリント・イーストウッド生前最後の写真](https://news.google.com/rss/articles/CBMivgJBVV95cUxNUXJOa01pcF9Ya3l6dC1IcmlwQUZRdG03QmNBcDQ2QXVIRGpvMGpESkx2QXRGM1FwMW1kYmF2M0dBQ0lyM2lzdDhKbmFPVHBIR0daUFBqa2JGZU1WNHVPUWJRaXd3bnpzcTBQSUY3SlU1R05ZcTAzTlIwcVlWZ1FmM3JGUDNMVWJHT2ZuSG9BZXQ5em9aN1JhLUhxcmt0X0x0bERaLXdoNUF4MUwwMTlITUc4M1FhdVFQZWpnRXZkcTZZRW92VUhlTFFfcWNkUDV0YkZUbElBd3dnZkJkbHU5OUhLYVdaeXR4RFNRQWtiR0NOM2hISndNU2NxdG1zLVVBMTA2Z2xiX24xS0ZuVG4tT2k1aEViSXNHNndmanFUdHVhLUszZXN2N3VHcmVBZURNczc5clNCdXR4N1QtT2fSAcMCQVVfeXFMTXpHWDhuSTY0Mm9XNEhzOGJrV3FoZUZDbEEyUmZVc1JoLU5fWk03UHVDVFUwSDFERXNxTWJzUlpaT1dxLURKaF95ckl2d1ZMMmhqVHJvOGcxZ1kxQUo2eEpBaVVIcVNrZ0lBOXQ4Z2NnUW13aFNpZ0Rtczk1bkI2U3N1WFB0eGtaZ2FUX2NZZlVmSHFBSnFELXVQdmRFOVlMXzd3bFZCd2FLRjE1dEp4dmlZN1Q3THN4NDBIYUl1U3NPQWJ6Qks1NW1KN0ZDZVNfV2RXcTR0MG8tbkU1Q0lfblBrQkk5amdQVG1Rd2xqbm1ldzlQb2taOU9BQ1NVT2d5OXVMOVctblRvQ1RrajBpRzhWSmhUSHNNdEFVc2VMQVlBTFZXc0Zvalo5akdlaEhZTGU5ZkpkN2M2b3dSaGNiV3V3SlE?oc=5)** - The Times of India (2026-12-30T03:12)
+    - 原題: Francesca Eastwood shares final photo of father Clint Eastwood before his death; says ‘We never said good
+    - 要約: フランチェスカ・イーストウッドさんが父の死の前に撮った最後の写真を公開し、「さよならは言わなかった」と語ったとインド紙が報じています。
+  - 【同じ話題】**[娘が父クリントの最後の写真公開「さよならではなく、またね」](https://news.google.com/rss/articles/CBMinwFBVV95cUxOOGlUb2ZZMHpJZ3BwMmNUREg5ZkNnVmNobzNEbHFuTDIwQV9pdGlpNmF3WG90YTJTTGdkRHFLUVI3Y3EwLTZ2eGJEcWJ0QVVaOUdxY0tvZUZrNE1lMndzWTFFYUZuTVQxNnEwMWRFOGNHN0FIYnpCTVRhOVUtOE1WOFFrV2liS2xCRE9jN2R4cFBsLVB0eC02OV9Bb3NDMXM?oc=5)** - Variety (2026-12-29T18:20)
+    - 原題: Francesca Eastwood Shares a Final Photo She Took of Dad Clint Eastwood Before His Death: ‘We Never Said Goodbye, Just See You Later’
+    - 要約: フランチェスカ・イーストウッドさんが、父クリント・イーストウッドさんの死の直前に撮影した写真を公開。「さよならは言わず、ただ『またね』と」と述べたとVarietyが報じています。
+  - 【同じ話題】**[フランチェスカ、父クリントの死の前に撮った最後の写真を公開](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XRjh1ZmtZWUxmLTViSjJrS1g0c1BNU3JXR254VXdpcVRmVkVBTUNYejZSMEQxVGd6anU1OW5hVzJBbVJnbG1BMUJhZ1pkWFgwTWIzV1VfRjExS1NlVFVjNjdTbXl6UTQ?oc=5)** - IMDb (2026-12-29T17:58)
+    - 原題: Francesca Eastwood Shares Final Photo She Took Of Her Dad Clint Eastwood Before His Death
+    - 要約: フランチェスカ・イーストウッドさんが、父クリント・イーストウッドさんが亡くなる前に自ら撮影した最後の写真を公開したと伝えられています。
+  - 【同じ話題】**[娘が公開、12月22日の死去直前に撮った父クリントの写真](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ1pJS0NhWDlEZ0hoTVpnNngxTmxwODdXS3Nhanl0ai1RUURhMC10SDRFSEVsTElHSjRqZzRsaUVHb29oVGJBYXloa1pLMXRWcFhnOTB2ZWExaU1hM3lMWW1Xb3R5QWllUHBhMEZMaDNwOHR0VXpRU0tzRGFUZTN5cTVuSGNTZDJTSkx6OG9CWUVpdFZ3YTd1N3BudGZDM0lZZFlPMG9CUWxfYy0tUjh5dkhVTnRZZGc3UU9OalNVNG1ncUxzTWR5STl3dE9vQ0dwMWxj?oc=5)** - Facebook (2026-12-30T04:56)
+    - 原題: Francesca Eastwood has shared the "last photo" she took of her dad Clint Eastwood shortly before his death on December 22. Read more below.
+    - 要約: フランチェスカ・イーストウッドさんが、12月22日に亡くなった父クリント・イーストウッドさんの死の直前に撮った「最後の写真」を公開したとされています。
+  - 【同じ話題】**[クリント・イーストウッドの娘、父の最後の写真を公開](https://news.google.com/rss/articles/CBMikwFBVV95cUxQM3VSRDktc2Y5YlFOOWVLVG54VUhOcUd0MldIVklOOVFJWVpacGpzRk44VWU2MkdjYWNPd2RWNE1SbUJnT2JPMDlndUxDTGswcHkxam5BWlo3eDNpUGhPQ3lydHBZU1I0VkJDXzljdDRHb1NSdmVNX2NRdlE4VW9hcVNuX3g0c254VmVHNEZRWndGZFE?oc=5)** - TMZ (2026-12-29T17:26)
+    - 原題: Clint Eastwood's Daughter Francesca Shares Final Photo She Took of Dad
+    - 要約: TMZは、クリント・イーストウッドさんの娘フランチェスカさんが自ら撮影した父の最後の写真を公開したと報じています。
+  - 【同じ話題】**[フランチェスカ、亡き父クリントとの最後の思い出語る](https://news.google.com/rss/articles/CBMirwFBVV95cUxNUWpFS2JKbjlzOUNNUkpHaVBHZkVZeFFIcEdzMk1BTi1OTEVRbkg0WGVMcTVKUC1WVUpQMkRGSXJGdm1JMzJTaEdyQW15OWktSTdqX2xJWE5iaGF4bm4tbmZZMUc3XzlxMzJrVDNkczRRb1hlc2NFU243alctUnlfMC1USG9aTUZNSVFFQ1o2bG1IZk9VRDhmdHQza0EyckRCUFJRd241YTZaRXlTSXc00gGrAUFVX3lxTFA1aUVScXVZWGs5VUgyQWU0U3FQcnN6bU9ady1KbmZEaTRocll3M1Rncl9uT2cwdE9UdG9uazFGTUVuNUxpMWVvWGp4dURyWHdtQ3FGRzFGSlFRV0lJMk9qR0xJZzJlelltVXBmekFvUk9hM3JyLTg2UFVwdWFvcVBrXzMwVndNTFM1a01VSHV6dU12VnF2RkxleWhoay14OS05cW8yQk5xSGNfUQ?oc=5)** - The News International (2026-12-29T17:07)
+    - 原題: Francesca Eastwood shares last memory of her late dad Clint Eastwood
+    - 要約: フランチェスカ・イーストウッドさんが、亡き父クリント・イーストウッドさんとの最後の思い出を明かしたと報じられています。
+  - 【同じ話題】**[フランチェスカ、父クリントの最後の写真を公開](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdFZxZUYwQ2d1ZUtWS1lLR1QwdTRsQWdOZWRYYmdmLVhyNVIyVUZCOC1nQkY3SDNKTmdDVTYxaW5hUTJGSFB3TVRmaHZUVWdSVzZERVpKdllFWlRKLUFHc0oxM1B3NzV4d0pOSlpYdlU3bEhabUVnRU5nckVXRnJpS29iZS1MbWNkMXVZ?oc=5)** - Yahoo Lifestyle Australia (2026-12-30T07:00)
+    - 原題: Francesca Eastwood shares final photo of dad Clint Eastwood
+    - 要約: フランチェスカ・イーストウッドさんが父クリント・イーストウッドさんの最後の写真を公開したと、豪ヤフーが報じています。
+
+#### [リポスト] 2026-12-28 <https://x.com/pukujiji/status/2137530069094748453>
+- リポスト元 (@ytranking): 10年のYouTube活動に幕 女性2人組YouTuber・PARASTICA、相方へ感謝と謝罪の手紙「友達でもファミリーでもない特別な存在」 ▼記事 ・大食いやディズニー企画で人気の2人が、10年間を振り返る動画を公開 ・まめだは手紙で「走らせすぎてしまった」と謝罪、サワデーは「マジでそんなことないよ」 ・終了発表からの3カ月間は「頑張って無理して笑ってたときもあった」 ・今後の予定は「本当に… <https://x.com/ytranking/status/2137479165960245701>
+- 話題 (英語): Japanese female YouTube duo PARASTICA ended their channel after 10 years, posting a farewell video in which member Mameda wrote a letter of thanks and apology to partner Sawadee.
+- 投稿内のリンク:
+  - <https://yutura.net/news/archives/175371>
+- 海外ニュース: 同じ話題・関連する記事は見つかりませんでした
+
+## 3. 海外で話題 × 視聴者が興味を持ちそうなニュース
 
 海外ニュースサイトの最新記事を「両チャンネルの視聴者の関心 (再生数で重み付けした動画テーマ・コメント・定番テーマ)」「何媒体が同時に報じているか」「鮮度」でスコアリングしています。
 
-- [Trump slaps 15% tariff on copper imports](https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports) - South China Morning Post (2026-12-31T10:31) [score: 3.246] _[アジア / 3媒体が報道 / 関心語: Trump, White House, tariff]_
-- [Trump hits refined copper imports with 15% import tariff](https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/) - The Japan Times (2026-12-31T19:13) [score: 3.187] _[日本 / 3媒体が報道 / 関心語: Trump, tariff]_
-- [‘Doomsday’ Ties ‘Brand New Day’s Record To $700M At Domestic Box Office In 13 Days](https://deadline.com/2026/12/box-office-avengers-doomsday-spider-man-brand-new-day-1237260768/) - Deadline (2026-12-31T17:50) [score: 3.13] _[エンタメ / 関心語: Disney, Doomsday, Marvel, box office]_
-- [Media Stocks 2026 Winners & Losers: Netflix and Skydance Stumble, Disney Climbs, Lionsgate and Starz Soar, and More](https://variety.com/2026/biz/news/media-stocks-2026-netflix-skydance-disney-1236986996/) - Variety (2026-12-31T19:03) [score: 3.1] _[エンタメ / 関心語: Disney, Hollywood, Netflix, AI]_
-- [Trump signs bill banning Chinese car sales in US for 15 years](https://www.france24.com/en/business/20261231-trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years) - © Mandel Ngan, AFP (2026-12-31T13:48) [score: 2.978] _[国際 / 4媒体が報道 / 関心語: Criticism, Trump, White House]_
-- [Trump hits refined copper imports with 15% tariff](https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5) - Reuters (2026-12-31T16:44) [score: 2.921] _[国際 / 3媒体が報道 / 関心語: Trump, tariff]_
-- [Dune: Part Three gets China release despite row over Dalai Lama remarks](https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks) - The Guardian (2026-12-30T05:40) [score: 2.881] _[国際 / 3媒体が報道 / 関心語: Film, China, Dune, Ticket]_
-- [Trump Signs Bill Banning Chinese Car Sales from U.S. Until at Least 2042](https://www.breitbart.com/politics/2026/12/31/trump-signs-bill-banning-chinese-car-sales-from-u-s-until-at-least-2042/) - Breitbart (2026-12-31T11:28) [score: 2.859] _[エンタメ / 6媒体が報道 / 関心語: Trump]_
-- [Original Doctor Doom actor Joseph Culp urges Marvel to release the shelved 1994 Fantastic Four movie](https://boundingintocomics.com/movies/movie-news/original-doctor-doom-actor-joseph-culp-urges-marvel-to-release-the-shelved-1994-fantastic-four-movie) - Bounding into comics (2026-12-31T14:30) [score: 2.753] _[エンタメ / 2媒体が報道 / 関心語: Doomsday, Jr, Marvel]_
-- [Original Doctor Doom Actor Calls On Marvel To Finally Release Shelved ‘Fantastic Four’ Movie](https://thatparkplace.com/original-doctor-doom-actor-calls-on-marvel-to-finally-release-shelved-fantastic-four-movie/) - That park place (2026-12-31T14:30) [score: 2.753] _[エンタメ / 2媒体が報道 / 関心語: Doomsday, Jr, Marvel]_
-- [Trump signs legislation to ban Chinese cars through at least 2042](https://www.japantimes.co.jp/business/2026/12/31/trump-ban-chinese-cars-2042/) - The Japan Times (2026-12-31T15:37) [score: 2.688] _[日本 / 4媒体が報道 / 関心語: Trump]_
-- [China Clears ‘Dune: Part Three’ for Release Despite Costume Designer’s Remarks](https://boundingintocomics.com/movies/movie-news/china-clears-dune-part-three-for-release-despite-costume-designers-remarks) - Bounding into comics (2026-12-31T12:30) [score: 2.657] _[エンタメ / 2媒体が報道 / 関心語: Film, China, Dune]_
-- [Trump signs bill banning Chinese car sales in US until at least 2042](https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill) - The Guardian (2026-12-31T10:27) [score: 2.613] _[国際 / 5媒体が報道 / 関心語: Trump]_
-- **[『ドゥームズデイ』ルッソ兄弟コメンタリー版、1月1日から劇場上映](https://cosmicbook.news/doomsday-theater-commentary)** - Cosmic Book News (2026-12-29T19:32) [score: 2.609] _[エンタメ / 2媒体が報道 / 関心語: Doomsday, Marvel]_
-  - 原題: Avengers: Doomsday In-Theater Russo Brothers Commentary Arrives January 1
-  - 要約: マーベル・スタジオがジョー＆アンソニー・ルッソ監督のコメンタリー付き上映を1月1日から実施すると報じられている。ファンに再び劇場で観る理由を提供する狙いだとしている。
-- **[トランプ氏がプーチン氏と電話会談 露ウクライナが大規模捕虜交換](https://www.foxnews.com/politics/trump-speaks-putin-russia-ukraine-massive-new-year-prisoner-swap)** - Fox News (2026-12-30T12:30) [score: 2.579] _[米国政治・社会 / 関心語: Trump, Russia, Ukraine, Putin]_
-  - 原題: Trump speaks with Putin as Russia and Ukraine begin massive New Year prisoner swap
-  - 要約: トランプ米大統領はプーチン露大統領が和平を望んでいると述べたと報じられている。ロシアとウクライナは48時間の新年停戦に合わせ、1404人規模の捕虜交換を開始したという。
+- **[トランプ氏、カナダ車関税を35%に引き上げ](https://www.scmp.com/news/world/united-states-canada/article/3380005/trump-raises-canada-auto-tariffs-35-escalating-trade-tensions)** - South China Morning Post (2026-12-31T22:50) [score: 3.168] _[アジア / 4媒体が報道 / 関心語: Trump, White House, tariff]_
+  - 原題: Trump raises Canada auto tariffs to 35%, escalating trade tensions
+  - 要約: ホワイトハウスは木曜、トランプ米大統領がカナダ産乗用車と自動車部品への関税を25%から35%に引き上げたと発表した。くすぶっていた対カナダ貿易戦争が再燃したが、以前に警告していた関税倍増には至らなかったと報じられている。
+- **[トランプ氏、EPA長官ゼルディン氏を国連大使代行に](https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations)** - The Guardian (2026-12-31T22:48) [score: 3.125] _[国際 / 6媒体が報道 / 関心語: Trump, White House]_
+  - 原題: Trump names EPA chief Lee Zeldin as acting US ambassador to UN
+  - 要約: トランプ米大統領は、環境保護庁(EPA)のリー・ゼルディン長官が国連大使代行も兼務すると発表した。前任のマイク・ウォルツ氏がホワイトハウス報道官に起用されたことに伴う人事だという。
+- **[ゼルディン氏が国連大使代行に、ウォルツ氏は報道官へ](https://www.foxnews.com/politics/trump-names-lee-zeldin-acting-un-ambassador-mike-waltz-moves-white-house-press-secretary)** - Fox News (2026-12-31T16:28) [score: 3.054] _[米国政治・社会 / 5媒体が報道 / 関心語: Trump, White House]_
+  - 原題: Trump names Lee Zeldin acting UN ambassador as Mike Waltz moves to White House press secretary
+  - 要約: トランプ大統領は、EPA長官のリー・ゼルディン氏が長官職を維持したまま米国連大使代行を務めると発表した。マイク・ウォルツ氏のホワイトハウス報道官就任に伴う起用と報じられている。
+- **[トランプ氏、ゼルディンEPA長官を国連大使代行に起用](https://www.scmp.com/news/world/united-states-canada/article/3380004/trump-taps-epa-chief-zeldin-acting-us-envoy-un-replacing-mike-waltz)** - South China Morning Post (2026-12-31T22:28) [score: 2.986] _[アジア / 5媒体が報道 / 関心語: Trump, White House]_
+  - 原題: Trump taps EPA chief Zeldin as acting US ambassador to UN, replacing Waltz
+  - 要約: トランプ米大統領は木曜、EPAのリー・ゼルディン長官を国連大使代行に充てると発表した。ウォルツ氏のホワイトハウス報道官起用で空席となったポストを埋める形で、政権では離任や解任が相次いでいるとされる。
+- **[ロシアとウクライナ、捕虜交換継続 新年停戦はおおむね維持](https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss)** - BBC News (2026-12-31T20:15) [score: 2.921] _[国際 / 3媒体が報道 / 関心語: Russia, Ukraine]_
+  - 原題: Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations
+  - 要約: 48時間の新年停戦は双方が違反を主張しつつも、おおむね守られているとBBCが報じた。ウクライナは停戦初日に3人が死亡したとしている。両国はさらなる捕虜交換を行った。
+- **[ロシアとウクライナ、新年停戦初日に各350人の捕虜交換](https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire)** - © Serhii Okunev, Reuters (2026-12-31T21:51) [score: 2.921] _[国際 / 3媒体が報道 / 関心語: Russia, Ukraine]_
+  - 原題: Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire
+  - 要約: ロイターによると、両国は木曜に各350人の捕虜を交換し、開戦以降で最大規模の交換の最新段階を終えた。48時間の新年停戦は互いに違反を非難しつつおおむね維持されたが、ハリコフでは死者の出たドローン攻撃が報じられた。
+- **[ロシアとウクライナ、2日間の新年停戦入り 捕虜交換も](https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire)** - NPR (2026-12-31T04:56) [score: 2.918] _[国際 / 3媒体が報道 / 関心語: Russia, Ukraine]_
+  - 原題: Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners
+  - 要約: 先週のクリスマス時期の48時間停戦に続き、モスクワ時間の深夜から2日間の新年停戦が始まったとNPRが報じた。1月6〜8日には正教クリスマスに合わせた3回目の停戦も予定されている。
+- **[未視聴の批評家のハリポタ評、ロッテン・トマトが掲載](https://thatparkplace.com/rotten-tomatoes-posts-harry-potter-review-from-critic-who-never-watched-the-series/)** - That park place (2026-12-31T17:08) [score: 2.917] _[エンタメ / 3媒体が報道 / 関心語: Series, Hollywood, transgender]_
+  - 原題: Rotten Tomatoes Posts Harry Potter Review From Critic Who Never Watched the Series
+  - 要約: 映画評集計サイトのロッテン・トマトが、HBO版『ハリー・ポッターと賢者の石』を見ていないと公言するYouTuberのジェシー・ジェンダー氏による否定的レビューを集計対象にしていると同記事は伝えている。集計基準の妥当性に疑問が出ているという。
+- **[トランプ氏、銅輸入に15%関税を発表](https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss)** - Al Jazeera (2027-01-01T01:41) [score: 2.86] _[国際 / 2媒体が報道 / 関心語: Trump, White House, tariff]_
+  - 原題: Trump announces 15 percent tariff on copper imports to US
+  - 要約: トランプ米大統領が銅の輸入に15%の関税を課すと発表した。ホワイトハウスによると金曜から発効し、2028年1月には30%へ倍増するとしている。
+- **[トランプ氏、ゼルディン氏を国連大使代行に指名](https://www.breitbart.com/politics/2026/12/31/president-trump-taps-epa-lee-zeldin-acting-un-ambassador/)** - Breitbart (2027-01-01T01:40) [score: 2.859] _[エンタメ / 6媒体が報道 / 関心語: Trump]_
+  - 原題: President Trump Taps EPA's Lee Zeldin as Acting UN Ambassador
+  - 要約: トランプ大統領は木曜午後、SNS「トゥルース・ソーシャル」でEPA長官のリー・ゼルディン氏が米国連大使代行も務めると発表したと、ブライトバートが報じた。
+- **[トランプ氏、カナダ車・部品関税35%に 貿易戦争再燃](https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts)** - The Guardian (2026-12-31T23:20) [score: 2.816] _[国際 / 4媒体が報道 / 関心語: Trump, White House]_
+  - 原題: Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war
+  - 要約: ホワイトハウスは木曜、カナダ産乗用車と自動車部品への関税を25%から35%へ引き上げたと発表。対カナダ貿易戦争が再燃したが、大統領が以前示唆した関税倍増には踏み込まなかったとされる。
+- **[ロシアとウクライナ、停戦違反を非難し合う中で新年](https://www.japantimes.co.jp/news/2027/01/01/world/russia-ukraine-new-year-truce/)** - The Japan Times (2027-01-01T10:01) [score: 2.808] _[日本 / 2媒体が報道 / 関心語: Russia, Ukraine]_
+  - 原題: Russia and Ukraine mark the New Year after trading accusations of breaking truce
+  - 要約: 両国は停戦違反を互いに主張しつつ新年を迎え、大規模な捕虜交換を完了したとジャパン・タイムズが報じた。ウクライナではロシアの攻撃による広範な停電の中で新年を祝う人が多かったという。
+- **[トランプ氏、精錬銅の輸入に15%関税](https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/)** - The Japan Times (2026-12-31T19:13) [score: 2.807] _[日本 / 2媒体が報道 / 関心語: Trump, tariff]_
+  - 原題: Trump hits refined copper imports with 15% import tariff
+  - 要約: トランプ米大統領が精錬銅の輸入に15%の関税を課した。司法判断での後退やインフレ助長への懸念がある中でも、関税を外交・通商政策の柱としているとジャパン・タイムズは伝えている。
+- **[対カナダ自動車関税引き上げ、貿易戦争激化](https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss)** - BBC News (2027-01-01T04:10) [score: 2.776] _[国際 / 4媒体が報道 / 関心語: China, Trump]_
+  - 原題: Trump raises US auto tariffs on Canada in trade war escalation
+  - 要約: トランプ米政権がカナダ産自動車への関税を引き上げた。専門家は、中国に次ぐ世界第2位の規模とされる北米の自動車産業に混乱をもたらしかねないと指摘していると、BBCが報じている。
+- **[初代ドクター・ドゥーム俳優、幻の94年版FF公開を要望](https://boundingintocomics.com/movies/movie-news/original-doctor-doom-actor-joseph-culp-urges-marvel-to-release-the-shelved-1994-fantastic-four-movie)** - Bounding into comics (2026-12-31T14:30) [score: 2.753] _[エンタメ / 2媒体が報道 / 関心語: Doomsday, Jr, Marvel]_
+  - 原題: Original Doctor Doom actor Joseph Culp urges Marvel to release the shelved 1994 Fantastic Four movie
+  - 要約: 『アベンジャーズ/ドゥームズデイ』でロバート・ダウニー・Jrがドクター・ドゥームを演じ注目が集まる中、同役を実写で初めて演じたジョセフ・カルプ氏が、お蔵入りとなった1994年版『ファンタスティック・フォー』の公開をマーベルに求めていると報じられている。
 
-## 3. 海外メディアが報じる日本
+## 4. 海外メディアが報じる日本
 
-- **[日本が死刑2人執行 2016年の介護施設殺傷事件の死刑囚含む](https://news.google.com/rss/articles/CBMipgFBVV95cUxNX21GQldwU2RRT2QxYzZLTS11aDVycGhhbkRMNTNHV2FLT01Yb0Q3OGtxNlZDMU5KZTBzYWVxLUlteUlIWTgzaHB5eWNqaEM4eEh5NW5HcnZOVTZQbmtqc2Zoa3hJM1owaFc3YXEtZGp3aE9DN3FHcmtKRmlQWXZRZFpIQk1oZEp6LUlNMU14NWIzR1pzTXlTS05CZTRtOV9rUWVHTEZ30gGrAUFVX3lxTE5vaGJVMklYdmsxajB1ODItcnV2Zk4xUVd3TWtTNllkTUxGM1pPaG94T29VbExfRV85WGotc2dYSWp2dGhERmdhUTBKRzFIUjdiRkpfc3BKRzdxVXRKRjBLQVJLT0pWLUFYMzBaZ1ZuWWlCeno3b0FLbzFqY203Ym0zTVQ1aTV3U0s0bkpLSGwxOS1NZzFMQnp5NWU3Ql9DWWl4enFpNk1tUzZpUQ?oc=5)** - ABC News - Breaking News, Latest News and Videos (2026-12-28T09:03) [score: 1.417] _[検索 / 5媒体が報道]_
-  - 原題: Japan executes 2 death row inmates including 2016 care home killer
-  - 要約: 日本で死刑囚2人の刑が執行され、その中に2016年の介護施設殺傷事件の加害者が含まれると報じられている。
-- **[日本、施設殺傷の死刑囚を含む2人を執行](https://news.google.com/rss/articles/CBMijwFBVV95cUxNeXRPd1hOc1F2eTJIWjEyQW1ENU9GRE9aMllzT1FQcGNLVDhPa0hKZkxRQ2Vub0NqYVlYYmdEMkphSzZtaDZ6MzN1T1Y3Q2t4WVBoS2RfTDRKNkdpckxnWXl6RHM4WjZIbUdFNW5MVWNyOVNTaUhEa3FBN0RzSG54N29DR24wUGt2NjZ6V21Ebw?oc=5)** - The Independent (2026-12-28T08:25) [score: 1.414] _[検索 / 5媒体が報道]_
+- **[日本、施設殺傷の死刑囚を含む2人を執行](https://news.google.com/rss/articles/CBMijwFBVV95cUxNeXRPd1hOc1F2eTJIWjEyQW1ENU9GRE9aMllzT1FQcGNLVDhPa0hKZkxRQ2Vub0NqYVlYYmdEMkphSzZtaDZ6MzN1T1Y3Q2t4WVBoS2RfTDRKNkdpckxnWXl6RHM4WjZIbUdFNW5MVWNyOVNTaUhEa3FBN0RzSG54N29DR24wUGt2NjZ6V21Ebw?oc=5)** - The Independent (2026-12-28T08:25) [score: 1.411] _[検索 / 6媒体が報道]_
   - 原題: Japan executes two death row inmates including care home killer
   - 要約: 英インディペンデント紙は、日本が死刑囚2人の刑を執行したと報道。1人は介護施設での殺傷事件の犯人だとしている。
-- [Japan executes man who stabbed 19 people to death in a care home](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RZkNOTVFXeEI4LUtHVlc5QV9RU3VQVldMOW1WaXctZFltLW1MdGZiQ0hqNGFnN0xxa2p3N1hyRjRZeEVFTFItUDVuckNHZ09xeUhuREFfRkNPVGc?oc=5) - BBC (2026-12-28T07:15) [score: 1.409] _[検索 / 5媒体が報道]_
-- **[日本、障害者施設19人殺害の死刑囚ら2人の刑を執行](https://news.google.com/rss/articles/CBMiswFBVV95cUxNMEJJaS1PUmJhaERBTDB1ZVNVczR3d2pTSm9ULURvWTl5TnZxdlZ1UGx6Y1ZjMk0tOUI3Wk1OcWNJSng3Q1RFOVQ2VmMzN1lmUTV1TmdzcktQWDRwNGJYM0pDM3NfV0hET0RYWGF5WWZQR3ZDeGhFRjgwV0owVkV6M2wydkQxdjZZTHZGYlpTY0xFY2RROF9rbVBFREhnNmduMUlLVmFkWk4zLXpHUE4tVENPZw?oc=5)** - Anadolu Ajansı (2026-12-28T17:49) [score: 1.375] _[検索 / 4媒体が報道]_
+- **[日本、2人の死刑執行　2016年の施設殺傷事件の犯人含む](https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ2c4Vkl2Q2duUnBNZEFhYVhSbVNEN1FrbmRma3FnTjFJWFZkWURkN2tFUlpIQzlybURza2VERGZDUjZGMGJWdGxiRUdIT0JyVnhnbDdPekZFOERQVEZ0c1hQeW8wSkNJb2k0RkQ1Z05hNXNwWkZwaEhfMzVFMnFIWlVmMA?oc=5)** - CNN (2026-12-28T06:40) [score: 1.402] _[検索 / 6媒体が報道]_
+  - 原題: Japan executes 2 death row inmates including 2016 care home killer
+  - 要約: 日本政府が死刑囚2人の刑を執行したとCNNが報じた。2016年に障害者施設で起きた殺傷事件の加害者が含まれるとしている。
+- **[日本、施設で19人殺害の死刑囚ら2人を執行](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZk1YUXlvbjd4SFoyUEVDZGZLZXZYRUlOd3pndHdtOHNsUlhtNlUtRFRXenJqUG9KakFIQ05YREZRU0xBSEtNVUl4aU5lQi1ycUVkWkdIRVRJUnJ4TktJTHZKWWtncnM1TWFZQkhTSEJZdDZUZ0IyZXlrMU5yM083NmRfWTNyNElCZ1YwZzdvVG9oQWhBWXNRcGhRUlRCWWFVX3otbHdUcXEweksxWG1pbjZIWUY4ZzRG?oc=5)** - Anadolu Ajansı (2026-12-28T17:49) [score: 1.392] _[検索 / 5媒体が報道]_
   - 原題: Japan executes 2 inmates, including killer of 19 people at care facility
-  - 要約: 日本が死刑囚2人の刑を執行したと報じられている。うち1人は障害者施設で19人を殺害した事件の死刑囚だという。
-- **[日本、死刑囚2人の刑を執行](https://news.google.com/rss/articles/CBMingFBVV95cUxQb2pPN0ZGZ2g5X2xKZDJQdnd0VjZrenJ3b3g3OTNMQUVFQk1QcVBwblJQUkZza09la1VZQmpZU0NBMDctVjVEMzNGVlZWaHdLOE1VaERCenh3ckt5cjNGZ0lxWUxRLUw1YjBXOEJfTHhyVThsZ0JXeGlSMUlnOWtUOW5welNQRG1CVFF0QmxwZ0J4RjdNQWplbVFWZ25iZ9IBowFBVV95cUxQYkxSYnRyejg2TTVTXzFxN29ibUhMSWo4Sjc3TUVOQ3dMdlN1RjdBWHloV2RZN25iWGYtYmg0a2pwLURZNWhqQW5sSDNaUjg5STlHNXRLS3k0dlJuRDNkRlVQcHB3UU5HdnBFT0hrRFpJQUxtQzdLTXZRWDR6NXpZM0gyVWpkaFlaSWpMRFF3VkpjRjdwSUhVb2gtQTZ6UmplR2dJ?oc=5)** - Al Jazeera (2026-12-28T06:24) [score: 1.222] _[検索 / 3媒体が報道]_
+  - 要約: トルコ・アナドル通信は、日本が死刑囚2人の刑を執行したと伝えた。うち1人は介護施設で19人を殺害した事件の犯人だとしている。
+- **[日本、障害者施設殺傷事件の死刑囚ら2人の刑を執行](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUUE4b2RvQ1Z1YndWNU8zQzNGbjY0bjdIWDN1OHVOc2l5anh2T2RiZVBuSExBX3AtdU9NaVh2MkVBUUxGLUd5SnVyWDlqeW1sR0pHWDJkZFVETVc5S1paZGRkRTJubUkzS3dWbTE2dHBMR0s1TU1TenlYajA1WE5tdzdKTzluRXpCVEc1QnFKNGtsMjlhQm9yMlM2b2ZTaTlzeTlZWXcxdWs?oc=5)** - France 24 (2026-12-28T03:17) [score: 1.385] _[検索 / 6媒体が報道]_
+  - 原題: Japan executes two inmates including care home mass killer
+  - 要約: 日本で死刑囚2人の刑が執行されたと仏France24が報じた。うち1人は介護・障害者施設で多数を殺害した事件の受刑者だとしている。
+- **[施設で19人を刺殺した男の死刑執行　日本](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RZkNOTVFXeEI4LUtHVlc5QV9RU3VQVldMOW1WaXctZFltLW1MdGZiQ0hqNGFnN0xxa2p3N1hyRjRZeEVFTFItUDVuckNHZ09xeUhuREFfRkNPVGc?oc=5)** - BBC (2026-12-28T07:15) [score: 1.343] _[検索 / 5媒体が報道]_
+  - 原題: Japan executes man who stabbed 19 people to death in a care home
+  - 要約: BBCは、日本が介護・福祉施設で19人を刺殺した男の死刑を執行したと伝えた。
+- **[PS Plus 1月のフリープレイ発表　『Ghost of Yōtei Legends』など4本](https://boundingintocomics.com/video-games/video-game-news/playstation-plus-january-games-ghost-of-yotei-legends-kena-party-animals-tails-of-iron-2)** - Bounding into comics (2026-12-31T22:16) [score: 1.3] _[エンタメ / 2媒体が報道]_
+  - 原題: PlayStation Plus January games: Ghost of Yōtei Legends, Kena, Party Animals, Tails of Iron 2
+  - 要約: ソニーが12月30日、2027年1月のPlayStation Plusマンスリーゲームを発表。『Ghost of Yōtei Legends』『Kena』『Party Animals』『Tails of Iron 2』が1月5日〜2月1日に提供されるとしている。
+- **[PS Plus 2027年1月のラインナップに『Ghost of Yōtei Legends』『Kena』など4作](https://thatparkplace.com/playstation-plus-january-2027-lineup-ghost-of-yotei-legends-kena/)** - That park place (2026-12-31T22:16) [score: 1.3] _[エンタメ / 2媒体が報道]_
+  - 原題: PlayStation Plus January 2027 Lineup Adds Ghost of Yōtei Legends, Kena and Two More Games
+  - 要約: ソニーが12月30日に2027年1月のPS Plus対象タイトルを公表。1月5日から2月1日まで、『Ghost of Yōtei Legends』『Kena: Bridge of Spirits』『Party Animals』『Tails of Iron 2』が配信されると報じられている。
+- **[日本、死刑囚2人の刑を執行](https://news.google.com/rss/articles/CBMingFBVV95cUxQb2pPN0ZGZ2g5X2xKZDJQdnd0VjZrenJ3b3g3OTNMQUVFQk1QcVBwblJQUkZza09la1VZQmpZU0NBMDctVjVEMzNGVlZWaHdLOE1VaERCenh3ckt5cjNGZ0lxWUxRLUw1YjBXOEJfTHhyVThsZ0JXeGlSMUlnOWtUOW5welNQRG1CVFF0QmxwZ0J4RjdNQWplbVFWZ25iZ9IBowFBVV95cUxQYkxSYnRyejg2TTVTXzFxN29ibUhMSWo4Sjc3TUVOQ3dMdlN1RjdBWHloV2RZN25iWGYtYmg0a2pwLURZNWhqQW5sSDNaUjg5STlHNXRLS3k0dlJuRDNkRlVQcHB3UU5HdnBFT0hrRFpJQUxtQzdLTXZRWDR6NXpZM0gyVWpkaFlaSWpMRFF3VkpjRjdwSUhVb2gtQTZ6UmplR2dJ?oc=5)** - Al Jazeera (2026-12-28T06:24) [score: 1.262] _[検索 / 4媒体が報道]_
   - 原題: Japan executes two death-row inmates
   - 要約: アルジャジーラは、日本で死刑囚2人の刑が執行されたと報じた。
-- **[日本、過去最大820億ドルの防衛予算案を閣議決定](https://news.google.com/rss/articles/CBMiogFBVV95cUxNRE9GY1R0RTdxZEowTGdkakl6NGZJSlp5MjI4Y05zNnJmRW5lQ1dsYjNYMGdZQWJtSTBJT0EtSnNOenNpSkJIVFFINGlhMGVHM0NOWVNMNkt5RmhYZUtCSkYxRVk1SW95ZlpTZWs0NmNVNVdEODV1MzYyQnFhaHhtOUtUd0RmSjF4UTEtdGxQTHRHMHgwU25OTVdhbXVjcTBUOFE?oc=5)** - USNI News (2026-12-29T19:34) [score: 1.211] _[検索 / 2媒体が報道]_
+- **[年末年始、日本海側で大雪の見込み](https://news.google.com/rss/articles/CBMijAFBVV95cUxOTkJpSFZBRGlWcW43WmtRbmo5bW8wdTM4anlqUFRuVmZ2YW1yZy1mTlExOFpVWWJwUFNCcjhRZHN0SjBDUVNSSEFXSVhoczdFQUhGNl9ILXF4UGlnbkEwZllkUUhpZUFPc1JqTXBSWHEtRnh5NktFbGxNUWp0VkVTcEhQOE9ZZXhVMjVDZg?oc=5)** - The Japan Times (2026-12-30T03:37) [score: 1.189] _[検索 / 2媒体が報道]_
+  - 原題: Heavy snow expected along Sea of Japan around New Year’s Day
+  - 要約: ジャパンタイムズによると、元日前後にかけて日本海側で大雪が予想されている。
+- **[日本、過去最大820億ドルの防衛予算案を閣議決定](https://news.google.com/rss/articles/CBMiogFBVV95cUxNRE9GY1R0RTdxZEowTGdkakl6NGZJSlp5MjI4Y05zNnJmRW5lQ1dsYjNYMGdZQWJtSTBJT0EtSnNOenNpSkJIVFFINGlhMGVHM0NOWVNMNkt5RmhYZUtCSkYxRVk1SW95ZlpTZWs0NmNVNVdEODV1MzYyQnFhaHhtOUtUd0RmSjF4UTEtdGxQTHRHMHgwU25OTVdhbXVjcTBUOFE?oc=5)** - USNI News (2026-12-29T19:34) [score: 1.16] _[検索 / 2媒体が報道]_
   - 原題: Japanese Cabinet Approves Record $82 Billion Defense Budget Proposal
   - 要約: USNI Newsは、日本政府が過去最大となる約820億ドル規模の防衛予算案を閣議決定したと報じた。
-- **[日本の文科相が政治資金問題で辞任、高市政権に打撃](https://news.google.com/rss/articles/CBMivgFBVV95cUxNVjhqVlE3NlVfMTNOUXdick5NUTJWaGt4VEdoQ1RhV21rbkp6bE5lWnI0YVlrT2E2c3lscW9hbE1UaFJqNWFrT2lXTG5vN1BEeUdFTUZDaVVRbDdCLXh2WEhtN3p1LTducFVmZS02aTdQeWxRNUNmY3htMWNMb3lkS0pYOTNzRUZrTWdVMWExR0w1c0NfMkh0d3BNT3hiVFRGdmgxNldTU2NoaEI5U0lDNHRxLVdxemJWb2V0Ulln0gHDAUFVX3lxTE1ORDI1TmdBY0M2THl0aU85WXI5Q01jUE81MW9fbWR6NXFwZmdObEhOeWdfczBKOFhDWW04Umx4Wmk0TU9LVEo1QUNtWUt4cUlGMWQ2SmVlN3V4aDRfT3BSaFJ6RmkySm9fMjBGQXFxNnIzY1pYREZnSlJXTDdqZ3FQanNnOXN2akh5djZheHdHRXlmNEoyeWhvVndaMll0YzR5VVVGeU5VSUE0REFKQlZMSkN0ODZHaHJzV1FRRExsQVZYNA?oc=5)** - ABC News - Breaking News, Latest News and Videos (2026-12-28T22:34) [score: 1.135] _[検索 / 2媒体が報道]_
-  - 原題: Japan’s education minister resigns over fundraising scandal in blow to Takaichi
-  - 要約: 日本の文部科学相が政治資金をめぐる問題で辞任したと報じられている。高市首相にとって打撃になるとみられている。
-- **[日本、介護施設大量殺人の死刑囚を執行](https://news.google.com/rss/articles/CBMihwFBVV95cUxPNUIwNFhFUEdxSzVOMzlVcDB5RXZULTRJaEl3VkJYMVNac2Exb2NGZmNuYXRNOEp5NDg1T3pkWnl6ZW9RdDJQaUVoekZ2Mmw5dk53M2xqcllpZWwxMVllcjdUSTJRMENlR2FCaHI3eFNwOC1NQVdKYmcwMnRETnNCYXZ5N0xxM0E?oc=5)** - Bangkok Post (2026-12-28T03:45) [score: 1.067] _[検索 / 2媒体が報道]_
+- **[日本、介護施設大量殺人の死刑囚を執行](https://news.google.com/rss/articles/CBMihwFBVV95cUxPNUIwNFhFUEdxSzVOMzlVcDB5RXZULTRJaEl3VkJYMVNac2Exb2NGZmNuYXRNOEp5NDg1T3pkWnl6ZW9RdDJQaUVoekZ2Mmw5dk53M2xqcllpZWwxMVllcjdUSTJRMENlR2FCaHI3eFNwOC1NQVdKYmcwMnRETnNCYXZ5N0xxM0E?oc=5)** - Bangkok Post (2026-12-28T03:45) [score: 1.153] _[検索 / 3媒体が報道]_
   - 原題: Japan executes care home mass murderer
   - 要約: バンコク・ポストは、日本で介護施設の大量殺人事件の死刑囚に対し刑が執行されたと報じた。
-- **[日本の文科相辞任、内閣で2人目の離脱](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVZ3SlAyT0RmY25jRndDMlhibUxkV1ZFdUp2aUdwa09KcW1uQzJLVHFWbmVSOWFiNVJtOW1EdVNCZnpPUlhicmtwR1Y1NlJ0WmZST2xuNW9FRTQ0RDFiRW1ZSkdUSW1naEVVdkFmNGVJaTJ3Sk5CUnl2VTNVRVRodDJpbllpdEJaUUZ6d2pwMFJMUkRXU1hGZkxn?oc=5)** - Reuters (2026-12-28T00:37) [score: 1.055] _[検索 / 2媒体が報道]_
+- **[日本の文科相が政治資金問題で辞任、高市政権に打撃](https://news.google.com/rss/articles/CBMivgFBVV95cUxNVjhqVlE3NlVfMTNOUXdick5NUTJWaGt4VEdoQ1RhV21rbkp6bE5lWnI0YVlrT2E2c3lscW9hbE1UaFJqNWFrT2lXTG5vN1BEeUdFTUZDaVVRbDdCLXh2WEhtN3p1LTducFVmZS02aTdQeWxRNUNmY3htMWNMb3lkS0pYOTNzRUZrTWdVMWExR0w1c0NfMkh0d3BNT3hiVFRGdmgxNldTU2NoaEI5U0lDNHRxLVdxemJWb2V0Ulln0gHDAUFVX3lxTE1ORDI1TmdBY0M2THl0aU85WXI5Q01jUE81MW9fbWR6NXFwZmdObEhOeWdfczBKOFhDWW04Umx4Wmk0TU9LVEo1QUNtWUt4cUlGMWQ2SmVlN3V4aDRfT3BSaFJ6RmkySm9fMjBGQXFxNnIzY1pYREZnSlJXTDdqZ3FQanNnOXN2akh5djZheHdHRXlmNEoyeWhvVndaMll0YzR5VVVGeU5VSUE0REFKQlZMSkN0ODZHaHJzV1FRRExsQVZYNA?oc=5)** - ABC News - Breaking News, Latest News and Videos (2026-12-28T22:34) [score: 1.084] _[検索 / 2媒体が報道]_
+  - 原題: Japan’s education minister resigns over fundraising scandal in blow to Takaichi
+  - 要約: 日本の文部科学相が政治資金をめぐる問題で辞任したと報じられている。高市首相にとって打撃になるとみられている。
+- **[日本の文科相辞任、内閣で2人目の離脱](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVZ3SlAyT0RmY25jRndDMlhibUxkV1ZFdUp2aUdwa09KcW1uQzJLVHFWbmVSOWFiNVJtOW1EdVNCZnpPUlhicmtwR1Y1NlJ0WmZST2xuNW9FRTQ0RDFiRW1ZSkdUSW1naEVVdkFmNGVJaTJ3Sk5CUnl2VTNVRVRodDJpbllpdEJaUUZ6d2pwMFJMUkRXU1hGZkxn?oc=5)** - Reuters (2026-12-28T00:37) [score: 1.005] _[検索 / 2媒体が報道]_
   - 原題: Japanese education minister resigns over fundraising scandal, second cabinet exit
   - 要約: ロイターは、日本の文部科学相が政治資金問題で辞任したと報道。今回の内閣で2人目の閣僚辞任にあたるとしている。
-- [Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk](https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html) - CNBC (2026-12-31T00:24) [score: 1.0] _[経済]_
-- [‘Doomsday’ Ties ‘Brand New Day’s Record To $700M At Domestic Box Office In 13 Days](https://deadline.com/2026/12/box-office-avengers-doomsday-spider-man-brand-new-day-1237260768/) - Deadline (2026-12-31T17:50) [score: 1.0] _[エンタメ]_
-- [Sony Sues Trump Government To Get Its Full Tariff Refund Back](https://kotaku.com/sony-sues-trump-government-to-get-its-tariff-refund-back-2001015285) - Kotaku (2026-12-31T15:15) [score: 1.0] _[エンタメ]_
-- [What do the US military’s 2026 advances mean for its arms race with China?](https://www.scmp.com/news/china/military/article/3379954/what-do-us-militarys-2026-advances-mean-its-arms-race-china) - South China Morning Post (2026-12-31T14:30) [score: 1.0] _[アジア]_
-- [Shen Yi on how Japan-Philippines cooperation challenges China](https://www.scmp.com/plus/news/china/diplomacy/article/3379922/shen-yi-how-japan-philippines-cooperation-challenges-china) - South China Morning Post (2026-12-31T07:31) [score: 1.0] _[アジア]_
-- [3 Hongkongers, including girl, 4, killed in 3-vehicle crash in Japan’s Niigata](https://www.scmp.com/news/hong-kong/society/article/3379908/3-hongkongers-including-girl-4-killed-3-vehicle-crash-japans-niigata) - South China Morning Post (2026-12-31T06:04) [score: 1.0] _[アジア]_
+- **[ソニー、関税の全額還付求めトランプ政権を提訴](https://kotaku.com/sony-sues-trump-government-to-get-its-tariff-refund-back-2001015285)** - Kotaku (2026-12-31T15:15) [score: 1.0] _[エンタメ]_
+  - 原題: Sony Sues Trump Government To Get Its Full Tariff Refund Back
+  - 要約: PS5を手がけるソニーが、関税をめぐり米政府を提訴したとKotakuが報道。上訴手続き中でも速やかな全額還付を求めているという。
+- **[円、2027年に反発か　ただしドル高で波乱も](https://www.scmp.com/economy/policy/article/3379939/japans-yen-may-finally-rebound-2027-us-dollar-could-make-it-bumpy-ride)** - South China Morning Post (2026-12-31T23:00) [score: 1.0] _[アジア]_
+  - 原題: Japan’s yen may finally rebound in 2027, but the US dollar could make it a bumpy ride
+  - 要約: SCMPは、2026年に対ドルで3.5%以上下落した円が2027年に回復する可能性があるとのアナリスト見方を伝えた。ただ米FRBのタカ派姿勢とドル高で年前半は圧力が続く可能性があるとしている。
