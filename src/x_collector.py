@@ -62,7 +62,13 @@ def _api_get(path: str, params: dict | None = None) -> dict:
     if resp.status_code == 429:
         raise requests.HTTPError("X API のレート制限に達しました (429)")
     if resp.status_code == 402:
-        raise requests.HTTPError("X API のクレジットが不足しています (402)")
+        raise requests.HTTPError("X API のクレジットが不足しています (402)。Developer Portal でクレジットを購入してください")
+    if resp.status_code == 401:
+        raise requests.HTTPError("X_BEARER_TOKEN が無効です (401)。Developer Portal でトークンを確認・再発行してください")
+    if resp.status_code == 403:
+        raise requests.HTTPError(
+            f"X API へのアクセスが許可されていません (403)。アプリがプロジェクトに紐づいているか確認してください: {resp.text[:200]}"
+        )
     resp.raise_for_status()
     return resp.json()
 

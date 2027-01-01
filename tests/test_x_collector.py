@@ -109,6 +109,20 @@ class ParseApiResponseTest(unittest.TestCase):
         self.assertIn("https://deadline.com/2026/12/hexed-theaters/", item["description"])
 
 
+class ApiErrorMessageTest(unittest.TestCase):
+    def test_auth_and_credit_errors_are_explained(self):
+        import requests
+
+        for status, phrase in ((401, "X_BEARER_TOKEN が無効"), (402, "クレジットが不足"), (403, "許可されていません")):
+            resp = mock.Mock(status_code=status, text="{}")
+            with mock.patch.object(x_collector._session, "get", return_value=resp), mock.patch.object(
+                x_collector, "X_BEARER_TOKEN", "t"
+            ):
+                with self.assertRaises(requests.HTTPError) as ctx:
+                    x_collector._api_get("users/by/username/pukujiji")
+            self.assertIn(phrase, str(ctx.exception))
+
+
 class KeywordTest(unittest.TestCase):
     def test_english_names_picks_proper_nouns(self):
         self.assertEqual(
