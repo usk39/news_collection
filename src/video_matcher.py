@@ -19,6 +19,7 @@ import logging
 import math
 import os
 import re
+import time
 from datetime import timedelta
 from urllib.parse import urlparse
 
@@ -164,9 +165,19 @@ def build_queries(plan: dict, specific_entities: list[str]) -> list[str]:
     return [" ".join(f'"{t}"' for t in terms)] if terms else []
 
 
+# Google News は短時間に検索を続けると 429 (アクセス過多) を返すため、検索の間隔を空ける
+GOOGLE_NEWS_INTERVAL_SEC = 1.5
+_last_search = 0.0
+
+
 def search_google_news(query: str, window: tuple[str, str] | None) -> list[dict]:
+    global _last_search
     q = query + (f" after:{window[0]} before:{window[1]}" if window else " when:14d")
     ed = OVERSEAS_GOOGLE_NEWS_EDITIONS[0]
+    wait = GOOGLE_NEWS_INTERVAL_SEC - (time.monotonic() - _last_search)
+    if wait > 0:
+        time.sleep(wait)
+    _last_search = time.monotonic()
     return [
         {**a, "category": "search"}
         for a in _fetch_feed(GOOGLE_NEWS_SEARCH_URL, "", params={"q": q, **ed})

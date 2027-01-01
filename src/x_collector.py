@@ -240,6 +240,9 @@ def is_candidate(post: dict) -> bool:
     """ニュース照合の対象にする投稿か (動画の告知や短すぎる投稿は除く)。"""
     if post.get("links_youtube"):
         return False
+    # 自分の投稿の引用・リポスト (多くは自分の動画の告知で、1章と重複する)
+    if ((post.get("referenced") or {}).get("author") or "").lower() == X_USERNAME.lower():
+        return False
     text = (post.get("text") or "") + ((post.get("referenced") or {}).get("text") or "")
     return len(text.strip()) >= 15 or bool(post.get("links"))
 

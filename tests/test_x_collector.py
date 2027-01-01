@@ -101,6 +101,10 @@ class ParseApiResponseTest(unittest.TestCase):
         self.assertTrue(x_collector.is_candidate(self.posts["300"]))
         self.assertTrue(x_collector.is_candidate(self.posts["200"]))
 
+    def test_quote_of_own_post_is_not_a_candidate(self):
+        post = dict(self.posts["300"], referenced={"author": "PukuJiji", "text": "新作動画を公開しました。米テレビ局がアニメを編集", "url": ""})
+        self.assertFalse(x_collector.is_candidate(post))
+
     def test_post_as_item_includes_quoted_text_and_links(self):
         item = x_collector.post_as_item(self.posts["200"])
         self.assertEqual(item["video_id"], "x_200")

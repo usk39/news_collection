@@ -92,6 +92,9 @@ class SearchHelpersTest(unittest.TestCase):
 
 class _Base(unittest.TestCase):
     def setUp(self):
+        p = mock.patch.object(video_matcher, "GOOGLE_NEWS_INTERVAL_SEC", 0)
+        p.start()
+        self.addCleanup(p.stop)
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
         for name, attr in (("plans.json", "_plan_cache"), ("judge.json", "_judge_cache")):
@@ -186,6 +189,19 @@ class FindNewsWithClaudeTest(_Base):
             plan, news = video_matcher.find_news_for_video(HEXED_VIDEO, ["Hexed", "Disney"], POOL)
         self.assertEqual(plan["by"], "keywords")
         self.assertTrue(news)
+
+
+class GoogleNewsThrottleTest(unittest.TestCase):
+    def test_waits_between_searches(self):
+        with mock.patch.object(video_matcher, "_fetch_feed", return_value=[]), mock.patch.object(
+            video_matcher, "_last_search", 0.0
+        ), mock.patch.object(video_matcher.time, "sleep") as sleep, mock.patch.object(
+            video_matcher.time, "monotonic", side_effect=[100.0, 100.0, 100.5, 100.5]
+        ):
+            video_matcher.search_google_news("a", None)
+            video_matcher.search_google_news("b", None)
+        sleep.assert_called_once()
+        self.assertAlmostEqual(sleep.call_args[0][0], video_matcher.GOOGLE_NEWS_INTERVAL_SEC - 0.5)
 
 
 class ReportSectionTest(unittest.TestCase):
